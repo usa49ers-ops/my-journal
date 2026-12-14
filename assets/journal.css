@@ -205,3 +205,4 @@ mark { background: #fde7a8; color: inherit; border-radius: 3px; padding: 0 1px; 
   .lb-stage { padding: 56px 12px 8px; }
   .lb-prev, .lb-next { top: auto; bottom: 16px; transform: none; }
 }
+.photo-modal figcaption a.pm-go { margin-left: 10px; color: #f0c987; white-space: nowrap; }

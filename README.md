@@ -24,11 +24,16 @@ The year and month in the folder name come from the event's `date_start`.
 
 ## Subhash's picture and the jigsaw
 - `profile/subhash.jpg` is the small round photo next to "Hi, I'm Subhash".
-- The puzzle on the master page is the `collage` list in `profile/profile.json` (photos live in
-  `profile/collage/`). It is a 3×3 puzzle: the first 8 photos fill it row by row and the
-  bottom-right piece is left open as the "Next chapter". Each entry has:
-  `file`, `title`, `subtitle` (shown on hover), `w`/`h` (pixel size) and `focus` `[x, y]`,
-  the point (0 to 1 across and down) to keep inside the piece, e.g. `[0.5, 0.3]` for a face near the top.
+- The puzzle on the master page is a 3×3 jigsaw: 8 photos fill it row by row and the
+  bottom-right piece is left open as the "Next chapter".
+- **Every build picks 8 new random photos from the events** (one per event in turn, so as many
+  events as possible show up). Hovering a piece shows its title and event; clicking it opens the
+  photo with an "Open event →" link.
+- To go back to a fixed set, add `"collage_source": "profile"` to `profile/profile.json`. Then the
+  `collage` list there is used (photos in `profile/collage/`). That list is also the fallback when
+  the events have fewer than 8 photos. Each entry has `file`, `title`, `subtitle` (shown on hover),
+  `w`/`h` (pixel size) and `focus` `[x, y]`, the point (0 to 1 across and down) to keep inside the
+  piece, e.g. `[0.5, 0.3]` for a face near the top.
 - Change the title or tagline in `profile/profile.json` too. Run the build script after any change.
 
 ## Add an event
@@ -90,6 +95,7 @@ Each designed event has its own look, matched to the event:
 | `2026-12-santa-monica-visit` | same family as the birthday page, in pier-at-dusk pinks, with hearts |
 | `2026-09-hike-to-mt-wilson` | trail log: contour lines, elevation profile, waypoints with each photo's live clip |
 | `2026-09-camping-with-vijay-and-prasadee` | campfire scrapbook: kraft paper, taped prints, handwriting, campfire |
+| `2026-10-lcpo-offsite` | conference by the sea: swinging lanyard badge, agenda, US ↔ UK map, sessions as slides with inline video, sticky-note takeaways |
 | `2026-11-yosemite-national-park` | vintage park poster: poster + park pass, trail map, wooden trail signs, falling leaves; "(part N of M)" videos play back to back |
 | `2025-12-isha-samyama-program` | quiet and minimal: breathing circle, day line with the silent days, saffron accents |
 

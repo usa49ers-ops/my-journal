@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subhash's Journal</title>
+<!--
+  LCPO Offsite: "conference by the sea" style (lanyard badge, agenda, sessions as slides, sticky-note takeaways).
+  All text and photos come from this folder's event.json (via ../../../journal.js).
+-->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏖️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;600;800&family=IBM+Plex+Mono:wght@400;500&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0f2a44;--navy2:#173a5c;--coral:#ff7a59;--gold:#ffc15e;--sea:#5fb3a8;--sand:#f6ecdd;--paper:#fffaf2;--ink:#14212e;--muted:#5d6b78;
+  --serif:'Instrument Serif',Georgia,serif;--sans:'Outfit',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace;--hand:'Kalam',cursive}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sand);color:var(--ink);font:400 17px/1.7 var(--sans);overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+.back{position:fixed;top:14px;left:14px;z-index:40;font:500 .78rem var(--mono);text-decoration:none;color:#fff;background:rgba(15,42,68,.75);
+  backdrop-filter:blur(6px);padding:8px 14px;border-radius:30px}
+.back:hover{background:var(--coral)}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+.wrap{max-width:1140px;margin:0 auto}
+.kicker{font:500 .75rem var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--coral)}
+h2{font:400 clamp(2.2rem,5vw,3.4rem)/1.05 var(--serif);margin:.15em 0 .5em}
+h2 em{color:var(--coral)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100vh;display:grid;align-items:center;overflow:hidden;color:#fff;padding:90px 24px 120px}
+.hero .bg{position:absolute;inset:0;background-size:cover;background-position:center 60%}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(15,42,68,.92) 0%,rgba(15,42,68,.6) 45%,rgba(255,122,89,.15) 100%)}
+.hero .wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:90px}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center;width:100%}
+.hero .kicker{color:var(--gold)}
+.hero h1{font:400 clamp(3.6rem,9vw,7rem)/.92 var(--serif);margin:.15em 0 .2em;letter-spacing:-.01em}
+.hero h1 em{color:var(--coral)}
+.hero .where{font:500 1rem var(--mono);color:#ffe2c8;margin-bottom:1.2em}
+.hero p.lead{max-width:34rem;font-size:1.12rem;color:#e7eef5;margin:0}
+
+/* lanyard badge */
+.lanyard{position:relative;justify-self:center;width:300px;transform-origin:50% -100vh;animation:swing 6s ease-in-out infinite}
+@keyframes swing{0%,100%{rotate:-1.6deg}50%{rotate:1.6deg}}
+@media (prefers-reduced-motion:reduce){.lanyard{animation:none}.reveal{opacity:1;transform:none;transition:none}}
+.strap{position:absolute;left:50%;bottom:100%;width:34px;height:100vh;translate:-50% 0;
+  background:repeating-linear-gradient(90deg,var(--coral) 0 6px,#ff9b7f 6px 12px);box-shadow:inset 0 0 0 2px rgba(0,0,0,.06)}
+.clip{position:absolute;left:50%;top:-22px;translate:-50% 0;width:46px;height:34px;border-radius:8px;background:linear-gradient(#d9dee3,#9aa4ad);box-shadow:0 2px 4px rgba(0,0,0,.3)}
+.badge{position:relative;background:var(--paper);color:var(--ink);border-radius:16px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.badge .slot{position:absolute;top:10px;left:50%;translate:-50% 0;width:60px;height:10px;border-radius:6px;background:var(--sand);box-shadow:inset 0 1px 2px rgba(0,0,0,.2);z-index:2}
+.badge .band{background:linear-gradient(120deg,var(--coral),#ff9e6b 60%,var(--gold));padding:34px 20px 44px;color:#fff}
+.badge .band b{display:block;font:800 1.5rem/1 var(--sans);letter-spacing:.04em}
+.badge .band span{font:500 .72rem var(--mono);letter-spacing:.18em;text-transform:uppercase;opacity:.95}
+.badge .face{width:112px;height:112px;border-radius:50%;object-fit:cover;object-position:50% 30%;margin:-6px auto 0;border:5px solid var(--paper);position:relative;top:-20px;box-shadow:0 6px 14px rgba(0,0,0,.2);background:#ddd}
+.badge .who{text-align:center;margin-top:-12px;padding:0 18px}
+.badge .who .hello{font:500 .7rem var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.badge .who b{display:block;font:400 2.4rem/1.05 var(--serif)}
+.badge .who .role{display:inline-block;margin-top:6px;font:600 .72rem var(--sans);letter-spacing:.14em;text-transform:uppercase;background:var(--navy);color:#fff;padding:4px 12px;border-radius:20px}
+.badge .meta{display:flex;justify-content:space-between;gap:10px;padding:16px 20px 6px;font:500 .74rem/1.4 var(--mono);color:var(--muted)}
+.badge .meta b{display:block;color:var(--ink);font-weight:500}
+.badge .bar{margin:8px 20px 18px;height:34px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 4px,var(--ink) 4px 7px,transparent 7px 9px,var(--ink) 9px 10px,transparent 10px 13px)}
+
+/* ---------- agenda ---------- */
+.agenda{padding:90px 24px 70px}
+.days{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.dayc{background:var(--paper);border-radius:14px;padding:22px 22px 18px;box-shadow:0 10px 24px rgba(15,42,68,.08);border-top:6px solid var(--sea)}
+.dayc.hl{border-top-color:var(--coral)}
+.dayc .d{font:500 .78rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.dayc h3{font:400 1.9rem/1.1 var(--serif);margin:.15em 0 .5em}
+.dayc ul{list-style:none;margin:0;padding:0}
+.dayc li{display:flex;gap:10px;align-items:baseline;padding:7px 0;border-top:1px dashed #e1d4c1;font-size:.98rem}
+.dayc li::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:var(--sea);translate:0 -1px}
+.dayc li.hl::before{background:var(--coral)}
+.dayc li a{text-decoration:none;border-bottom:2px solid var(--gold)}
+.dayc li a:hover{color:var(--coral)}
+
+/* ---------- who was there ---------- */
+.crew{padding:30px 24px 90px}
+.crew-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:stretch}
+.atlantic{background:var(--navy);color:#fff;border-radius:18px;padding:26px 26px 14px;position:relative;overflow:hidden}
+.atlantic svg{width:100%;height:auto}
+.atlantic .cap{font:500 .75rem var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.stat{background:var(--paper);border-radius:14px;padding:18px 20px;box-shadow:0 10px 24px rgba(15,42,68,.08)}
+.stat b{display:block;font:400 3rem/1 var(--serif);color:var(--navy)}
+.stat span{font:500 .72rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+/* ---------- notes ---------- */
+.notes{background:var(--navy);color:#e9f0f6;padding:90px 24px}
+.notes .doc{display:grid;grid-template-columns:240px 1fr;gap:40px}
+.notes .side{font:500 .8rem/1.9 var(--mono);color:#9fb3c6}
+.notes .side b{color:#fff;font-weight:500}
+.notes h2{color:#fff}
+.notes .story p{margin:0 0 1.1em;font-size:1.1rem;font-weight:300}
+.notes .story p:first-child{font:400 1.6rem/1.4 var(--serif);color:#fff}
+
+/* ---------- sessions ---------- */
+.session{padding:90px 24px 40px}
+.session + .session{padding-top:40px}
+.s-head{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;align-items:end;margin-bottom:26px;border-bottom:2px solid var(--ink);padding-bottom:16px}
+.s-head .num{grid-row:span 2;font:400 clamp(4rem,9vw,6.5rem)/.8 var(--serif);color:var(--coral)}
+.s-head .kicker{color:var(--muted)}
+.s-head h3{margin:0;font:800 clamp(1.6rem,3.4vw,2.4rem)/1.1 var(--sans);letter-spacing:-.01em}
+.s-head p{grid-column:2;margin:6px 0 0;color:var(--muted);max-width:44rem}
+.slides{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.slide{position:relative;margin:0;border-radius:12px;overflow:hidden;background:var(--navy);aspect-ratio:16/9;cursor:zoom-in;box-shadow:0 14px 30px rgba(15,42,68,.18)}
+.slide.big{grid-column:span 2}
+.slide .blur{position:absolute;inset:-20px;background-size:cover;background-position:center;filter:blur(22px) brightness(.7);transform:scale(1.1)}
+.slide img,.slide video{position:relative;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.slide.port img{object-fit:contain}
+.slide:hover img{transform:scale(1.03)}
+.slide.port:hover img{transform:none}
+.slide .no{position:absolute;right:12px;bottom:10px;z-index:2;font:500 .7rem var(--mono);color:#fff;background:rgba(15,42,68,.7);padding:3px 8px;border-radius:12px}
+.slide figcaption{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:40px 18px 14px;color:#fff;background:linear-gradient(rgba(15,42,68,0),rgba(15,42,68,.85))}
+.slide figcaption b{display:block;font:600 1.05rem/1.3 var(--sans)}
+.slide figcaption span{font:500 .7rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.slide.vid{cursor:pointer}
+.slide .play{position:absolute;inset:0;display:grid;place-items:center;z-index:1;pointer-events:none}
+.slide .play i{width:70px;height:70px;border-radius:50%;background:var(--coral);display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.slide .play i::after{content:"";border-left:20px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px}
+.slide.playing figcaption,.slide.playing .play{display:none}
+
+/* ---------- takeaways ---------- */
+.takeaways{padding:90px 24px 100px}
+.notes-wall{display:flex;flex-wrap:wrap;gap:26px;justify-content:center;margin-top:20px}
+.sticky{width:230px;min-height:200px;padding:30px 22px 22px;font:700 1.5rem/1.25 var(--hand);color:#3a2f1c;position:relative;box-shadow:0 14px 24px rgba(0,0,0,.14)}
+.sticky small{display:block;font:400 1rem/1.4 var(--hand);margin-top:10px;color:#5a4b30}
+.sticky::before{content:"";position:absolute;top:-12px;left:50%;translate:-50% 0;width:90px;height:26px;background:rgba(255,255,255,.55);rotate:-3deg}
+.sticky:nth-child(1){background:#ffe58a;rotate:-3deg}
+.sticky:nth-child(2){background:#ffc2ad;rotate:2deg}
+.sticky:nth-child(3){background:#b6e3d9;rotate:-1deg}
+
+/* ---------- footer ---------- */
+.end{background:var(--navy);color:#fff;text-align:center;padding:80px 24px 50px;position:relative}
+.end .wave{position:absolute;left:0;right:0;top:-1px;width:100%;height:70px;rotate:180deg}
+.end .closing{font:400 italic clamp(1.5rem,3vw,2.1rem)/1.35 var(--serif);max-width:44rem;margin:0 auto 34px}
+.pn{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-bottom:34px}
+.pn a{display:block;text-decoration:none;text-align:left;border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:12px 20px;min-width:220px}
+.pn a:hover{border-color:var(--coral);background:rgba(255,122,89,.12)}
+.pn small{display:block;font:500 .68rem var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.pn span{font:400 1.3rem var(--serif)}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:820px;margin:0 auto 28px}
+.chips a{font:500 .74rem var(--mono);text-decoration:none;padding:5px 12px;border:1px solid rgba(255,255,255,.25);border-radius:20px;color:#dfe8f0}
+.chips a.cat{background:var(--coral);border-color:var(--coral);color:#fff}
+.chips a:hover{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.end .home{font:500 .78rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+
+@media (max-width:860px){
+  .hero-grid,.crew-grid,.notes .doc{grid-template-columns:1fr}
+  .lanyard{margin-top:70px}
+  .strap{height:70px}
+  .days{grid-template-columns:1fr}
+  .slides{grid-template-columns:1fr}
+  .slide.big{grid-column:auto}
+}
+</style>
+</head>
+<body>
+<a class="back" id="back" href="../../../index.html">← Journal</a>
+<main id="app"></main>
+
+<script src="../../../journal.js"></script>
+<script src="../../../assets/event-kit.js"></script>
+<script>
+const K = EventKit.init();
+if (K) {
+  const { e, esc, src } = K;
+  document.getElementById("back").href = K.home;
+  const byTitle = t => e.media.find(m => m.title === t);
+  const face = byTitle("Golden hour") || e.media.find(m => m.type === "photo");
+  const wave = cls => `<svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 50 Q180 10 360 45 T720 45 T1080 45 T1440 40 V90 H0Z" fill="${cls}" opacity=".5"/>
+      <path d="M0 65 Q200 30 400 62 T800 60 T1200 62 T1440 58 V90 H0Z" fill="${cls}"/></svg>`;
+
+  /* agenda: Oct 13–15, items that have photos link to their session */
+  const chap = id => K.chapters.findIndex(c => c.id === id);
+  const link = (label, id) => chap(id) >= 0 ? `<a href="#${id}">${label}</a>` : label;
+  const D = i => { const d = new Date(K.d); d.setDate(d.getDate() + i);
+    return `${d.toLocaleDateString("en-US", { weekday: "long" })}, ${K.MONTHS[d.getMonth()].slice(0, 3)} ${d.getDate()}`; };
+  const agenda = [
+    { t: "Arrive in Coronado", items: [["Meet the team from the US and the UK"], ["Information sessions"]] },
+    { t: "Sessions & the beach", hl: true, items: [["Information sessions"], ["Fun activities"], [link("Beach day at sunset", "beach"), true], [link("Fire pits & live band", "night"), true]] },
+    { t: "Learn & wrap up", items: [["More information sessions"], [link("The whole team on the big screen", "team"), true]] },
+  ];
+
+  const nPhotos = e.media.filter(m => m.type === "photo").length, nVids = e.media.length - nPhotos;
+
+  /* slides */
+  let slideNo = 0;
+  const slide = (m, big) => {
+    const k = K.order.indexOf(m), port = K.ratio(m) < 1.2, no = String(++slideNo).padStart(2, "0") + " / " + String(e.media.length).padStart(2, "0");
+    const thumb = K.thumb(m);
+    const cap = `<figcaption><span>${esc(m.time || "")}</span><b>${esc(m.title || "")}</b></figcaption>`;
+    if (m.type === "video") return `<figure class="slide vid ${big ? "big" : ""}" data-video="${src(m.file)}" tabindex="0" aria-label="Play: ${esc(m.title)}">
+        <img src="${thumb}" alt="${esc(m.description || m.title)}" loading="lazy"><span class="play"><i></i></span>${cap}<span class="no">${no}</span></figure>`;
+    return `<figure class="slide ${port ? "port" : ""} ${big ? "big" : ""}" data-k="${k}" tabindex="0">
+        ${port ? `<div class="blur" style="background-image:url('${thumb}')"></div>` : ""}
+        <img src="${thumb}" alt="${esc(m.description || m.title)}" loading="lazy">${cap}<span class="no">${no}</span></figure>`;
+  };
+
+  const atlantic = `<svg viewBox="0 0 600 230" aria-label="The team came from the US and the UK">
+    <g fill="#24507a">${Array.from({ length: 90 }, (_, i) => { const x = 20 + (i % 18) * 33, y = 30 + Math.floor(i / 18) * 40; const land = (x < 210 && y > 40 && y < 210) || (x > 430 && y < 150); return land ? `<circle cx="${x}" cy="${y}" r="5"/>` : ""; }).join("")}</g>
+    <path d="M140 140 Q330 -10 500 90" fill="none" stroke="#ffc15e" stroke-width="3" stroke-dasharray="6 8"/>
+    <circle cx="140" cy="140" r="10" fill="#ff7a59"/><circle cx="140" cy="140" r="20" fill="none" stroke="#ff7a59" opacity=".5"/>
+    <circle cx="500" cy="90" r="10" fill="#5fb3a8"/><circle cx="500" cy="90" r="20" fill="none" stroke="#5fb3a8" opacity=".5"/>
+    <text x="140" y="185" text-anchor="middle" font-family="IBM Plex Mono" font-size="15" fill="#fff">UNITED STATES</text>
+    <text x="500" y="135" text-anchor="middle" font-family="IBM Plex Mono" font-size="15" fill="#fff">UNITED KINGDOM</text>
+    <text x="320" y="210" text-anchor="middle" font-family="Instrument Serif" font-style="italic" font-size="26" fill="#ffc15e">one team, together in Coronado</text>
+  </svg>`;
+
+  const app = document.getElementById("app");
+  app.innerHTML = `
+  <header class="hero">
+    <div class="bg" style="background-image:url('${src(K.hero)}')"></div>
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        <div class="kicker">${esc(e.type)} · ${K.days} days</div>
+        <h1>LCPO <em>Offsite</em></h1>
+        <div class="where">${esc(e.location)} · ${esc(K.longDate)}</div>
+        <p class="lead">${esc(e.description)}</p>
+      </div>
+      <div class="lanyard" aria-label="Name badge">
+        <div class="strap"></div>
+        <div class="badge">
+          <div class="clip"></div><div class="slot"></div>
+          <div class="band"><b>LCPO OFFSITE</b><span>${esc(e.location)} · ${K.d.getFullYear()}</span></div>
+          ${face ? `<img class="face" src="${src(face.file)}" alt="Subhash">` : ""}
+          <div class="who"><div class="hello">Hello, my name is</div><b>Subhash</b><span class="role">LCPO · Attendee</span></div>
+          <div class="meta"><div>Dates<b>${esc(K.shortDate)}</b></div><div>Team<b>US · UK</b></div></div>
+          <div class="bar"></div>
+        </div>
+      </div>
+    </div>
+    ${wave("#f6ecdd")}
+  </header>
+
+  <section class="agenda"><div class="wrap">
+    <div class="kicker">Agenda</div><h2>Three days, <em>one team</em></h2>
+    <div class="days">${agenda.map((a, i) => `<div class="dayc reveal ${a.hl ? "hl" : ""}">
+      <div class="d">Day ${i + 1} · ${D(i)}</div><h3>${a.t}</h3>
+      <ul>${a.items.map(([t, hl]) => `<li class="${hl ? "hl" : ""}">${t}</li>`).join("")}</ul></div>`).join("")}</div>
+  </div></section>
+
+  <section class="crew"><div class="wrap crew-grid">
+    <div class="atlantic reveal"><div class="cap">Who was there</div>${atlantic}</div>
+    <div class="stats reveal">
+      <div class="stat"><b>${K.days}</b><span>days in Coronado</span></div>
+      <div class="stat"><b>2</b><span>countries, one team</span></div>
+      <div class="stat"><b>1</b><span>beach day</span></div>
+      <div class="stat"><b>${nPhotos + nVids}</b><span>photos &amp; clips</span></div>
+    </div>
+  </div></section>
+
+  <section class="notes"><div class="wrap doc">
+    <div class="side reveal">
+      <b>Meeting notes</b><br>Event: ${esc(e.name)}<br>Where: ${esc(e.location)}<br>When: ${esc(K.shortDate)}<br>Attendees: LCPO, US &amp; UK
+    </div>
+    <div class="reveal"><div class="kicker" style="color:var(--gold)">Notes from the offsite</div>
+      <div class="story">${K.paras.map(p => `<p>${esc(p)}</p>`).join("")}</div></div>
+  </div></section>
+
+  ${K.chapters.map((c, i) => `
+  <section class="session" id="${esc(c.id)}"><div class="wrap">
+    <div class="s-head reveal"><div class="num">${String(i + 1).padStart(2, "0")}</div>
+      <div class="kicker">Session ${i + 1} · ${esc(c.time || "")}</div><h3>${esc(c.title)}</h3>
+      ${c.text ? `<p>${esc(c.text)}</p>` : ""}</div>
+    <div class="slides">${c.items.map((m, j) => slide(m, j === 0 && c.items.length % 2 === 1)).join("")}</div>
+  </div></section>`).join("")}
+
+  <section class="takeaways"><div class="wrap" style="text-align:center">
+    <div class="kicker">Key takeaways</div><h2>What I'm <em>taking home</em></h2>
+    <div class="notes-wall">
+      <div class="sticky reveal">A lot to learn<small>Information sessions on what every part of LCPO is working on.</small></div>
+      <div class="sticky reveal">Faces to names<small>Finally meeting the team from across the US and the UK in person.</small></div>
+      <div class="sticky reveal">Fun together<small>Activities, a sunset beach day, fire pits and a live band.</small></div>
+    </div>
+  </div></section>
+
+  <footer class="end">
+    ${wave("#f6ecdd")}
+    ${e.closing ? `<p class="closing reveal">${esc(e.closing)}</p>` : ""}
+    <nav class="pn">
+      ${K.prev ? `<a href="${src(K.prev.page)}"><small>← Earlier</small><span>${esc(K.prev.name)}</span></a>` : ""}
+      ${K.next ? `<a href="${src(K.next.page)}"><small>Next →</small><span>${esc(K.next.name)}</span></a>` : ""}
+    </nav>
+    <div class="chips">${K.chipLinks().map(c => `<a class="${c.kind}" href="${c.href}">${esc(c.label)}</a>`).join("")}</div>
+    <a class="home" href="${K.home}">Back to ${esc(K.journalTitle)}</a>
+  </footer>`;
+
+  /* videos play right inside their slide */
+  document.querySelectorAll(".slide.vid").forEach(s => {
+    const play = () => {
+      if (s.classList.contains("playing")) return;
+      document.querySelectorAll(".slide.playing video").forEach(v => v.pause());
+      s.classList.add("playing");
+      s.querySelector("img").outerHTML = `<video src="${s.dataset.video}" controls autoplay playsinline></video>`;
+    };
+    s.addEventListener("click", play);
+    s.addEventListener("keydown", ev => (ev.key === "Enter" || ev.key === " ") && (ev.preventDefault(), play()));
+  });
+  document.querySelectorAll(".slide[data-k]").forEach(t => t.addEventListener("keydown", ev => ev.key === "Enter" && t.click()));
+
+  EventKit.lightbox(K, { accent: "#ffc15e", font: "Outfit, system-ui, sans-serif", titleFont: "400 1.8rem/1.2 'Instrument Serif', Georgia, serif", bg: "rgba(10,28,46,.96)", radius: 10 });
+  EventKit.reveal();
+}
+</script>
+</body>
+</html>

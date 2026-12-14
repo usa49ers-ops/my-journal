@@ -94,7 +94,7 @@
     (latest ? `<a class="btn" href="${url(latest.page)}">Latest: ${esc(latest.name)} →</a>` : "") +
     `<a class="btn ghost" href="#feed">Browse all events ↓</a>`;
 
-  // jigsaw of Subhash's photos (profile/profile.json → collage)
+  // jigsaw: 8 random event photos, picked again on every build (see build_journal.py)
   const cap = document.getElementById("puzzle-cap");
   if (matchMedia("(hover: none)").matches) cap.querySelector("b").textContent = "Tap a piece";
   const capDefault = cap.innerHTML;
@@ -110,7 +110,9 @@
       onHover: p => { cap.innerHTML = p ? `<b>${esc(p.title)}</b><span>${esc(p.subtitle || "")}</span>` : capDefault; },
       onOpen: p => {
         document.getElementById("pm-img").src = url(p.file);
-        document.getElementById("pm-cap").innerHTML = `<b>${esc(p.title)}</b> ${esc(p.subtitle || "")}`;
+        const ev = p.event && (J.events || []).find(x => x.id === p.event);
+        document.getElementById("pm-cap").innerHTML = `<b>${esc(p.title)}</b> ${esc(p.subtitle || "")}` +
+          (ev ? ` <a class="pm-go" href="${url(ev.page)}">Open event →</a>` : "");
         pm.classList.add("open");
       },
     });

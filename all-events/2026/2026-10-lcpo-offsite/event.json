@@ -1,0 +1,67 @@
+{
+  "name": "LCPO Offsite",
+  "description": "Three days in Coronado with the LCPO team from across the US and the UK: information sessions, fun activities and a beach day. A lot to learn, and a lot of people to connect with.",
+  "story": "In October the whole LCPO team came together in Coronado, CA for our offsite: colleagues from across the US and from the UK, many of whom I had only ever seen on a video call.\n\nThe days were full of information sessions, with plenty to learn about what every part of the team is working on, and plenty of fun activities in between.\n\nThe highlight was the beach day. As the sun went down over the Pacific there were fire pits in the sand, a live band on a little stage, picnic tables, heaters and string lights, and long conversations with people I was meeting in person for the first time.\n\nOverall, a lot to learn, and a great chance to connect with folks from LCPO.",
+  "location": "Coronado, CA",
+  "date_start": "2026-10-13",
+  "date_end": "2026-10-15",
+  "type": "Work Offsite",
+  "categories": [
+    "Work",
+    "Team",
+    "Beach",
+    "Travel"
+  ],
+  "tags": [
+    "lcpo",
+    "offsite",
+    "coronado",
+    "san diego",
+    "team",
+    "colleagues",
+    "us and uk",
+    "information sessions",
+    "beach day",
+    "sunset",
+    "live music",
+    "fire pit"
+  ],
+  "cover": "images/photo-02.jpg",
+  "hero": "images/photo-01.jpg",
+  "page": "index.html",
+  "closing": "A lot to learn and a lot of new friends. Thank you, LCPO, from the US to the UK.",
+  "chapters": [
+    {
+      "id": "beach",
+      "title": "Beach Day",
+      "time": "Oct 14 · 6:02 PM",
+      "text": "The whole team out on the sand as the sun goes down: umbrellas, picnic tables, fire pits and a band by the water."
+    },
+    {
+      "id": "night",
+      "title": "Under the Lights",
+      "time": "Oct 14 · 7:22 PM",
+      "text": "After dark, the party kept going around the fire pits, with the band still playing."
+    },
+    {
+      "id": "team",
+      "title": "The Whole Team",
+      "time": "Oct 15 · 3:48 PM",
+      "text": "The beach-day group photo up on the big screen in the last session, and one last look across the bay."
+    }
+  ],
+  "media": [
+    { "file": "images/photo-01.jpg", "type": "photo", "title": "Party on the sand", "description": "The LCPO team gathering under umbrellas and balloon lights on the beach.", "chapter": "beach", "time": "Oct 14, 6:02 PM", "w": 1600, "h": 900 },
+    { "file": "videos/video-02.mp4", "type": "video", "title": "Sunset on the beach", "description": "A slow look around the beach party as the sky turns orange.", "poster": "images/video-02-poster.jpg", "chapter": "beach", "time": "Oct 14, sunset", "w": 1920, "h": 1080 },
+    { "file": "images/photo-02.jpg", "type": "photo", "title": "Band at sunset", "description": "A three-piece band playing on a small stage with the Pacific glowing behind them.", "chapter": "beach", "time": "Oct 14, 6:46 PM", "w": 1600, "h": 900 },
+    { "file": "images/photo-03.jpg", "type": "photo", "title": "New friends", "description": "A sunset selfie with two colleagues at the beach party.", "chapter": "beach", "time": "Oct 14, 6:46 PM", "w": 1600, "h": 900 },
+    { "file": "videos/video-03.mp4", "type": "video", "title": "Hello from the team", "description": "Colleagues waving hello as the party gets going at dusk.", "poster": "images/video-03-poster.jpg", "chapter": "beach", "time": "Oct 14, dusk", "w": 1920, "h": 1080 },
+    { "file": "images/photo-05.jpg", "type": "photo", "title": "Golden hour", "description": "Standing on the sand with a sweater over the shoulders, heaters and balloon lights behind.", "chapter": "beach", "time": "Oct 14, sunset", "w": 1098, "h": 1600 },
+    { "file": "images/photo-04.jpg", "type": "photo", "title": "By the fire pit", "description": "Warming up by the fire in a 49ers hoodie.", "chapter": "night", "time": "Oct 14, 7:22 PM", "w": 900, "h": 1600 },
+    { "file": "images/photo-06.jpg", "type": "photo", "title": "Beach lounge at night", "description": "Tents, tables and string lights out on the sand after dark.", "chapter": "night", "time": "Oct 14, 7:58 PM", "w": 1600, "h": 900 },
+    { "file": "images/photo-07.jpg", "type": "photo", "title": "Welcome sign", "description": "The Legal, Compliance and Policy welcome sign, lit up among the palms.", "chapter": "night", "time": "Oct 14, 7:59 PM", "w": 900, "h": 1600 },
+    { "file": "videos/video-04.mp4", "type": "video", "title": "Live band", "description": "The band playing on the beach after dark.", "poster": "images/video-04-poster.jpg", "chapter": "night", "time": "Oct 14, night", "w": 1920, "h": 1080 },
+    { "file": "images/photo-08.jpg", "type": "photo", "title": "The whole LCPO team", "description": "The beach-day group photo of the whole team, up on the big screen.", "chapter": "team", "time": "Oct 15, 3:48 PM", "w": 1600, "h": 900 },
+    { "file": "videos/video-01.mp4", "type": "video", "title": "Across the bay", "description": "Calm blue water and the San Diego skyline from Coronado.", "poster": "images/video-01-poster.jpg", "chapter": "team", "time": "Coronado", "w": 1920, "h": 1080 }
+  ]
+}

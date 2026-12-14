@@ -30,6 +30,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import random
 import re
 import shutil
 import sys
@@ -208,6 +209,41 @@ def load_profile() -> dict:
     return prof
 
 
+COLLAGE_SIZE = 8  # the master-page jigsaw is 3x3 with one empty cell
+MONTH_ABBR = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+
+
+def random_collage(events: list[dict], size: int = COLLAGE_SIZE) -> list[dict]:
+    """Pick `size` random event photos for the jigsaw, a new set on every build.
+    Takes one photo per event in turn (random order), so as many events as possible show up."""
+    pools = []
+    for ev in events:
+        photos = [m for m in ev["media"] if m.get("type") == "photo"]
+        if photos:
+            random.shuffle(photos)
+            pools.append((ev, photos))
+    random.shuffle(pools)
+    picks = []
+    while len(picks) < size and any(p for _, p in pools):
+        for ev, photos in pools:
+            if photos and len(picks) < size:
+                picks.append((ev, photos.pop()))
+    out = []
+    for ev, m in picks:
+        start = ev["date_range"]["start"]
+        when = f"{MONTH_ABBR[int(start[5:7]) - 1]} {start[:4]}" if len(start) >= 7 else ""
+        out.append({
+            "file": m["file"],
+            "title": m.get("title") or ev["name"],
+            "subtitle": " · ".join(x for x in (ev["name"], when) if x),
+            "w": m.get("w") or 0,
+            "h": m.get("h") or 0,
+            "focus": [0.5, 0.4],
+            "event": ev["id"],
+        })
+    return out
+
+
 def _visible_dirs(parent: Path) -> list[Path]:
     if not parent.is_dir():
         return []
@@ -344,9 +380,14 @@ def build(verbose: bool = True) -> dict:
         })
 
     events.sort(key=lambda e: e["date_range"]["start"] or "0000", reverse=True)
+    profile = load_profile()
+    if profile.get("collage_source", "events") == "events":
+        picks = random_collage(events)
+        if len(picks) >= COLLAGE_SIZE:   # too few event photos: keep the list in profile.json
+            profile["collage"] = picks
     journal = {
         "generated": datetime.now().isoformat(timespec="seconds"),
-        "profile": load_profile(),
+        "profile": profile,
         "event_count": len(events),
         "types": sorted({e["type"] for e in events if e["type"]}),
         "categories": sorted({c for e in events for c in e["categories"]}),
