@@ -90,6 +90,7 @@ Each designed event has its own look, matched to the event:
 | `2026-12-santa-monica-visit` | same family as the birthday page, in pier-at-dusk pinks, with hearts |
 | `2026-09-hike-to-mt-wilson` | trail log: contour lines, elevation profile, waypoints with each photo's live clip |
 | `2026-09-camping-with-vijay-and-prasadee` | campfire scrapbook: kraft paper, taped prints, handwriting, campfire |
+| `2026-11-yosemite-national-park` | vintage park poster: poster + park pass, trail map, wooden trail signs, falling leaves; "(part N of M)" videos play back to back |
 | `2025-12-isha-samyama-program` | quiet and minimal: breathing circle, day line with the silent days, saffron accents |
 
 All of them except the birthday page read their text and photos from `event.json` (through

@@ -1,0 +1,112 @@
+{
+  "name": "Yosemite National Park",
+  "description": "Three cold, beautiful days in Yosemite with Anitha, Sohan and Anupa: the Valley Loop, then up the Mist Trail to Nevada Fall and down the John Muir Trail, with fall colors everywhere.",
+  "story": "At the very beginning of winter we drove up from San Diego to Yosemite: Anitha, Sohan and me, with Anupa joining us for the hikes. On the way we stopped in Madera, CA to meet Anupa's parents, and Anup hosted us for a delicious lunch, then did it all over again on our way back home.\n\nIt was cold, but the whole park was lit up in fall colors: yellow maples, golden oaks and red dogwood against the grey granite. We stayed among the tent cabins of Curry Village, under the tall pines.\n\nOn day one we walked the Valley Loop: the meadows, the river, the dry sandy bed of Mirror Lake under Half Dome, and Lower Yosemite Fall.\n\nOn day two we took the shuttle to the trailhead and climbed the Mist Trail past Vernal Fall, all the way up to Nevada Fall. We came back down the John Muir Trail, with Half Dome and Liberty Cap watching over us and golden leaves on every step.\n\nA cozy little vacation to start the winter.",
+  "location": "Yosemite National Park, CA",
+  "date_start": "2026-11-01",
+  "date_end": "2026-11-03",
+  "type": "National Park",
+  "categories": [
+    "Travel",
+    "Hiking",
+    "Outdoors",
+    "Friends",
+    "Family"
+  ],
+  "tags": [
+    "yosemite",
+    "national park",
+    "anitha",
+    "sohan",
+    "anupa",
+    "anup",
+    "madera",
+    "san diego",
+    "road trip",
+    "fall colors",
+    "curry village",
+    "valley loop",
+    "mirror lake",
+    "half dome",
+    "yosemite falls",
+    "mist trail",
+    "vernal fall",
+    "nevada fall",
+    "john muir trail",
+    "squirrel"
+  ],
+  "cover": "images/photo-23.jpg",
+  "hero": "images/photo-10.jpg",
+  "page": "index.html",
+  "closing": "Cold mornings, golden leaves and good company. Thank you Anitha, Sohan and Anupa, and thank you Anup for two wonderful lunches in Madera.",
+  "chapters": [
+    {
+      "id": "madera",
+      "title": "Lunch in Madera",
+      "time": "Nov 1 · 3:57 PM",
+      "text": "Driving up from San Diego, we stopped to meet Anupa's parents, and Anup hosted us for a delicious lunch."
+    },
+    {
+      "id": "valley",
+      "title": "Day 1 · The Valley Loop",
+      "time": "Nov 2 · 7:04 AM",
+      "text": "A cold morning among the tent cabins, then the valley floor: the river, Mirror Lake, Half Dome and Lower Yosemite Fall."
+    },
+    {
+      "id": "mist",
+      "title": "Day 2 · Up the Mist Trail",
+      "time": "Nov 3 · 10:54 AM",
+      "text": "The shuttle to the trailhead, then up the granite steps beside Vernal Fall, with a very busy squirrel for company."
+    },
+    {
+      "id": "nevada",
+      "title": "Nevada Fall",
+      "time": "Nov 3 · 12:46 PM",
+      "text": "Above the mist: Liberty Cap, Nevada Fall, and golden leaves scattered over the granite."
+    },
+    {
+      "id": "jmt",
+      "title": "Down the John Muir Trail",
+      "time": "Nov 3 · 2:16 PM",
+      "text": "The long way down, with Half Dome on one side and golden leaves underfoot."
+    }
+  ],
+  "media": [
+    { "file": "images/photo-03.jpg", "type": "photo", "title": "A tour of the garden", "description": "Looking over the vegetable beds before getting back on the road.", "chapter": "madera", "time": "Nov 1, 3:58 PM", "w": 1600, "h": 900 },
+    { "file": "images/photo-01.jpg", "type": "photo", "title": "With Anupa's parents", "description": "A selfie in the garden in Madera on the drive up from San Diego.", "chapter": "madera", "time": "Nov 1, 4:09 PM", "w": 1600, "h": 900 },
+    { "file": "images/photo-02.jpg", "type": "photo", "title": "Lunch stop in Madera", "description": "Everyone together in the backyard after a delicious lunch.", "chapter": "madera", "time": "Nov 1, 4:09 PM", "w": 1600, "h": 900 },
+    { "file": "images/photo-04.jpg", "type": "photo", "title": "Morning at the tent cabins", "description": "Canvas cabins under the pines and a canopy of yellow leaves at Curry Village.", "chapter": "valley", "time": "Nov 2, 7:04 AM", "w": 1600, "h": 900 },
+    { "file": "images/photo-05.jpg", "type": "photo", "title": "Curry Village", "description": "The old wooden signpost, knee-deep in fallen leaves.", "chapter": "valley", "time": "Nov 2, 7:26 AM", "w": 900, "h": 1600 },
+    { "file": "images/photo-07.jpg", "type": "photo", "title": "Two golden leaves", "description": "Holding up a pair of big yellow maple leaves under the fall trees.", "chapter": "valley", "time": "Nov 2, 8:48 AM", "w": 1200, "h": 1600 },
+    { "file": "images/photo-06.jpg", "type": "photo", "title": "Bear country", "description": "Bundled up for the cold, standing in the arms of a carved black bear.", "chapter": "valley", "time": "Nov 2, 9:21 AM", "w": 900, "h": 1600 },
+    { "file": "images/photo-08.jpg", "type": "photo", "title": "By the creek", "description": "A sunny selfie beside the creek, with the valley walls behind.", "chapter": "valley", "time": "Nov 2, 10:26 AM", "w": 1600, "h": 900 },
+    { "file": "images/photo-09.jpg", "type": "photo", "title": "Among the giants", "description": "Leaning on a tall ponderosa pine with hiking poles in hand.", "chapter": "valley", "time": "Nov 2, 10:41 AM", "w": 900, "h": 1600 },
+    { "file": "images/photo-10.jpg", "type": "photo", "title": "Half Dome over Mirror Lake", "description": "The lake is dry this late in the year: a wide sandy bed beneath the great granite face.", "chapter": "valley", "time": "Nov 2, 10:59 AM", "w": 1200, "h": 1600 },
+    { "file": "images/photo-11.jpg", "type": "photo", "title": "A seat on the granite", "description": "Resting on a sun-warmed boulder at Mirror Lake.", "chapter": "valley", "time": "Nov 2, 11:04 AM", "w": 900, "h": 1600 },
+    { "file": "images/photo-12.jpg", "type": "photo", "title": "Lower Yosemite Fall", "description": "A thin autumn ribbon of water over the boulder field.", "chapter": "valley", "time": "Nov 2, 1:16 PM", "w": 1600, "h": 900 },
+    { "file": "images/photo-13.jpg", "type": "photo", "title": "Crossing the valley", "description": "A road framed by pines and yellow oaks on the loop back.", "chapter": "valley", "time": "Nov 2, 2:54 PM", "w": 1600, "h": 900 },
+    { "file": "images/photo-14.jpg", "type": "photo", "title": "Shuttle to the trailhead", "description": "All smiles on the park shuttle, walking stick ready.", "chapter": "mist", "time": "Nov 3, 10:54 AM", "w": 1600, "h": 900 },
+    { "file": "images/photo-15.jpg", "type": "photo", "title": "Over the footbridge", "description": "The group crossing the wooden bridge at the start of the Mist Trail.", "chapter": "mist", "time": "Nov 3, 11:25 AM", "w": 1600, "h": 900 },
+    { "file": "images/photo-17.jpg", "type": "photo", "title": "At the railing", "description": "Two happy hikers with Vernal Fall behind them.", "chapter": "mist", "time": "Nov 3, 11:42 AM", "w": 1200, "h": 1600 },
+    { "file": "videos/video-06.mp4", "type": "video", "title": "Vernal Fall, moving", "description": "A few seconds of the water coming down.", "poster": "images/video-06-poster.jpg", "chapter": "mist", "time": "Nov 3, 11:53 AM", "w": 1080, "h": 1920 },
+    { "file": "images/photo-16.jpg", "type": "photo", "title": "Vernal Fall", "description": "The fall pouring over its golden granite wall, framed by the pines along the trail.", "chapter": "mist", "time": "Nov 3, 12:00 PM", "w": 900, "h": 1600 },
+    { "file": "videos/video-01.mp4", "type": "video", "title": "Climbing the granite steps", "description": "One step at a time up the Mist Trail, with yellow leaves on the stairs.", "poster": "images/video-01-poster.jpg", "chapter": "mist", "time": "Nov 3, 12:10 PM", "w": 1080, "h": 1920 },
+    { "file": "videos/video-02.mp4", "type": "video", "title": "Squirrel lunch (part 1 of 4)", "description": "A ground squirrel on the boulders by the trail, busy with its own lunch.", "poster": "images/video-02-poster.jpg", "chapter": "mist", "time": "Nov 3, 12:35 PM", "w": 1080, "h": 1920 },
+    { "file": "videos/video-03.mp4", "type": "video", "title": "Squirrel lunch (part 2 of 4)", "description": "Foraging among the fallen oak leaves.", "poster": "images/video-03-poster.jpg", "chapter": "mist", "time": "Nov 3, 12:35 PM", "w": 1080, "h": 1920 },
+    { "file": "videos/video-04.mp4", "type": "video", "title": "Squirrel lunch (part 3 of 4)", "description": "Back up on the rock to keep watch.", "poster": "images/video-04-poster.jpg", "chapter": "mist", "time": "Nov 3, 12:35 PM", "w": 1080, "h": 1920 },
+    { "file": "videos/video-05.mp4", "type": "video", "title": "Squirrel lunch (part 4 of 4)", "description": "And off it goes.", "poster": "images/video-05-poster.jpg", "chapter": "mist", "time": "Nov 3, 12:35 PM", "w": 1080, "h": 1920 },
+    { "file": "images/photo-18.jpg", "type": "photo", "title": "Golden stairway", "description": "Stone steps winding up through a grove of yellow maples.", "chapter": "mist", "time": "Nov 3, 12:42 PM", "w": 900, "h": 1600 },
+    { "file": "images/photo-20.jpg", "type": "photo", "title": "Liberty Cap", "description": "Granite domes against a big blue sky at the top of the climb.", "chapter": "nevada", "time": "Nov 3, 12:46 PM", "w": 1600, "h": 900 },
+    { "file": "images/photo-21.jpg", "type": "photo", "title": "First sight of Nevada Fall", "description": "The fall glimpsed through the pines, camera at the ready.", "chapter": "nevada", "time": "Nov 3, 12:46 PM", "w": 1600, "h": 900 },
+    { "file": "images/photo-27.jpg", "type": "photo", "title": "Maple on granite", "description": "A single big-leaf maple leaf resting on a grey stone.", "chapter": "nevada", "time": "Nov 3, 1:15 PM", "w": 900, "h": 1600 },
+    { "file": "images/photo-26.jpg", "type": "photo", "title": "A carpet of gold", "description": "Climbing over boulders through a drift of yellow leaves.", "chapter": "nevada", "time": "Nov 3, 1:26 PM", "w": 900, "h": 1600 },
+    { "file": "images/photo-19.jpg", "type": "photo", "title": "Cold, but beautiful", "description": "Wrapped up in a puffy vest, smiling in the fall light.", "chapter": "nevada", "time": "Nov 3, 1:29 PM", "w": 900, "h": 1600 },
+    { "file": "images/photo-22.jpg", "type": "photo", "title": "Trail hat and walking stick", "description": "On the granite stairs, with spray drifting off the fall behind.", "chapter": "nevada", "time": "Nov 3, 1:30 PM", "w": 900, "h": 1600 },
+    { "file": "images/photo-23.jpg", "type": "photo", "title": "The lone pine", "description": "Two hikers beneath a single pine, with the whole canyon opening up below.", "chapter": "jmt", "time": "Nov 3, 2:16 PM", "w": 1600, "h": 900 },
+    { "file": "images/photo-25.jpg", "type": "photo", "title": "The view down the canyon", "description": "Granite walls and dark forest under a soft grey sky, looking back toward the valley.", "chapter": "jmt", "time": "Nov 3, 2:30 PM", "w": 1600, "h": 900 },
+    { "file": "images/photo-24.jpg", "type": "photo", "title": "Half Dome, up close", "description": "Leaning on the stone wall of the John Muir Trail with Half Dome behind.", "chapter": "jmt", "time": "Nov 3, 2:34 PM", "w": 900, "h": 1600 },
+    { "file": "images/photo-28.jpg", "type": "photo", "title": "Almost back", "description": "Three tired, happy hikers on the last stretch of trail.", "chapter": "jmt", "time": "Nov 3, 3:54 PM", "w": 900, "h": 1600 },
+    { "file": "images/photo-29.jpg", "type": "photo", "title": "Late-afternoon gold", "description": "Yellow aspens and a picnic shelter on the valley floor.", "chapter": "jmt", "time": "Nov 3, 4:15 PM", "w": 900, "h": 1600 },
+    { "file": "images/photo-30.jpg", "type": "photo", "title": "Resting by the cabins", "description": "A quiet seat on a stump outside the tent cabins at the end of the day.", "chapter": "jmt", "time": "Nov 3, 5:06 PM", "w": 900, "h": 1600 }
+  ]
+}
