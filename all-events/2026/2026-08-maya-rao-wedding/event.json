@@ -202,16 +202,6 @@
       "h": 900
     },
     {
-      "file": "images/photo-15.jpg",
-      "type": "photo",
-      "title": "Dancing under the lights",
-      "description": "The bride, now in a flowing white gown, dances on the checkered floor as guests watch from their tables.",
-      "chapter": "golden",
-      "time": "6:52 PM",
-      "w": 900,
-      "h": 1600
-    },
-    {
       "file": "images/photo-16.jpg",
       "type": "photo",
       "title": "Garden ledge",
@@ -262,6 +252,16 @@
       "h": 1200
     },
     {
+      "file": "images/photo-15.jpg",
+      "type": "photo",
+      "title": "Dancing under the lights",
+      "description": "The bride, now in a flowing white gown, dances on the checkered floor as guests watch from their tables.",
+      "chapter": "dance",
+      "time": "6:52 PM",
+      "w": 900,
+      "h": 1600
+    },
+    {
       "file": "videos/video-01.mp4",
       "type": "video",
       "title": "Dance floor, full swing",
@@ -271,17 +271,6 @@
       "time": "Night",
       "w": 200,
       "h": 352
-    },
-    {
-      "file": "videos/video-02.mp4",
-      "type": "video",
-      "title": "Showing off the moves",
-      "description": "Someone takes the center of the circle while the crowd claps along.",
-      "poster": "images/video-02-poster.jpg",
-      "chapter": "dance",
-      "time": "Night",
-      "w": 720,
-      "h": 1280
     }
   ],
   "closing": "Congratulations to the happy couple, and thank you for a day we'll be talking about for years."
