@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subhash's Journal</title>
+<!--
+  Hike to Mt. Wilson: "trail log" style (topographic lines, elevation profile, waypoints).
+  All text, photos and clips come from this folder's event.json (via ../../../journal.js).
+  Each photo is paired with the video that has the same "time" (its Live Photo clip).
+-->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛰️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--pine:#0f1f19;--moss:#1d3329;--fern:#3f6b4f;--paper:#ece6d6;--ink:#e9efe7;--muted:#9fb5a6;--blaze:#f26b1d;--sun:#f4c36a;--line:rgba(233,239,231,.14);
+  --head:'Space Grotesk',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--pine);color:var(--ink);font:400 16px/1.65 var(--head);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+.mono{font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase}
+.topo{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.5}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+
+/* top bar */
+.bar{position:fixed;inset:0 0 auto;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:16px 26px;transition:.3s}
+.bar.solid{background:rgba(15,31,25,.88);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+.bar a{text-decoration:none}
+.bar .mark{color:var(--sun)}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;grid-template-columns:1fr 1.05fr;align-items:center;gap:48px;padding:110px max(20px,calc(50vw - 590px)) 70px;overflow:hidden;
+  background:radial-gradient(1000px 600px at 85% 20%,rgba(63,107,79,.45),transparent 70%),var(--pine)}
+.hero h1{font:700 clamp(3rem,7.6vw,6.4rem)/.92 var(--head);text-transform:uppercase;letter-spacing:-.03em;margin:18px 0 22px}
+.hero h1 span{display:block;color:transparent;-webkit-text-stroke:1.5px var(--sun)}
+.hero .lede{font-size:1.15rem;color:var(--muted);max-width:30em;margin:0 0 30px}
+.readout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;max-width:520px}
+.readout div{background:var(--moss);padding:14px 16px}
+.readout b{display:block;font:600 1.15rem/1.3 var(--mono);color:var(--ink);letter-spacing:0;text-transform:none;margin-top:4px}
+.readout .mono{color:var(--muted)}
+.hero-photo{position:relative;z-index:1}
+.hero-photo img{width:100%;aspect-ratio:4/3.2;object-fit:cover;border-radius:6px;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.hero-photo::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1.5px solid var(--blaze);border-radius:6px;z-index:-1}
+.pin{position:absolute;left:18px;bottom:18px;background:rgba(15,31,25,.85);backdrop-filter:blur(6px);padding:10px 14px;border-radius:6px;border-left:3px solid var(--blaze)}
+.pin b{display:block;font-size:1rem;letter-spacing:0;text-transform:none;font-family:var(--head)}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:90px}}
+
+/* elevation profile */
+.profile{position:relative;background:var(--moss);border-block:1px solid var(--line);padding:46px 0 30px}
+.profile h2,.log h2{font:700 clamp(1.6rem,3.4vw,2.4rem)/1.1 var(--head);margin:8px 0 22px;text-transform:uppercase;letter-spacing:-.01em}
+.profile svg{width:100%;height:auto;overflow:visible}
+.profile .wp{cursor:pointer}
+.profile .wp circle{transition:r .2s}
+.profile .wp:hover circle.dot{r:9}
+.story{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;margin-top:30px;color:#cfdcd2}
+.story p{margin:0}
+
+/* waypoint log */
+.log{padding:90px 0 40px;position:relative}
+.wps{position:relative;margin-top:30px}
+.wps::before{content:"";position:absolute;left:27px;top:0;bottom:0;border-left:2px dashed var(--fern)}
+.wpt{position:relative;display:grid;grid-template-columns:56px 1fr;gap:26px;margin-bottom:70px;opacity:0;transform:translateY(30px);transition:.8s}
+.wpt.in{opacity:1;transform:none}
+.badge{width:56px;height:56px;border-radius:50%;background:var(--blaze);color:#1b0c02;display:grid;place-items:center;font:700 1rem var(--mono);box-shadow:0 0 0 6px var(--pine),0 0 0 7px var(--fern);position:relative;z-index:1}
+.wpt.summit .badge{background:var(--sun)}
+.wbody{display:grid;grid-template-columns:1.6fr 1fr;gap:22px;align-items:start}
+.wtext{grid-column:1/-1}
+.wtext .mono{color:var(--sun)}
+.wtext h3{font:700 clamp(1.4rem,2.6vw,2rem)/1.15 var(--head);margin:6px 0 6px}
+.wtext p{margin:0;color:var(--muted);max-width:44em}
+.shot{border:0;padding:0;background:none;cursor:zoom-in;position:relative;border-radius:6px;overflow:hidden;color:inherit;text-align:left}
+.shot img,.shot video{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .6s}
+.shot:hover img,.shot:hover video{transform:scale(1.04)}
+.shot .tag{position:absolute;top:10px;left:10px;background:rgba(15,31,25,.8);padding:4px 9px;border-radius:4px}
+.live .tag{color:var(--sun)}
+.live .tag::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--blaze);margin-right:7px;animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.2}}
+@media(max-width:760px){.wbody{grid-template-columns:1fr}.wpt{grid-template-columns:40px 1fr;gap:16px}.badge{width:40px;height:40px;font-size:.8rem}.wps::before{left:19px}}
+
+/* end of trail */
+.end{position:relative;padding:80px 0 100px;text-align:center;background:var(--moss);overflow:hidden}
+.end .closing{font:500 clamp(1.4rem,3vw,2.1rem)/1.3 var(--head);max-width:30em;margin:14px auto 40px}
+.signs{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-bottom:34px}
+.sign{position:relative;background:#7a4a24;color:#f7e9d4;text-decoration:none;padding:14px 26px;min-width:240px;box-shadow:0 8px 0 #4f2f16;transition:.2s;border-radius:3px}
+.sign:hover{transform:translateY(-3px)}
+.sign b{display:block;font:700 1.05rem var(--head)}
+.sign.left{clip-path:polygon(18px 0,100% 0,100% 100%,18px 100%,0 50%);padding-left:36px;text-align:left}
+.sign.right{clip-path:polygon(0 0,calc(100% - 18px) 0,100% 50%,calc(100% - 18px) 100%,0 100%);padding-right:36px;text-align:right}
+.home{display:inline-block;border:1.5px solid var(--sun);color:var(--sun);padding:12px 24px;border-radius:99px;text-decoration:none}
+.home:hover{background:var(--sun);color:var(--pine)}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 auto 34px;max-width:760px}
+.chips a{border:1px solid var(--line);padding:5px 11px;border-radius:4px;text-decoration:none;color:var(--muted)}
+.chips a:hover{border-color:var(--sun);color:var(--sun)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.wpt{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="../../../journal.js"></script>
+<script src="../../../assets/event-kit.js"></script>
+<script>
+(function () {
+  const K = EventKit.init(); if (!K) return;
+  const { e, esc, src } = K;
+  const mins = t => { const m = /(\d+):(\d+)\s*(AM|PM)/i.exec(t || ""); return m ? (+m[1] % 12 + (/pm/i.test(m[3]) ? 12 : 0)) * 60 + +m[2] : null; };
+  const photos = e.media.filter(m => m.type === "photo");
+  const clipFor = p => e.media.find(m => m.type === "video" && m.time && m.time === p.time);
+  const times = photos.map(p => mins(p.time)).filter(x => x != null);
+  const t0 = Math.min(...times), t1 = Math.max(...times);
+  const dur = t1 - t0, durTxt = `${Math.floor(dur / 60)}h ${String(dur % 60).padStart(2, "0")}m`;
+  const summitP = photos.find(p => p.chapter === "summit") || photos[Math.floor(photos.length / 2)];
+  const tSum = mins(summitP.time);
+  const nameWords = e.name.split(" "), lastTwo = nameWords.splice(-2).join(" ");
+  const k = m => K.order.indexOf(m);
+
+  // procedural contour lines
+  const topo = (w, h, seed) => {
+    let s = seed; const r = () => (s = (s * 9301 + 49297) % 233280) / 233280;
+    const cx = w * (.6 + r() * .3), cy = h * (.3 + r() * .3); let out = "";
+    for (let i = 1; i < 16; i++) {
+      const R = i * 46, pts = [];
+      for (let a = 0; a <= 64; a++) { const th = a / 64 * Math.PI * 2, n = 1 + .18 * Math.sin(th * 3 + i * .7) + .1 * Math.sin(th * 5 + seed);
+        pts.push(`${(cx + Math.cos(th) * R * n * 1.5).toFixed(1)},${(cy + Math.sin(th) * R * n).toFixed(1)}`); }
+      out += `<polyline points="${pts.join(" ")}" fill="none" stroke="${i % 5 ? "rgba(159,181,166,.16)" : "rgba(244,195,106,.22)"}" stroke-width="${i % 5 ? 1 : 1.4}"/>`;
+    }
+    return `<svg class="topo" viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${out}</svg>`;
+  };
+
+  // elevation profile: climb to the summit time, then descend
+  const W = 1000, H = 200, xOf = t => 30 + (t - t0) / (dur || 1) * (W - 60);
+  const yOf = t => { const f = t <= tSum ? (t - t0) / ((tSum - t0) || 1) : 1 - (t - tSum) / ((t1 - tSum) || 1); return H - 26 - Math.pow(Math.max(0, Math.min(1, f)), .85) * (H - 60); };
+  let path = "", area = "";
+  for (let i = 0; i <= 120; i++) { const t = t0 + dur * i / 120, x = xOf(t), y = yOf(t) + Math.sin(i * .9) * 3 + Math.sin(i * .37) * 4 * (i % 120 ? 1 : 0);
+    path += (i ? " L" : "M") + x.toFixed(1) + " " + y.toFixed(1); }
+  area = path + ` L${xOf(t1)} ${H} L${xOf(t0)} ${H} Z`;
+  const profile = `<svg viewBox="0 0 ${W} ${H + 30}" role="img" aria-label="Elevation profile of the day">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f6b4f" stop-opacity=".9"/><stop offset="1" stop-color="#3f6b4f" stop-opacity="0"/></linearGradient></defs>
+      <path d="${area}" fill="url(#g)"/><path d="${path}" fill="none" stroke="#f4c36a" stroke-width="2.5" stroke-linejoin="round"/>
+      ${(() => { let lastX = -1e9; return photos.map((p, i) => { const t = mins(p.time), x = xOf(t), y = yOf(t);
+        const showLabel = x - lastX > 70; if (showLabel) lastX = x;
+        return `<g class="wp" data-k="${k(p)}"><title>${esc(p.title)} · ${esc(p.time)}</title>
+          <line x1="${x}" y1="${y}" x2="${x}" y2="${H + 2}" stroke="rgba(233,239,231,.25)" stroke-dasharray="3 4"/>
+          <circle class="dot" cx="${x}" cy="${y}" r="7" fill="${p === summitP ? "#f4c36a" : "#f26b1d"}" stroke="#0f1f19" stroke-width="3"/>
+          ${showLabel ? `<text x="${x}" y="${H + 22}" text-anchor="middle" fill="#9fb5a6" font-family="JetBrains Mono" font-size="12">${esc(p.time)}</text>` : ""}</g>`; }).join(""); })()}
+    </svg>`;
+
+  document.getElementById("root").innerHTML = `
+    <header class="bar" id="bar"><a class="mono" href="${K.home}">← ${esc(K.journalTitle)}</a><span class="mono mark">Trail log · ${esc(K.shortDate)}</span></header>
+
+    <section class="hero">
+      ${topo(1400, 900, 7)}
+      <div style="position:relative">
+        <div class="mono" style="color:var(--blaze)">▲ ${esc(e.type || "Hike")} · ${esc(e.categories.join(" / "))}</div>
+        <h1>${esc(nameWords.join(" "))}<span>${esc(lastTwo)}</span></h1>
+        <p class="lede">${esc(e.description)}</p>
+        <div class="readout">
+          <div><span class="mono">Date</span><b>${esc(K.shortDate)}</b></div>
+          <div><span class="mono">On the trail</span><b>${durTxt}</b></div>
+          <div><span class="mono">Start · Finish</span><b>${esc(photos[0].time)} · ${esc(photos[photos.length - 1].time)}</b></div>
+          <div><span class="mono">Summit</span><b>5,710 ft</b></div>
+        </div>
+      </div>
+      <figure class="hero-photo" style="margin:0">
+        <img src="${src(K.hero)}" alt="">
+        <figcaption class="pin mono">${esc(e.location)}<b>${esc((e.media.find(m => src(m.file) === src(K.hero)) || {}).title || "")}</b></figcaption>
+      </figure>
+    </section>
+
+    <section class="profile">
+      <div class="wrap">
+        <div class="mono" style="color:var(--muted)">Elevation · not to scale</div>
+        <h2>Up, over and back down</h2>
+        ${profile}
+        <div class="story">${K.paras.map(p => `<p>${esc(p)}</p>`).join("")}</div>
+      </div>
+    </section>
+
+    <section class="log">
+      ${topo(1400, 2000, 3)}
+      <div class="wrap" style="position:relative">
+        <div class="mono" style="color:var(--blaze)">Waypoints</div>
+        <h2>The day, stop by stop</h2>
+        <div class="wps">${photos.map((p, i) => { const v = clipFor(p), ch = K.chapterOf(p); return `
+          <article class="wpt ${p === summitP || p.chapter === "summit" ? "summit" : ""}">
+            <div class="badge">${String(i + 1).padStart(2, "0")}</div>
+            <div class="wbody">
+              <div class="wtext"><div class="mono">${esc(p.time)} · ${esc(ch ? ch.title : "")}</div><h3>${esc(p.title)}</h3><p>${esc(p.description)}</p></div>
+              <button class="shot" data-k="${k(p)}"><img src="${src(p.file)}" alt="${esc(p.description)}" loading="lazy"><span class="tag mono">WP ${String(i + 1).padStart(2, "0")}</span></button>
+              ${v ? `<button class="shot live" data-k="${k(v)}"><video src="${src(v.file)}" ${v.poster ? `poster="${src(v.poster)}"` : ""} muted loop playsinline preload="none"></video><span class="tag mono">Live</span></button>` : ""}
+            </div>
+          </article>`; }).join("")}
+        </div>
+      </div>
+    </section>
+
+    <section class="end">
+      ${topo(1400, 700, 11)}
+      <div class="wrap" style="position:relative">
+        <div class="mono" style="color:var(--sun)">End of trail</div>
+        ${e.closing ? `<p class="closing">${esc(e.closing)}</p>` : ""}
+        <div class="chips">${K.chipLinks().map(c => `<a class="mono" href="${c.href}">${esc(c.label)}</a>`).join("")}</div>
+        <div class="signs">
+          ${K.prev ? `<a class="sign left" href="${src(K.prev.page)}"><span class="mono">Earlier</span><b>${esc(K.prev.name)}</b></a>` : ""}
+          ${K.next ? `<a class="sign right" href="${src(K.next.page)}"><span class="mono">Later</span><b>${esc(K.next.name)}</b></a>` : ""}
+        </div>
+        <a class="home mono" href="${K.home}">Back to ${esc(K.journalTitle)}</a>
+      </div>
+    </section>`;
+
+  const bar = document.getElementById("bar");
+  addEventListener("scroll", () => bar.classList.toggle("solid", scrollY > innerHeight * .7), { passive: true });
+  EventKit.reveal(".wpt");
+  // live clips play only while on screen
+  const vio = new IntersectionObserver(es => es.forEach(x => x.isIntersecting ? x.target.play().catch(() => {}) : x.target.pause()), { threshold: .5 });
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.querySelectorAll(".live video").forEach(v => vio.observe(v));
+  EventKit.lightbox(K, { bg: "rgba(10,20,16,.96)", accent: "#f4c36a", font: "'Space Grotesk',sans-serif", titleFont: "700 1.5rem/1.2 'Space Grotesk',sans-serif" });
+})();
+</script>
+</body>
+</html>

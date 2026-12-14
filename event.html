@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Event · Subhash's Journal</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/journal.css">
+</head>
+<body>
+<!-- Generic page for any event folder without its own index.html: event.html?e=<folder-name> -->
+<nav class="topbar"><a href="index.html" id="back">← Subhash's Journal</a></nav>
+<div id="root"></div>
+
+<div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <div class="lb-stage" id="lb-stage"></div>
+  <div class="lb-cap" id="lb-cap"></div>
+  <button class="lb-btn lb-close" id="lb-close" aria-label="Close">✕</button>
+  <button class="lb-btn lb-prev" id="lb-prev" aria-label="Previous">‹</button>
+  <button class="lb-btn lb-next" id="lb-next" aria-label="Next">›</button>
+</div>
+
+<script src="journal.js"></script>
+<script src="assets/journal-common.js"></script>
+<script>
+(function () {
+  const id = new URLSearchParams(location.search).get("e");
+  const e = (J.events || []).find(x => x.id === id);
+  const root = document.getElementById("root");
+  document.getElementById("back").textContent = "← " + ((J.profile && J.profile.title) || "Subhash's Journal");
+  document.getElementById("back").href = "index.html" + (e ? "#ev-" + encodeURIComponent(e.id) : "");
+
+  if (!e) {
+    root.innerHTML = `<div class="event-hero"><div class="empty"><h3>Event not found</h3>
+      Run <code>python3 build_journal.py</code> after adding the folder, then reload.</div></div>`;
+    return;
+  }
+  document.title = `${e.name} · ${(J.profile && J.profile.title) || "Subhash's Journal"}`;
+
+  root.innerHTML = `
+    <header class="event-hero">
+      <div class="post-date">${esc(formatRange(e.date_range))}</div>
+      <h1>${esc(e.name)}</h1>
+      <div class="meta">
+        ${e.location ? `<span>${ICON.pin}${esc(e.location)}</span>` : ""}
+        ${e.type ? `<span>${ICON.type}${esc(e.type)}</span>` : ""}
+        ${mediaCount(e) ? `<span>${ICON.media}${mediaCount(e)}</span>` : ""}
+      </div>
+      <div class="chips">${e.categories.map(c => `<a class="chip" href="index.html?cat=${encodeURIComponent(c)}" style="text-decoration:none">${esc(c)}</a>`).join("")}</div>
+      ${e.description ? `<p class="desc">${esc(e.description)}</p>` : ""}
+    </header>
+    ${e.story ? `<section class="story">${e.story.split(/\n{2,}/).map(p => `<p>${esc(p)}</p>`).join("")}</section>` : ""}
+    <section class="gallery">${e.media.map((m, i) => `
+      <figure class="figure" data-i="${i}">
+        <div class="media">
+          ${m.type === "video"
+            ? `<img src="${url(m.poster || "")}" alt="${esc(m.title)}" loading="lazy" ${m.poster ? "" : 'style="aspect-ratio:16/9"'}><span class="play"></span>`
+            : `<img src="${url(m.file)}" alt="${esc(m.title || m.description)}" loading="lazy">`}
+        </div>
+        ${m.title || m.description ? `<figcaption>${m.title ? `<b>${esc(m.title)}</b>` : ""}${m.description ? `<span>${esc(m.description)}</span>` : ""}</figcaption>` : ""}
+      </figure>`).join("")}
+    </section>`;
+
+  // ---------- lightbox ----------
+  const lb = document.getElementById("lb"), stage = document.getElementById("lb-stage"), cap = document.getElementById("lb-cap");
+  let cur = 0;
+  function show(i) {
+    cur = (i + e.media.length) % e.media.length;
+    const m = e.media[cur];
+    stage.innerHTML = m.type === "video"
+      ? `<video src="${url(m.file)}" ${m.poster ? `poster="${url(m.poster)}"` : ""} controls autoplay playsinline></video>`
+      : `<img src="${url(m.file)}" alt="${esc(m.title || m.description)}">`;
+    cap.innerHTML = `${m.title ? `<b>${esc(m.title)}</b>` : ""}${m.description ? `<span>${esc(m.description)}</span>` : ""}<small>${cur + 1} / ${e.media.length}</small>`;
+    lb.classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+  function close() { lb.classList.remove("open"); stage.innerHTML = ""; document.body.style.overflow = ""; }
+  root.addEventListener("click", ev => { const f = ev.target.closest(".figure"); if (f) show(+f.dataset.i); });
+  document.getElementById("lb-close").onclick = close;
+  document.getElementById("lb-prev").onclick = () => show(cur - 1);
+  document.getElementById("lb-next").onclick = () => show(cur + 1);
+  lb.addEventListener("click", ev => { if (ev.target === lb || ev.target === stage) close(); });
+  document.addEventListener("keydown", ev => {
+    if (!lb.classList.contains("open")) return;
+    if (ev.key === "Escape") close();
+    if (ev.key === "ArrowLeft") show(cur - 1);
+    if (ev.key === "ArrowRight") show(cur + 1);
+  });
+})();
+</script>
+</body>
+</html>

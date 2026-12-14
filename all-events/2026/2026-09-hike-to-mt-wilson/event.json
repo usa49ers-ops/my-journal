@@ -1,0 +1,159 @@
+{
+  "name": "Hike to Mt. Wilson",
+  "description": "A full day on the trail with Arun, from a 7 AM start to the summit towers and the whole of Los Angeles spread out below.",
+  "story": "We hit the trail just after seven, with straw hats on, packs loaded and the canyon still cool in the morning shade.\n\nBy lunchtime we were standing by the broadcast towers at the top of Mt. Wilson, looking out over the entire LA basin. After soaking in the view we headed back down, reaching the parking lot just before five: tired, sunburned and very happy.",
+  "location": "Mt. Wilson, near Los Angeles, CA",
+  "date_start": "2026-09-27",
+  "date_end": "",
+  "type": "Hike",
+  "categories": [
+    "Hiking"
+  ],
+  "tags": [
+    "hiking",
+    "mt wilson",
+    "arun",
+    "los angeles",
+    "san gabriel mountains",
+    "summit",
+    "trail",
+    "day hike"
+  ],
+  "cover": "images/photo-03.jpg",
+  "hero": "images/photo-04.jpg",
+  "page": "index.html",
+  "closing": "Thanks for the company on the trail, Arun. Which peak is next?",
+  "chapters": [
+    {
+      "id": "trailhead",
+      "title": "The Trailhead",
+      "time": "7:10 AM",
+      "text": "An early start in the cool of the canyon."
+    },
+    {
+      "id": "summit",
+      "title": "The Summit",
+      "time": "12:38 PM",
+      "text": "Broadcast towers, pine trees and the whole city below."
+    },
+    {
+      "id": "finish",
+      "title": "Back Down",
+      "time": "4:59 PM",
+      "text": "Nearly ten hours later, back where we started."
+    },
+    {
+      "id": "live",
+      "title": "Live Moments",
+      "time": "All day",
+      "text": "The few seconds of motion around each photo."
+    }
+  ],
+  "media": [
+    {
+      "file": "images/photo-01.jpg",
+      "type": "photo",
+      "title": "Ready at the trailhead",
+      "description": "Subhash and Arun at the stone wall at the start of the trail, packs on, early-morning light on the ridge behind.",
+      "chapter": "trailhead",
+      "time": "7:10 AM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-02.jpg",
+      "type": "photo",
+      "title": "Made it to the top",
+      "description": "A summit selfie by the broadcast towers on Mt. Wilson, blue sky and pines all around.",
+      "chapter": "summit",
+      "time": "12:38 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-03.jpg",
+      "type": "photo",
+      "title": "Above the clouds of LA",
+      "description": "Subhash and Arun with the whole Los Angeles basin spread out below and the sun streaming through the clouds.",
+      "chapter": "summit",
+      "time": "1:16 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-04.jpg",
+      "type": "photo",
+      "title": "The view that made the climb worth it",
+      "description": "Red sunglasses, straw hat and the trail winding down the ridge to the city far below.",
+      "chapter": "summit",
+      "time": "1:17 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-05.jpg",
+      "type": "photo",
+      "title": "Back at the bottom",
+      "description": "Tired legs and big smiles back at the parking lot after a long day on the mountain.",
+      "chapter": "finish",
+      "time": "4:59 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "videos/video-01.mp4",
+      "type": "video",
+      "title": "Live: ready at the trailhead",
+      "description": "A few seconds of motion from the moment above.",
+      "poster": "images/video-01-poster.jpg",
+      "chapter": "live",
+      "time": "7:10 AM",
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "file": "videos/video-02.mp4",
+      "type": "video",
+      "title": "Live: made it to the top",
+      "description": "A few seconds of motion from the moment above.",
+      "poster": "images/video-02-poster.jpg",
+      "chapter": "live",
+      "time": "12:38 PM",
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "file": "videos/video-03.mp4",
+      "type": "video",
+      "title": "Live: above the clouds of la",
+      "description": "A few seconds of motion from the moment above.",
+      "poster": "images/video-03-poster.jpg",
+      "chapter": "live",
+      "time": "1:16 PM",
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "file": "videos/video-04.mp4",
+      "type": "video",
+      "title": "Live: the view that made the climb worth it",
+      "description": "A few seconds of motion from the moment above.",
+      "poster": "images/video-04-poster.jpg",
+      "chapter": "live",
+      "time": "1:17 PM",
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "file": "videos/video-05.mp4",
+      "type": "video",
+      "title": "Live: back at the bottom",
+      "description": "A few seconds of motion from the moment above.",
+      "poster": "images/video-05-poster.jpg",
+      "chapter": "live",
+      "time": "4:59 PM",
+      "w": 1280,
+      "h": 720
+    }
+  ]
+}

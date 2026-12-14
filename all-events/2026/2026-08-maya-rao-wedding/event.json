@@ -1,0 +1,288 @@
+{
+  "name": "Maya Rao's Wedding",
+  "description": "An Indian ceremony under a white mandap in the orchard, cocktails on the terrace, a sunset over the hills and a dance floor that never emptied.",
+  "story": "The day began among the fruit trees, with rows of crossback chairs, a white mandap and a violinist playing as guests arrived in their brightest saris and sharpest suits.\n\nAfter the ceremony we wandered the gardens for photos, caught up with old friends over cocktails, and watched the sky over the valley turn gold. Then the lights came on, the bride changed into white, and the dancing began.",
+  "location": "San Diego, CA",
+  "date_start": "2026-08-20",
+  "date_end": "",
+  "type": "Wedding",
+  "categories": [
+    "Celebration",
+    "Family",
+    "Friends",
+    "Outdoors"
+  ],
+  "tags": [
+    "wedding",
+    "maya rao",
+    "mandap",
+    "ceremony",
+    "orchard",
+    "sari",
+    "violin",
+    "cocktails",
+    "sunset",
+    "dance floor",
+    "string lights"
+  ],
+  "cover": "images/photo-07.jpg",
+  "hero": "images/photo-20.jpg",
+  "page": "index.html",
+  "chapters": [
+    {
+      "id": "ceremony",
+      "title": "The Ceremony",
+      "time": "4:00 PM",
+      "text": "White drapes, a garden of chairs and the sound of a violin among the fruit trees."
+    },
+    {
+      "id": "mandap",
+      "title": "On the Aisle",
+      "time": "5:30 PM",
+      "text": "Petals on the path, paper parasols and a sky full of clouds: the photos we all wanted."
+    },
+    {
+      "id": "cocktails",
+      "title": "Cocktail Hour",
+      "time": "6:00 PM",
+      "text": "Small plates, old friends and a lot of catching up on the terrace."
+    },
+    {
+      "id": "golden",
+      "title": "Golden Hour",
+      "time": "7:00 PM",
+      "text": "The bride changed into white, and the hills behind the railing turned to gold."
+    },
+    {
+      "id": "dance",
+      "title": "The Dance Floor",
+      "time": "Night",
+      "text": "String lights, a checkered floor and everyone on their feet."
+    }
+  ],
+  "media": [
+    {
+      "file": "images/photo-01.jpg",
+      "type": "photo",
+      "title": "Before the guests arrive",
+      "description": "The priest waves hello from the mandap, the altar set with fruit, flowers, a brass lamp and gift baskets wrapped in red.",
+      "chapter": "ceremony",
+      "time": "3:59 PM",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-02.jpg",
+      "type": "photo",
+      "title": "Front-row seats",
+      "description": "A sunglasses selfie in the orchard under a market umbrella, while the violinist warms up behind us.",
+      "chapter": "ceremony",
+      "time": "5:02 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-03.jpg",
+      "type": "photo",
+      "title": "Waiting for the bride",
+      "description": "Three of us settled into our chairs, everyone looking toward the aisle as the ceremony is about to begin.",
+      "chapter": "ceremony",
+      "time": "5:03 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-04.jpg",
+      "type": "photo",
+      "title": "Under the mandap",
+      "description": "The couple, garlanded, beneath the white drapes, with family gathered close and a hand pointing toward the crowd.",
+      "chapter": "ceremony",
+      "time": "5:08 PM",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-05.jpg",
+      "type": "photo",
+      "title": "Suited up",
+      "description": "A sunny selfie in the shade of the umbrellas with a sharp black suit beside the pink linen.",
+      "chapter": "ceremony",
+      "time": "5:18 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-06.jpg",
+      "type": "photo",
+      "title": "Strings in the orchard",
+      "description": "The violinist plays on the patio as guests in saris, kurtas and summer dresses drift in.",
+      "chapter": "ceremony",
+      "time": "5:18 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-07.jpg",
+      "type": "photo",
+      "title": "Down the aisle",
+      "description": "Posing on the petal-strewn path with the mandap, paper parasols and rows of crossback chairs behind.",
+      "chapter": "mandap",
+      "time": "5:27 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-08.jpg",
+      "type": "photo",
+      "title": "Pink and linen",
+      "description": "A full-length portrait on the aisle: a pink sari, pink linen and white trousers.",
+      "chapter": "mandap",
+      "time": "5:27 PM",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-09.jpg",
+      "type": "photo",
+      "title": "Parasol and big skies",
+      "description": "The mandap framed by clouds and a white paper parasol, the perfect wedding backdrop.",
+      "chapter": "mandap",
+      "time": "5:27 PM",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-10.jpg",
+      "type": "photo",
+      "title": "Cocktail hour begins",
+      "description": "Catching up under the pavilion over small plates, a gift bag in hand.",
+      "chapter": "cocktails",
+      "time": "5:45 PM",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-11.jpg",
+      "type": "photo",
+      "title": "On the terrace",
+      "description": "Three friends talking on the stone patio, plates in hand, the orchard hedges all around.",
+      "chapter": "cocktails",
+      "time": "6:01 PM",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-12.jpg",
+      "type": "photo",
+      "title": "Three saris and a smile",
+      "description": "Pattern, pink and peacock teal, side by side at the edge of the garden.",
+      "chapter": "cocktails",
+      "time": "6:24 PM",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-13.jpg",
+      "type": "photo",
+      "title": "Old friends",
+      "description": "A Nehru-collar jacket and a grey fedora in front of the citrus trees.",
+      "chapter": "cocktails",
+      "time": "6:34 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-14.jpg",
+      "type": "photo",
+      "title": "Squeeze in",
+      "description": "A three-way selfie full of grins before the sun starts to drop.",
+      "chapter": "cocktails",
+      "time": "6:34 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-15.jpg",
+      "type": "photo",
+      "title": "Dancing under the lights",
+      "description": "The bride, now in a flowing white gown, dances on the checkered floor as guests watch from their tables.",
+      "chapter": "golden",
+      "time": "6:52 PM",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-16.jpg",
+      "type": "photo",
+      "title": "Garden ledge",
+      "description": "A quiet moment on the stone wall: fedora, black jacket and a cool drink in the evening light.",
+      "chapter": "golden",
+      "time": "7:12 PM",
+      "w": 736,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-17.jpg",
+      "type": "photo",
+      "title": "The view from the rail",
+      "description": "Two cousins at the railing, a drink and a phone in hand, the hills glowing behind.",
+      "chapter": "golden",
+      "time": "7:14 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-18.jpg",
+      "type": "photo",
+      "title": "Sunset trio",
+      "description": "A coral lehenga, a skinny tie and a black suit against a sky turning gold.",
+      "chapter": "golden",
+      "time": "7:22 PM",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-19.jpg",
+      "type": "photo",
+      "title": "Golden hour",
+      "description": "Arm in arm at the rail as the clouds light up over the valley.",
+      "chapter": "golden",
+      "time": "7:22 PM",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-20.jpg",
+      "type": "photo",
+      "title": "The whole crew",
+      "description": "Four of us lined up along the railing, one leg kicked back, with the mountains and the sunset behind.",
+      "chapter": "golden",
+      "time": "7:24 PM",
+      "w": 1600,
+      "h": 1200
+    },
+    {
+      "file": "videos/video-01.mp4",
+      "type": "video",
+      "title": "Dance floor, full swing",
+      "description": "The party moves to the checkered floor and everyone joins in under the string lights.",
+      "poster": "images/video-01-poster.jpg",
+      "chapter": "dance",
+      "time": "Night",
+      "w": 200,
+      "h": 352
+    },
+    {
+      "file": "videos/video-02.mp4",
+      "type": "video",
+      "title": "Showing off the moves",
+      "description": "Someone takes the center of the circle while the crowd claps along.",
+      "poster": "images/video-02-poster.jpg",
+      "chapter": "dance",
+      "time": "Night",
+      "w": 720,
+      "h": 1280
+    }
+  ],
+  "closing": "Congratulations to the happy couple, and thank you for a day we'll be talking about for years."
+}

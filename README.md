@@ -1,0 +1,109 @@
+# Subhash's Journal
+
+A blog-style journal of events. Each event is a folder of photos and videos under `all-events/`;
+a master page lists them all, newest first, with a date timeline on the left and search by
+text, event type and category.
+
+```
+index.html              master page (open it in a browser, no server needed)
+event.html              gallery page for any event folder without its own index.html
+journal.json            master list of all events (generated)
+journal.js              the same data for the browser (generated)
+build_journal.py        scans event folders and regenerates the two files above
+assets/                 shared CSS and JS
+profile/                Subhash's picture + profile.json (title, tagline)
+all-events/
+  2026/                 one folder per year (yyyy)
+    2026-08-maya-rao-wedding/     one folder per event: yyyy-mm-event-name
+      event.json        the event's details and a description for every photo/video
+      index.html        optional designed page
+      images/ videos/ … the media (any sub-folders work)
+```
+
+The year and month in the folder name come from the event's `date_start`.
+
+## Subhash's picture and the jigsaw
+- `profile/subhash.jpg` is the small round photo next to "Hi, I'm Subhash".
+- The puzzle on the master page is the `collage` list in `profile/profile.json` (photos live in
+  `profile/collage/`). It is a 3×3 puzzle: the first 8 photos fill it row by row and the
+  bottom-right piece is left open as the "Next chapter". Each entry has:
+  `file`, `title`, `subtitle` (shown on hover), `w`/`h` (pixel size) and `focus` `[x, y]`,
+  the point (0 to 1 across and down) to keep inside the piece, e.g. `[0.5, 0.3]` for a face near the top.
+- Change the title or tagline in `profile/profile.json` too. Run the build script after any change.
+
+## Add an event
+1. Create a folder in `all-events/<yyyy>/`, e.g. `all-events/2026/2026-12-goa-trip/`, and copy the
+   photos and videos into it. (A folder dropped straight into `all-events/`, e.g. `all-events/goa trip/`,
+   works too; step 4 files it into place.)
+2. Run `python3 build_journal.py`. It creates `event.json` in that folder, listing every photo and video.
+3. Fill in `event.json`:
+
+```json
+{
+  "name": "Goa Trip",
+  "description": "One line shown on the master page.",
+  "story": "Optional longer story. Blank lines separate paragraphs.",
+  "location": "Goa, India",
+  "date_start": "2026-12-20",
+  "date_end": "2026-12-24",
+  "type": "Trip",
+  "categories": ["Travel", "Family", "Beach"],
+  "tags": ["goa", "christmas", "seafood"],
+  "cover": "images/beach.jpg",
+  "media": [
+    { "file": "images/beach.jpg", "type": "photo", "title": "First morning", "description": "Calangute at sunrise." },
+    { "file": "videos/boat.mp4", "type": "video", "title": "Boat ride", "description": "…", "poster": "images/boat-poster.jpg" }
+  ]
+}
+```
+
+4. Run `python3 build_journal.py --organize` and reload `index.html`. `--organize` moves any event
+   folder that is not yet in the right place to `all-events/<yyyy>/<yyyy>-<mm>-<event-name>/`, based on
+   `date_start` (so changing an event's date and re-running it moves the folder too). A plain build
+   prints a warning for misplaced folders but leaves them where they are.
+
+Notes
+- Dates are `YYYY-MM-DD`. Leave `date_end` empty for a one-day event.
+- `cover` is optional; the first photo is used if it is empty.
+- Order of `media` is the order on the event page.
+- New photos added to a folder later are appended to its `event.json` on the next build;
+  nothing you wrote is overwritten.
+- A folder with its own `index.html` (like `2026-11-subhash-58th-birthday/`) links to that page;
+  other folders open in `event.html`.
+- Inside `all-events/`, folders starting with `.` or `_` are ignored.
+
+## Custom event pages (example: `all-events/2026/2026-08-maya-rao-wedding/`)
+An event folder can have its own designed `index.html`. The wedding page reads everything from
+its `event.json` through `../../../journal.js`, so to change a caption, edit `event.json` and rebuild.
+It uses these optional `event.json` fields, which are also copied into `journal.json`:
+- `hero`: the full-screen opening photo (the master page still uses `cover`)
+- `chapters`: `[{ "id", "title", "time", "text" }]`, the sections of the day
+- per photo/video: `chapter` (a chapter id), `time` (e.g. "5:08 PM"), and `w`/`h` (pixel size, for the photo grid)
+- `closing`: the line shown at the end of the page
+
+Each designed event has its own look, matched to the event:
+
+| Event | Style |
+|---|---|
+| `2026-08-maya-rao-wedding` | elegant wedding album: full-screen photo, chapters, photo rows |
+| `2026-11-subhash-58th-birthday` | sunset evening party: framed photo, badge, detail cards, filterable gallery, light/dark |
+| `2026-12-santa-monica-visit` | same family as the birthday page, in pier-at-dusk pinks, with hearts |
+| `2026-09-hike-to-mt-wilson` | trail log: contour lines, elevation profile, waypoints with each photo's live clip |
+| `2026-09-camping-with-vijay-and-prasadee` | campfire scrapbook: kraft paper, taped prints, handwriting, campfire |
+| `2025-12-isha-samyama-program` | quiet and minimal: breathing circle, day line with the silent days, saffron accents |
+
+All of them except the birthday page read their text and photos from `event.json` (through
+`../../../journal.js`) and share `assets/event-kit.js`, which finds the event, formats dates and
+provides the photo viewer. To give a new event a designed page, copy whichever of these suits it
+into the new folder (it must sit at `all-events/<yyyy>/<event>/`) and adjust the look; it finds
+its own event automatically from the folder name. Without an `index.html`, an event opens in
+the plain `event.html` gallery.
+
+## Keep it updating automatically
+```
+python3 build_journal.py --watch
+```
+rebuilds the journal every time an event folder changes. Reload the browser to see it.
+
+## Publishing
+The whole project is static files. Upload the folder to GitHub Pages or any web host as-is.

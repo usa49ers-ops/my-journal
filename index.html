@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subhash's Journal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/journal.css">
+</head>
+<body>
+
+<header class="hero-head" id="top">
+  <div class="hero-text">
+    <div class="hello"><span id="avatar"></span><span id="hello-text"></span></div>
+    <h1 id="site-title">Subhash's Journal</h1>
+    <p class="tagline" id="site-tagline"></p>
+    <div class="statgrid" id="stats"></div>
+    <div class="hero-cta" id="cta"></div>
+  </div>
+  <figure class="puzzle">
+    <div id="jigsaw"></div>
+    <figcaption id="puzzle-cap"><b>Hover a piece</b><span>Each one is a moment from the year.</span></figcaption>
+  </figure>
+</header>
+
+<div class="photo-modal" id="pm" role="dialog" aria-modal="true" aria-label="Photo">
+  <figure><img id="pm-img" alt=""><figcaption id="pm-cap"></figcaption></figure>
+  <button id="pm-close" aria-label="Close">✕</button>
+</div>
+
+<div class="layout">
+  <aside class="sidebar" aria-label="Search and timeline">
+    <div class="side-block">
+      <p class="side-label"><label for="q">Search</label></p>
+      <input id="q" class="search" type="search" placeholder="Places, people, tags…" autocomplete="off">
+    </div>
+    <div class="side-block">
+      <p class="side-label"><label for="type">Event type</label></p>
+      <select id="type" class="search"><option value="">All types</option></select>
+    </div>
+    <div class="side-block" id="cat-block">
+      <p class="side-label">Categories</p>
+      <div class="chips" id="cats"></div>
+    </div>
+    <div class="side-block timeline-block">
+      <p class="side-label">Timeline</p>
+      <ul class="timeline" id="timeline"></ul>
+    </div>
+  </aside>
+
+  <main>
+    <div class="feed-head">
+      <span id="result-count"></span>
+      <button class="clear" id="clear" hidden>Clear filters</button>
+    </div>
+    <div id="feed"></div>
+  </main>
+</div>
+
+<script src="journal.js"></script>
+<script src="assets/journal-common.js"></script>
+<script src="assets/jigsaw.js"></script>
+<script>
+(function () {
+  const P = J.profile || {};
+  const events = J.events || [];
+
+  // ---------- masthead ----------
+  const title = P.title || "Subhash's Journal";
+  document.title = title;
+  // last word of the title in italics: "Subhash's <em>Journal</em>"
+  const tw = title.trim().split(" ");
+  document.getElementById("site-title").innerHTML = tw.length > 1
+    ? `${esc(tw.slice(0, -1).join(" "))} <em>${esc(tw[tw.length - 1])}</em>` : esc(title);
+  document.getElementById("site-tagline").textContent = P.tagline || "";
+  const av = document.getElementById("avatar");
+  if (P.photo) av.outerHTML = `<img class="avatar" src="${url(P.photo)}" alt="${esc(P.name || "Subhash")}">`;
+  else { av.className = "avatar"; av.textContent = (P.name || "S").trim()[0].toUpperCase(); }
+
+  const years = [...new Set(events.map(e => (e.date_range.start || "").slice(0, 4)).filter(Boolean))].sort();
+  document.getElementById("hello-text").textContent =
+    `Hi, I'm ${P.name || "Subhash"}` + (years.length ? ` · journaling since ${years[0]}` : "");
+  const totalPhotos = events.reduce((n, e) => n + (e.photo_count || 0), 0);
+  const totalVideos = events.reduce((n, e) => n + (e.video_count || 0), 0);
+  const places = new Set(events.map(e => e.location).filter(Boolean)).size;
+  document.getElementById("stats").innerHTML = [
+    [events.length, events.length === 1 ? "Event" : "Events"], [totalPhotos, "Photos"],
+    [totalVideos, "Videos"], [places, places === 1 ? "Place" : "Places"],
+  ].map(([n, l]) => `<div><b>${n}</b><span>${l}</span></div>`).join("");
+  const latest = events[0];
+  document.getElementById("cta").innerHTML =
+    (latest ? `<a class="btn" href="${url(latest.page)}">Latest: ${esc(latest.name)} →</a>` : "") +
+    `<a class="btn ghost" href="#feed">Browse all events ↓</a>`;
+
+  // jigsaw of Subhash's photos (profile/profile.json → collage)
+  const cap = document.getElementById("puzzle-cap");
+  if (matchMedia("(hover: none)").matches) cap.querySelector("b").textContent = "Tap a piece";
+  const capDefault = cap.innerHTML;
+  const pm = document.getElementById("pm");
+  const closePm = () => pm.classList.remove("open");
+  document.getElementById("pm-close").onclick = closePm;
+  pm.addEventListener("click", ev => { if (ev.target === pm) closePm(); });
+  addEventListener("keydown", ev => { if (ev.key === "Escape") closePm(); });
+  if ((P.collage || []).length && window.renderJigsaw) {
+    renderJigsaw(document.getElementById("jigsaw"), P.collage, {
+      cols: 3, rows: 3, empty: [2, 2], name: P.name, base: url,
+      emptyLabel: "Next chapter", emptySub: "still being written",
+      onHover: p => { cap.innerHTML = p ? `<b>${esc(p.title)}</b><span>${esc(p.subtitle || "")}</span>` : capDefault; },
+      onOpen: p => {
+        document.getElementById("pm-img").src = url(p.file);
+        document.getElementById("pm-cap").innerHTML = `<b>${esc(p.title)}</b> ${esc(p.subtitle || "")}`;
+        pm.classList.add("open");
+      },
+    });
+  } else {
+    document.querySelector(".puzzle").hidden = true;
+  }
+
+  // ---------- filters ----------
+  const state = { q: "", type: "", cats: new Set() };
+  const params = new URLSearchParams(location.search);
+  state.q = params.get("q") || "";
+  state.type = params.get("type") || "";
+  (params.get("cat") || "").split(",").filter(Boolean).forEach(c => state.cats.add(c));
+
+  const qEl = document.getElementById("q");
+  const typeEl = document.getElementById("type");
+  qEl.value = state.q;
+  (J.types || []).forEach(t => typeEl.insertAdjacentHTML("beforeend", `<option>${esc(t)}</option>`));
+  typeEl.value = state.type;
+
+  const catsEl = document.getElementById("cats");
+  if (!(J.categories || []).length) document.getElementById("cat-block").hidden = true;
+  catsEl.innerHTML = (J.categories || []).map(c =>
+    `<button class="chip" data-cat="${esc(c)}" aria-pressed="${state.cats.has(c)}">${esc(c)}</button>`).join("");
+  catsEl.addEventListener("click", (ev) => {
+    const b = ev.target.closest("[data-cat]"); if (!b) return;
+    const c = b.dataset.cat;
+    state.cats.has(c) ? state.cats.delete(c) : state.cats.add(c);
+    b.setAttribute("aria-pressed", state.cats.has(c));
+    render();
+  });
+  qEl.addEventListener("input", () => { state.q = qEl.value; render(); });
+  typeEl.addEventListener("change", () => { state.type = typeEl.value; render(); });
+  document.getElementById("clear").addEventListener("click", () => {
+    state.q = ""; state.type = ""; state.cats.clear();
+    qEl.value = ""; typeEl.value = "";
+    catsEl.querySelectorAll(".chip").forEach(b => b.setAttribute("aria-pressed", "false"));
+    render();
+  });
+
+  function haystack(e) {
+    return [e.name, e.description, e.story, e.location, e.type, ...e.categories, ...e.tags,
+      formatRange(e.date_range)].join(" \n ").toLowerCase();
+  }
+  const terms = () => state.q.toLowerCase().split(/\s+/).filter(Boolean);
+
+  function matches(e) {
+    if (state.type && e.type !== state.type) return false;
+    if (state.cats.size && !e.categories.some(c => state.cats.has(c))) return false;
+    const t = terms(); if (!t.length) return true;
+    const text = haystack(e) + " " + e.media.map(m => `${m.title} ${m.description}`).join(" ").toLowerCase();
+    return t.every(w => text.includes(w));
+  }
+
+  function hl(s) {
+    let out = esc(s);
+    terms().forEach(w => {
+      const re = new RegExp(`(${esc(w).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")})`, "gi");
+      out = out.replace(re, "<mark>$1</mark>");
+    });
+    return out;
+  }
+
+  // If the search only matched photo/video descriptions, show which ones
+  function mediaHits(e) {
+    const t = terms(); if (!t.length) return [];
+    if (t.every(w => haystack(e).includes(w))) return [];
+    return e.media.filter(m => {
+      const s = `${m.title} ${m.description}`.toLowerCase();
+      return t.some(w => s.includes(w));
+    }).slice(0, 3);
+  }
+
+  function thumb(m, e) {
+    const src = m.type === "video" ? m.poster : m.file;
+    if (!src) return "";
+    return `<a href="${url(e.page)}" title="${esc(m.title || m.description)}">
+      <img src="${url(src)}" alt="${esc(m.title || m.description)}" loading="lazy">
+      ${m.type === "video" ? '<span class="play"></span>' : ""}</a>`;
+  }
+
+  function post(e) {
+    const shown = e.media.filter(m => m.type === "photo" || m.poster);
+    const strip = shown.filter(m => (m.type === "video" ? m.poster : m.file) !== e.cover);
+    const max = 6, extra = strip.length - (max - 1);
+    const hits = mediaHits(e);
+    return `<article class="post" id="ev-${esc(e.id)}">
+      ${e.cover ? `<a class="post-cover" href="${url(e.page)}"><img src="${url(e.cover)}" alt="${esc(e.name)}" loading="lazy">
+        ${mediaCount(e) ? `<span class="count">${mediaCount(e)}</span>` : ""}</a>` : ""}
+      <div class="post-body">
+        <div class="post-date">${esc(formatRange(e.date_range))}</div>
+        <h2><a href="${url(e.page)}">${hl(e.name)}</a></h2>
+        <div class="meta">
+          ${e.location ? `<span>${ICON.pin}${hl(e.location)}</span>` : ""}
+          ${e.type ? `<span>${ICON.type}${hl(e.type)}</span>` : ""}
+          ${!e.cover && mediaCount(e) ? `<span>${ICON.media}${mediaCount(e)}</span>` : ""}
+        </div>
+        ${e.description ? `<p class="desc">${hl(e.description)}</p>` : ""}
+        ${hits.length ? `<p class="tag">Found in: ${hits.map(m => `<em>${hl(m.title || m.description)}</em>`).join(" · ")}</p>` : ""}
+        ${strip.length ? `<div class="thumbs">${strip.slice(0, extra > 0 ? max - 1 : max).map(m => thumb(m, e)).join("")}
+          ${extra > 0 ? `<a class="more" href="${url(e.page)}">+${extra}</a>` : ""}</div>` : ""}
+        <div class="post-foot">
+          <div>
+            <div class="chips" style="margin-bottom:6px">${e.categories.map(c =>
+              `<button class="chip" data-cat="${esc(c)}" aria-pressed="${state.cats.has(c)}">${hl(c)}</button>`).join("")}</div>
+            <div class="tags">${e.tags.map(t => `<span class="tag">#${hl(t)}</span>`).join("")}</div>
+          </div>
+          <a class="btn" href="${url(e.page)}">Open event →</a>
+        </div>
+      </div>
+    </article>`;
+  }
+
+  function timeline(list) {
+    let html = "", y = "", m = "";
+    list.forEach(e => {
+      const d = parseISO(e.date_range.start);
+      const yy = d ? String(d.getFullYear()) : "Undated";
+      const mm = d ? MONTHS_LONG[d.getMonth()] : "";
+      if (yy !== y) { html += `<li class="year">${yy}</li>`; y = yy; m = ""; }
+      if (mm && mm !== m) { html += `<li class="month">${mm}</li>`; m = mm; }
+      html += `<li><a href="#ev-${esc(e.id)}" data-id="${esc(e.id)}">${esc(e.name)}<small>${esc(formatRange(e.date_range))}${e.location ? " · " + esc(e.location) : ""}</small></a></li>`;
+    });
+    return html;
+  }
+
+  const feed = document.getElementById("feed");
+  // category chips inside posts toggle the same filter
+  feed.addEventListener("click", (ev) => {
+    const b = ev.target.closest("[data-cat]"); if (!b) return;
+    const side = catsEl.querySelector(`[data-cat="${CSS.escape(b.dataset.cat)}"]`);
+    if (side) side.click();
+  });
+
+  let observer;
+  function render() {
+    const list = events.filter(matches);
+    const filtered = state.q || state.type || state.cats.size;
+    document.getElementById("clear").hidden = !filtered;
+    document.getElementById("result-count").textContent = filtered
+      ? `${list.length} of ${events.length} event${events.length === 1 ? "" : "s"}`
+      : `${events.length} event${events.length === 1 ? "" : "s"}, newest first`;
+
+    // keep filters in the URL so a filtered view can be bookmarked
+    const p = new URLSearchParams();
+    if (state.q) p.set("q", state.q);
+    if (state.type) p.set("type", state.type);
+    if (state.cats.size) p.set("cat", [...state.cats].join(","));
+    history.replaceState(null, "", (p.toString() ? "?" + p : location.pathname) + location.hash);
+
+    if (!events.length) {
+      feed.innerHTML = `<div class="empty"><h3>No events yet</h3>
+        Add an event folder with photos and videos to this project, then run <code>python3 build_journal.py</code>.</div>`;
+    } else if (!list.length) {
+      feed.innerHTML = `<div class="empty"><h3>Nothing matches</h3>Try a different word, type or category.</div>`;
+    } else {
+      feed.innerHTML = list.map(post).join("");
+    }
+    document.getElementById("timeline").innerHTML = timeline(list);
+
+    // highlight the timeline entry of the post in view
+    if (observer) observer.disconnect();
+    observer = new IntersectionObserver((entries) => {
+      entries.forEach(en => {
+        if (!en.isIntersecting) return;
+        const id = en.target.id.slice(3);
+        document.querySelectorAll("#timeline a").forEach(a => a.classList.toggle("active", a.dataset.id === id));
+      });
+    }, { rootMargin: "-20% 0px -70% 0px" });
+    feed.querySelectorAll(".post").forEach(el => observer.observe(el));
+  }
+
+  render();
+  if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
+})();
+</script>
+</body>
+</html>

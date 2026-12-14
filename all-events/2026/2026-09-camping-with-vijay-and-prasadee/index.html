@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subhash's Journal</title>
+<!--
+  Camping with Vijay and Prasadee: "campfire scrapbook" style (kraft paper, taped prints, handwriting).
+  All text and photos come from this folder's event.json (via ../../../journal.js).
+-->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛺</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Caveat:wght@500;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--kraft:#d9c4a0;--kraft2:#cdb48a;--ink:#2b2118;--brown:#6b4a2b;--green:#3d5a3a;--rust:#c2552b;--cream:#fffaf0;
+  --marker:'Permanent Marker',cursive;--hand:'Caveat',cursive;--body:'Nunito',system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font:400 17px/1.65 var(--body);overflow-x:hidden;
+  background:radial-gradient(circle at 20% 30%,rgba(255,255,255,.18) 0 1px,transparent 2px) 0 0/23px 23px,
+             radial-gradient(circle at 70% 60%,rgba(80,50,20,.12) 0 1px,transparent 2px) 0 0/31px 31px,
+             linear-gradient(var(--kraft),var(--kraft2))}
+img{display:block;max-width:100%}
+a{color:inherit}
+.back{position:fixed;top:16px;left:16px;z-index:30;background:var(--cream);padding:6px 14px 6px 12px;font:700 1.25rem var(--hand);text-decoration:none;
+  box-shadow:2px 3px 0 rgba(0,0,0,.15);transform:rotate(-2deg)}
+.back:hover{transform:rotate(0)}
+
+/* dusk hero */
+.hero{position:relative;height:92svh;min-height:560px;overflow:hidden;color:#fff4e0;display:grid;place-items:center;text-align:center;
+  background:linear-gradient(180deg,#2b2a5a 0%,#6d3f6e 40%,#e0774a 72%,#f6b35f 100%)}
+.hero .sky span{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;animation:tw 3s infinite}
+@keyframes tw{50%{opacity:.2}}
+.hero svg.land{position:absolute;left:0;right:0;bottom:-2px;width:100%;height:46%}
+.hero-text{position:relative;z-index:2;margin-top:-12vh;padding:0 20px}
+.hero .stamp{display:inline-block;font:700 1.6rem var(--hand);transform:rotate(-4deg);border:2px dashed rgba(255,244,224,.7);padding:2px 16px;margin-bottom:10px}
+.hero h1{font:400 clamp(2.6rem,7vw,5.6rem)/1.02 var(--marker);margin:0;text-shadow:0 4px 0 rgba(0,0,0,.18);text-wrap:balance}
+.hero p{font:700 clamp(1.4rem,2.6vw,1.9rem) var(--hand);margin:12px 0 0}
+
+/* permit + notebook */
+.top{width:min(1100px,100% - 40px);margin:-70px auto 0;position:relative;z-index:3;display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+.permit{background:#f3ead2;border:2px solid var(--brown);padding:22px 24px 18px;transform:rotate(-1.5deg);box-shadow:6px 8px 0 rgba(60,40,20,.18);position:relative}
+.permit::before,.permit::after{content:"";position:absolute;width:22px;height:22px;border-radius:50%;background:var(--kraft);top:50%;translate:0 -50%;border:2px solid var(--brown)}
+.permit::before{left:-13px;clip-path:inset(0 0 0 50%)}.permit::after{right:-13px;clip-path:inset(0 50% 0 0)}
+.permit h2{font:400 1.5rem var(--marker);margin:0 0 12px;color:var(--rust);letter-spacing:.02em}
+.permit dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0}
+.permit dt{font:800 .72rem/2 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--brown)}
+.permit dd{margin:0;font:700 1.5rem/1.2 var(--hand);border-bottom:1px dashed rgba(107,74,43,.4)}
+.check{margin-top:18px;columns:2;font:700 1.35rem/1.5 var(--hand);padding:0;list-style:none}
+.check li::before{content:"☑ ";color:var(--green)}
+.check a{text-decoration:none}
+.check a:hover{color:var(--rust)}
+.note{background:var(--cream);padding:34px 34px 30px 64px;position:relative;transform:rotate(.8deg);box-shadow:4px 6px 0 rgba(60,40,20,.15);
+  background-image:linear-gradient(90deg,transparent 46px,rgba(194,85,43,.5) 46px 48px,transparent 48px),repeating-linear-gradient(180deg,transparent 0 33px,rgba(60,100,160,.22) 33px 34px);background-color:var(--cream)}
+.note .tape{position:absolute;top:-14px;left:40%;width:120px;height:30px;background:rgba(240,200,90,.7);transform:rotate(-3deg)}
+.note p{font:500 1.55rem/34px var(--hand);margin:0 0 34px}
+.note p:last-child{margin:0}
+@media(max-width:860px){.top{grid-template-columns:1fr;margin-top:-50px}.note{padding-left:56px}}
+
+/* chapters of prints */
+.day{width:min(1100px,100% - 40px);margin:90px auto 0}
+.day h2{font:400 clamp(2rem,4.4vw,3rem) var(--marker);margin:0;color:var(--green);transform:rotate(-1deg)}
+.day h2 small{font:700 1.5rem var(--hand);color:var(--rust);margin-left:10px}
+.day > p{font:700 1.5rem var(--hand);margin:4px 0 26px;color:var(--brown)}
+.prints{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:46px 40px;padding:10px 0}
+.print{position:relative;background:#fff;padding:14px 14px 0;box-shadow:0 2px 4px rgba(0,0,0,.12),0 14px 30px rgba(60,40,20,.25);cursor:zoom-in;border:0;text-align:left;font:inherit;color:inherit;
+  transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s;opacity:0}
+.print.in{opacity:1}
+.print:nth-child(odd){transform:rotate(-2.2deg)}.print:nth-child(even){transform:rotate(1.8deg) translateY(16px)}
+.print:hover{transform:rotate(0) scale(1.03);z-index:2;box-shadow:0 4px 8px rgba(0,0,0,.12),0 24px 50px rgba(60,40,20,.35)}
+.print img{width:100%;aspect-ratio:16/10;object-fit:cover;filter:saturate(1.08) contrast(1.03)}
+.print .cap{font:700 1.6rem/1.2 var(--hand);padding:12px 4px 4px}
+.print .sub{font:500 1.2rem/1.3 var(--hand);color:#6d5a47;padding:0 4px 16px}
+.print .time{position:absolute;right:14px;bottom:16px;font:700 1.1rem var(--hand);color:var(--rust)}
+.print::before{content:"";position:absolute;top:-12px;left:50%;width:110px;height:28px;translate:-50% 0;transform:rotate(var(--tr,-4deg));background:var(--tc,rgba(120,170,140,.7))}
+.print:nth-child(3n+2)::before{--tc:rgba(240,170,110,.75);--tr:3deg}
+.print:nth-child(3n)::before{--tc:rgba(150,170,220,.7);--tr:-2deg}
+
+/* campfire */
+.fire{margin-top:120px;background:radial-gradient(600px 300px at 50% 85%,rgba(255,140,40,.35),transparent 70%),#17120f;color:#f8e8cf;text-align:center;padding:90px 20px 80px;position:relative;overflow:hidden}
+.fire::before{content:"";position:absolute;left:0;right:0;top:-1px;height:40px;background:var(--kraft2);clip-path:polygon(0 0,100% 0,100% 30%,90% 60%,80% 35%,70% 70%,58% 40%,47% 75%,36% 38%,24% 68%,12% 35%,0 60%)}
+.flames{position:relative;width:120px;height:130px;margin:0 auto 20px}
+.flames i{position:absolute;bottom:18px;left:50%;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;translate:-50% 0;filter:blur(1px);animation:flick 1.6s ease-in-out infinite alternate;transform-origin:50% 100%}
+.flames i:nth-child(1){width:90px;height:110px;background:#e2531f}
+.flames i:nth-child(2){width:62px;height:84px;background:#f39a2c;animation-duration:1.2s}
+.flames i:nth-child(3){width:34px;height:52px;background:#ffe08a;animation-duration:.9s}
+@keyframes flick{0%{transform:scale(1,1) rotate(-2deg)}50%{transform:scale(.94,1.08) rotate(2deg)}100%{transform:scale(1.04,.95) rotate(-1deg)}}
+.flames b{position:absolute;bottom:0;left:50%;width:130px;height:22px;translate:-50% 0;background:repeating-linear-gradient(60deg,#5a3a22 0 16px,#3f2716 16px 30px);border-radius:8px}
+.fire .closing{font:700 clamp(1.8rem,3.6vw,2.6rem)/1.2 var(--hand);max-width:28em;margin:0 auto 40px}
+.tags2{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;margin-bottom:34px}
+.ltag{position:relative;background:#e9d5ac;color:var(--ink);text-decoration:none;padding:14px 22px 14px 40px;min-width:230px;text-align:left;
+  clip-path:polygon(20px 0,100% 0,100% 100%,20px 100%,0 50%);transition:.2s}
+.ltag::before{content:"";position:absolute;left:14px;top:50%;width:9px;height:9px;border-radius:50%;background:#17120f;translate:0 -50%}
+.ltag:hover{transform:rotate(-2deg)}
+.ltag small{font:800 .7rem var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--brown)}
+.ltag b{display:block;font:700 1.45rem/1.1 var(--hand)}
+.fire .home{font:400 1.2rem var(--marker);color:#ffd28a}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.print{opacity:1}}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="../../../journal.js"></script>
+<script src="../../../assets/event-kit.js"></script>
+<script>
+(function () {
+  const K = EventKit.init(); if (!K) return;
+  const { e, esc, src } = K;
+  // "Camping with Vijay and Prasadee" -> crew: Subhash, Vijay, Prasadee
+  const withWho = (/ with (.+)$/i.exec(e.name) || [, ""])[1];
+  const crew = [(K.J.profile && K.J.profile.name) || "Subhash", ...withWho.split(/,| and /).map(s => s.trim()).filter(Boolean)];
+  const nights = Math.max(1, K.days - 1);
+  const k = m => K.order.indexOf(m);
+
+  document.getElementById("root").innerHTML = `
+    <a class="back" href="${K.home}">← ${esc(K.journalTitle)}</a>
+    <header class="hero">
+      <div class="sky" id="sky"></div>
+      <div class="hero-text">
+        <div class="stamp">${esc(e.location)} · ${esc(K.shortDate)}</div>
+        <h1>${esc(e.name)}</h1>
+        <p>${nights} night${nights > 1 ? "s" : ""} under the oaks ⛺</p>
+      </div>
+      <svg class="land" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 220 C180 140 320 190 470 150 C640 100 760 180 930 130 C1110 80 1250 160 1440 120 V400 H0Z" fill="#7a4a5a" opacity=".55"/>
+        <path d="M0 280 C200 230 360 270 560 240 C760 210 900 270 1100 240 C1260 215 1360 250 1440 240 V400 H0Z" fill="#3d2f3f"/>
+        <g fill="#211a22">${Array.from({ length: 26 }, (_, i) => { const x = i * 58 + (i % 3) * 13, h = 70 + (i * 37 % 60), y = 300 - (i % 4) * 8;
+          return `<path d="M${x} ${y} L${x + 22} ${y - h} L${x + 44} ${y}Z"/><path d="M${x + 6} ${y - h * .35} L${x + 22} ${y - h * 1.05} L${x + 38} ${y - h * .35}Z"/>`; }).join("")}</g>
+        <path d="M0 320 C300 300 600 330 900 310 C1150 295 1300 320 1440 312 V400 H0Z" fill="#211a22"/>
+        <path d="M640 318 L700 250 L760 318Z" fill="#c2552b"/><path d="M700 250 L700 318" stroke="#f6b35f" stroke-width="3"/>
+      </svg>
+    </header>
+
+    <div class="top">
+      <aside class="permit">
+        <h2>Campsite permit</h2>
+        <dl>
+          <dt>Site</dt><dd>${esc(e.location)}</dd>
+          <dt>Dates</dt><dd>${esc(K.shortDate)}</dd>
+          <dt>Crew</dt><dd>${crew.map(esc).join(", ")}</dd>
+          <dt>Nights</dt><dd>${nights}</dd>
+        </dl>
+        <ul class="check">${K.chipLinks().filter(c => c.kind === "q").map(c => `<li><a href="${c.href}">${esc(c.label.slice(1))}</a></li>`).join("")}</ul>
+      </aside>
+      <article class="note"><span class="tape"></span>${K.paras.map(p => `<p>${esc(p)}</p>`).join("")}</article>
+    </div>
+
+    ${K.chapters.map(c => `
+      <section class="day" id="ch-${esc(c.id)}">
+        <h2>${esc(c.title)}${c.time ? `<small>${esc(c.time)}</small>` : ""}</h2>
+        ${c.text ? `<p>${esc(c.text)}</p>` : ""}
+        <div class="prints">${c.items.map(m => `
+          <button class="print" data-k="${k(m)}" aria-label="Open ${esc(m.title)}">
+            <img src="${K.thumb(m)}" alt="${esc(m.description)}" loading="lazy">
+            <div class="cap">${esc(m.title)}</div><div class="sub">${esc(m.description)}</div>
+            ${m.time ? `<span class="time">${esc(m.time)}</span>` : ""}
+          </button>`).join("")}</div>
+      </section>`).join("")}
+
+    <footer class="fire">
+      <div class="flames" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
+      ${e.closing ? `<p class="closing">${esc(e.closing)}</p>` : ""}
+      <div class="tags2">
+        ${K.prev ? `<a class="ltag" href="${src(K.prev.page)}"><small>← Earlier trip</small><b>${esc(K.prev.name)}</b></a>` : ""}
+        ${K.next ? `<a class="ltag" href="${src(K.next.page)}"><small>Next adventure →</small><b>${esc(K.next.name)}</b></a>` : ""}
+      </div>
+      <a class="home" href="${K.home}">Back to ${esc(K.journalTitle)}</a>
+    </footer>`;
+
+  const sky = document.getElementById("sky");
+  for (let i = 0; i < 60; i++) {
+    const s = document.createElement("span");
+    s.style.cssText = `left:${Math.random() * 100}%;top:${Math.random() * 38}%;animation-delay:${Math.random() * 3}s;opacity:${.3 + Math.random() * .6}`;
+    sky.appendChild(s);
+  }
+  EventKit.reveal(".print");
+  EventKit.lightbox(K, { bg: "rgba(23,18,15,.95)", accent: "#ffd28a", font: "Nunito,sans-serif", titleFont: "700 2rem/1.1 Caveat,cursive", radius: 2 });
+})();
+</script>
+</body>
+</html>

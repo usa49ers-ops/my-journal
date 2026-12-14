@@ -1,0 +1,96 @@
+{
+  "name": "Subhash",
+  "title": "Subhash's Journal",
+  "tagline": "Places, people and moments worth remembering.",
+  "photo": "profile/subhash.jpg",
+  "collage": [
+    {
+      "file": "profile/collage/subhash-01.jpg",
+      "title": "Above the Avenue of the Dead",
+      "subtitle": "Teotihuacan, Mexico · Apr 2026",
+      "w": 787,
+      "h": 1400,
+      "focus": [
+        0.72,
+        0.4
+      ]
+    },
+    {
+      "file": "profile/collage/subhash-02.jpg",
+      "title": "Festival selfie",
+      "subtitle": "May 2026",
+      "w": 1400,
+      "h": 787,
+      "focus": [
+        0.62,
+        0.45
+      ]
+    },
+    {
+      "file": "profile/collage/subhash-03.jpg",
+      "title": "Graduation day",
+      "subtitle": "May 2026",
+      "w": 787,
+      "h": 1400,
+      "focus": [
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "file": "profile/collage/subhash-04.jpg",
+      "title": "Puppy love",
+      "subtitle": "May 2026",
+      "w": 787,
+      "h": 1400,
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "file": "profile/collage/subhash-07.jpg",
+      "title": "Summit of Mt. Wilson",
+      "subtitle": "Hiking with Arun · Sep 27, 2026",
+      "w": 1400,
+      "h": 787,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "file": "profile/collage/subhash-05.jpg",
+      "title": "Picnic in the oak hills",
+      "subtitle": "Sep 2026",
+      "w": 1400,
+      "h": 787,
+      "focus": [
+        0.16,
+        0.45
+      ]
+    },
+    {
+      "file": "profile/collage/subhash-06.jpg",
+      "title": "Farm friend",
+      "subtitle": "Sep 2026",
+      "w": 851,
+      "h": 1400,
+      "focus": [
+        0.5,
+        0.32
+      ]
+    },
+    {
+      "file": "profile/collage/subhash-08.jpg",
+      "title": "Evening on the sand",
+      "subtitle": "Oct 2026",
+      "w": 1400,
+      "h": 787,
+      "focus": [
+        0.5,
+        0.55
+      ]
+    }
+  ]
+}

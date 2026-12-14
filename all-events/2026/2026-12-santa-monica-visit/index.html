@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subhash's Journal</title>
+<!--
+  Santa Monica Visit: "pier at sunset" style (same family as the 58th birthday page).
+  All text, photos and captions come from this folder's event.json (via ../../../journal.js).
+  Edit event.json, run build_journal.py, reload.
+-->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎡</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0f1226; --bg2:#161a36; --card:#1c2144; --ink:#f7efe9; --muted:#b0b3cc; --line:rgba(255,255,255,.11);
+  --accent:#ff5d8f; --accent2:#ffb36b; --glow:rgba(255,93,143,.28); --shadow:0 18px 50px rgba(0,0,0,.45); --radius:20px;
+  --display:'Fraunces',Georgia,serif; --sans:'Inter',system-ui,-apple-system,sans-serif; color-scheme:dark;
+}
+:root[data-theme="light"]{
+  --bg:#fff6f1; --bg2:#fbe9e1; --card:#fff; --ink:#24183a; --muted:#6c6283; --line:rgba(36,24,58,.12);
+  --accent:#e23d74; --accent2:#f08a3a; --glow:rgba(226,61,116,.16); --shadow:0 14px 40px rgba(80,30,50,.14); color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--accent)}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+
+/* nav */
+.nav{position:fixed;inset:0 0 auto;z-index:50;transition:.3s}
+.nav.scrolled{background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.nav-in{display:flex;align-items:center;gap:14px;height:66px}
+.brand{font:700 1.05rem/1 var(--display);text-decoration:none;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav-links{margin-left:auto;display:flex;gap:4px;align-items:center}
+.nav-links a{color:var(--ink);text-decoration:none;padding:8px 14px;border-radius:99px;font-weight:500;font-size:.92rem;opacity:.85}
+.nav-links a:hover{background:var(--line);opacity:1}
+.icon-btn{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:transparent;display:grid;place-items:center}
+.icon-btn:hover{background:var(--line)}
+@media(max-width:700px){.nav-links a{display:none}}
+
+/* hero: sunset over the pier */
+.hero{position:relative;min-height:100svh;padding:120px 0 90px;display:flex;align-items:center;overflow:hidden;color:#fbf2ea;
+  background:radial-gradient(900px 420px at 70% 110%,rgba(255,110,90,.6),transparent 70%),
+             radial-gradient(700px 400px at 10% 0%,rgba(110,90,200,.35),transparent 70%),
+             linear-gradient(180deg,#10163a 0%,#24235a 50%,#5a2c5c 80%,#b5525a 100%)}
+:root[data-theme="light"] .hero{color:#24183a;background:radial-gradient(900px 420px at 70% 110%,rgba(255,150,110,.75),transparent 70%),linear-gradient(180deg,#9ec2ea 0%,#e8c6cf 60%,#ffc59a 100%)}
+.stars{position:absolute;inset:0;pointer-events:none}
+.stars span{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;opacity:.6;animation:tw 3s infinite}
+@keyframes tw{50%{opacity:.1}}
+:root[data-theme="light"] .stars{display:none}
+.hero-in{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.eyebrow{display:inline-flex;gap:8px;padding:7px 14px;border-radius:99px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);font-size:.8rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.hero h1{font:900 clamp(2.6rem,6.4vw,5.2rem)/1.02 var(--display);margin:22px 0 18px;letter-spacing:-.02em;text-wrap:balance}
+.hero h1 em{font-style:italic;background:linear-gradient(100deg,var(--accent2),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.08em}
+.tagline{font-size:clamp(1.05rem,1.6vw,1.22rem);max-width:33em;opacity:.92;margin:0 0 26px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px}
+.chip{padding:9px 16px;border-radius:99px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(8px);font-weight:500;font-size:.95rem}
+:root[data-theme="light"] .chip,:root[data-theme="light"] .eyebrow{background:rgba(255,255,255,.6);border-color:rgba(36,24,58,.15)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;gap:10px;padding:14px 26px;border-radius:99px;font-weight:600;text-decoration:none;transition:.25s}
+.btn-primary{background:linear-gradient(120deg,var(--accent2),var(--accent));color:#22061a;box-shadow:0 10px 30px var(--glow)}
+.btn-primary:hover{transform:translateY(-3px)}
+.btn-ghost{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);color:inherit}
+.hero-art{position:relative;justify-self:center;width:min(100%,430px)}
+.frame{margin:0;border-radius:28px;overflow:hidden;transform:rotate(2.4deg);aspect-ratio:4/5;background:#222;
+  box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 8px rgba(255,255,255,.92);animation:float 7s ease-in-out infinite}
+.frame img{width:100%;height:100%;object-fit:cover;object-position:35% 50%}
+@keyframes float{50%{transform:rotate(-.6deg) translateY(-12px)}}
+.badge{position:absolute;left:-34px;bottom:44px;width:122px;height:122px;border-radius:50%;display:grid;place-content:center;text-align:center;line-height:1;
+  background:linear-gradient(140deg,var(--accent2),var(--accent));color:#22061a;box-shadow:0 14px 36px rgba(0,0,0,.4);transform:rotate(-12deg);font-family:var(--display)}
+.badge b{font-size:2.2rem;display:block}
+.badge small{font:700 .66rem/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase}
+#hearts{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:90}
+@media(max-width:900px){.hero-in{grid-template-columns:1fr;gap:44px}.hero-art{width:min(80%,340px)}.badge{left:-16px;width:100px;height:100px}.badge b{font-size:1.8rem}}
+
+/* sections */
+section{padding:96px 0}
+.kicker{color:var(--accent);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem}
+h2{font:700 clamp(1.9rem,4vw,3rem)/1.1 var(--display);margin:10px 0 40px}
+.details{background:var(--bg2)}
+.detail-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:800px){.detail-grid{grid-template-columns:1fr 1fr}}
+.detail{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px;position:relative;overflow:hidden;transition:.3s}
+.detail::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,var(--accent2),var(--accent))}
+.detail:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.detail .ico{font-size:1.6rem}
+.detail .lbl{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-top:8px}
+.detail .val{font:700 1.25rem/1.25 var(--display);margin-top:4px}
+.story-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
+.story p{font:400 1.18rem/1.85 var(--display);margin:0 0 1em}
+.story p:first-child::first-letter{font:900 4.2rem/.8 var(--display);float:left;padding:6px 12px 0 0;color:var(--accent)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px 10px;text-align:center}
+.stat b{display:block;font:900 clamp(2rem,4vw,2.8rem)/1 var(--display);background:linear-gradient(120deg,var(--accent2),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{font-size:.76rem;color:var(--muted);text-transform:uppercase;letter-spacing:.12em;font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.tags a{padding:5px 12px;border-radius:99px;font-size:.82rem;font-weight:600;background:var(--glow);color:var(--accent);text-decoration:none}
+@media(max-width:860px){.story-grid{grid-template-columns:1fr;gap:34px}section{padding:72px 0}}
+
+/* gallery */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:-14px 0 34px}
+.filter{padding:9px 18px;border-radius:99px;border:1px solid var(--line);background:transparent;font-weight:500;font-size:.92rem}
+.filter:hover{border-color:var(--accent)}
+.filter[aria-pressed="true"]{background:linear-gradient(120deg,var(--accent2),var(--accent));color:#22061a;border-color:transparent;font-weight:600}
+.masonry{columns:3 300px;column-gap:22px}
+.card{break-inside:avoid;margin:0 0 22px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s,box-shadow .3s}
+.card.in{opacity:1;transform:none}
+.card:hover{box-shadow:var(--shadow)}
+.card[hidden]{display:none}
+.media{display:block;width:100%;border:0;padding:0;background:#10162b;overflow:hidden;cursor:zoom-in}
+.media img{width:100%;height:auto;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.card:hover .media img{transform:scale(1.05)}
+.card-body{padding:18px 20px 20px}
+.card h3{font:700 1.18rem/1.25 var(--display);margin:0 0 6px}
+.card p{margin:0 0 12px;color:var(--muted);font-size:.95rem}
+.card .meta{display:flex;justify-content:space-between;gap:10px;font-size:.8rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:10px}
+.card .meta b{color:var(--accent);font-weight:600}
+
+footer{padding:70px 0 90px;text-align:center;border-top:1px solid var(--line);background:var(--bg2)}
+footer .big{font-size:2.6rem}
+footer .closing{font:500 clamp(1.3rem,2.6vw,1.8rem)/1.4 var(--display);max-width:34rem;margin:10px auto 34px}
+.more{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:760px;margin:0 auto 30px;text-align:left}
+.more a{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;text-decoration:none;color:var(--ink);transition:.25s}
+.more a:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.more small{color:var(--accent);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:.72rem}
+.more b{display:block;font:700 1.15rem var(--display);margin-top:4px}
+.more .later{text-align:right}
+@media(max-width:600px){.more{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.card{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<canvas id="hearts" aria-hidden="true"></canvas>
+<div id="root"></div>
+<script src="../../../journal.js"></script>
+<script src="../../../assets/event-kit.js"></script>
+<script>
+(function () {
+  const K = EventKit.init(); if (!K) return;
+  const { e, esc, src } = K;
+  const words = e.name.split(" "), lastWord = words.pop();
+  const coverM = e.media.find(m => K.src(m.file) === K.src(K.hero)) || e.media[0];
+
+  document.getElementById("root").innerHTML = `
+  <header class="nav" id="nav"><div class="wrap nav-in">
+    <a class="brand" href="${K.home}">← ${esc(K.journalTitle)}</a>
+    <nav class="nav-links"><a href="#details">Details</a><a href="#story">Story</a><a href="#gallery">Gallery</a></nav>
+    <button class="icon-btn" id="theme" aria-label="Switch light or dark">🌙</button>
+  </div></header>
+
+  <section class="hero" id="top">
+    <div class="stars" id="stars"></div>
+    <div class="wrap hero-in">
+      <div>
+        <span class="eyebrow">♥ ${esc(e.type || "Celebration")}</span>
+        <h1>${esc(words.join(" "))} <em>${esc(lastWord)}</em></h1>
+        <p class="tagline">${esc(e.description)}</p>
+        <div class="chips">
+          <span class="chip">📅 <b>${esc(K.longDate)}</b></span>
+          <span class="chip">📍 ${esc(e.location)}</span>
+          <span class="chip">📸 ${e.photo_count} photos</span>
+        </div>
+        <div class="cta"><a class="btn btn-primary" href="#gallery">See the memories ↓</a><a class="btn btn-ghost" href="#story">Our story</a></div>
+      </div>
+      <div class="hero-art">
+        <figure class="frame"><img src="${src(K.hero)}" alt="${esc(coverM && coverM.description)}"></figure>
+        <div class="badge"><div><b>♥</b><small>Happy<br>anniversary</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="details" id="details"><div class="wrap">
+    <div class="kicker">The details</div><h2>Where, when and what</h2>
+    <div class="detail-grid">
+      <div class="detail"><span class="ico">📅</span><div class="lbl">When</div><div class="val">${esc(K.longDate)}</div></div>
+      <div class="detail"><span class="ico">📍</span><div class="lbl">Where</div><div class="val">${esc(e.location)}</div></div>
+      <div class="detail"><span class="ico">💍</span><div class="lbl">Occasion</div><div class="val">${esc(e.type)}</div></div>
+      ${K.chapters.map((c, i) => `<div class="detail"><span class="ico">${["☀️", "🎨", "🎡", "✨"][i] || "✨"}</span><div class="lbl">${esc(c.time || "Moment")}</div><div class="val">${esc(c.title)}</div></div>`).join("")}
+    </div>
+  </div></section>
+
+  <section id="story"><div class="wrap story-grid">
+    <div>
+      <div class="kicker">The story</div><h2>An evening to remember</h2>
+      <div class="story">${K.paras.map(p => `<p>${esc(p)}</p>`).join("")}</div>
+      <div class="tags">${K.chipLinks().map(c => `<a href="${c.href}">${esc(c.label)}</a>`).join("")}</div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>${e.photo_count}</b><span>Photos</span></div>
+      <div class="stat"><b>${K.chapters.length}</b><span>Moments</span></div>
+      <div class="stat"><b>1</b><span>Ferris wheel</span></div>
+    </div>
+  </div></section>
+
+  <section class="details" id="gallery"><div class="wrap">
+    <div class="kicker">Gallery</div><h2>Sun, sketches and pier lights</h2>
+    <div class="filters" role="group" aria-label="Filter photos">
+      <button class="filter" aria-pressed="true" data-f="">All</button>
+      ${K.chapters.map(c => `<button class="filter" aria-pressed="false" data-f="${esc(c.id)}">${esc(c.title)}</button>`).join("")}
+    </div>
+    <div class="masonry">${K.order.map((m, k) => { const c = K.chapterOf(m); return `
+      <article class="card" data-ch="${esc(c.id)}">
+        <button class="media" data-k="${k}" aria-label="Open ${esc(m.title)}"><img src="${K.thumb(m)}" alt="${esc(m.description)}" loading="lazy" ${m.w ? `width="${m.w}" height="${m.h}"` : ""}></button>
+        <div class="card-body"><h3>${esc(m.title)}</h3><p>${esc(m.description)}</p>
+          <div class="meta"><b>${esc(c.title)}</b><span>${esc(m.time || "")}</span></div></div>
+      </article>`; }).join("")}</div>
+  </div></section>
+
+  <footer><div class="wrap">
+    <div class="big">🎡</div>
+    ${e.closing ? `<p class="closing">${esc(e.closing)}</p>` : ""}
+    <div class="more">
+      ${K.prev ? `<a href="${src(K.prev.page)}"><small>← Earlier</small><b>${esc(K.prev.name)}</b>${esc(K.prev.location)}</a>` : "<span></span>"}
+      ${K.next ? `<a class="later" href="${src(K.next.page)}"><small>Later →</small><b>${esc(K.next.name)}</b>${esc(K.next.location)}</a>` : "<span></span>"}
+    </div>
+    <a class="btn btn-primary" href="${K.home}">Back to ${esc(K.journalTitle)}</a>
+  </div></footer>`;
+
+  // stars
+  const st = document.getElementById("stars");
+  for (let i = 0; i < 70; i++) {
+    const s = document.createElement("span");
+    s.style.cssText = `left:${Math.random() * 100}%;top:${Math.random() * 60}%;animation-delay:${Math.random() * 3}s`;
+    st.appendChild(s);
+  }
+  // nav + theme
+  const nav = document.getElementById("nav");
+  addEventListener("scroll", () => nav.classList.toggle("scrolled", scrollY > 30), { passive: true });
+  const tb = document.getElementById("theme");
+  const setTheme = t => { document.documentElement.dataset.theme = t; tb.textContent = t === "light" ? "🌙" : "☀️"; try { localStorage.setItem("sm-theme", t); } catch {} };
+  let saved = "dark"; try { saved = localStorage.getItem("sm-theme") || "dark"; } catch {}
+  setTheme(saved);
+  tb.onclick = () => setTheme(document.documentElement.dataset.theme === "light" ? "dark" : "light");
+  // filters
+  document.querySelectorAll(".filter").forEach(b => b.onclick = () => {
+    document.querySelectorAll(".filter").forEach(x => x.setAttribute("aria-pressed", x === b));
+    document.querySelectorAll(".card").forEach(c => c.hidden = b.dataset.f && c.dataset.ch !== b.dataset.f);
+  });
+  EventKit.reveal(".card");
+  EventKit.lightbox(K, { accent: "#ff8fb1", font: "Inter,system-ui,sans-serif", titleFont: "700 1.4rem/1.25 Fraunces,serif", radius: 14 });
+
+  // a short shower of hearts on arrival
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const cv = document.getElementById("hearts"), cx = cv.getContext("2d");
+    const fit = () => { cv.width = innerWidth * devicePixelRatio; cv.height = innerHeight * devicePixelRatio; };
+    fit(); addEventListener("resize", fit);
+    const cols = ["#ff5d8f", "#ffb36b", "#ff8fb1", "#ffd1dc"];
+    const hs = Array.from({ length: 46 }, () => ({ x: Math.random() * innerWidth, y: innerHeight + Math.random() * 300, s: 8 + Math.random() * 14,
+      v: 1.2 + Math.random() * 2.2, w: Math.random() * 6.28, c: cols[Math.random() * cols.length | 0] }));
+    const heart = (x, y, s) => { cx.beginPath(); cx.moveTo(x, y + s * .3); cx.bezierCurveTo(x, y, x - s * .5, y, x - s * .5, y + s * .3);
+      cx.bezierCurveTo(x - s * .5, y + s * .6, x, y + s * .8, x, y + s); cx.bezierCurveTo(x, y + s * .8, x + s * .5, y + s * .6, x + s * .5, y + s * .3);
+      cx.bezierCurveTo(x + s * .5, y, x, y, x, y + s * .3); cx.fill(); };
+    const t0 = performance.now();
+    (function frame(t) {
+      const age = (t - t0) / 1000;
+      cx.setTransform(devicePixelRatio, 0, 0, devicePixelRatio, 0, 0); cx.clearRect(0, 0, innerWidth, innerHeight);
+      cx.globalAlpha = Math.max(0, Math.min(1, 4.5 - age));
+      hs.forEach(h => { h.y -= h.v; h.w += .03; cx.fillStyle = h.c; heart(h.x + Math.sin(h.w) * 18, h.y, h.s); });
+      if (age < 4.5) requestAnimationFrame(frame); else cx.clearRect(0, 0, innerWidth, innerHeight);
+    })(t0);
+  }
+})();
+</script>
+</body>
+</html>

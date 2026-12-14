@@ -1,0 +1,128 @@
+{
+  "name": "Subhash's 58th Birthday",
+  "description": "A golden San Diego sunset, a fire-pit dinner and a table full of family and laughter.",
+  "story": "The evening began at the beach, watching the sun slip into the Pacific from the grassy bluff while surfers bobbed in the waves below.\n\nAs the sky turned from gold to deep blue we headed to dinner at an outdoor pizza place, where a glowing fire-pit table kept everyone warm. There was pizza, there were card games and scorecards, there were silly selfies, and there was a lot of laughter.",
+  "location": "San Diego, CA",
+  "date_start": "2026-11-25",
+  "date_end": "",
+  "type": "Birthday",
+  "categories": [
+    "Celebration",
+    "Family",
+    "Beach",
+    "Dinner"
+  ],
+  "tags": [
+    "birthday",
+    "58th",
+    "sunset",
+    "pacific",
+    "fire pit",
+    "pizza",
+    "uno",
+    "selfies",
+    "family"
+  ],
+  "cover": "images/photo-01.jpg",
+  "page": "index.html",
+  "media": [
+    {
+      "file": "videos/video-01.mp4",
+      "type": "video",
+      "title": "Golden hour on the lawn",
+      "description": "A quick clip of our four-legged guest relaxing on the grass while the beach glows in the background.",
+      "poster": "images/video-01-poster.jpg"
+    },
+    {
+      "file": "images/photo-01.jpg",
+      "type": "photo",
+      "title": "The sun meets the Pacific",
+      "description": "A perfectly clear evening as the sun touches the horizon, with people on benches and the beach quietly watching."
+    },
+    {
+      "file": "images/photo-02.jpg",
+      "type": "photo",
+      "title": "Sunset buddy",
+      "description": "A happy dog in a pink harness lounging on the bluff-top lawn, tongue out, with the ocean at dusk behind."
+    },
+    {
+      "file": "images/photo-03.jpg",
+      "type": "photo",
+      "title": "Smiles over the fire",
+      "description": "Two big grins peeking over the glass of the fire-pit table."
+    },
+    {
+      "file": "videos/video-02.mp4",
+      "type": "video",
+      "title": "Flames and funny faces",
+      "description": "Flames dance across blue fire glass while the camera catches everyone having a great time.",
+      "poster": "images/video-02-poster.jpg"
+    },
+    {
+      "file": "images/photo-04.jpg",
+      "type": "photo",
+      "title": "What's left of the brew",
+      "description": "A nearly empty cup, a stack of napkins and the glowing fire glass behind it. Dinner is winding down."
+    },
+    {
+      "file": "images/photo-05.jpg",
+      "type": "photo",
+      "title": "A warm smile at the table",
+      "description": "A big smile over the shoulder of a hungry kid in a red hoodie. The empty plates tell the story."
+    },
+    {
+      "file": "images/photo-06.jpg",
+      "type": "photo",
+      "title": "Game night by the fire",
+      "description": "Scorecards, pens and a deck of UNO cards on the table. Dessert was a little friendly competition."
+    },
+    {
+      "file": "images/photo-07.jpg",
+      "type": "photo",
+      "title": "Cozy selfie",
+      "description": "Heads together for a cheerful selfie, one in a grey beanie and one in a sage-green sweatshirt."
+    },
+    {
+      "file": "images/photo-08.jpg",
+      "type": "photo",
+      "title": "Caught mid-sentence",
+      "description": "The storyteller of the table points straight at the camera. Focus missed, mission accomplished."
+    },
+    {
+      "file": "images/photo-09.jpg",
+      "type": "photo",
+      "title": "Close-up grin",
+      "description": "A bright, warm close-up from the selfie session."
+    },
+    {
+      "file": "images/photo-10.jpg",
+      "type": "photo",
+      "title": "Firelight glasses",
+      "description": "A thoughtful moment in a cap and glasses, with the fire reflected in the lenses."
+    },
+    {
+      "file": "images/photo-11.jpg",
+      "type": "photo",
+      "title": "Dinner under the string lights",
+      "description": "The whole group around the long fire table beneath a canopy of string lights and patio heaters."
+    },
+    {
+      "file": "images/photo-12.jpg",
+      "type": "photo",
+      "title": "Fire, food and family",
+      "description": "Another view of the table, with everyone mid-conversation and the flames lighting up the patio wall."
+    },
+    {
+      "file": "images/photo-13.jpg",
+      "type": "photo",
+      "title": "Beanie selfie",
+      "description": "A grinning selfie in a grey beanie while the rest of the family walks across the patio behind."
+    },
+    {
+      "file": "images/photo-14.jpg",
+      "type": "photo",
+      "title": "Everyone in the frame",
+      "description": "The grand finale: a squeezed-together group selfie under the patio heaters to end the night."
+    }
+  ]
+}

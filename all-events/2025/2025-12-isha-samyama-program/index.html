@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subhash's Journal</title>
+<!--
+  Isha - Samyama Program: quiet "breath" style (rice paper, saffron, lots of space, a breathing circle,
+  and a day-by-day line where the silent days have no photos).
+  All text and photos come from this folder's event.json (via ../../../journal.js).
+  A chapter's "time" starting with "Dec 15" etc. places it on the day line.
+-->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='34' fill='none' stroke='%23d9822b' stroke-width='10'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Karla:wght@300;400;600&family=Lora:ital@1&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f5f0e6;--paper2:#ece4d4;--ink:#2a2520;--soft:#7a6f62;--saffron:#d9822b;--deep:#8a3b1c;--line:rgba(42,37,32,.14);
+  --title:'Marcellus',Georgia,serif;--body:'Karla',system-ui,sans-serif;--quote:'Lora',Georgia,serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:300 17px/1.8 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.small{font:600 .72rem/1.4 var(--body);letter-spacing:.28em;text-transform:uppercase;color:var(--soft)}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity 1.4s ease,transform 1.4s ease}
+.reveal.in{opacity:1;transform:none}
+.back{position:fixed;top:20px;left:24px;z-index:20;text-decoration:none;mix-blend-mode:multiply}
+.back:hover{color:var(--saffron)}
+
+/* opening: breathe */
+.open{min-height:100svh;display:grid;place-items:center;text-align:center;padding:90px 20px 60px;position:relative;overflow:hidden;
+  background:radial-gradient(800px 500px at 50% 42%,rgba(217,130,43,.12),transparent 70%),var(--paper)}
+.breath{position:relative;width:min(56vw,300px);aspect-ratio:1;margin:0 auto 46px;display:grid;place-items:center}
+.breath i{position:absolute;inset:0;border-radius:50%;border:1.5px solid var(--saffron);animation:breathe 10s ease-in-out infinite}
+.breath i:nth-child(2){inset:14%;border-color:rgba(217,130,43,.45);animation-delay:-.4s}
+.breath i:nth-child(3){inset:28%;background:radial-gradient(circle,rgba(217,130,43,.28),rgba(217,130,43,.06));border:0;animation-delay:-.8s}
+@keyframes breathe{0%,100%{transform:scale(.72);opacity:.55}45%,55%{transform:scale(1);opacity:1}}
+.breath span{position:relative;font:italic 400 1.1rem var(--quote);color:var(--deep);transition:opacity .8s}
+.open h1{font:400 clamp(2.4rem,6vw,4.6rem)/1.1 var(--title);letter-spacing:.06em;margin:0 0 18px}
+.open h1 small{display:block;font-size:.42em;letter-spacing:.5em;color:var(--saffron);margin-bottom:12px}
+.open .where{letter-spacing:.24em}
+.hills{position:absolute;left:0;right:0;bottom:0;width:100%;height:min(24vh,190px);opacity:.5}
+
+/* vows */
+.vows{display:grid;grid-template-columns:repeat(4,1fr);max-width:1000px;margin:0 auto;border-block:1px solid var(--line)}
+.vows div{padding:34px 16px;text-align:center;border-left:1px solid var(--line)}
+.vows div:first-child{border-left:0}
+.vows b{display:block;font:400 clamp(2.2rem,5vw,3.4rem)/1 var(--title);color:var(--saffron);margin-bottom:10px}
+@media(max-width:700px){.vows{grid-template-columns:1fr 1fr}.vows div:nth-child(3){border-left:0}.vows div{border-top:1px solid var(--line)}}
+
+/* story */
+.story{max-width:640px;margin:0 auto;padding:110px 24px 60px}
+.story .first{font:italic 400 clamp(1.4rem,2.6vw,1.75rem)/1.6 var(--quote);color:var(--deep);margin:0 0 1.6em;text-align:center}
+.story p{margin:0 0 1.4em}
+
+/* wide still */
+.still{margin:40px auto 0;width:min(1180px,100% - 40px)}
+.still img{width:100%;aspect-ratio:21/9;object-fit:cover;filter:saturate(.9)}
+.still figcaption{text-align:center;margin-top:14px}
+
+/* the ten days */
+.days{max-width:1000px;margin:0 auto;padding:110px 24px 40px;text-align:center}
+.days h2{font:400 clamp(1.7rem,3.4vw,2.4rem) var(--title);margin:10px 0 50px;letter-spacing:.03em}
+.line{position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;align-items:start}
+.line::before{content:"";position:absolute;left:5%;right:5%;top:15px;border-top:1px solid var(--line)}
+.dayc{position:relative;display:flex;flex-direction:column;align-items:center;gap:10px;text-decoration:none}
+.dayc .dot{width:30px;height:30px;border-radius:50%;border:1.5px solid var(--soft);background:var(--paper);display:grid;place-items:center;font-size:.7rem;color:var(--soft)}
+.dayc.lit .dot{background:var(--saffron);border-color:var(--saffron);color:#fff;font-weight:600}
+.dayc.lit:hover .dot{transform:scale(1.15)}
+.dayc .n{font:400 1.05rem var(--title)}
+.dayc .w{font:italic .82rem var(--quote);color:var(--soft)}
+.dayc.lit .w{color:var(--deep)}
+.days .note{margin-top:40px;font:italic 1.05rem var(--quote);color:var(--soft)}
+@media(max-width:640px){.line{grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:repeat(5,1fr);row-gap:26px}.line::before{display:none}}
+
+/* chapters */
+.chap{width:min(1100px,100% - 40px);margin:0 auto;padding:110px 0 0}
+.chap header{text-align:center;max-width:620px;margin:0 auto 46px}
+.chap header .seed{width:10px;height:10px;border-radius:50%;background:var(--saffron);margin:0 auto 18px}
+.chap h3{font:400 clamp(1.8rem,3.6vw,2.6rem)/1.15 var(--title);margin:8px 0 10px}
+.chap header p{margin:0;color:var(--soft)}
+.row{display:flex;gap:14px;margin-bottom:14px}
+.ph{flex:1 1 0;position:relative;border:0;padding:0;background:var(--paper2);cursor:zoom-in;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease,filter 1.2s}
+.ph:hover img{transform:scale(1.03)}
+.caps{display:flex;gap:14px;margin:-4px 0 26px}
+.caps div{flex:1 1 0;font:italic .92rem/1.5 var(--quote);color:var(--soft);padding:0 2px}
+.filler{flex:1 1 0}
+@media(max-width:640px){.row{flex-wrap:wrap}.ph{flex-basis:100%!important;aspect-ratio:auto!important}.caps{display:none}}
+
+/* closing */
+.close{text-align:center;padding:140px 24px 90px}
+.enso{width:120px;height:120px;margin:0 auto 30px}
+.close p.c{font:400 clamp(1.5rem,3vw,2.1rem)/1.5 var(--title);max-width:30em;margin:0 auto 50px}
+.nav2{display:flex;justify-content:center;gap:50px;flex-wrap:wrap;margin-bottom:46px}
+.nav2 a{text-decoration:none;max-width:260px}
+.nav2 b{display:block;font:400 1.25rem var(--title);margin-top:4px}
+.nav2 a:hover b{color:var(--saffron)}
+.tags{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;max-width:700px;margin:0 auto 40px}
+.tags a{text-decoration:none;color:var(--soft);font-size:.9rem}
+.tags a:hover{color:var(--saffron)}
+.home{display:inline-block;border-bottom:1px solid var(--saffron);text-decoration:none;padding-bottom:3px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="../../../journal.js"></script>
+<script src="../../../assets/event-kit.js"></script>
+<script>
+(function () {
+  const K = EventKit.init(); if (!K) return;
+  const { e, esc, src } = K;
+  const k = m => K.order.indexOf(m);
+  const [pre, ...rest] = e.name.split(/\s+-\s+/);       // "Isha - Samyama Program"
+  const heroM = e.media.find(m => src(m.file) === src(K.hero));
+
+  // day line: which chapter starts on which date ("Dec 15 · 5:22 PM")
+  const MON = K.MONTHS.map(m => m.slice(0, 3));
+  const chapterDay = c => { const m = /([A-Z][a-z]{2}) (\d{1,2})/.exec(c.time || ""); return m ? `${MON.indexOf(m[1])}-${+m[2]}` : ""; };
+  const days = [];
+  for (let i = 0; i < K.days; i++) {
+    const dt = new Date(K.d.getFullYear(), K.d.getMonth(), K.d.getDate() + i);
+    const chs = K.chapters.filter(c => chapterDay(c) === `${dt.getMonth()}-${dt.getDate()}`);
+    days.push({ dt, chs, n: chs.reduce((s, c) => s + c.items.length, 0) });
+  }
+  const silent = days.filter(x => !x.n).length;
+
+  // justified rows
+  function rows(items) {
+    const per = innerWidth < 900 ? 2.2 : 3.4; let out = "", row = [], sum = 0;
+    const flush = last => {
+      const fill = last && sum < per * .7 ? `<span class="filler" style="flex-grow:${per - sum}"></span>` : "";
+      out += `<div class="row">${row.map(m => `<button class="ph" data-k="${k(m)}" style="flex-grow:${K.ratio(m)};aspect-ratio:${K.ratio(m)}"><img src="${K.thumb(m)}" alt="${esc(m.description)}" loading="lazy"></button>`).join("")}${fill}</div>
+        <div class="caps">${row.map(m => `<div style="flex-grow:${K.ratio(m)}">${esc(m.title)}</div>`).join("")}${fill}</div>`;
+      row = []; sum = 0;
+    };
+    items.forEach((m, i) => { row.push(m); sum += K.ratio(m); if (sum >= per || i === items.length - 1) flush(i === items.length - 1); });
+    return out;
+  }
+
+  const root = document.getElementById("root");
+  function render() {
+    root.innerHTML = `
+    <a class="back small" href="${K.home}">← ${esc(K.journalTitle)}</a>
+    <section class="open">
+      <div>
+        <div class="breath" aria-hidden="true"><i></i><i></i><i></i><span id="cue">breathe in</span></div>
+        <h1>${rest.length ? `<small>${esc(pre)}</small>${esc(rest.join(" - "))}` : esc(e.name)}</h1>
+        <div class="small where">${esc(e.location)}</div>
+        <div class="small" style="margin-top:6px">${esc(K.longDate)}</div>
+      </div>
+      <svg class="hills" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 160 C120 120 200 60 330 80 C430 95 470 40 600 30 C720 20 760 90 880 85 C1000 80 1060 30 1180 45 C1300 60 1360 110 1440 120" fill="none" stroke="#7a6f62" stroke-width="1.2"/>
+        <path d="M0 180 C160 150 300 130 460 140 C640 150 760 110 940 120 C1120 130 1260 150 1440 150" fill="none" stroke="#d9822b" stroke-width="1" opacity=".7"/>
+      </svg>
+    </section>
+
+    <div class="vows reveal">
+      <div><b>8</b><span class="small">days of meditation</span></div>
+      <div><b>0</b><span class="small">words spoken</span></div>
+      <div><b>0</b><span class="small">phones</span></div>
+      <div><b>∞</b><span class="small">breaths watched</span></div>
+    </div>
+
+    <section class="story reveal">
+      ${e.description ? `<p class="first">${esc(e.description)}</p>` : ""}
+      ${K.paras.map(p => `<p>${esc(p)}</p>`).join("")}
+    </section>
+
+    ${K.hero ? `<figure class="still reveal"><img src="${src(K.hero)}" alt="${esc(heroM && heroM.description)}" data-k="${heroM ? k(heroM) : 0}" style="cursor:zoom-in"><figcaption class="small">${esc(heroM ? heroM.title : "")}</figcaption></figure>` : ""}
+
+    <section class="days reveal">
+      <div class="small">${K.days} days</div>
+      <h2>Most of the days left no pictures</h2>
+      <div class="line">${days.map(x => {
+        const lit = x.n > 0, first = x.chs[0];
+        return `<${lit ? `a href="#ch-${esc(first.id)}"` : "div"} class="dayc ${lit ? "lit" : ""}">
+          <span class="dot">${lit ? x.n : ""}</span><span class="n">${x.dt.getDate()}</span>
+          <span class="w">${lit ? esc(x.chs.map(c => c.title).join(", ")) : "silence"}</span></${lit ? "a" : "div"}>`; }).join("")}</div>
+      <p class="note">${silent} days in silence: no words, no phones, only the breath.</p>
+    </section>
+
+    ${K.chapters.map(c => `
+      <section class="chap" id="ch-${esc(c.id)}">
+        <header class="reveal"><div class="seed"></div><div class="small">${esc(c.time)}</div><h3>${esc(c.title)}</h3>${c.text ? `<p>${esc(c.text)}</p>` : ""}</header>
+        <div class="reveal">${rows(c.items)}</div>
+      </section>`).join("")}
+
+    <section class="close reveal">
+      <svg class="enso" viewBox="0 0 120 120" aria-hidden="true"><path d="M92 26 A44 44 0 1 0 104 66" fill="none" stroke="#d9822b" stroke-width="7" stroke-linecap="round" opacity=".85"/></svg>
+      ${e.closing ? `<p class="c">${esc(e.closing)}</p>` : ""}
+      <div class="tags">${K.chipLinks().map(c => `<a href="${c.href}">${esc(c.label)}</a>`).join("")}</div>
+      <div class="nav2">
+        ${K.prev ? `<a href="${src(K.prev.page)}"><span class="small">← Earlier</span><b>${esc(K.prev.name)}</b></a>` : ""}
+        ${K.next ? `<a href="${src(K.next.page)}"><span class="small">Later →</span><b>${esc(K.next.name)}</b></a>` : ""}
+      </div>
+      <a class="home small" href="${K.home}">Back to ${esc(K.journalTitle)}</a>
+    </section>`;
+    EventKit.reveal();
+  }
+  render();
+  let w = innerWidth, rt;
+  addEventListener("resize", () => { if ((innerWidth < 900) === (w < 900)) return; w = innerWidth; clearTimeout(rt); rt = setTimeout(() => { render(); document.querySelectorAll(".reveal").forEach(x => x.classList.add("in")); }, 150); });
+
+  // the cue follows the 10 s breathing circle
+  const cue = () => document.getElementById("cue");
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    let inhale = true;
+    setInterval(() => { const c = cue(); if (!c) return; c.style.opacity = 0;
+      setTimeout(() => { inhale = !inhale; c.textContent = inhale ? "breathe in" : "breathe out"; c.style.opacity = 1; }, 700); }, 5000);
+  } else cue().textContent = "";
+  EventKit.lightbox(K, { bg: "rgba(36,30,24,.96)", accent: "#e9a55c", font: "Karla,sans-serif", titleFont: "400 1.6rem/1.25 Marcellus,serif", radius: 0 });
+})();
+</script>
+</body>
+</html>

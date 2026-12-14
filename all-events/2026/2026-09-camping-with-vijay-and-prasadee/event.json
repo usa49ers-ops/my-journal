@@ -1,0 +1,85 @@
+{
+  "name": "Camping with Vijay and Prasadee",
+  "description": "A weekend under the oaks in Ramona with Vijay and Prasadee: pitching the tent, a hammock in the shade and a morning walk through the golden hills.",
+  "story": "We drove out to Ramona for a two-day camping trip with Vijay and Prasadee. The first morning went to unloading the truck and pitching the tent, then claiming the hammock in the shade of the oaks.\n\nLate morning we found a picnic table under the trees for a rest, and before lunch we set off on a walk through the dry golden grass, with the hills of the San Diego backcountry all around us.",
+  "location": "Ramona, CA",
+  "date_start": "2026-09-06",
+  "date_end": "2026-09-07",
+  "type": "Camping",
+  "categories": [
+    "Camping",
+    "Outdoors",
+    "Friends"
+  ],
+  "tags": [
+    "camping",
+    "ramona",
+    "vijay",
+    "prasadee",
+    "tent",
+    "hammock",
+    "oak trees",
+    "san diego county",
+    "weekend getaway"
+  ],
+  "cover": "images/photo-04.jpg",
+  "hero": "images/photo-03.jpg",
+  "page": "index.html",
+  "closing": "Thanks for a great weekend, Vijay and Prasadee. Same campsite next year?",
+  "chapters": [
+    {
+      "id": "camp",
+      "title": "Setting Up Camp",
+      "time": "8:19 AM",
+      "text": "Unloading the truck, pitching the tent and testing the hammock."
+    },
+    {
+      "id": "oaks",
+      "title": "Among the Oaks",
+      "time": "10:38 AM",
+      "text": "A rest in the shade, then a walk through the golden hills."
+    }
+  ],
+  "media": [
+    {
+      "file": "images/photo-01.jpg",
+      "type": "photo",
+      "title": "Unloading at the campsite",
+      "description": "Sun hats on and the tailgate open: the morning starts with unpacking the gear from the truck.",
+      "chapter": "camp",
+      "time": "8:19 AM",
+      "w": 1600,
+      "h": 899
+    },
+    {
+      "file": "images/photo-02.jpg",
+      "type": "photo",
+      "title": "Hammock with a view of the tent",
+      "description": "Camp is up: the green tent pitched under the trees and a shaded hammock ready for lazy afternoons.",
+      "chapter": "camp",
+      "time": "8:54 AM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-03.jpg",
+      "type": "photo",
+      "title": "Picnic table under the oaks",
+      "description": "A break at the picnic table in the shade, with the dry grass and distant hills stretching out behind.",
+      "chapter": "oaks",
+      "time": "10:38 AM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-04.jpg",
+      "type": "photo",
+      "title": "Out in the golden hills",
+      "description": "Daypacks on for a walk through the oak-dotted hills of Ramona under an overcast sky.",
+      "chapter": "oaks",
+      "time": "11:41 AM",
+      "w": 1600,
+      "h": 900
+    }
+  ]
+}
