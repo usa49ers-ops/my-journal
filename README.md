@@ -70,6 +70,7 @@ The year and month in the folder name come from the event's `date_start`.
 Notes
 - Dates are `YYYY-MM-DD`. Leave `date_end` empty for a one-day event.
 - `cover` is optional; the first photo is used if it is empty.
+- `"collage": false` on a photo in `media` keeps it out of the random jigsaw on the master page.
 - `cover_focus` is optional: which part of the cover to show on the master-page card, as a CSS position such as `"50% 5%"` (top) or `"50% 80%"` (bottom). Handy for tall portrait covers.
 - Order of `media` is the order on the event page.
 - New photos added to a folder later are appended to its `event.json` on the next build;
@@ -96,6 +97,7 @@ Each designed event has its own look, matched to the event:
 | `2026-12-santa-monica-visit` | same family as the birthday page, in pier-at-dusk pinks, with hearts |
 | `2026-09-hike-to-mt-wilson` | trail log: contour lines, elevation profile, waypoints with each photo's live clip |
 | `2026-09-camping-with-vijay-and-prasadee` | campfire scrapbook: kraft paper, taped prints, handwriting, campfire |
+| `2026-02-final-goodbye-to-our-snowy` | quiet remembrance: portrait, the family's words, the last day in order, the garden, slow falling snow |
 | `2026-05-nehas-high-school-graduation` | high school yearbook: yearbook cover with varsity patch and senior portrait, senior superlatives, road trip + Pitzer pennant, signed yearbook page, photos uncropped as yearbook candids, "Next to graduate" with Neil and Mocha |
 | `2026-05-mochas-entry-into-our-life` | puppy scrapbook: paw-print trail, swinging dog tag, Gotcha Day bone badge, pup profile with joy/trouble meters, road-trip route, sticker photos, "pup cam" for split videos |
 | `2026-06-vishnu-graduation` | commencement day: sunny sky with confetti, arch photo frame, keepsake diploma, final-walk path, framed photos, caps tossed in the footer; "(part N of M)" videos play back to back |

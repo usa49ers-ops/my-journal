@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subhash's Journal</title>
+<!--
+  Final Goodbye to Our Snowy: a quiet remembrance page (portrait, the family's words, the day in order,
+  the garden; slow falling snow). Photos keep their own shape, nothing is cropped.
+  All text and photos come from this folder's event.json (via ../../../journal.js).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--night:#27343f;--dusk:#3d4f5c;--snow:#f4f6f6;--ink:#2b353c;--muted:#5f6d76;--line:#d3dadd;--serif:'Newsreader',Georgia,serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--snow);color:var(--ink);font:400 19px/1.7 var(--serif);overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+a:focus-visible,[tabindex]:focus-visible{outline:2px solid #7fa3b5;outline-offset:4px}
+.back{position:absolute;top:20px;left:24px;z-index:5;color:#dfe7ea;font-size:1rem;text-decoration:none}
+.back:hover{text-decoration:underline}
+.reveal{opacity:0;transition:opacity 1.6s ease}
+.reveal.in{opacity:1}
+
+.hero{position:relative;overflow:hidden;min-height:100vh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:center;
+  padding:80px clamp(24px,8vw,130px);color:#f1f5f6;background:linear-gradient(var(--night),var(--dusk))}
+.hero .pic{justify-self:end;width:min(100%,440px);cursor:zoom-in}
+.hero .pic img{width:100%;border-radius:220px 220px 6px 6px}
+.hero h1{font:300 clamp(2.7rem,5.4vw,4.6rem)/1.08 var(--serif);margin:0 0 .45em;text-wrap:balance}
+.hero p{margin:0;max-width:27rem;font-size:1.25rem;line-height:1.6;color:#d5dfe3}
+.hero .date{margin-top:1.6em;font-size:1.05rem;font-style:italic;color:#b9c8cf}
+.snow{position:absolute;inset:0;pointer-events:none}
+.snow i{position:absolute;top:-10px;border-radius:50%;background:#fff;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(40px,110vh)}}
+
+.words{max-width:41rem;margin:0 auto;padding:clamp(80px,12vw,140px) 24px}
+.words p{margin:0 0 1.2em;font-size:clamp(1.3rem,2.3vw,1.6rem);line-height:1.6;font-weight:300}
+.words p:last-child{margin:0}
+
+.part{max-width:1040px;margin:0 auto;padding:0 24px clamp(80px,11vw,130px)}
+.part header{border-top:1px solid var(--line);padding-top:26px;margin-bottom:34px}
+.part h2{font:300 clamp(2rem,4vw,2.9rem)/1.15 var(--serif);margin:0}
+.part header p{margin:.35em 0 0;color:var(--muted);max-width:36rem}
+.rows{display:flex;flex-wrap:wrap;gap:30px 22px;justify-content:center;align-items:flex-start}
+.rows figure{margin:0}
+.rows .box{position:relative;background:#dfe5e7}
+.rows .box img,.rows .box video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.rows [data-k]{cursor:zoom-in}
+figcaption{padding-top:10px;line-height:1.4}
+figcaption span{display:block;font-size:.92rem;color:var(--muted)}
+
+.end{background:linear-gradient(var(--dusk),var(--night));color:#e9eff1;text-align:center;padding:clamp(80px,12vw,140px) 24px 60px}
+.end .closing{font:italic 300 clamp(1.9rem,4.4vw,3rem)/1.3 var(--serif);margin:0 auto 70px;max-width:38rem;text-wrap:balance}
+.end nav{display:flex;flex-wrap:wrap;gap:10px 34px;justify-content:center;font-size:1rem;color:#c4d1d7}
+
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr;padding:74px 24px 60px;gap:34px}
+  .hero .pic{justify-self:center;width:min(78vw,320px)}
+}
+@media (prefers-reduced-motion:reduce){.snow{display:none}.reveal{opacity:1;transition:none}}
+</style>
+</head>
+<body>
+<a class="back" id="back" href="../../../index.html">Back to the journal</a>
+<main id="app"></main>
+
+<script src="../../../journal.js"></script>
+<script src="../../../assets/event-kit.js"></script>
+<script>
+const K = EventKit.init();
+if (K) {
+  const { e, esc, src } = K;
+  document.getElementById("back").href = K.home;
+  const heroM = e.media.find(m => m.file === K.hero);
+
+  const snow = Array.from({ length: 26 }, (_, i) => {
+    const s = 2 + i % 4;
+    return `<i style="left:${(i * 41) % 100}%;width:${s}px;height:${s}px;opacity:${(.25 + (i % 5) * .1).toFixed(2)};animation-duration:${20 + (i * 7) % 18}s;animation-delay:-${(i * 5) % 34}s"></i>`;
+  }).join("");
+
+  const tile = m => {
+    const r = K.ratio(m), vid = m.type === "video";
+    const inner = vid
+      ? `<video src="${src(m.file)}" poster="${src(m.poster)}" controls playsinline preload="none" aria-label="${esc(m.description)}"></video>`
+      : `<img src="${src(m.file)}" alt="${esc(m.description)}" loading="lazy">`;
+    return `<figure class="reveal" style="flex:${r.toFixed(3)} 1 ${Math.round(r * 340)}px;max-width:${Math.round(r * 560)}px">
+      <div class="box" style="padding-bottom:${(100 / r).toFixed(2)}%"${vid ? "" : ` data-k="${K.order.indexOf(m)}" tabindex="0"`}>${inner}</div>
+      <figcaption>${esc(m.title)}<span>${esc(m.time || "")}</span></figcaption></figure>`;
+  };
+
+  document.getElementById("app").innerHTML = `
+  <header class="hero">
+    <div class="snow" aria-hidden="true">${snow}</div>
+    <div class="pic" data-k="${K.order.indexOf(heroM)}" tabindex="0"><img src="${src(K.hero)}" alt="${esc(heroM.description)}"></div>
+    <div><h1>${esc(e.name)}</h1><p>${esc(e.description)}</p><p class="date">${esc(K.longDate)}</p></div>
+  </header>
+  <section class="words reveal">${K.paras.map(p => `<p>${esc(p)}</p>`).join("")}</section>
+  ${K.chapters.map(c => `<section class="part" id="${esc(c.id)}">
+    <header class="reveal"><h2>${esc(c.title)}</h2><p>${esc(c.time)}. ${esc(c.text)}</p></header>
+    <div class="rows">${c.items.filter(m => m !== heroM).map(tile).join("")}</div></section>`).join("")}
+  <footer class="end">
+    <p class="closing reveal">${esc(e.closing)}</p>
+    <nav>
+      ${K.prev ? `<a href="${src(K.prev.page)}">Earlier: ${esc(K.prev.name)}</a>` : ""}
+      <a href="${K.home}">Back to the journal</a>
+      ${K.next ? `<a href="${src(K.next.page)}">Next: ${esc(K.next.name)}</a>` : ""}
+    </nav>
+  </footer>`;
+
+  document.querySelectorAll("[data-k]").forEach(t => t.addEventListener("keydown", ev => ev.key === "Enter" && t.click()));
+  EventKit.lightbox(K, { accent: "#b9c8cf", font: "Newsreader, Georgia, serif", titleFont: "300 1.6rem/1.25 Newsreader, Georgia, serif", bg: "rgba(30,41,50,.97)", radius: 2 });
+  EventKit.reveal();
+}
+</script>
+</body>
+</html>

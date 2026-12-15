@@ -1,0 +1,224 @@
+{
+  "name": "Final Goodbye to Our Snowy",
+  "description": "Snowy spent 14 years with us and gave us joy every day and every minute. With heavy hearts, we said our final goodbye.",
+  "story": "Snowy spent 14 years with us, and gave us moments of joy every day and every minute.\n\nOn this fateful day, with heavy hearts, we had to say our final goodbye.\n\nLife is not the same without Snowy. His departure has left a big vacuum in our entire family.\n\nWe will cherish him through the sweet memories and the moments he spent with us.",
+  "location": "San Diego, CA",
+  "date_start": "2026-02-13",
+  "date_end": "2026-02-13",
+  "type": "Remembrance",
+  "categories": [
+    "Family",
+    "Pets"
+  ],
+  "tags": [
+    "snowy",
+    "dog",
+    "goodbye",
+    "in memory",
+    "14 years",
+    "garden",
+    "san diego"
+  ],
+  "cover": "images/photo-01.jpg",
+  "cover_focus": "50% 48%",
+  "hero": "images/photo-01.jpg",
+  "page": "index.html",
+  "closing": "Goodbye, Snowy. You are loved, always.",
+  "chapters": [
+    {
+      "id": "day",
+      "title": "His last day",
+      "time": "February 13, 2026",
+      "text": "A day at home, with company, and a treat in the yard."
+    },
+    {
+      "id": "goodbye",
+      "title": "Goodbye",
+      "time": "That evening",
+      "text": "We held him close."
+    },
+    {
+      "id": "garden",
+      "title": "In the garden",
+      "time": "The weeks after",
+      "text": "A stone with his name, and a young tree growing beside it."
+    }
+  ],
+  "media": [
+    {
+      "file": "images/photo-01.jpg",
+      "type": "photo",
+      "title": "Snowy",
+      "description": "Snowy looking up, white and fluffy, with dark eyes and a black collar.",
+      "chapter": "day",
+      "time": "Our Snowy",
+      "w": 1178,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-02.jpg",
+      "type": "photo",
+      "title": "A gentle hand",
+      "description": "A visitor kneeling down to pet Snowy at home.",
+      "chapter": "day",
+      "time": "Feb 13, 10:32 AM",
+      "w": 900,
+      "h": 1600,
+      "collage": false
+    },
+    {
+      "file": "images/photo-03.jpg",
+      "type": "photo",
+      "title": "On the sofa",
+      "description": "Snowy on the sofa beside a visitor.",
+      "chapter": "day",
+      "time": "Feb 13, 10:33 AM",
+      "w": 900,
+      "h": 1600,
+      "collage": false
+    },
+    {
+      "file": "images/photo-04.jpg",
+      "type": "photo",
+      "title": "Company in the morning",
+      "description": "Two visitors sitting with Snowy on the sofa.",
+      "chapter": "day",
+      "time": "Feb 13, 10:38 AM",
+      "w": 1600,
+      "h": 900,
+      "collage": false
+    },
+    {
+      "file": "images/photo-05.jpg",
+      "type": "photo",
+      "title": "Snowy, we miss you",
+      "description": "A printed photo card of Snowy that reads: Snowy, We miss you.",
+      "chapter": "day",
+      "time": "Feb 13, 11:55 AM",
+      "w": 900,
+      "h": 1600,
+      "collage": false
+    },
+    {
+      "file": "images/photo-06.jpg",
+      "type": "photo",
+      "title": "A stone for Snowy",
+      "description": "A bone-shaped stone with Snowy's photo and colored glass, in the garden.",
+      "chapter": "day",
+      "time": "Feb 13, 2:24 PM",
+      "w": 900,
+      "h": 1600,
+      "collage": false
+    },
+    {
+      "file": "videos/video-01.mp4",
+      "type": "video",
+      "title": "A treat in the yard",
+      "description": "Snowy standing on the garden chair, enjoying a treat from a loving hand.",
+      "poster": "images/video-01-poster.jpg",
+      "chapter": "day",
+      "time": "Feb 13, 3:57 PM",
+      "w": 1080,
+      "h": 1920
+    },
+    {
+      "file": "images/photo-07.jpg",
+      "type": "photo",
+      "title": "In my arms",
+      "description": "Subhash holding Snowy in the backyard.",
+      "chapter": "goodbye",
+      "time": "Feb 13, 5:10 PM",
+      "w": 1600,
+      "h": 900,
+      "collage": false
+    },
+    {
+      "file": "images/photo-08.jpg",
+      "type": "photo",
+      "title": "Held close",
+      "description": "Snowy held close in both arms.",
+      "chapter": "goodbye",
+      "time": "Feb 13",
+      "w": 1067,
+      "h": 1600,
+      "collage": false
+    },
+    {
+      "file": "images/photo-09.jpg",
+      "type": "photo",
+      "title": "On his blanket",
+      "description": "Snowy lying on a paw-print blanket in the backyard.",
+      "chapter": "goodbye",
+      "time": "Feb 13, 5:20 PM",
+      "w": 1600,
+      "h": 900,
+      "collage": false
+    },
+    {
+      "file": "images/photo-10.jpg",
+      "type": "photo",
+      "title": "Evening",
+      "description": "Snowy's stone beside yellow flowers as the light goes.",
+      "chapter": "goodbye",
+      "time": "Feb 13, 6:04 PM",
+      "w": 900,
+      "h": 1600,
+      "collage": false
+    },
+    {
+      "file": "images/photo-11.jpg",
+      "type": "photo",
+      "title": "Paw prints",
+      "description": "The paw-print blanket, folded.",
+      "chapter": "garden",
+      "time": "Feb 15, 1:35 PM",
+      "w": 900,
+      "h": 1600,
+      "collage": false
+    },
+    {
+      "file": "images/photo-12.jpg",
+      "type": "photo",
+      "title": "Learning to heal",
+      "description": "A book about healing after losing a pet.",
+      "chapter": "garden",
+      "time": "Mar 1, 11:23 AM",
+      "w": 900,
+      "h": 1600,
+      "collage": false
+    },
+    {
+      "file": "images/photo-13.jpg",
+      "type": "photo",
+      "title": "His place in the garden",
+      "description": "Snowy's stone on fresh earth, with a round paw-print keepsake.",
+      "chapter": "garden",
+      "time": "Mar 1, 5:02 PM",
+      "w": 900,
+      "h": 1600,
+      "collage": false
+    },
+    {
+      "file": "images/photo-14.jpg",
+      "type": "photo",
+      "title": "Snowy's stone",
+      "description": "The stone with his name, his photo and his paw prints.",
+      "chapter": "garden",
+      "time": "Mar 1, 5:12 PM",
+      "w": 1600,
+      "h": 900,
+      "collage": false
+    },
+    {
+      "file": "images/photo-15.jpg",
+      "type": "photo",
+      "title": "A tree for Snowy",
+      "description": "A young tree planted behind Snowy's stone.",
+      "chapter": "garden",
+      "time": "Mar 1, 5:21 PM",
+      "w": 900,
+      "h": 1600,
+      "collage": false
+    }
+  ]
+}

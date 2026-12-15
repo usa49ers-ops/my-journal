@@ -218,7 +218,8 @@ def random_collage(events: list[dict], size: int = COLLAGE_SIZE) -> list[dict]:
     Takes one photo per event in turn (random order), so as many events as possible show up."""
     pools = []
     for ev in events:
-        photos = [m for m in ev["media"] if m.get("type") == "photo"]
+        # "collage": false on a photo keeps it out of the jigsaw
+        photos = [m for m in ev["media"] if m.get("type") == "photo" and m.get("collage", True)]
         if photos:
             random.shuffle(photos)
             pools.append((ev, photos))
