@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thaipusam in the Bay Area</title>
+<!--
+  Style: temple walk. The title sits in the January sky that runs straight into the temple photo.
+  Orange from the walk's signs, gopuram pinks and golds, footprints from Danville to Concord,
+  a garland-framed shrine, and the vel (Murugan's spear) as the marker.
+  Text and captions come from event.json (edit it, then run python3 build_journal.py).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@500;700;800&family=Catamaran:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#3c5f96;--orange:#e63a0c;--gold:#f4c534;--rose:#f3c9bb;--green:#24502b;--ink:#261a15;--night:#1c0d0a;
+  --disp:"Baloo Thambi 2","Trebuchet MS",sans-serif;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--sky);color:var(--ink);font:400 18px/1.6 Catamaran,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:var(--disp);font-weight:800;line-height:.98;letter-spacing:-.015em;margin:0;text-wrap:balance}
+h2{font-size:clamp(2.3rem,5.4vw,4.3rem)}p{margin:0;text-wrap:pretty}img,video{display:block}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:clamp(56px,8vw,108px) var(--pad)}
+
+.hero{position:relative;color:#fff;background:var(--sky)}
+.hero .txt{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:26px var(--pad) 0}
+.back{display:inline-block;color:#fff;font-weight:500;text-underline-offset:5px}
+.hero h1{font-size:clamp(3.3rem,11.5vw,9.6rem);margin-top:clamp(22px,4vw,48px)}
+.hero h1 span{display:block;font-size:.42em;font-weight:700;color:var(--gold);letter-spacing:0}
+.hero .txt p{font-size:clamp(1.15rem,1.8vw,1.45rem);max-width:34ch;margin-top:14px;line-height:1.45}
+.hero .pic{margin-top:clamp(-150px,-9vw,-24px);cursor:zoom-in}
+.hero .pic img{width:100%;max-height:980px;object-fit:cover;object-position:50% 100%;-webkit-mask:linear-gradient(transparent,#000 26%);mask:linear-gradient(transparent,#000 26%)}
+
+.story{background:#fff}
+.story .wrap{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
+.story p{font-size:1.2rem}.story p+p{margin-top:1em}
+.thanks{background:var(--gold);padding:clamp(26px,3.4vw,42px);border-radius:4px}
+.thanks b{display:block;font:800 clamp(2rem,3.6vw,3rem)/1 var(--disp);margin-bottom:12px}
+
+/* the road: Danville to Concord */
+.road{background:var(--orange);color:#fff}
+.stops{list-style:none;margin:clamp(30px,4vw,52px) 0 0;padding:0;display:grid;grid-template-columns:auto 1fr auto 1fr auto 1fr auto;align-items:center;gap:14px}
+.stops li{font:700 clamp(1.15rem,1.9vw,1.6rem)/1.1 var(--disp);display:flex;align-items:center;gap:10px}
+.stops .end{flex-direction:column;text-align:center}.stops .end svg{width:92px;height:auto}
+.feet{display:flex!important;justify-content:space-around;gap:4px}
+.feet svg{width:15px;height:26px;fill:#ffd9c9;opacity:.25;transform:rotate(90deg) translateX(var(--o));transition:opacity .4s}
+.road.in .feet svg{opacity:1}
+.miles{margin-top:clamp(40px,5vw,64px);max-width:860px}
+.bar{display:flex;height:64px;border:5px solid #fff;border-radius:4px;overflow:hidden;background:#fff;color:var(--ink);font:700 clamp(1rem,2.1vw,1.5rem)/1 var(--disp)}
+.bar span{display:flex;align-items:center;justify-content:center;padding:0 8px;text-align:center}
+.bar .done{width:44%;background:#1d7a3a;color:#fff}.bar .go{flex:1}
+.miles p{margin-top:12px;font-size:1.08rem}
+
+.head{max-width:44rem;margin-bottom:clamp(28px,4vw,50px);display:grid;grid-template-columns:auto 1fr;gap:0 18px;align-items:start}
+.head .vel{width:26px;height:88px;grid-row:span 2}.head p{font-size:1.25rem;margin-top:8px}
+figure{margin:0}.box{position:relative;height:0;overflow:hidden;border-radius:4px;background:#00000030}.box[data-k]{cursor:zoom-in}
+.box img,.box video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+figcaption{padding-top:10px;line-height:1.4}figcaption b{display:block;font:700 1.2rem/1.2 var(--disp)}
+.row{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:clamp(18px,2.4vw,30px)}
+
+.temple{background:var(--rose)}
+/* shrine: the photo in its own dark room, with a garland down each side */
+.shrine{background:var(--night);color:#fff}
+.shrine .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,470px);gap:clamp(32px,6vw,90px);align-items:center}
+.shrine h2{color:var(--gold)}.shrine .say p{font-size:1.25rem;margin-top:16px;max-width:30ch}
+.frame{position:relative;padding:0 46px}
+.frame .g{position:absolute;top:-14px;bottom:-14px;width:36px;background:radial-gradient(circle at 50% 50%,#ffd84a 0 5px,#f39a12 5.5px 15px,transparent 15.5px) 0 0/36px 112px repeat-y,radial-gradient(circle,#ff6f61 0 5px,#c8102e 5.5px 15px,transparent 15.5px) 0 28px/36px 112px repeat-y,radial-gradient(circle,#c86bb0 0 5px,#7b1d67 5.5px 15px,transparent 15.5px) 0 56px/36px 112px repeat-y,radial-gradient(circle,#fff7d8 0 5px,#f4c534 5.5px 15px,transparent 15.5px) 0 84px/36px 112px repeat-y}
+.frame .l{left:2px}.frame .r{right:2px}.frame figcaption{display:none}
+.trail{background:#dfeecb;color:var(--green)}
+.counter{background:#fff}
+.endp{background:var(--orange);color:#fff;text-align:center}
+.endp .ta{font:700 clamp(1.5rem,4vw,2.7rem)/1.3 var(--disp)}.endp h2{margin-top:8px}
+.endp nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;margin:34px 0 22px}.endp a{color:#fff;text-underline-offset:4px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}.reveal.in{opacity:1;transform:none}
+@media(max-width:820px){.story .wrap,.shrine .wrap{grid-template-columns:minmax(0,1fr)}
+  .stops{grid-template-columns:1fr;justify-items:start;gap:8px}.feet{flex-direction:column;align-items:center;width:34px;gap:8px}.feet svg{transform:rotate(180deg) translateX(var(--o))}.feet svg:nth-child(n+5){display:none}
+  .stops .end{flex-direction:row;text-align:left}.hero .pic img{min-height:330px;object-position:62% 100%}.frame{padding:0 40px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.feet svg{opacity:1;transition:none}}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script src="../../../journal.js"></script>
+<script src="../../../assets/event-kit.js"></script>
+<script>
+const K = EventKit.init();
+if (K) {
+  const { e, esc, src } = K, k = m => K.order.indexOf(m);
+  const by = n => e.media.find(m => m.file.endsWith(n));
+  const heroM = e.media.find(m => m.file === K.hero), shrine = by("photo-03.jpg");
+  const ch = id => K.chapters.find(c => c.id === id) || { title: "", text: "", items: [] };
+  const vel = c => `<svg class="vel" viewBox="0 0 26 88" aria-hidden="true"><path d="M13 0C22 12 25 21 25 28C25 37 18 41 13 45C8 41 1 37 1 28C1 21 4 12 13 0Z" fill="${c}"/><path d="M11 42h4v46h-4z" fill="${c}"/><circle cx="13" cy="50" r="5" fill="${c}"/></svg>`;
+  const foot = i => `<svg viewBox="0 0 15 26" style="--o:${i % 2 ? 9 : -9}px;transition-delay:${i * .12}s"><path d="M7 10c5 0 6 5 5 8s-2 8-5 8-4-4-4-7-2-9 4-9z"/><circle cx="3" cy="6" r="2.6"/><circle cx="7.5" cy="4" r="2"/><circle cx="11" cy="5" r="1.6"/><circle cx="13.4" cy="7.6" r="1.3"/></svg>`;
+  let n = 0; const feet = () => `<li class="feet" aria-hidden="true">${Array.from({ length: 6 }, () => foot(n++)).join("")}</li>`;
+  const tower = `<svg viewBox="0 0 92 104" aria-hidden="true">${[[0, 84, 92, "#f4c534"], [8, 68, 76, "#ff8fa3"], [15, 53, 62, "#45b7c9"], [21, 39, 50, "#f4c534"], [27, 26, 38, "#ff8fa3"], [32, 14, 28, "#45b7c9"]].map(([x, y, w, c], i) => `<rect x="${x}" y="${y}" width="${w}" height="${i ? 13 : 20}" rx="2" fill="${c}"/>`).join("")}<path d="M34 13q12-17 24 0z" fill="#f4c534"/><path d="M38 104V92q8-9 16 0v12z" fill="#5c1a08"/></svg>`;
+  const tile = m => {
+    const r = K.ratio(m), vid = m.type === "video";
+    return `<figure class="reveal" style="flex:${r.toFixed(3)} 1 ${Math.round(r * 400)}px;max-width:${Math.round(r * 620)}px">
+      <div class="box" style="padding-bottom:${(100 / r).toFixed(2)}%"${vid ? "" : ` data-k="${k(m)}" tabindex="0" role="button" aria-label="Open photo: ${esc(m.title)}"`}>${vid
+        ? `<video src="${src(m.file)}" poster="${src(m.poster)}" controls playsinline preload="none" aria-label="${esc(m.description)}"></video>`
+        : `<img src="${src(m.file)}" alt="${esc(m.description)}" loading="lazy">`}</div>
+      <figcaption><b>${esc(m.title)}</b>${esc(m.description)}</figcaption></figure>`;
+  };
+  const sec = (id, c) => `<section class="${id}" id="${id}"><div class="wrap"><header class="head reveal">${vel(c)}<h2>${esc(ch(id).title)}</h2><p>${esc(ch(id).text)}</p></header>
+    <div class="row">${ch(id).items.filter(m => m !== heroM && m !== shrine).map(tile).join("")}</div></div></section>`;
+  const thanks = K.paras.find(p => /^Thank you/.test(p)) || "", [t1, ...t2] = e.name.split(" ");
+
+  document.getElementById("app").innerHTML = `
+  <header class="hero"><div class="txt"><a class="back" href="${K.home}">← Back to the journal</a>
+      <h1>${esc(t1)}<span>${esc(t2.join(" "))}</span></h1><p>${esc(K.longDate)}. ${esc(e.description)}</p></div>
+    <div class="pic" data-k="${k(heroM)}" tabindex="0" role="button" aria-label="Open photo: ${esc(heroM.title)}"><img src="${src(K.hero)}" alt="${esc(heroM.description)}"></div></header>
+  <section class="story"><div class="wrap"><div class="reveal">${K.paras.filter(p => p !== thanks).map(p => `<p>${esc(p)}</p>`).join("")}</div>
+    ${thanks ? `<div class="thanks reveal"><b>Thank you, Raji!</b><p>${esc(thanks.replace(/^Thank you, Raji, for/, "For").replace(/^For inviting me\./, "For inviting me to the walk."))}</p></div>` : ""}</div></section>
+  <section class="road reveal" id="road"><div class="wrap"><h2>Danville to Concord, on foot</h2>
+    <ol class="stops"><li>Danville</li>${feet()}<li>Alamo</li>${feet()}<li>Walnut Creek</li>${feet()}<li class="end">${tower}<span>Concord</span></li></ol>
+    <div class="miles"><div class="bar"><span class="done">9.2 miles done</span><span class="go">11.7 miles to go</span></div><p>What the sign by the path in Alamo said.</p></div></div></section>
+  ${sec("temple", "#e63a0c")}
+  ${shrine ? `<section class="shrine"><div class="wrap"><div class="say reveal"><h2>${esc(shrine.title)}</h2><p>${esc(shrine.description)}</p></div>
+    <div class="frame reveal"><i class="g l"></i><i class="g r"></i><div class="box" style="padding-bottom:${100 / K.ratio(shrine)}%" data-k="${k(shrine)}" tabindex="0" role="button" aria-label="Open photo: ${esc(shrine.title)}"><img src="${src(shrine.file)}" alt="${esc(shrine.description)}" loading="lazy"></div></div></div></section>` : ""}
+  ${sec("trail", "#24502b")}
+  ${sec("counter", "#e63a0c")}
+  <footer class="endp"><div class="wrap"><p class="ta" lang="ta">வெற்றிவேல் முருகனுக்கு அரோகரா!</p><h2>${esc(e.closing)}</h2>
+    <nav>${K.prev ? `<a href="${src(K.prev.page)}">Earlier: ${esc(K.prev.name)}</a>` : ""}<a href="${K.home}">Back to the journal</a>${K.next ? `<a href="${src(K.next.page)}">Next: ${esc(K.next.name)}</a>` : ""}</nav>
+    <div class="chips">${K.chipLinks().map(c => `<a href="${c.href}">${esc(c.label)}</a>`).join("")}</div></div></footer>`;
+
+  const vids = [...document.querySelectorAll("video")];
+  vids.forEach(v => v.addEventListener("play", () => vids.forEach(o => o !== v && o.pause())));
+  document.querySelectorAll("[data-k]").forEach(t => t.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); t.click(); } }));
+  EventKit.lightbox(K, { accent: "#f4c534", font: "Catamaran, system-ui, sans-serif", titleFont: '700 1.7rem/1.15 "Baloo Thambi 2", sans-serif', bg: "rgba(28,13,10,.96)", radius: 4 });
+  EventKit.reveal();
+}
+</script>
+</body>
+</html>

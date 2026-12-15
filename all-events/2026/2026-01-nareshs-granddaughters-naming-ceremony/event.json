@@ -1,0 +1,193 @@
+{
+  "name": "Naresh's Granddaughter's Naming Ceremony",
+  "description": "San Diego friends gathered in Naresh's backyard to celebrate his baby granddaughter's naming, with live dhol, dancing and a three-course meal.",
+  "story": "Naresh's granddaughter has a name, and all our San Diego friends came to celebrate it with her.\n\nThe party was in Naresh's backyard, under the string lights and the palms. There was live dhol, there was dancing around the fire pit and, of course, there was a three-course meal.\n\nAnitha and I had so much fun with everyone.",
+  "location": "San Diego, CA",
+  "date_start": "2026-01-17",
+  "date_end": "",
+  "type": "Naming Ceremony",
+  "categories": [
+    "Celebration",
+    "Family",
+    "Friends"
+  ],
+  "tags": [
+    "naming ceremony",
+    "naresh",
+    "granddaughter",
+    "baby",
+    "anitha",
+    "dhol",
+    "dance",
+    "backyard",
+    "san diego"
+  ],
+  "cover": "images/photo-02.jpg",
+  "cover_focus": "50% 45%",
+  "hero": "images/photo-02.jpg",
+  "page": "index.html",
+  "closing": "Welcome to the world, little one!",
+  "chapters": [
+    {
+      "id": "little",
+      "title": "The littlest guest of honor",
+      "time": "6:12 PM",
+      "text": "Everyone made a circle, and she had the best seat in it."
+    },
+    {
+      "id": "dhol",
+      "title": "Then came the dhol",
+      "time": "Live music",
+      "text": "Live dhol in the backyard. Nobody can stand still for that."
+    },
+    {
+      "id": "dance",
+      "title": "Everybody dance",
+      "time": "7:26 PM",
+      "text": "Around the fire pit first, then the whole patio."
+    },
+    {
+      "id": "guitar",
+      "title": "One more song",
+      "time": "8:55 PM",
+      "text": "Back inside, in pajamas, with a guitar."
+    }
+  ],
+  "media": [
+    {
+      "file": "images/photo-02.jpg",
+      "type": "photo",
+      "title": "In the circle",
+      "description": "Friends clap and wave around the baby, held close under the string lights.",
+      "chapter": "little",
+      "time": "Jan 17, 6:13 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-01.jpg",
+      "type": "photo",
+      "title": "A kiss for the little one",
+      "description": "The baby, in pink, gets a kiss while the party goes on around her.",
+      "chapter": "little",
+      "time": "Jan 17, 6:12 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "videos/video-01.mp4",
+      "type": "video",
+      "title": "Dancing with the baby",
+      "description": "The circle claps along as she is danced around the patio.",
+      "poster": "images/video-01-poster.jpg",
+      "chapter": "little",
+      "time": "Jan 17, 6:17 PM",
+      "w": 1920,
+      "h": 1080
+    },
+    {
+      "file": "videos/video-04.mp4",
+      "type": "video",
+      "title": "At the music table",
+      "description": "A two-second peek at the music corner, with its bright embroidered front.",
+      "poster": "images/video-04-poster.jpg",
+      "chapter": "dhol",
+      "time": "Jan 17, 8:06 PM",
+      "w": 1080,
+      "h": 1920
+    },
+    {
+      "file": "videos/video-02.mp4",
+      "type": "video",
+      "title": "Round the fire pit",
+      "description": "Two dancers in teal and red take over the dance floor while friends look on.",
+      "poster": "images/video-02-poster.jpg",
+      "chapter": "dance",
+      "time": "Jan 17, 7:26 PM",
+      "w": 1080,
+      "h": 1920
+    },
+    {
+      "file": "images/photo-03.jpg",
+      "type": "photo",
+      "title": "Hands up",
+      "description": "Arms in the air, and the whole yard watching.",
+      "chapter": "dance",
+      "time": "Jan 17, 7:26 PM",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-04.jpg",
+      "type": "photo",
+      "title": "Laughing through it",
+      "description": "Mid-step, mid-laugh, by the fire.",
+      "chapter": "dance",
+      "time": "Jan 17, 7:27 PM",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-05.jpg",
+      "type": "photo",
+      "title": "Come and join us",
+      "description": "Dancing right up to the camera.",
+      "chapter": "dance",
+      "time": "Jan 17, 7:27 PM",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "videos/video-03.mp4",
+      "type": "video",
+      "title": "Everyone joins in",
+      "description": "The dance floor fills up under the string lights.",
+      "poster": "images/video-03-poster.jpg",
+      "chapter": "dance",
+      "time": "Jan 17, 7:38 PM",
+      "w": 1080,
+      "h": 1920
+    },
+    {
+      "file": "images/photo-06.jpg",
+      "type": "photo",
+      "title": "Under the string lights",
+      "description": "Friends dancing beneath the palms and the bulbs.",
+      "chapter": "dance",
+      "time": "Jan 17, 7:39 PM",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-07.jpg",
+      "type": "photo",
+      "title": "One big circle",
+      "description": "The circle closes in and the dancing gets bigger.",
+      "chapter": "dance",
+      "time": "Jan 17, 7:39 PM",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "videos/video-05.mp4",
+      "type": "video",
+      "title": "A quiet song to finish",
+      "description": "A young guitarist in cherry pajamas plays for us after the party.",
+      "poster": "images/video-05-poster.jpg",
+      "chapter": "guitar",
+      "time": "Jan 17, 8:55 PM",
+      "w": 1080,
+      "h": 1920
+    },
+    {
+      "file": "images/photo-08.jpg",
+      "type": "photo",
+      "title": "Take a bow",
+      "description": "A smile at the end of the song.",
+      "chapter": "guitar",
+      "time": "Jan 17, 8:56 PM",
+      "w": 900,
+      "h": 1600
+    }
+  ]
+}

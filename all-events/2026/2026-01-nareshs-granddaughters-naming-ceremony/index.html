@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naresh's Granddaughter's Naming Ceremony</title>
+<!--
+  Style: backyard celebration. Colors come from the clothes that night: turquoise with white tie-dye dots,
+  mustard, red with gold borders, plum, and the cherry pajamas. Marigold garland over the top photo,
+  a dhol you can play, three plates for the three courses.
+  Text and captions come from event.json (edit it, then run python3 build_journal.py).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;700&family=Yatra+One&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#0a8ea3;--deep:#063f4b;--mustard:#f5b921;--red:#b8142f;--gold:#e9c06a;--plum:#34152e;--pink:#fbdfe3;--ink:#2b1226;
+  --disp:"Yatra One","Palatino Linotype",Georgia,serif;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--deep);color:var(--ink);font:400 18px/1.6 Mukta,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(2.1rem,5vw,3.9rem)}
+p{margin:0;text-wrap:pretty}img,video{display:block}
+:focus-visible{outline:3px solid var(--mustard);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:clamp(56px,8vw,104px) var(--pad)}
+.back{position:absolute;z-index:5;left:var(--pad);top:clamp(86px,10vw,120px);background:rgba(20,8,18,.72);color:#fff;text-decoration:none;padding:8px 16px;border-radius:99px;font-size:15px}
+.back:hover{background:var(--red)}
+
+/* top: garland, photo, then the name on tie-dyed turquoise */
+.toran{position:absolute;z-index:3;inset:0 0 auto;height:clamp(70px,9vw,112px);width:100%;pointer-events:none}
+.toran g{transform-box:fill-box;transform-origin:50% 0;animation:sway 5s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}
+.hero{position:relative}
+.hero .pic{height:min(74vh,56.25vw);min-height:300px;cursor:zoom-in;background:var(--plum)}
+.hero .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 42%}
+.dots{background-color:var(--teal);background-image:radial-gradient(circle,transparent 2px,#fff 2.4px 4px,transparent 4.6px),radial-gradient(circle,transparent 2px,#fff 2.4px 4px,transparent 4.6px);background-size:44px 44px;background-position:0 0,22px 22px}
+.name{position:relative;border-top:10px solid var(--mustard);border-bottom:10px solid var(--mustard)}
+.name>div{background:var(--teal);max-width:1180px;margin:0 auto;color:#fff;padding:clamp(34px,5vw,64px) var(--pad)}
+.name h1{font-size:clamp(2.5rem,6.6vw,5.6rem);max-width:15ch}
+.name h1 small{display:block;font-size:.5em;color:#ffe08a;margin-bottom:.15em}
+.name p{font-size:clamp(1.1rem,1.6vw,1.35rem);max-width:40ch;margin-top:20px}
+
+.story{background:#fff}
+.story .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:start}
+.story p+p{margin-top:1em}.story p:first-child{font:400 clamp(1.5rem,2.6vw,2.1rem)/1.3 var(--disp);color:var(--red)}
+dl{margin:0;border-top:4px solid var(--teal)}dl div{padding:13px 0;border-bottom:1px solid #d9cdd6}dt{color:#75586f;font-size:15px}dd{margin:0;font-weight:700;font-size:1.12rem}
+
+.head{max-width:44rem;margin-bottom:clamp(28px,4vw,48px)}.head p{font-size:1.22rem;margin-top:12px}
+.row{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:clamp(16px,2.2vw,28px)}
+figure{margin:0}
+.box{position:relative;height:0;border-radius:6px;overflow:hidden;background:var(--plum)}
+.box[data-k]{cursor:zoom-in}
+.box img,.box video{position:absolute;inset:0;width:100%;height:100%}.box img{object-fit:cover}
+figcaption{padding-top:10px;font-weight:700;line-height:1.35}figcaption span{display:block;font-weight:400;opacity:.82}
+.little{background:var(--pink)}
+.little .box{box-shadow:0 0 0 6px #fff}
+.dance{background:var(--red);color:#fff;border-block:18px solid;border-image:repeating-linear-gradient(90deg,var(--gold) 0 10px,#7d0a1d 10px 14px,var(--gold) 14px 18px,#7d0a1d 18px 28px) 18}
+.dance figcaption span{opacity:.95}
+.guitar{background:#f9c9d1}
+.guitar .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(28px,5vw,72px);align-items:center}
+.guitar .head{margin:0}.cherry{width:88px;margin-bottom:14px}
+
+/* dhol */
+.dhol{background:var(--mustard)}
+.dhol .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,280px);gap:clamp(32px,5vw,72px);align-items:center}
+.drum{position:relative;max-width:640px}
+.drum svg{width:100%;height:auto;display:block;overflow:visible}
+.drum.hit svg{animation:thump .16s}@keyframes thump{40%{transform:translateY(5px) rotate(-.6deg)}}
+.drum .hd{cursor:pointer}.drum .hd:hover .skin{fill:#fff}
+.keys{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.keys button{font:700 17px/1 Mukta,sans-serif;border:0;border-radius:99px;padding:15px 24px;background:var(--ink);color:#fff;cursor:pointer}
+.keys button:hover{background:var(--red)}
+.dhol .tip{margin-top:12px}
+
+/* three plates */
+.meal{background:var(--teal);color:#fff}
+.plates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,4vw,56px);max-width:900px;margin:0 auto;text-align:center}
+.plate{width:100%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff 0 54%,#e2edf0 54.5% 57%,#fff 57.5% 66%,var(--mustard) 66.5% 68.5%,#fff 69%);display:grid;place-items:center;box-shadow:0 14px 0 rgba(6,63,75,.45)}
+.plate b{font:400 clamp(2.2rem,8vw,5.4rem)/1 var(--disp);color:var(--red)}
+.plates p{margin-top:26px;font-weight:700;font-size:clamp(1rem,2vw,1.3rem)}
+
+.end{background:var(--plum);color:#fff;text-align:center}
+.end nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;margin:30px 0 24px}.end a{color:#ffe08a;text-underline-offset:4px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;font-size:15px}.chips a{color:#e6cfe0}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}.reveal.in{opacity:1;transform:none}
+@media(max-width:760px){.story .wrap,.dhol .wrap,.guitar .wrap{grid-template-columns:minmax(0,1fr)}.dhol figure{max-width:260px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.toran g,.drum.hit svg{animation:none}.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script src="../../../journal.js"></script>
+<script src="../../../assets/event-kit.js"></script>
+<script>
+const K = EventKit.init();
+if (K) {
+  const { e, esc, src } = K, k = m => K.order.indexOf(m);
+  const heroM = e.media.find(m => m.file === K.hero);
+  const ch = id => K.chapters.find(c => c.id === id) || { items: [] };
+
+  // marigold garland: swags between short hanging strings
+  const flower = (x, y, r, c) => `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r}" fill="${c}"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r * .5}" fill="rgba(140,40,0,.28)"/>`;
+  const C = ["#ff9a1f", "#ffc72b"];
+  let tor = "";
+  for (let s = 0; s < 14; s++) {
+    const x0 = s * 120; let sw = "";
+    for (let i = 1; i < 10; i++) { const t = i / 10; sw += flower(x0 + t * 120, 6 + 34 * 4 * t * (1 - t), 7.5, C[i % 2]); }
+    tor += sw + `<g style="animation-delay:${-(s * .7) % 5}s">${Array.from({ length: 6 }, (_, i) => flower(x0, 6 + i * 13, 8, C[i % 2])).join("")}<path d="M${x0} 78q-11 14 0 28q11-14 0-28z" fill="#3f8f3a"/></g>`;
+  }
+
+  const tile = (m, scale = 1) => {
+    const r = K.ratio(m), vid = m.type === "video";
+    return `<figure class="reveal" style="flex:${r.toFixed(3)} 1 ${Math.round(r * 415)}px;max-width:${Math.round(r * 560 * scale)}px">
+      <div class="box" style="padding-bottom:${(100 / r).toFixed(2)}%"${vid ? "" : ` data-k="${k(m)}" tabindex="0" role="button" aria-label="Open photo: ${esc(m.title)}"`}>${vid
+        ? `<video src="${src(m.file)}" poster="${src(m.poster)}" controls playsinline preload="none" aria-label="${esc(m.description)}"></video>`
+        : `<img src="${src(m.file)}" alt="${esc(m.description)}" loading="lazy">`}</div>
+      <figcaption>${esc(m.title)}<span>${esc(m.description)}</span></figcaption></figure>`;
+  };
+  const head = c => `<header class="head reveal"><h2>${esc(c.title)}</h2><p>${esc(c.text)}</p></header>`;
+  const row = (c, skip) => `<div class="row">${c.items.filter(m => m !== skip).map(m => tile(m)).join("")}</div>`;
+  const [who, what] = e.name.split(/ (?=Naming)/);
+
+  const ropes = Array.from({ length: 9 }, (_, i) => { const a = 132 + i * 42; return `M${a} ${78 - 26 * Math.sin((i + .5) / 9 * Math.PI) } L${a + 21} ${242 + 26 * Math.sin((i + .5) / 9 * Math.PI)} L${a + 42} ${78 - 26 * Math.sin(Math.min(8.5, i + 1.5) / 9 * Math.PI)}`; }).join("");
+
+  document.getElementById("app").innerHTML = `
+  <header class="hero">
+    <svg class="toran" viewBox="0 0 1560 112" preserveAspectRatio="xMidYMin slice" aria-hidden="true">${tor}</svg>
+    <a class="back" href="${K.home}">← Back to the journal</a>
+    <div class="pic" data-k="${k(heroM)}" tabindex="0" role="button" aria-label="Open photo: ${esc(heroM.title)}"><img src="${src(K.hero)}" alt="${esc(heroM.description)}"></div>
+    <div class="name dots"><div><h1><small>${esc(who)}</small>${esc(what || "")}</h1><p>${esc(e.description)}</p></div></div>
+  </header>
+  <section class="story"><div class="wrap">
+    <div class="reveal">${K.paras.map(p => `<p>${esc(p)}</p>`).join("")}</div>
+    <dl class="reveal"><div><dt>When</dt><dd>${esc(K.longDate)}</dd></div><div><dt>Where</dt><dd>Naresh's backyard, ${esc(e.location)}</dd></div><div><dt>Music</dt><dd>Live dhol</dd></div><div><dt>Dinner</dt><dd>Three courses</dd></div></dl>
+  </div></section>
+  <section class="little" id="little"><div class="wrap">${head(ch("little"))}${row(ch("little"), heroM)}</div></section>
+  <section class="dhol" id="dhol"><div class="wrap">
+    <div>${head(ch("dhol"))}
+      <div class="drum" id="drum"><svg viewBox="0 0 640 320" role="img" aria-label="A dhol drum. Tap either end to play it.">
+        <path d="M110 70Q320 -10 530 70V250Q320 330 110 250Z" fill="#8c2b12"/><path d="M110 110Q320 50 530 110V150Q320 100 110 150Z" fill="#a93c1b"/>
+        <path d="${ropes}" fill="none" stroke="#fff3d6" stroke-width="5" stroke-linejoin="round"/>
+        ${[[110, "dha"], [530, "tin"]].map(([x, n]) => `<g class="hd" data-hit="${n}"><ellipse cx="${x}" cy="160" rx="50" ry="102" fill="#34152e"/><ellipse class="skin" cx="${x}" cy="160" rx="39" ry="88" fill="#fdf0d5"/><ellipse cx="${x}" cy="160" rx="${n === "dha" ? 17 : 10}" ry="${n === "dha" ? 40 : 24}" fill="#34152e" opacity=".8"/></g>`).join("")}
+        ${[-14, 14].map(d => `<path d="M320 ${16}q${d} 26 ${d * 1.5} 46" stroke="#0a8ea3" stroke-width="8" fill="none" stroke-linecap="round"/><circle cx="${320 + d * 1.5}" cy="70" r="13" fill="#b8142f"/>`).join("")}
+      </svg></div>
+      <div class="keys"><button type="button" data-hit="dha">Dha (deep)</button><button type="button" data-hit="tin">Tin (high)</button><button type="button" id="beat">Play a beat</button></div>
+      <p class="tip">Go on, tap the drum. Sound on!</p></div>
+    ${ch("dhol").items.map(m => tile(m)).join("")}
+  </div></section>
+  <section class="dance" id="dance"><div class="wrap">${head(ch("dance"))}${row(ch("dance"))}</div></section>
+  <section class="meal" id="meal"><div class="wrap"><header class="head reveal"><h2>And of course, dinner</h2><p>A three-course meal, served in the backyard.</p></header>
+    <div class="plates reveal">${["First", "Second", "Third"].map((t, i) => `<div><div class="plate"><b>${i + 1}</b></div><p>${t} course</p></div>`).join("")}</div></div></section>
+  <section class="guitar" id="guitar"><div class="wrap"><div><svg class="cherry" viewBox="0 0 88 80" aria-hidden="true"><path d="M26 56Q34 22 56 8Q60 34 62 54" fill="none" stroke="#3f7a36" stroke-width="4"/><path d="M56 8q18-8 26 6q-16 8-26-6z" fill="#3f7a36"/><circle cx="24" cy="62" r="15" fill="#d3224c"/><circle cx="62" cy="62" r="15" fill="#d3224c"/></svg>${head(ch("guitar"))}</div>${row(ch("guitar"))}</div></section>
+  <footer class="end"><div class="wrap"><h2>${esc(e.closing)}</h2>
+    <nav>${K.prev ? `<a href="${src(K.prev.page)}">Earlier: ${esc(K.prev.name)}</a>` : ""}<a href="${K.home}">Back to the journal</a>${K.next ? `<a href="${src(K.next.page)}">Next: ${esc(K.next.name)}</a>` : ""}</nav>
+    <div class="chips">${K.chipLinks().map(c => `<a href="${c.href}">${esc(c.label)}</a>`).join("")}</div></div></footer>`;
+
+  /* the dhol: two synthesized strokes */
+  let ac; const drum = document.getElementById("drum");
+  function stroke(kind, at = 0) {
+    ac = ac || new (window.AudioContext || window.webkitAudioContext)(); ac.resume();
+    const t = ac.currentTime + at, low = kind === "dha";
+    const o = ac.createOscillator(), g = ac.createGain(), len = low ? .42 : .16;
+    o.type = low ? "sine" : "triangle"; o.frequency.setValueAtTime(low ? 150 : 520, t); o.frequency.exponentialRampToValueAtTime(low ? 58 : 330, t + len * .6);
+    g.gain.setValueAtTime(low ? .8 : .35, t); g.gain.exponentialRampToValueAtTime(.001, t + len);
+    o.connect(g).connect(ac.destination); o.start(t); o.stop(t + len);
+    const n = ac.createBufferSource(), b = ac.createBuffer(1, ac.sampleRate * .04, ac.sampleRate), d = b.getChannelData(0);
+    for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / d.length) ** 3;
+    const ng = ac.createGain(); ng.gain.value = low ? .25 : .4; n.buffer = b; n.connect(ng).connect(ac.destination); n.start(t);
+    setTimeout(() => { drum.classList.remove("hit"); void drum.offsetWidth; drum.classList.add("hit"); }, at * 1000);
+  }
+  document.querySelectorAll("[data-hit]").forEach(b => b.addEventListener("click", () => stroke(b.dataset.hit)));
+  document.getElementById("beat").addEventListener("click", ev => {
+    const b = ev.currentTarget; if (b.disabled) return; b.disabled = true;
+    // swung eighths: dha - tin tin dha / dha tin tin dha
+    const bar = [["dha", 0], ["tin", .34], ["tin", .5], ["dha", .84], ["dha", 1], ["tin", 1.34], ["tin", 1.5], ["tin", 1.84]], s = .55;
+    for (let r = 0; r < 4; r++) bar.forEach(([x, t]) => stroke(x, (r * 2 + t) * s));
+    setTimeout(() => { b.disabled = false; }, 8 * s * 1000);
+  });
+
+  const vids = [...document.querySelectorAll("video")];
+  vids.forEach(v => v.addEventListener("play", () => vids.forEach(o => o !== v && o.pause())));
+  document.querySelectorAll("[data-k]").forEach(t => t.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); t.click(); } }));
+  EventKit.lightbox(K, { accent: "#ffe08a", font: "Mukta, system-ui, sans-serif", titleFont: '400 1.6rem/1.2 "Yatra One", Georgia, serif', bg: "rgba(40,14,35,.97)", radius: 6 });
+  EventKit.reveal();
+}
+</script>
+</body>
+</html>

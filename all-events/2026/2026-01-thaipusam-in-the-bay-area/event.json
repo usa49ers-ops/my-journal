@@ -1,0 +1,164 @@
+{
+  "name": "Thaipusam in the Bay Area",
+  "description": "A Thaipusam walk from Danville to the Shiva Murugan Temple in Concord, with thanks to Raji for the invitation.",
+  "story": "For Thaipusam, the festival of Lord Murugan, I joined the walk from Danville to the Shiva Murugan Temple in Concord.\n\nThe path was full of people walking together, with bright orange temple signs along the way counting the miles. At the temple, Lord Murugan was dressed in garlands of red, orange, purple and yellow.\n\nThank you, Raji, for inviting me. It was so good to meet you at the service counter.",
+  "location": "Danville to Concord, CA",
+  "date_start": "2026-01-24",
+  "date_end": "",
+  "type": "Temple Walk",
+  "categories": [
+    "Spiritual",
+    "Friends",
+    "Outdoors"
+  ],
+  "tags": [
+    "thaipusam",
+    "murugan",
+    "shiva murugan temple",
+    "concord",
+    "danville",
+    "bay area",
+    "raji",
+    "walk",
+    "temple"
+  ],
+  "cover": "images/photo-04.jpg",
+  "cover_focus": "50% 60%",
+  "hero": "images/photo-02.jpg",
+  "page": "index.html",
+  "closing": "Vetrivel Muruganukku Arohara!",
+  "chapters": [
+    {
+      "id": "temple",
+      "title": "At the temple",
+      "time": "10:36 AM",
+      "text": "Painted towers, a bright blue sky, and Lord Murugan in his garlands."
+    },
+    {
+      "id": "trail",
+      "title": "On the path",
+      "time": "11:46 AM",
+      "text": "Families and friends walking together under the oaks."
+    },
+    {
+      "id": "counter",
+      "title": "At the service counter",
+      "time": "12:04 PM",
+      "text": "A stop by the tents, and the place where I met Raji."
+    }
+  ],
+  "media": [
+    {
+      "file": "images/photo-01.jpg",
+      "type": "photo",
+      "title": "This way to the temple",
+      "description": "An orange temple sign with three arrows, for anyone on foot.",
+      "chapter": "temple",
+      "time": "Jan 24, 10:36 AM",
+      "location": "Concord, CA",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-02.jpg",
+      "type": "photo",
+      "title": "Shiva Murugan Temple",
+      "description": "The painted temple tower and golden shrines against a clear January sky.",
+      "chapter": "temple",
+      "time": "Jan 24, 10:45 AM",
+      "location": "Shiva Murugan Temple, Concord, CA",
+      "w": 2000,
+      "h": 1125
+    },
+    {
+      "file": "videos/video-01.mp4",
+      "type": "video",
+      "title": "A walk past the temple",
+      "description": "A slow look along the carved walls, the tower and the golden dome.",
+      "poster": "images/video-01-poster.jpg",
+      "chapter": "temple",
+      "time": "Jan 24, 10:46 AM",
+      "location": "Shiva Murugan Temple, Concord, CA",
+      "w": 1080,
+      "h": 1920
+    },
+    {
+      "file": "images/photo-03.jpg",
+      "type": "photo",
+      "title": "Lord Murugan",
+      "description": "The shrine with its doors open: Lord Murugan in garlands of red, orange, purple and yellow.",
+      "chapter": "temple",
+      "time": "Jan 24, 10:49 AM",
+      "location": "Shiva Murugan Temple, Concord, CA",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-04.jpg",
+      "type": "photo",
+      "title": "I made it here",
+      "description": "A selfie across the street from the temple.",
+      "chapter": "temple",
+      "time": "Jan 24, 10:53 AM",
+      "location": "Shiva Murugan Temple, Concord, CA",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "videos/video-02.mp4",
+      "type": "video",
+      "title": "Here come the walkers",
+      "description": "Group after group coming down the shaded path.",
+      "poster": "images/video-02-poster.jpg",
+      "chapter": "trail",
+      "time": "Jan 24, 11:46 AM",
+      "location": "Walnut Creek, CA",
+      "w": 1080,
+      "h": 1920
+    },
+    {
+      "file": "images/photo-05.jpg",
+      "type": "photo",
+      "title": "As far as you can see",
+      "description": "Walkers stretching all the way to the hills, beside new green grass.",
+      "chapter": "trail",
+      "time": "Jan 24, 11:51 AM",
+      "location": "Walnut Creek, CA",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-06.jpg",
+      "type": "photo",
+      "title": "9.2 miles done",
+      "description": "A Thaipoosam Walk sign: 9.2 miles done, 11.7 miles to go, and lunch in 5.3.",
+      "chapter": "trail",
+      "time": "Jan 24, 12:03 PM",
+      "location": "Alamo, CA",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-07.jpg",
+      "type": "photo",
+      "title": "Smiles in the sunshine",
+      "description": "Raji, in the pink jacket, and others lining up for a group photo by the tents.",
+      "chapter": "counter",
+      "time": "Jan 24, 12:04 PM",
+      "location": "Alamo, CA",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-08.jpg",
+      "type": "photo",
+      "title": "With Raji",
+      "description": "A happy selfie with Raji at the service counter.",
+      "chapter": "counter",
+      "time": "Jan 24, 12:07 PM",
+      "location": "Alamo, CA",
+      "w": 1600,
+      "h": 900
+    }
+  ]
+}
