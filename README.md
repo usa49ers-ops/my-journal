@@ -95,6 +95,7 @@ Each designed event has its own look, matched to the event:
 | `2026-12-santa-monica-visit` | same family as the birthday page, in pier-at-dusk pinks, with hearts |
 | `2026-09-hike-to-mt-wilson` | trail log: contour lines, elevation profile, waypoints with each photo's live clip |
 | `2026-09-camping-with-vijay-and-prasadee` | campfire scrapbook: kraft paper, taped prints, handwriting, campfire |
+| `2026-05-mochas-entry-into-our-life` | puppy scrapbook: paw-print trail, swinging dog tag, Gotcha Day bone badge, pup profile with joy/trouble meters, road-trip route, sticker photos, "pup cam" for split videos |
 | `2026-06-vishnu-graduation` | commencement day: sunny sky with confetti, arch photo frame, keepsake diploma, final-walk path, framed photos, caps tossed in the footer; "(part N of M)" videos play back to back |
 | `2026-10-lcpo-offsite` | conference by the sea: swinging lanyard badge, agenda, US ↔ UK map, sessions as slides with inline video, sticky-note takeaways |
 | `2026-11-yosemite-national-park` | vintage park poster: poster + park pass, trail map, wooden trail signs, falling leaves; "(part N of M)" videos play back to back |

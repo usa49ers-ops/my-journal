@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subhash's Journal</title>
+<!--
+  Mocha's Entry into Our Life: "puppy scrapbook" style (paw prints, swinging dog tag, Gotcha Day bone badge,
+  pup profile with joy/trouble meters, road-trip route, sticker photos, "pup cam" for split videos).
+  All text and photos come from this folder's event.json (via ../../../journal.js).
+  Videos named "… (part N of M)" are played back to back as one clip.
+-->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fff6ea;--paper:#fffdf8;--mocha:#5a3a22;--caramel:#c8864a;--latte:#ead2b4;--pink:#ff8fab;--pink2:#ffd3df;--teal:#3fa89d;--mint:#cdeee8;--ink:#2e2118;--muted:#7a6656;
+  --round:'Fredoka',system-ui,sans-serif;--sans:'Nunito',system-ui,sans-serif;--hand:'Caveat',cursive}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 18px/1.65 var(--sans);overflow-x:hidden;
+  background-image:radial-gradient(rgba(200,134,74,.13) 2px,transparent 2.5px);background-size:28px 28px}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+.back{position:fixed;top:14px;left:14px;z-index:40;font:600 .82rem var(--round);text-decoration:none;color:#fff;background:rgba(90,58,34,.85);
+  backdrop-filter:blur(6px);padding:8px 16px;border-radius:30px}
+.back:hover{background:var(--pink)}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+.wrap{max-width:1120px;margin:0 auto}
+.kicker{font:600 .8rem var(--round);letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
+h2{font:700 clamp(2rem,4.6vw,3.1rem)/1.1 var(--round);margin:.15em 0 .5em;color:var(--mocha)}
+h2 em{font-style:normal;color:var(--pink)}
+.paw{display:inline-block;width:1em;height:1em;vertical-align:-.12em}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100vh;padding:90px 24px 110px;display:grid;align-items:center;overflow:hidden;
+  background:radial-gradient(circle at 80% 30%,var(--pink2),transparent 45%),radial-gradient(circle at 10% 90%,var(--mint),transparent 40%)}
+.trail{position:absolute;inset:0;pointer-events:none;z-index:0}
+.trail svg{position:absolute;width:30px;fill:var(--caramel);opacity:0;animation:step 8s linear infinite}
+@keyframes step{0%,4%{opacity:0}6%,40%{opacity:.35}55%,100%{opacity:0}}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr 1fr;gap:50px;align-items:center;width:100%}
+.bone{display:inline-flex;align-items:center;position:relative;background:var(--mocha);color:#fff;font:600 .9rem var(--round);letter-spacing:.06em;padding:9px 26px;border-radius:10px;margin:0 22px}
+.bone::before,.bone::after{content:"";position:absolute;top:50%;width:30px;height:46px;translate:0 -50%;
+  background:radial-gradient(circle at 50% 28%,var(--mocha) 11px,transparent 12px),radial-gradient(circle at 50% 72%,var(--mocha) 11px,transparent 12px)}
+.bone::before{left:-20px}.bone::after{right:-20px}
+.hero h1{font:700 clamp(2.8rem,7vw,5.4rem)/.98 var(--round);color:var(--mocha);margin:.35em 0 .2em;letter-spacing:-.01em}
+.hero h1 .m{color:var(--pink);display:inline-block;animation:wiggle 3s ease-in-out infinite;transform-origin:50% 90%}
+@keyframes wiggle{0%,80%,100%{rotate:0}85%{rotate:-6deg}90%{rotate:6deg}95%{rotate:-3deg}}
+.hero .where{font:600 1rem var(--round);color:var(--muted);margin-bottom:1em}
+.hero p.lead{font-size:1.18rem;max-width:32rem;margin:0}
+.hero .quote{font:700 1.9rem/1.2 var(--hand);color:var(--caramel);margin-top:18px;rotate:-2deg}
+.photo-blob{position:relative;justify-self:center;width:min(400px,84vw)}
+.photo-blob .pic{aspect-ratio:4/5;overflow:hidden;border-radius:46% 54% 42% 58% / 52% 44% 56% 48%;border:10px solid #fff;box-shadow:0 26px 50px rgba(90,58,34,.25);cursor:zoom-in;background:var(--latte)}
+.photo-blob img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.tag{position:absolute;left:-34px;bottom:30px;width:128px;transform-origin:50% -30px;animation:swing 3.6s ease-in-out infinite}
+@keyframes swing{0%,100%{rotate:-8deg}50%{rotate:8deg}}
+.tag .ring{position:absolute;left:50%;top:-30px;translate:-50% 0;width:26px;height:26px;border-radius:50%;border:4px solid #c9c9c9}
+.tag .disc{width:128px;height:128px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe6a8,#e7b04b 60%,#b9822b);display:grid;place-items:center;text-align:center;
+  box-shadow:0 12px 20px rgba(0,0,0,.25),inset 0 0 0 4px rgba(255,255,255,.35);color:#5a3a10}
+.tag .disc b{display:block;font:700 1.7rem/1 var(--round);letter-spacing:.06em}
+.tag .disc small{display:block;font:700 .58rem/1.4 var(--round);letter-spacing:.12em;text-transform:uppercase}
+.heart{position:absolute;right:-8px;top:10px;font-size:2.6rem;animation:beat 1.4s ease-in-out infinite}
+@keyframes beat{0%,100%{scale:1}15%{scale:1.2}30%{scale:1}}
+.hero .scallop{position:absolute;left:0;right:0;bottom:-1px;height:40px;background:radial-gradient(circle at 20px 0,transparent 20px,var(--paper) 21px) repeat-x;background-size:40px 40px}
+@media (prefers-reduced-motion:reduce){.trail svg,.tag,.heart,.hero h1 .m,.car{animation:none!important}.trail svg{opacity:.3}.reveal{opacity:1;transform:none;transition:none}}
+
+/* ---------- profile ---------- */
+.profile-sec{background:var(--paper);padding:70px 24px 80px}
+.profile{display:grid;grid-template-columns:260px 1fr;gap:0;max-width:940px;margin:0 auto;background:#fff;border-radius:26px;overflow:hidden;box-shadow:0 20px 44px rgba(90,58,34,.12);border:3px solid var(--latte)}
+.profile .side{background:var(--mocha);color:#fff;padding:30px 24px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px}
+.profile .side .avatar{width:150px;height:150px;border-radius:50%;overflow:hidden;border:6px solid var(--latte)}
+.profile .side .avatar img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.profile .side b{font:700 2.2rem/1 var(--round)}
+.profile .side span{font:600 .74rem var(--round);letter-spacing:.16em;text-transform:uppercase;color:var(--latte)}
+.profile .side .stamp{margin-top:auto;border:3px solid var(--pink);color:var(--pink);font:700 1rem var(--round);letter-spacing:.12em;padding:6px 14px;border-radius:8px;rotate:-8deg}
+.profile .main{padding:30px 34px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px 26px;margin:0 0 22px}
+.facts div{border-bottom:2px dashed var(--latte);padding-bottom:8px}
+.facts small{display:block;font:600 .7rem var(--round);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.facts b{font:600 1.12rem var(--round);color:var(--mocha)}
+.meter{margin:12px 0}
+.meter .lbl{display:flex;justify-content:space-between;font:600 .9rem var(--round);color:var(--mocha)}
+.meter .bar{height:18px;border-radius:12px;background:#f3e8da;overflow:hidden;margin-top:4px}
+.meter .bar i{display:block;height:100%;width:0;border-radius:12px;transition:width 1.6s cubic-bezier(.2,.8,.2,1)}
+.in .meter .bar i,.meter.in .bar i{width:var(--v)}
+.meter .note{font:600 1.25rem var(--hand);color:var(--caramel)}
+
+/* ---------- road trip ---------- */
+.trip{padding:80px 24px 70px;text-align:center}
+.route{position:relative;max-width:1000px;margin:30px auto 0}
+.route svg{width:100%;height:auto;overflow:visible}
+.car{offset-path:path("M60 120 C220 20 330 200 480 110 S760 30 940 130");offset-rotate:0deg;animation:drive 10s ease-in-out infinite;font-size:34px}
+@keyframes drive{0%{offset-distance:0%}85%,100%{offset-distance:100%}}
+.stops{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:6px}
+.stopc{background:#fff;border-radius:18px;padding:14px 12px;box-shadow:0 8px 20px rgba(90,58,34,.1);text-decoration:none;display:block}
+.stopc .e{font-size:1.8rem;line-height:1}
+.stopc b{display:block;font:600 1.1rem var(--round);color:var(--mocha);margin-top:4px}
+.stopc small{font:600 .72rem var(--round);letter-spacing:.1em;text-transform:uppercase;color:var(--teal)}
+a.stopc:hover{background:var(--pink2)}
+
+/* ---------- story ---------- */
+.story-sec{padding:30px 24px 80px}
+.notebook{max-width:780px;margin:0 auto;background:#fff;border-radius:6px;padding:46px 46px 36px 80px;position:relative;box-shadow:0 18px 40px rgba(90,58,34,.14);rotate:-.6deg;
+  background-image:linear-gradient(90deg,transparent 58px,rgba(255,143,171,.6) 58px,rgba(255,143,171,.6) 60px,transparent 60px),repeating-linear-gradient(transparent 0 33px,#e3edf5 33px 34px);background-position:0 0,0 22px}
+.notebook::before{content:"";position:absolute;top:-14px;left:50%;translate:-50% 0;width:130px;height:30px;background:rgba(207,238,232,.85);rotate:2deg}
+.notebook h2{margin-top:0}
+.notebook p{margin:0 0 1em;font-size:1.12rem;line-height:34px}
+.notebook .sign{font:700 2rem var(--hand);color:var(--caramel);text-align:right}
+
+/* ---------- chapters ---------- */
+.chap{padding:70px 24px 20px}
+.c-head{display:flex;gap:18px;align-items:center;margin-bottom:26px}
+.c-head .badge{flex:none;width:76px;height:76px;border-radius:50%;background:var(--pink);color:#fff;display:grid;place-items:center;font:700 2rem var(--round);box-shadow:0 8px 18px rgba(255,143,171,.45)}
+.chap:nth-of-type(odd) .c-head .badge{background:var(--teal);box-shadow:0 8px 18px rgba(63,168,157,.4)}
+.c-head small{font:600 .76rem var(--round);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.c-head h3{margin:0;font:700 clamp(1.7rem,3.8vw,2.5rem)/1.1 var(--round);color:var(--mocha)}
+.c-head p{margin:2px 0 0;font:600 1.4rem/1.3 var(--hand);color:var(--caramel)}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:22px;align-items:start}
+.stk{margin:0;background:#fff;padding:8px;border-radius:18px;box-shadow:0 10px 24px rgba(90,58,34,.13);position:relative;transition:transform .3s}
+.stk:nth-child(3n+1){rotate:-1.2deg}.stk:nth-child(3n+2){rotate:1deg}
+.stk:hover{transform:scale(1.03);rotate:0deg}
+.stk img{width:100%;border-radius:12px;cursor:zoom-in;background:var(--latte)}
+.stk figcaption{padding:8px 6px 4px}
+.stk figcaption b{display:block;font:600 1.02rem/1.25 var(--round);color:var(--mocha)}
+.stk figcaption span{font:600 .7rem var(--round);letter-spacing:.08em;text-transform:uppercase;color:var(--teal)}
+.stk .sticker{position:absolute;top:-10px;right:-8px;width:38px;height:38px;border-radius:50%;background:var(--pink);display:grid;place-items:center;box-shadow:0 4px 8px rgba(0,0,0,.15);rotate:14deg}
+.stk .sticker svg{width:22px;fill:#fff}
+.cam{margin:0;background:var(--mocha);border-radius:22px;padding:10px 10px 14px;box-shadow:0 14px 28px rgba(90,58,34,.25);color:#fff}
+.cam .scr{position:relative;border-radius:14px;overflow:hidden;background:#000;aspect-ratio:9/16}
+.cam video{width:100%;height:100%;object-fit:cover}
+.cam .rec{position:absolute;top:10px;left:10px;z-index:1;font:700 .66rem var(--round);letter-spacing:.14em;background:rgba(0,0,0,.5);padding:3px 9px;border-radius:10px}
+.cam .rec::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff4d4d;margin-right:6px;animation:beat 1.2s infinite}
+.cam b{display:block;font:600 1.05rem var(--round);margin:10px 6px 0}
+.cam small{display:block;font:600 .7rem var(--round);letter-spacing:.08em;text-transform:uppercase;color:var(--latte);margin:0 6px}
+.parts{display:flex;gap:6px;margin:8px 6px 0}
+.parts button{width:30px;height:30px;border-radius:50%;border:2px solid var(--latte);background:none;color:var(--latte);font:700 .78rem var(--round);cursor:pointer}
+.parts button.on{background:var(--pink);border-color:var(--pink);color:#fff}
+
+/* ---------- footer ---------- */
+.end{margin-top:70px;background:var(--mocha);color:#fff;text-align:center;padding:90px 24px 50px;position:relative}
+.end::before{content:"";position:absolute;left:0;right:0;top:-39px;height:40px;background:radial-gradient(circle at 20px 40px,var(--mocha) 20px,transparent 21px) repeat-x;background-size:40px 40px}
+.end .closing{font:700 clamp(2.2rem,5vw,3.3rem)/1.15 var(--hand);color:var(--latte);max-width:42rem;margin:0 auto 10px}
+.end .prints{display:flex;justify-content:center;gap:18px;margin-bottom:34px}
+.end .prints svg{width:26px;fill:var(--pink)}
+.end .prints svg:nth-child(even){translate:0 -10px}
+.pn{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-bottom:34px}
+.pn a{display:block;text-decoration:none;text-align:left;background:rgba(255,255,255,.08);border-radius:40px;padding:12px 26px;min-width:220px}
+.pn a:hover{background:var(--pink)}
+.pn small{display:block;font:600 .7rem var(--round);letter-spacing:.14em;text-transform:uppercase;color:var(--latte)}
+.pn span{font:600 1.15rem var(--round)}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:820px;margin:0 auto 28px}
+.chips a{font:600 .76rem var(--round);text-decoration:none;padding:5px 13px;border-radius:20px;background:rgba(255,255,255,.1);color:#f3e6d6}
+.chips a.cat{background:var(--teal);color:#fff}
+.chips a:hover{background:var(--pink);color:#fff}
+.end .home{font:600 .82rem var(--round);letter-spacing:.12em;text-transform:uppercase;color:var(--pink2)}
+
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;gap:40px}
+  .tag{left:-10px;width:104px}.tag .disc{width:104px;height:104px}.tag .disc b{font-size:1.4rem}
+  .profile{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr}
+  .profile .main{padding:24px 22px}
+  .stops{grid-template-columns:1fr 1fr}
+  .notebook{padding:40px 22px 30px 50px;background-image:linear-gradient(90deg,transparent 34px,rgba(255,143,171,.6) 34px,rgba(255,143,171,.6) 36px,transparent 36px),repeating-linear-gradient(transparent 0 33px,#e3edf5 33px 34px)}
+  .board{grid-template-columns:1fr 1fr;gap:14px}
+  .cam b{font-size:.92rem}.cam small{font-size:.62rem}
+}
+</style>
+</head>
+<body>
+<a class="back" id="back" href="../../../index.html">← Journal</a>
+<main id="app"></main>
+
+<script src="../../../journal.js"></script>
+<script src="../../../assets/event-kit.js"></script>
+<script>
+const K = EventKit.init();
+if (K) {
+  const { e, esc, src } = K;
+  document.getElementById("back").href = K.home;
+  const PART = /\s*\(part (\d+) of (\d+)\)\s*$/i;
+  const heroM = e.media.find(m => m.file === K.hero) || e.media.find(m => m.type === "photo");
+  const heroK = K.order.indexOf(heroM);
+  const pawPath = `<ellipse cx="50" cy="66" rx="20" ry="17"/><ellipse cx="24" cy="40" rx="9" ry="12"/><ellipse cx="42" cy="26" rx="9" ry="12"/><ellipse cx="60" cy="26" rx="9" ry="12"/><ellipse cx="77" cy="40" rx="9" ry="12"/>`;
+  const paw = (attrs = "") => `<svg viewBox="0 0 100 90" ${attrs} aria-hidden="true">${pawPath}</svg>`;
+
+  /* paw prints walking diagonally across the hero */
+  const trail = Array.from({ length: 16 }, (_, i) => {
+    const x = 4 + i * 6, y = 88 - i * 5 + (i % 2 ? 4 : -2);
+    return paw(`style="left:${x}%;top:${y}%;rotate:${58 + (i % 2 ? 10 : -10)}deg;animation-delay:${(i * 0.45).toFixed(2)}s"`);
+  }).join("");
+
+  /* split videos ("part N of M") become one "pup cam" that plays the parts back to back */
+  const cam = parts => `<div class="cam reveal" data-parts='${JSON.stringify(parts.map(m => src(m.file)))}'>
+      <div class="scr"><span class="rec">PUP CAM</span><video src="${src(parts[0].file)}" poster="${src(parts[0].poster)}" controls playsinline preload="metadata"></video></div>
+      <b>${esc(parts[0].title.replace(PART, ""))}</b><small>${esc(parts[0].time || "")}${parts.length > 1 ? ` · ${parts.length} clips back to back` : ""}</small>
+      ${parts.length > 1 ? `<div class="parts">${parts.map((_, i) => `<button type="button" class="${i ? "" : "on"}" aria-label="Part ${i + 1}">${i + 1}</button>`).join("")}</div>` : ""}</div>`;
+  const sticker = (m, j) => `<figure class="stk reveal">
+      ${j % 3 === 0 ? `<span class="sticker">${paw()}</span>` : ""}
+      <img src="${src(m.file)}" alt="${esc(m.description || m.title)}" loading="lazy" data-k="${K.order.indexOf(m)}" tabindex="0" style="aspect-ratio:${m.w}/${m.h}">
+      <figcaption><span>${esc(m.time || "")}</span><b>${esc(m.title || "")}</b></figcaption></figure>`;
+
+  const chapterHTML = (c, i) => {
+    const out = [], seen = new Set();
+    c.items.forEach((m, j) => {
+      if (m.type === "video") {
+        const key = m.title.replace(PART, "");
+        if (seen.has(key)) return; seen.add(key);
+        out.push(cam(c.items.filter(x => x.type === "video" && x.title.replace(PART, "") === key)));
+      } else out.push(sticker(m, j));
+    });
+    return `<section class="chap" id="${esc(c.id)}"><div class="wrap">
+      <div class="c-head reveal"><div class="badge">${i + 1}</div><div><small>${esc(c.time || "")}</small><h3>${esc(c.title)}</h3>${c.text ? `<p>${esc(c.text)}</p>` : ""}</div></div>
+      <div class="board">${out.join("")}</div></div></section>`;
+  };
+
+  const chapLink = (id, html) => K.chapters.some(c => c.id === id) ? `<a class="stopc" href="#${id}">${html}</a>` : `<div class="stopc">${html}</div>`;
+  const dateLong = K.d.toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
+
+  document.getElementById("app").innerHTML = `
+  <header class="hero">
+    <div class="trail">${trail}</div>
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        <span class="bone">GOTCHA DAY · ${esc(dateLong.toUpperCase())}</span>
+        <h1><span class="m">Mocha's</span> entry into our life</h1>
+        <div class="where">📍 ${esc(e.location)} → 🏡 San Diego</div>
+        <p class="lead">${esc(e.description)}</p>
+        <div class="quote">a bundle of joy and trouble :)</div>
+      </div>
+      <div class="photo-blob reveal">
+        <div class="pic" data-k="${heroK}" tabindex="0"><img src="${src(K.hero)}" alt="${esc(heroM ? heroM.description : "Mocha")}"></div>
+        <div class="tag" aria-label="Dog tag"><div class="ring"></div><div class="disc"><div><b>MOCHA</b><small>Napa Valley<br>→ San Diego</small></div></div></div>
+        <div class="heart" aria-hidden="true">💗</div>
+      </div>
+    </div>
+    <div class="scallop"></div>
+  </header>
+
+  <section class="profile-sec"><div class="profile reveal">
+    <div class="side">
+      <div class="avatar"><img src="${src(heroM.file)}" alt="Mocha"></div>
+      <b>Mocha</b><span>Good girl (mostly)</span>
+      <div class="stamp">ADOPTED ♥</div>
+    </div>
+    <div class="main">
+      <div class="kicker">Pup profile</div>
+      <div class="facts">
+        <div><small>Hometown</small><b>Napa Valley, CA</b></div>
+        <div><small>Gotcha day</small><b>${esc(dateLong)}</b></div>
+        <div><small>Picked up in</small><b>${esc(e.location)}</b></div>
+        <div><small>Picked up by</small><b>Anitha &amp; Subhash</b></div>
+        <div><small>Pampered by</small><b>Neha &amp; Neil</b></div>
+        <div><small>New home</small><b>San Diego, CA</b></div>
+      </div>
+      <div class="meter"><div class="lbl"><span>Joy</span><span>100%</span></div><div class="bar"><i style="--v:100%;background:linear-gradient(90deg,var(--pink2),var(--pink))"></i></div></div>
+      <div class="meter"><div class="lbl"><span>Trouble</span><span>100%</span></div><div class="bar"><i style="--v:100%;background:linear-gradient(90deg,var(--latte),var(--caramel))"></i></div></div>
+      <div class="meter"><div class="lbl"><span>Cuteness</span><span>off the charts</span></div><div class="bar"><i style="--v:100%;background:linear-gradient(90deg,var(--mint),var(--teal))"></i></div></div>
+      <div class="meter"><span class="note">Both meters maxed out from minute one.</span></div>
+    </div>
+  </div></section>
+
+  <section class="trip"><div class="wrap">
+    <div class="kicker reveal">The road home</div>
+    <h2 class="reveal">From Napa Valley <em>to San Diego</em></h2>
+    <div class="route reveal">
+      <svg viewBox="0 0 1000 200" aria-hidden="true">
+        <path d="M60 120 C220 20 330 200 480 110 S760 30 940 130" fill="none" stroke="#ead2b4" stroke-width="16" stroke-linecap="round"/>
+        <path d="M60 120 C220 20 330 200 480 110 S760 30 940 130" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="14 14"/>
+        ${[[60, 120, "#c8864a"], [260, 92, "#ff8fab"], [480, 110, "#3fa89d"], [940, 130, "#5a3a22"]].map(([x, y, c]) => `<circle cx="${x}" cy="${y}" r="16" fill="${c}" stroke="#fff" stroke-width="5"/>`).join("")}
+        <g class="car"><text x="-20" y="12" font-size="34">🚗</text></g>
+      </svg>
+      <div class="stops">
+        <div class="stopc"><div class="e">🍇</div><b>Napa Valley</b><small>Where Mocha is from</small></div>
+        ${chapLink("gotcha", `<div class="e">🤗</div><b>Berkeley</b><small>Gotcha! · picked up</small>`)}
+        ${chapLink("pampered", `<div class="e">🧸</div><b>Pleasanton</b><small>Pampered by Neha &amp; Neil</small>`)}
+        <div class="stopc"><div class="e">🏡</div><b>San Diego</b><small>Her new home</small></div>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="story-sec"><div class="notebook reveal">
+    <div class="kicker">Our story</div>
+    <h2>The day we <em>met Mocha</em></h2>
+    ${K.paras.map(p => `<p>${esc(p)}</p>`).join("")}
+    <div class="sign">Subhash &amp; Anitha ${paw('class="paw" style="fill:var(--pink)"')}</div>
+  </div></section>
+
+  ${K.chapters.map(chapterHTML).join("")}
+
+  <footer class="end">
+    ${e.closing ? `<p class="closing reveal">${esc(e.closing)}</p>` : ""}
+    <div class="prints">${Array.from({ length: 5 }, () => paw()).join("")}</div>
+    <nav class="pn">
+      ${K.prev ? `<a href="${src(K.prev.page)}"><small>← Earlier</small><span>${esc(K.prev.name)}</span></a>` : ""}
+      ${K.next ? `<a href="${src(K.next.page)}"><small>Next →</small><span>${esc(K.next.name)}</span></a>` : ""}
+    </nav>
+    <div class="chips">${K.chipLinks().map(c => `<a class="${c.kind}" href="${c.href}">${esc(c.label)}</a>`).join("")}</div>
+    <a class="home" href="${K.home}">Back to ${esc(K.journalTitle)}</a>
+  </footer>`;
+
+  /* split videos play back to back */
+  document.querySelectorAll(".cam").forEach(box => {
+    const parts = JSON.parse(box.dataset.parts), v = box.querySelector("video"), btns = box.querySelectorAll(".parts button");
+    let cur = 0;
+    const load = (i, play) => {
+      cur = i; v.src = parts[i]; btns.forEach((b, j) => b.classList.toggle("on", j === i));
+      if (play) v.play().catch(() => {});
+    };
+    v.addEventListener("ended", () => { if (cur < parts.length - 1) load(cur + 1, true); else load(0, false); });
+    btns.forEach((b, i) => b.addEventListener("click", () => load(i, true)));
+  });
+  document.querySelectorAll("[data-k]").forEach(t => t.addEventListener("keydown", ev => ev.key === "Enter" && t.click()));
+
+  EventKit.lightbox(K, { accent: "#ff8fab", font: "Nunito, system-ui, sans-serif", titleFont: "700 1.6rem/1.2 Fredoka, system-ui, sans-serif", bg: "rgba(46,33,24,.95)", radius: 16 });
+  EventKit.reveal();
+}
+</script>
+</body>
+</html>

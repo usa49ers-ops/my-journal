@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T16:23:33",
+  "generated": "2026-12-14T18:27:27",
   "profile": {
     "name": "Subhash",
     "title": "Subhash's Journal",
@@ -7,80 +7,8 @@
     "photo": "profile/subhash.jpg",
     "collage": [
       {
-        "file": "all-events/2026/2026-09-camping-with-vijay-and-prasadee/images/photo-01.jpg",
-        "title": "Unloading at the campsite",
-        "subtitle": "Camping with Vijay and Prasadee · Sep 2026",
-        "w": 1600,
-        "h": 899,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-09-camping-with-vijay-and-prasadee"
-      },
-      {
-        "file": "all-events/2026/2026-11-subhash-58th-birthday/images/photo-03.jpg",
-        "title": "Smiles over the fire",
-        "subtitle": "Subhash's 58th Birthday · Nov 2026",
-        "w": 0,
-        "h": 0,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-11-subhash-58th-birthday"
-      },
-      {
-        "file": "all-events/2025/2025-12-isha-samyama-program/images/photo-01.jpg",
-        "title": "Arriving at the Adiyogi",
-        "subtitle": "Isha - Samyama Program · Dec 2025",
-        "w": 900,
-        "h": 1600,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2025-12-isha-samyama-program"
-      },
-      {
-        "file": "all-events/2026/2026-08-maya-rao-wedding/images/photo-19.jpg",
-        "title": "Golden hour",
-        "subtitle": "Maya Rao's Wedding · Aug 2026",
-        "w": 900,
-        "h": 1600,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-08-maya-rao-wedding"
-      },
-      {
-        "file": "all-events/2026/2026-11-yosemite-national-park/images/photo-01.jpg",
-        "title": "With Anupa's parents",
-        "subtitle": "Yosemite National Park · Nov 2026",
-        "w": 1600,
-        "h": 900,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-11-yosemite-national-park"
-      },
-      {
-        "file": "all-events/2026/2026-09-hike-to-mt-wilson/images/photo-05.jpg",
-        "title": "Back at the bottom",
-        "subtitle": "Hike to Mt. Wilson · Sep 2026",
-        "w": 1600,
-        "h": 900,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-09-hike-to-mt-wilson"
-      },
-      {
-        "file": "all-events/2026/2026-06-vishnu-graduation/images/photo-04.jpg",
-        "title": "The final walk",
+        "file": "all-events/2026/2026-06-vishnu-graduation/images/photo-03.jpg",
+        "title": "With Anitha",
         "subtitle": "Vishnu Graduation · Jun 2026",
         "w": 900,
         "h": 1600,
@@ -91,8 +19,68 @@
         "event": "2026-06-vishnu-graduation"
       },
       {
-        "file": "all-events/2026/2026-12-santa-monica-visit/images/photo-04.jpg",
-        "title": "The sketch takes shape",
+        "file": "all-events/2026/2026-09-camping-with-vijay-and-prasadee/images/photo-03.jpg",
+        "title": "Picnic table under the oaks",
+        "subtitle": "Camping with Vijay and Prasadee · Sep 2026",
+        "w": 1600,
+        "h": 900,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-09-camping-with-vijay-and-prasadee"
+      },
+      {
+        "file": "all-events/2026/2026-08-maya-rao-wedding/images/photo-10.jpg",
+        "title": "Cocktail hour begins",
+        "subtitle": "Maya Rao's Wedding · Aug 2026",
+        "w": 900,
+        "h": 1600,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-08-maya-rao-wedding"
+      },
+      {
+        "file": "all-events/2026/2026-11-yosemite-national-park/images/photo-10.jpg",
+        "title": "Half Dome over Mirror Lake",
+        "subtitle": "Yosemite National Park · Nov 2026",
+        "w": 1200,
+        "h": 1600,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-11-yosemite-national-park"
+      },
+      {
+        "file": "all-events/2026/2026-09-hike-to-mt-wilson/images/photo-03.jpg",
+        "title": "Above the clouds of LA",
+        "subtitle": "Hike to Mt. Wilson · Sep 2026",
+        "w": 1600,
+        "h": 900,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-09-hike-to-mt-wilson"
+      },
+      {
+        "file": "all-events/2025/2025-12-isha-samyama-program/images/photo-07.jpg",
+        "title": "Dressed in white",
+        "subtitle": "Isha - Samyama Program · Dec 2025",
+        "w": 1600,
+        "h": 900,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2025-12-isha-samyama-program"
+      },
+      {
+        "file": "all-events/2026/2026-12-santa-monica-visit/images/photo-03.jpg",
+        "title": "Sitting for a portrait",
         "subtitle": "Santa Monica Visit · Dec 2026",
         "w": 1600,
         "h": 900,
@@ -101,10 +89,22 @@
           0.4
         ],
         "event": "2026-12-santa-monica-visit"
+      },
+      {
+        "file": "all-events/2026/2026-05-mochas-entry-into-our-life/images/photo-07.jpg",
+        "title": "Love at first sight",
+        "subtitle": "Mocha's Entry into Our Life · May 2026",
+        "w": 900,
+        "h": 1600,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-05-mochas-entry-into-our-life"
       }
     ]
   },
-  "event_count": 9,
+  "event_count": 10,
   "types": [
     "Birthday",
     "Camping",
@@ -112,6 +112,7 @@
     "Hike",
     "Meditation Retreat",
     "National Park",
+    "Pet",
     "Wedding",
     "Wedding Anniversary",
     "Work Offsite"
@@ -127,6 +128,7 @@
     "Meditation",
     "Milestone",
     "Outdoors",
+    "Pets",
     "Spiritual",
     "Team",
     "Travel",
@@ -139,7 +141,9 @@
     "anup",
     "anupa",
     "arun",
+    "bay area",
     "beach day",
+    "berkeley",
     "birthday",
     "camping",
     "caricature",
@@ -155,10 +159,12 @@
     "day hike",
     "deepaka",
     "dhyanalinga",
+    "dog",
     "fall colors",
     "family",
     "ferris wheel",
     "fire pit",
+    "gotcha day",
     "graduation",
     "half dome",
     "hammock",
@@ -179,8 +185,12 @@
     "meditation",
     "mirror lake",
     "mist trail",
+    "mocha",
     "mt wilson",
+    "napa valley",
     "national park",
+    "neha",
+    "neil",
     "nevada fall",
     "oak trees",
     "offsite",
@@ -188,7 +198,9 @@
     "pacific",
     "pacific park",
     "pizza",
+    "pleasanton",
     "prasadee",
+    "puppy",
     "ramona",
     "ravi",
     "road trip",
@@ -483,7 +495,7 @@
       "name": "Yosemite National Park",
       "folder": "all-events/2026/2026-11-yosemite-national-park/",
       "description": "Three cold, beautiful days in Yosemite with Anitha, Sohan and Anupa: the Valley Loop, then up the Mist Trail to Nevada Fall and down the John Muir Trail, with fall colors everywhere.",
-      "story": "At the very beginning of winter we drove up from San Diego to Yosemite: Anitha, Sohan and me, with Anupa joining us for the hikes. On the way we stopped in Madera, CA to meet Anupa's parents, and Anup hosted us for a delicious lunch, then did it all over again on our way back home.\n\nIt was cold, but the whole park was lit up in fall colors: yellow maples, golden oaks and red dogwood against the grey granite. We stayed among the tent cabins of Curry Village, under the tall pines.\n\nOn day one we walked the Valley Loop: the meadows, the river, the dry sandy bed of Mirror Lake under Half Dome, and Lower Yosemite Fall.\n\nOn day two we took the shuttle to the trailhead and climbed the Mist Trail past Vernal Fall, all the way up to Nevada Fall. We came back down the John Muir Trail, with Half Dome and Liberty Cap watching over us and golden leaves on every step.\n\nA cozy little vacation to start the winter.",
+      "story": "At the very beginning of winter we drove up from San Diego to Yosemite: Anitha, Sohan and me, with Anupa joining us for the hikes. On the way we stopped in Madera, CA to meet Anupa's parents, and Anupa hosted us for a delicious lunch, then did it all over again on our way back home.\n\nIt was cold, but the whole park was lit up in fall colors: yellow maples, golden oaks and red dogwood against the grey granite. We stayed among the tent cabins of Curry Village, under the tall pines.\n\nOn day one we walked the Valley Loop: the meadows, the river, the dry sandy bed of Mirror Lake under Half Dome, and Lower Yosemite Fall.\n\nOn day two we took the shuttle to the trailhead and climbed the Mist Trail past Vernal Fall, all the way up to Nevada Fall. We came back down the John Muir Trail, with Half Dome and Liberty Cap watching over us and golden leaves on every step.\n\nA cozy little vacation to start the winter.",
       "location": "Yosemite National Park, CA",
       "date_range": {
         "start": "2026-11-01",
@@ -897,7 +909,7 @@
           "id": "madera",
           "title": "Lunch in Madera",
           "time": "Nov 1 · 3:57 PM",
-          "text": "Driving up from San Diego, we stopped to meet Anupa's parents, and Anup hosted us for a delicious lunch."
+          "text": "Driving up from San Diego, we stopped to meet Anupa's parents, and Anupa hosted us for a delicious lunch."
         },
         {
           "id": "valley",
@@ -924,7 +936,7 @@
           "text": "The long way down, with Half Dome on one side and golden leaves underfoot."
         }
       ],
-      "closing": "Cold mornings, golden leaves and good company. Thank you Anitha, Sohan and Anupa, and thank you Anup for two wonderful lunches in Madera."
+      "closing": "Cold mornings, golden leaves and good company. Thank you Anitha, Sohan and Anupa, and thank you Anupa for two wonderful lunches in Madera."
     },
     {
       "id": "2026-10-lcpo-offsite",
@@ -1779,6 +1791,242 @@
         }
       ],
       "closing": "Congratulations, Vishnu! On to the next adventure."
+    },
+    {
+      "id": "2026-05-mochas-entry-into-our-life",
+      "name": "Mocha's Entry into Our Life",
+      "folder": "all-events/2026/2026-05-mochas-entry-into-our-life/",
+      "description": "Gotcha Day! Anitha and I picked up Mocha, a little pup from Napa Valley, in Berkeley, CA. From the very first moment we knew she was a bundle of joy and trouble.",
+      "story": "On May 31, Anitha and I drove up to Berkeley, CA to pick up Mocha, a tiny black-and-white pup from Napa Valley.\n\nThe moment we picked her up, we knew: she is a bundle of joy and trouble :) She sniffed every crack in the pavement, sat still for exactly one photo, and then wanted to explore everything all over again.\n\nBefore the long drive home, Mocha was thoroughly pampered by Neha and Neil in Pleasanton, with cuddles, belly rubs and playtime on the lawn.\n\nThen we drove her all the way from the Bay Area down to San Diego, to her new home and her new life with us.",
+      "location": "Berkeley, CA",
+      "date_range": {
+        "start": "2026-05-31",
+        "end": "2026-05-31"
+      },
+      "type": "Pet",
+      "categories": [
+        "Family",
+        "Pets",
+        "Milestone"
+      ],
+      "tags": [
+        "mocha",
+        "puppy",
+        "dog",
+        "gotcha day",
+        "anitha",
+        "neha",
+        "neil",
+        "berkeley",
+        "napa valley",
+        "bay area",
+        "pleasanton",
+        "road trip",
+        "san diego"
+      ],
+      "cover": "all-events/2026/2026-05-mochas-entry-into-our-life/images/photo-02.jpg",
+      "page": "all-events/2026/2026-05-mochas-entry-into-our-life/index.html",
+      "photo_count": 12,
+      "video_count": 5,
+      "media": [
+        {
+          "file": "all-events/2026/2026-05-mochas-entry-into-our-life/images/photo-01.jpg",
+          "type": "photo",
+          "title": "Ready to ride",
+          "description": "Mocha curled up in the back of the car on a soft blanket.",
+          "chapter": "gotcha",
+          "time": "May 31, 12:01 PM",
+          "w": 900,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2026/2026-05-mochas-entry-into-our-life/images/photo-02.jpg",
+          "type": "photo",
+          "title": "Gotcha!",
+          "description": "Subhash holding Mocha for the very first time.",
+          "chapter": "gotcha",
+          "time": "May 31, 12:41 PM",
+          "w": 900,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2026/2026-05-mochas-entry-into-our-life/images/photo-03.jpg",
+          "type": "photo",
+          "title": "Bundle of joy",
+          "description": "A big smile and a wriggly puppy in the parking lot.",
+          "chapter": "gotcha",
+          "time": "May 31, 12:41 PM",
+          "w": 900,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2026/2026-05-mochas-entry-into-our-life/images/photo-04.jpg",
+          "type": "photo",
+          "title": "Sniffing everything",
+          "description": "Mocha nose-down, investigating the pavement.",
+          "chapter": "gotcha",
+          "time": "May 31, 12:47 PM",
+          "w": 900,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2026/2026-05-mochas-entry-into-our-life/images/photo-05.jpg",
+          "type": "photo",
+          "title": "Little explorer",
+          "description": "Tail up, off to explore the parking lot.",
+          "chapter": "gotcha",
+          "time": "May 31, 12:47 PM",
+          "w": 900,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2026/2026-05-mochas-entry-into-our-life/images/photo-06.jpg",
+          "type": "photo",
+          "title": "Hello, world",
+          "description": "Mocha sitting pretty with her tongue out: black coat, white chest and white paws.",
+          "chapter": "gotcha",
+          "time": "May 31, 12:55 PM",
+          "w": 900,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2026/2026-05-mochas-entry-into-our-life/images/photo-07.jpg",
+          "type": "photo",
+          "title": "Love at first sight",
+          "description": "A passer-by who fell in love with Mocha the moment she saw her.",
+          "chapter": "gotcha",
+          "time": "May 31, 12:56 PM",
+          "w": 900,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2026/2026-05-mochas-entry-into-our-life/images/photo-08.jpg",
+          "type": "photo",
+          "title": "Belly rubs",
+          "description": "Mocha being pampered on the lawn.",
+          "chapter": "pampered",
+          "time": "May 31, 1:49 PM",
+          "w": 900,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2026/2026-05-mochas-entry-into-our-life/videos/video-01.mp4",
+          "type": "video",
+          "title": "Playtime on the lawn (part 1 of 2)",
+          "description": "Rolling around on the grass with Mocha.",
+          "poster": "all-events/2026/2026-05-mochas-entry-into-our-life/images/video-01-poster.jpg",
+          "chapter": "pampered",
+          "time": "May 31, 1:50 PM",
+          "w": 1080,
+          "h": 1920
+        },
+        {
+          "file": "all-events/2026/2026-05-mochas-entry-into-our-life/videos/video-02.mp4",
+          "type": "video",
+          "title": "Playtime on the lawn (part 2 of 2)",
+          "description": "Rolling around on the grass with Mocha.",
+          "poster": "all-events/2026/2026-05-mochas-entry-into-our-life/images/video-02-poster.jpg",
+          "chapter": "pampered",
+          "time": "May 31, 1:50 PM",
+          "w": 1080,
+          "h": 1920
+        },
+        {
+          "file": "all-events/2026/2026-05-mochas-entry-into-our-life/images/photo-09.jpg",
+          "type": "photo",
+          "title": "Neha and Neil with Mocha",
+          "description": "Mocha snuggled up with Neha and Neil.",
+          "chapter": "pampered",
+          "time": "May 31, 1:54 PM",
+          "w": 1200,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2026/2026-05-mochas-entry-into-our-life/videos/video-03.mp4",
+          "type": "video",
+          "title": "Zoomies (part 1 of 2)",
+          "description": "Mocha bounding across the grass on her leash.",
+          "poster": "all-events/2026/2026-05-mochas-entry-into-our-life/images/video-03-poster.jpg",
+          "chapter": "friend",
+          "time": "May 31, 5:40 PM",
+          "w": 1080,
+          "h": 1920
+        },
+        {
+          "file": "all-events/2026/2026-05-mochas-entry-into-our-life/videos/video-04.mp4",
+          "type": "video",
+          "title": "Zoomies (part 2 of 2)",
+          "description": "Mocha bounding across the grass on her leash.",
+          "poster": "all-events/2026/2026-05-mochas-entry-into-our-life/images/video-04-poster.jpg",
+          "chapter": "friend",
+          "time": "May 31, 5:40 PM",
+          "w": 1080,
+          "h": 1920
+        },
+        {
+          "file": "all-events/2026/2026-05-mochas-entry-into-our-life/images/photo-10.jpg",
+          "type": "photo",
+          "title": "Taking a break",
+          "description": "Mocha flopped on the grass, still on her leash.",
+          "chapter": "friend",
+          "time": "May 31, 5:44 PM",
+          "w": 900,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2026/2026-05-mochas-entry-into-our-life/videos/video-05.mp4",
+          "type": "video",
+          "title": "Anitha and a fluffy new friend",
+          "description": "Anitha walking the white fluffy pup on the grass.",
+          "poster": "all-events/2026/2026-05-mochas-entry-into-our-life/images/video-05-poster.jpg",
+          "chapter": "friend",
+          "time": "May 31, 5:46 PM",
+          "w": 1080,
+          "h": 1920
+        },
+        {
+          "file": "all-events/2026/2026-05-mochas-entry-into-our-life/images/photo-11.jpg",
+          "type": "photo",
+          "title": "Two pups",
+          "description": "Anitha with Mocha and the white fluffy pup on the lawn.",
+          "chapter": "friend",
+          "time": "May 31, 5:49 PM",
+          "w": 900,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2026/2026-05-mochas-entry-into-our-life/images/photo-12.jpg",
+          "type": "photo",
+          "title": "Follow the leader",
+          "description": "Mocha trotting after her new friend.",
+          "chapter": "friend",
+          "time": "May 31, 5:49 PM",
+          "w": 900,
+          "h": 1600
+        }
+      ],
+      "hero": "all-events/2026/2026-05-mochas-entry-into-our-life/images/photo-06.jpg",
+      "chapters": [
+        {
+          "id": "gotcha",
+          "title": "Gotcha!",
+          "time": "Berkeley · 12:01 PM",
+          "text": "The moment we picked her up, we knew she was a bundle of joy and trouble."
+        },
+        {
+          "id": "pampered",
+          "title": "Pampered by Neha & Neil",
+          "time": "Pleasanton · 1:49 PM",
+          "text": "Cuddles, belly rubs and playtime on the lawn before the long drive."
+        },
+        {
+          "id": "friend",
+          "title": "A Fluffy New Friend",
+          "time": "5:40 PM",
+          "text": "Zoomies on the grass with a white fluffy pup, then the road south to San Diego."
+        }
+      ],
+      "closing": "Welcome home, Mocha. Our bundle of joy (and trouble)."
     },
     {
       "id": "2025-12-isha-samyama-program",

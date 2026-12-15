@@ -1,7 +1,7 @@
 {
   "name": "Yosemite National Park",
   "description": "Three cold, beautiful days in Yosemite with Anitha, Sohan and Anupa: the Valley Loop, then up the Mist Trail to Nevada Fall and down the John Muir Trail, with fall colors everywhere.",
-  "story": "At the very beginning of winter we drove up from San Diego to Yosemite: Anitha, Sohan and me, with Anupa joining us for the hikes. On the way we stopped in Madera, CA to meet Anupa's parents, and Anup hosted us for a delicious lunch, then did it all over again on our way back home.\n\nIt was cold, but the whole park was lit up in fall colors: yellow maples, golden oaks and red dogwood against the grey granite. We stayed among the tent cabins of Curry Village, under the tall pines.\n\nOn day one we walked the Valley Loop: the meadows, the river, the dry sandy bed of Mirror Lake under Half Dome, and Lower Yosemite Fall.\n\nOn day two we took the shuttle to the trailhead and climbed the Mist Trail past Vernal Fall, all the way up to Nevada Fall. We came back down the John Muir Trail, with Half Dome and Liberty Cap watching over us and golden leaves on every step.\n\nA cozy little vacation to start the winter.",
+  "story": "At the very beginning of winter we drove up from San Diego to Yosemite: Anitha, Sohan and me, with Anupa joining us for the hikes. On the way we stopped in Madera, CA to meet Anupa's parents, and Anupa hosted us for a delicious lunch, then did it all over again on our way back home.\n\nIt was cold, but the whole park was lit up in fall colors: yellow maples, golden oaks and red dogwood against the grey granite. We stayed among the tent cabins of Curry Village, under the tall pines.\n\nOn day one we walked the Valley Loop: the meadows, the river, the dry sandy bed of Mirror Lake under Half Dome, and Lower Yosemite Fall.\n\nOn day two we took the shuttle to the trailhead and climbed the Mist Trail past Vernal Fall, all the way up to Nevada Fall. We came back down the John Muir Trail, with Half Dome and Liberty Cap watching over us and golden leaves on every step.\n\nA cozy little vacation to start the winter.",
   "location": "Yosemite National Park, CA",
   "date_start": "2026-11-01",
   "date_end": "2026-11-03",
@@ -38,13 +38,13 @@
   "cover": "images/photo-23.jpg",
   "hero": "images/photo-10.jpg",
   "page": "index.html",
-  "closing": "Cold mornings, golden leaves and good company. Thank you Anitha, Sohan and Anupa, and thank you Anup for two wonderful lunches in Madera.",
+  "closing": "Cold mornings, golden leaves and good company. Thank you Anitha, Sohan and Anupa, and thank you Anupa for two wonderful lunches in Madera.",
   "chapters": [
     {
       "id": "madera",
       "title": "Lunch in Madera",
       "time": "Nov 1 · 3:57 PM",
-      "text": "Driving up from San Diego, we stopped to meet Anupa's parents, and Anup hosted us for a delicious lunch."
+      "text": "Driving up from San Diego, we stopped to meet Anupa's parents, and Anupa hosted us for a delicious lunch."
     },
     {
       "id": "valley",
