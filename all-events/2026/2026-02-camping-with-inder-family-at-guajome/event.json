@@ -1,0 +1,143 @@
+{
+  "name": "Camping with the Inder Family at Guajome Regional Park",
+  "description": "A night by the campfire with the Inder family, with good pasta, plenty of snacks and a chilly, pleasant morning walk.",
+  "story": "We went camping with the Inder family at Guajome Regional Park, near San Diego.\n\nDinner was pasta, cooked at the campsite by lantern light, and there were plenty of snacks to go with it. Then everyone pulled their chairs up to the fire.\n\nThe next morning was chilly, and the morning walk was lovely.",
+  "location": "Guajome Regional Park, Oceanside, CA",
+  "date_start": "2026-02-07",
+  "date_end": "2026-02-08",
+  "type": "Camping",
+  "categories": [
+    "Camping",
+    "Friends",
+    "Outdoors"
+  ],
+  "tags": [
+    "camping",
+    "inder family",
+    "guajome regional park",
+    "oceanside",
+    "san diego",
+    "campfire",
+    "pasta",
+    "morning walk"
+  ],
+  "cover": "images/photo-07.jpg",
+  "cover_focus": "50% 70%",
+  "hero": "images/photo-01.jpg",
+  "page": "index.html",
+  "closing": "Same campfire, next time?",
+  "chapters": [
+    {
+      "id": "sunset",
+      "title": "Sunset on the trail",
+      "time": "5:44 PM",
+      "text": "The last light over the park."
+    },
+    {
+      "id": "pasta",
+      "title": "Pasta by lantern light",
+      "time": "6:29 PM",
+      "text": "Peppers and zucchini in the pan, headlamps on."
+    },
+    {
+      "id": "fire",
+      "title": "Round the fire",
+      "time": "7:13 PM",
+      "text": "Chairs in a circle, long sticks, and nowhere to be."
+    }
+  ],
+  "media": [
+    {
+      "file": "images/photo-01.jpg",
+      "type": "photo",
+      "title": "Sunset on the trail",
+      "description": "A dirt path winding down into the park under an orange and lavender sky.",
+      "chapter": "sunset",
+      "time": "Feb 7, 5:44 PM",
+      "w": 1687,
+      "h": 3000
+    },
+    {
+      "file": "videos/video-01.mp4",
+      "type": "video",
+      "title": "The kitchen crew",
+      "description": "Two cheerful cooks at the picnic table, working by headlamp.",
+      "poster": "images/video-01-poster.jpg",
+      "chapter": "pasta",
+      "time": "Feb 7, 6:29 PM",
+      "w": 1080,
+      "h": 1920
+    },
+    {
+      "file": "videos/video-02.mp4",
+      "type": "video",
+      "title": "What is in the pan",
+      "description": "Red and yellow peppers and zucchini, stirred over the camp stove.",
+      "poster": "images/video-02-poster.jpg",
+      "chapter": "pasta",
+      "time": "Feb 7, 6:29 PM",
+      "w": 1080,
+      "h": 1920
+    },
+    {
+      "file": "images/photo-02.jpg",
+      "type": "photo",
+      "title": "Getting the fire going",
+      "description": "Smoke drifting through the trees as the first coals catch.",
+      "chapter": "pasta",
+      "time": "Feb 7, 7:11 PM",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-03.jpg",
+      "type": "photo",
+      "title": "Camp at night",
+      "description": "Lanterns on the table and everyone settling in around the fire ring.",
+      "chapter": "fire",
+      "time": "Feb 7, 7:13 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-04.jpg",
+      "type": "photo",
+      "title": "Pull up a chair",
+      "description": "Plates in hand and sticks in the coals.",
+      "chapter": "fire",
+      "time": "Feb 7, 7:13 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-05.jpg",
+      "type": "photo",
+      "title": "Now that is a fire",
+      "description": "The flames leap up and light every face.",
+      "chapter": "fire",
+      "time": "Feb 7, 7:32 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-06.jpg",
+      "type": "photo",
+      "title": "Under the old tree",
+      "description": "A campfire portrait beneath the branches.",
+      "chapter": "fire",
+      "time": "Feb 7, 7:33 PM",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-07.jpg",
+      "type": "photo",
+      "title": "The whole camp",
+      "description": "The gang around the fire, with a warm drink for one.",
+      "chapter": "fire",
+      "time": "Feb 7, 7:33 PM",
+      "w": 1600,
+      "h": 900
+    }
+  ]
+}
