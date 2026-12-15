@@ -92,6 +92,7 @@
   const latest = events[0];
   document.getElementById("cta").innerHTML =
     (latest ? `<a class="btn" href="${url(latest.page)}">Latest: ${esc(latest.name)} →</a>` : "") +
+    (events.length ? `<a class="btn ghost" href="slideshow.html">▶ Slideshow</a>` : "") +
     `<a class="btn ghost" href="#feed">Browse all events ↓</a>`;
 
   // jigsaw: 8 random event photos, picked again on every build (see build_journal.py)

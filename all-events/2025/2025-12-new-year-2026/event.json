@@ -268,7 +268,8 @@
       "chapter": "sandiego",
       "time": "Jan 1, 12:02 AM in San Diego",
       "w": 1200,
-      "h": 1600
+      "h": 1600,
+      "location": "San Diego, CA"
     },
     {
       "file": "images/photo-13.jpg",
@@ -278,7 +279,8 @@
       "chapter": "sandiego",
       "time": "Jan 1, 12:03 AM in San Diego",
       "w": 1044,
-      "h": 1600
+      "h": 1600,
+      "location": "San Diego, CA"
     },
     {
       "file": "images/photo-14.jpg",
@@ -288,7 +290,8 @@
       "chapter": "sandiego",
       "time": "Jan 1, 12:56 AM in San Diego",
       "w": 1200,
-      "h": 1600
+      "h": 1600,
+      "location": "San Diego, CA"
     }
   ]
 }

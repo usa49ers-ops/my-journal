@@ -6,6 +6,7 @@ text, event type and category.
 
 ```
 index.html              master page (open it in a browser, no server needed)
+slideshow.html          full-screen slideshow of random photos and videos from every event
 event.html              gallery page for any event folder without its own index.html
 journal.json            master list of all events (generated)
 journal.js              the same data for the browser (generated)
@@ -35,6 +36,15 @@ The year and month in the folder name come from the event's `date_start`.
   `w`/`h` (pixel size) and `focus` `[x, y]`, the point (0 to 1 across and down) to keep inside the
   piece, e.g. `[0.5, 0.3]` for a face near the top.
 - Change the title or tagline in `profile/profile.json` too. Run the build script after any change.
+
+## Slideshow
+The "Slideshow" button on the master page opens `slideshow.html`. It shows random photos and videos from
+all events with their title, description, occasion, place and date. Everything plays once before anything
+repeats. New events are included automatically after a build.
+- Keys: ← → previous/next, space pause, F full screen, M sound, Esc back to the journal.
+- Photos stay 8 seconds (`SECONDS` near the top of the script); videos play to their end.
+- `"collage": false` on a photo keeps it out of the slideshow as well as the jigsaw.
+- `"location"` on a photo or video (optional) overrides the event's location, for events in more than one place.
 
 ## Add an event
 1. Create a folder in `all-events/<yyyy>/`, e.g. `all-events/2026/2026-12-goa-trip/`, and copy the
@@ -70,7 +80,7 @@ The year and month in the folder name come from the event's `date_start`.
 Notes
 - Dates are `YYYY-MM-DD`. Leave `date_end` empty for a one-day event.
 - `cover` is optional; the first photo is used if it is empty.
-- `"collage": false` on a photo in `media` keeps it out of the random jigsaw on the master page.
+- `"collage": false` on a photo in `media` keeps it out of the random jigsaw on the master page and out of the slideshow.
 - `cover_focus` is optional: which part of the cover to show on the master-page card, as a CSS position such as `"50% 5%"` (top) or `"50% 80%"` (bottom). Handy for tall portrait covers.
 - Order of `media` is the order on the event page.
 - New photos added to a folder later are appended to its `event.json` on the next build;

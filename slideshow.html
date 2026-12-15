@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Slideshow · Subhash's Journal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&display=swap" rel="stylesheet">
+<!--
+  Full-window slideshow: random photos and videos from every event in journal.js.
+  Every item is shown once before any repeats, and the same event never plays twice in a row
+  while other events are left. Photos with "collage": false in event.json are skipped.
+  Change SECONDS below to make photos stay longer or shorter. Videos play to their end.
+-->
+<style>
+:root { --bg:#14100d; --ink:#fbf5ec; --soft:#d8cbbd; --accent:#f0a273; --pad:clamp(20px,3.4vw,56px);
+  --serif:Fraunces,"Iowan Old Style",Palatino,Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+* { box-sizing:border-box; }
+html,body { margin:0; height:100%; overflow:hidden; background:var(--bg); color:var(--ink); font:16px/1.5 var(--sans); }
+body.idle { cursor:none; }
+#show { position:fixed; inset:0; overflow:hidden; touch-action:pan-y; }
+
+.slide { position:absolute; inset:0; opacity:0; transition:opacity 1s ease; }
+.slide.on { opacity:1; }
+.back { position:absolute; inset:-60px; width:calc(100% + 120px); height:calc(100% + 120px); object-fit:cover; filter:blur(34px) brightness(.42) saturate(1.1); }
+.media { position:absolute; display:block; }
+.slide.over.on img.media { animation:drift 12s ease-out both; }
+@keyframes drift { from { transform:scale(1); } to { transform:scale(1.035); } }
+.slide.over::after { content:""; position:absolute; inset:auto 0 0; height:62%; background:linear-gradient(transparent,rgba(12,8,5,.5) 45%,rgba(12,8,5,.9)); }
+
+.cap { position:absolute; z-index:2; left:var(--pad); bottom:calc(var(--pad) + env(safe-area-inset-bottom)); max-width:min(46rem,calc(100% - 2*var(--pad))); }
+.slide.over .cap { padding-right:0; max-width:min(46rem,calc(100% - 2*var(--pad) - 300px)); text-shadow:0 1px 12px rgba(0,0,0,.5); }
+.slide.side .cap { bottom:auto; top:50%; transform:translateY(-50%); }
+.cap h1 { margin:0; font:600 clamp(30px,4vw,60px)/1.06 var(--serif); letter-spacing:-.015em; text-wrap:balance; overflow-wrap:break-word; }
+.cap p { margin:12px 0 0; font-size:clamp(16px,1.35vw,20px); color:var(--soft); max-width:38em; text-wrap:pretty; }
+.facts { display:flex; flex-wrap:wrap; gap:8px 26px; margin:20px 0 0; padding:0; list-style:none; font-size:clamp(14px,1.1vw,17px); }
+.facts li { display:flex; align-items:flex-start; gap:8px; }
+.facts svg { width:1.15em; height:1.15em; flex:none; margin-top:.18em; color:var(--accent); }
+.facts a { color:inherit; text-decoration:underline; text-decoration-color:var(--accent); text-underline-offset:4px; }
+.slide.side .facts { flex-direction:column; gap:10px; margin-top:26px; }
+.slide.under .facts { gap:5px 18px; margin-top:12px; }
+.slide.under .cap p { margin-top:8px; }
+.slide.under .cap, .slide.over.small .cap { bottom:calc(84px + env(safe-area-inset-bottom)); max-width:calc(100% - 2*var(--pad)); }
+
+.ctl { position:fixed; z-index:5; display:flex; gap:8px; transition:opacity .35s; }
+#bar { right:var(--pad); bottom:calc(var(--pad) + env(safe-area-inset-bottom)); }
+#exit { right:var(--pad); top:calc(20px + env(safe-area-inset-top)); }
+.idle .ctl:not(:focus-within) { opacity:0; }
+.ctl button,.ctl a { width:46px; height:46px; border:0; border-radius:50%; display:grid; place-items:center; cursor:pointer; color:var(--ink); background:rgba(20,14,10,.62); }
+.ctl button:hover,.ctl a:hover { background:var(--accent); color:#22130a; }
+.ctl svg { width:21px; height:21px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+[hidden] { display:none !important; }
+#line { position:fixed; z-index:6; left:0; bottom:0; width:100%; height:3px; background:var(--accent); transform:scaleX(0); transform-origin:0 0; }
+#none { position:fixed; inset:0; display:grid; place-content:center; text-align:center; padding:24px; }
+#none a { color:var(--accent); }
+@media (max-width:640px) { #bar { left:0; right:0; justify-content:center; bottom:calc(18px + env(safe-area-inset-bottom)); } }
+@media (max-height:480px) { .cap h1 { font-size:26px; } .cap p { display:none; } .facts { margin-top:8px; } }
+@media (prefers-reduced-motion:reduce) { .slide { transition:none; } .slide.over.on img.media { animation:none; } }
+</style>
+</head>
+<body>
+<main id="show" aria-label="Slideshow"></main>
+<div id="line" aria-hidden="true"></div>
+<div class="ctl" id="exit"><a href="index.html" aria-label="Back to the journal" title="Back to the journal (Esc)"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></a></div>
+<div class="ctl" id="bar">
+  <button id="sound" hidden></button>
+  <button id="prev" aria-label="Previous" title="Previous (←)"><svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button>
+  <button id="play"></button>
+  <button id="next" aria-label="Next" title="Next (→)"><svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+  <button id="full"></button>
+</div>
+
+<script src="journal.js"></script>
+<script src="assets/journal-common.js"></script>
+<script>
+(function () {
+  const SECONDS = 8;       // how long each photo stays
+  const IDLE = 3000;       // hide the buttons after this many ms without movement
+  const $ = id => document.getElementById(id);
+  const show = $("show");
+  const svg = d => `<svg viewBox="0 0 24 24">${d}</svg>`;
+  const label = (b, text, key, d) => { b.innerHTML = svg(d); b.setAttribute("aria-label", text); b.title = `${text} (${key})`; };
+  document.title = `Slideshow · ${(J.profile && J.profile.title) || "Subhash's Journal"}`;
+
+  // ---------- what to show ----------
+  const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const pools = () => (J.events || []).map(e => shuffle(e.media.filter(m => m.collage !== false).map(m => ({ m, e })))).filter(p => p.length);
+
+  // One full round: pick a random event each time (bigger events a little more often), never the
+  // same event twice in a row unless it is the only one left.
+  function round(lastId) {
+    let left = pools(); const out = [];
+    while (left.length) {
+      let open = left.filter(p => p[0].e.id !== lastId);
+      if (!open.length) open = left;
+      let r = Math.random() * open.reduce((n, p) => n + p.length, 0), pick = open[open.length - 1];
+      for (const p of open) { if ((r -= p.length) < 0) { pick = p; break; } }
+      const it = pick.pop(); out.push(it); lastId = it.e.id;
+      left = left.filter(p => p.length);
+    }
+    return out;
+  }
+
+  // "Nov 2, 7:04 AM" + the event's year; a bare "5:08 PM" only counts for one-day events
+  function when(m, e) {
+    const a = parseISO(e.date_range.start), b = parseISO(e.date_range.end) || a;
+    const t = (m.time || "").replace(/ in San Diego$/, "");
+    const dated = /^([A-Z][a-z]{2}) (\d{1,2})(?:,\s*(.+))?$/.exec(t);
+    if (a && dated && MONTHS.includes(dated[1])) {
+      const year = MONTHS.indexOf(dated[1]) >= a.getMonth() ? a.getFullYear() : b.getFullYear();
+      return `${dated[1]} ${dated[2]}, ${year}` + (dated[3] ? ` · ${dated[3]}` : "");
+    }
+    return formatRange(e.date_range) + (a && +a === +b && /^\d{1,2}:\d{2} [AP]M$/.test(t) ? ` · ${t}` : "");
+  }
+  const cleanTitle = s => { s = (s || "").replace(/\s*\(part \d+ of \d+\)$/i, "").replace(/^Live:\s*/i, ""); return s.charAt(0).toUpperCase() + s.slice(1); };
+
+  // ---------- one slide ----------
+  function build({ m, e }) {
+    const el = document.createElement("section");
+    el.className = "slide"; el.setAttribute("aria-hidden", "true");
+    const still = m.type === "video" ? m.poster : m.file;
+    const title = cleanTitle(m.title) || e.name;
+    el.innerHTML = `${still ? `<img class="back" src="${url(still)}" alt="">` : ""}
+      ${m.type === "video"
+        ? `<video class="media" src="${url(m.file)}" ${still ? `poster="${url(still)}"` : ""} playsinline muted preload="auto"></video>`
+        : `<img class="media" src="${url(m.file)}" alt="${esc(m.description || title)}">`}
+      <div class="cap"><h1>${esc(title)}</h1>
+        ${m.description || e.description ? `<p>${esc(m.description || e.description)}</p>` : ""}
+        <ul class="facts">
+          <li>${ICON.type}<span><a href="${url(e.page).replace(/%3F/i, "?").replace(/%3D/i, "=")}" title="Open this event">${esc(e.name)}</a>${e.type && !e.name.toLowerCase().includes(e.type.toLowerCase()) ? ` · ${esc(e.type)}` : ""}</span></li>
+          ${m.location || e.location ? `<li>${ICON.pin}<span>${esc(m.location || e.location)}</span></li>` : ""}
+          <li>${ICON.cal}<span>${esc(when(m, e))}</span></li>
+        </ul></div>`;
+    const media = el.querySelector(".media");
+    const s = { el, media, m, e, video: m.type === "video", bad: false, ready: false, age: 0 };
+    media.addEventListener(s.video ? "loadedmetadata" : "load", () => { s.ready = true; place(s); });
+    media.addEventListener("error", () => { s.bad = true; });
+    if (s.video) media.addEventListener("ended", () => { if (cur === s && playing) go(1); });
+    place(s);
+    show.append(el);
+    return s;
+  }
+
+  // Fit the whole picture, and put the words where the picture leaves room:
+  // beside tall pictures on wide screens, under wide ones on phones, otherwise over the bottom edge.
+  function place(s) {
+    const W = innerWidth, H = innerHeight, x = s.media;
+    const w = (s.video ? x.videoWidth : x.naturalWidth) || s.m.w || 16, h = (s.video ? x.videoHeight : x.naturalHeight) || s.m.h || 9;
+    const r = w / h, pad = parseFloat(getComputedStyle(s.el.querySelector(".cap")).left) || 24;
+    let mode, bw, bh, left, top, fit = "contain";
+    const max = w > 100 ? 3 : 99;                      // don't blow tiny clips up past 3x
+    if (W - H * r >= Math.max(360, W * .3)) {           // room beside it
+      mode = "side"; bh = Math.min(H, h * max); bw = bh * r;
+      left = W - bw - Math.max(0, (W - bw - 620) / 3); top = (H - bh) / 2;
+    } else if (W < 900 && H - W / r >= 250) {           // room below it
+      mode = "under"; bw = W; bh = W / r; left = 0; top = Math.max(0, (H - 290 - bh) / 2);
+    } else {
+      mode = "over";
+      const loss = 1 - Math.min(W / H, r) / Math.max(W / H, r);
+      if (loss < .14) { fit = "cover"; bw = W; bh = H; } else { bw = Math.min(W, H * r); bh = bw / r; }
+      left = (W - bw) / 2; top = (H - bh) / 2;
+    }
+    s.el.classList.remove("side", "under", "over", "small");
+    s.el.classList.add(mode); if (mode === "over" && W < 900) s.el.classList.add("small");
+    Object.assign(x.style, { width: bw + "px", height: bh + "px", left: left + "px", top: top + "px", objectFit: fit });
+    s.el.querySelector(".cap").style.width = mode === "side" ? Math.max(240, left - pad * 2) + "px" : "";
+  }
+
+  // ---------- playing ----------
+  let list = round(null), at = -1, cur = null, ahead = null, playing = true, muted = true;
+  if (!list.length) {
+    show.innerHTML = `<div id="none"><p>No photos or videos in the journal yet.<br><a href="index.html">Back to the journal</a></p></div>`;
+    $("bar").hidden = true; return;
+  }
+
+  function need(i) { if (i >= list.length) list = list.concat(round(list[list.length - 1].e.id)); }
+  function start(s) {
+    if (!s.video) return;
+    s.media.muted = muted;
+    s.media.play().catch(() => {       // sound can be refused until the page is clicked
+      if (s !== cur || s.media.muted) return;
+      muted = true; s.media.muted = true; drawSound(); s.media.play().catch(() => {});
+    });
+  }
+  function go(step) {
+    const to = at + step; if (to < 0) return;
+    need(to); at = to;
+    const old = cur, item = list[at];
+    if (ahead && ahead.item === item) cur = ahead.s;
+    else { if (ahead) ahead.s.el.remove(); cur = build(item); }
+    ahead = null;
+    cur.age = 0;
+    if (old) {
+      old.el.classList.remove("on"); old.el.setAttribute("aria-hidden", "true"); old.el.inert = true;
+      if (old.video) old.media.pause();
+      setTimeout(() => old.el.remove(), 1100);
+    }
+    void cur.el.offsetWidth;           // so the fade runs
+    cur.el.inert = false; cur.el.classList.add("on"); cur.el.removeAttribute("aria-hidden");
+    if (playing) start(cur);
+    drawSound();
+    need(at + 1);                      // load the next one early
+    ahead = { item: list[at + 1], s: build(list[at + 1]) };
+    ahead.s.el.inert = true; show.prepend(ahead.s.el);
+  }
+
+  let last = performance.now(), stuck = 0, seen = -1;
+  function tick(now) {
+    const dt = Math.min(now - last, 250) / 1000; last = now;
+    if (cur && playing) {
+      let part = 0;
+      if (cur.bad) go(1);
+      else if (cur.video) {
+        const v = cur.media; part = v.duration ? v.currentTime / v.duration : 0;
+        stuck = v.currentTime === seen ? stuck + dt : 0; seen = v.currentTime;
+        if (stuck > 10) { stuck = 0; go(1); }   // a video that won't load doesn't stop the show
+      } else {
+        if (cur.ready || cur.media.complete) cur.age += dt;
+        part = cur.age / SECONDS;
+        if (part >= 1) { go(1); part = 0; }
+      }
+      $("line").style.transform = `scaleX(${Math.min(1, part)})`;
+    }
+    requestAnimationFrame(tick);
+  }
+
+  // ---------- buttons, keys, swipes ----------
+  function drawPlay() { label($("play"), playing ? "Pause" : "Play", "space", playing ? '<path d="M8 5v14M16 5v14"/>' : '<path d="M7 4.5v15l12-7.5Z"/>'); }
+  function drawSound() {
+    $("sound").hidden = !(cur && cur.video);
+    label($("sound"), muted ? "Turn sound on" : "Turn sound off", "M", '<path d="M11 5 6 9H3v6h3l5 4Z"/>' + (muted ? '<path d="m16 9 6 6M22 9l-6 6"/>' : '<path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/>'));
+  }
+  const fsOn = () => document.fullscreenElement || document.webkitFullscreenElement;
+  function drawFull() { label($("full"), fsOn() ? "Leave full screen" : "Full screen", "F", fsOn() ? '<path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/>' : '<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>'); }
+  function toggle() {
+    playing = !playing; stuck = 0; drawPlay();
+    if (cur.video) { if (!playing) cur.media.pause(); else if (cur.media.ended) go(1); else start(cur); }
+  }
+  function sound() { muted = !muted; if (cur.video) cur.media.muted = muted; drawSound(); }
+  function full() {
+    const d = document.documentElement;
+    const p = fsOn() ? (document.exitFullscreen || document.webkitExitFullscreen).call(document)
+      : (d.requestFullscreen || d.webkitRequestFullscreen).call(d);
+    if (p && p.catch) p.catch(() => {});
+  }
+  if (!(document.documentElement.requestFullscreen || document.documentElement.webkitRequestFullscreen)) $("full").hidden = true;
+  $("prev").onclick = () => go(-1); $("next").onclick = () => go(1);
+  $("play").onclick = toggle; $("sound").onclick = sound; $("full").onclick = full;
+  ["fullscreenchange", "webkitfullscreenchange"].forEach(n => document.addEventListener(n, drawFull));
+
+  let timer;
+  function wake() {
+    document.body.classList.remove("idle"); clearTimeout(timer);
+    timer = setTimeout(() => document.body.classList.add("idle"), IDLE);
+  }
+  ["pointermove", "pointerdown", "keydown"].forEach(n => addEventListener(n, wake));
+  addEventListener("keydown", ev => {
+    if (ev.metaKey || ev.ctrlKey || ev.altKey) return;
+    const onButton = ev.target.closest && ev.target.closest("button,a");
+    if (ev.key === "ArrowRight") go(1);
+    else if (ev.key === "ArrowLeft") go(-1);
+    else if (ev.key === " " && !onButton) { ev.preventDefault(); toggle(); }
+    else if (ev.key.toLowerCase() === "f") full();
+    else if (ev.key.toLowerCase() === "m" && cur.video) sound();
+    else if (ev.key === "Escape" && !fsOn()) location.href = "index.html";
+  });
+  let x0 = null;
+  show.addEventListener("touchstart", ev => { x0 = ev.touches[0].clientX; }, { passive: true });
+  show.addEventListener("touchend", ev => {
+    if (x0 === null) return;
+    const dx = ev.changedTouches[0].clientX - x0; x0 = null;
+    if (Math.abs(dx) > 50) go(dx < 0 ? 1 : -1);
+  });
+  addEventListener("resize", () => { if (cur) place(cur); if (ahead) place(ahead.s); });
+
+  drawPlay(); drawFull(); go(1); wake(); requestAnimationFrame(tick);
+  window.slideshow = { go, list: () => list, state: () => ({ at, playing, item: list[at], time: cur.video ? cur.media.currentTime : cur.age }) };
+})();
+</script>
+</body>
+</html>
