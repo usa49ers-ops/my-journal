@@ -1,0 +1,59 @@
+{
+  "name": "Vishnu Graduation",
+  "description": "A sunny commencement day at UC San Diego, cheering for Vishnu as he walked the final walk with a Master's in Materials Science, with his friends and Anitha.",
+  "story": "June 12 was a perfect San Diego day: blue sky, bright sun and a field full of white chairs facing the big UC San Diego stage.\n\nThousands of graduates walked the final walk that morning, each one leaving one of the most popular universities in the country with a degree in hand and a new adventure ahead.\n\nThen Vishnu's name came up on the big screen: Master of Science, Materials Science and Engineering. A proud, happy moment.\n\nAfter the ceremony we found him out on the lawn in his gown and gold-and-blue stole, and we spent the rest of the day celebrating with Vishnu, his friends and Anitha.",
+  "location": "UC San Diego, La Jolla, CA",
+  "date_start": "2026-06-12",
+  "date_end": "2026-06-12",
+  "type": "Graduation",
+  "categories": [
+    "Family",
+    "Celebration",
+    "Milestone"
+  ],
+  "tags": [
+    "vishnu",
+    "anitha",
+    "graduation",
+    "commencement",
+    "ucsd",
+    "uc san diego",
+    "class of 2026",
+    "masters",
+    "materials science",
+    "sunny day"
+  ],
+  "cover": "images/photo-03.jpg",
+  "hero": "images/photo-05.jpg",
+  "page": "index.html",
+  "closing": "Congratulations, Vishnu! On to the next adventure.",
+  "chapters": [
+    {
+      "id": "stands",
+      "title": "Taking Our Seats",
+      "time": "10:13 AM",
+      "text": "A sea of white chairs, sun hats and families facing the stage, with the Class of 2026 buttons already on."
+    },
+    {
+      "id": "degree",
+      "title": "Conferring of Degrees",
+      "time": "12:14 PM",
+      "text": "Vishnu's name up on the big screen: Master of Science, Materials Science and Engineering."
+    },
+    {
+      "id": "walk",
+      "title": "The Final Walk",
+      "time": "12:23 PM",
+      "text": "Out on the lawn after the ceremony, in his gown and stole, ready for the next adventure."
+    }
+  ],
+  "media": [
+    { "file": "videos/video-01.mp4", "type": "video", "title": "Waiting for the ceremony (part 1 of 2)", "description": "The crowd settling in on the field in front of the UC San Diego stages.", "poster": "images/video-01-poster.jpg", "chapter": "stands", "time": "Jun 12, 10:13 AM", "w": 1920, "h": 1080 },
+    { "file": "videos/video-02.mp4", "type": "video", "title": "Waiting for the ceremony (part 2 of 2)", "description": "The crowd settling in on the field in front of the UC San Diego stages.", "poster": "images/video-02-poster.jpg", "chapter": "stands", "time": "Jun 12, 10:13 AM", "w": 1920, "h": 1080 },
+    { "file": "images/photo-01.jpg", "type": "photo", "title": "Class of 2026", "description": "Subhash and Anitha in the stands under a bright blue sky, with a Class of 2026 button and a blue-and-gold lei.", "chapter": "stands", "time": "Jun 12, 10:56 AM", "w": 1600, "h": 900 },
+    { "file": "images/photo-02.jpg", "type": "photo", "title": "On the big screen", "description": "Vishnu Subhash, MS, Materials Science and Engineering, on the UC San Diego Commencement 2026 screen.", "chapter": "degree", "time": "Jun 12, 12:14 PM", "w": 1600, "h": 900 },
+    { "file": "images/photo-03.jpg", "type": "photo", "title": "With Anitha", "description": "Vishnu in his gown and UC San Diego stole, holding a yellow rose, with Anitha.", "chapter": "walk", "time": "Jun 12, 12:23 PM", "w": 900, "h": 1600 },
+    { "file": "images/photo-04.jpg", "type": "photo", "title": "The final walk", "description": "Vishnu walking across the lawn after the ceremony.", "chapter": "walk", "time": "Jun 12, 12:32 PM", "w": 900, "h": 1600 },
+    { "file": "images/photo-05.jpg", "type": "photo", "title": "Congrats, Grads", "description": "Vishnu in front of the Congrats Grads backdrop.", "chapter": "walk", "time": "Jun 12, 12:32 PM", "w": 1600, "h": 900 }
+  ]
+}

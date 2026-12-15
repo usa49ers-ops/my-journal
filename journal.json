@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T14:58:25",
+  "generated": "2026-12-14T16:23:33",
   "profile": {
     "name": "Subhash",
     "title": "Subhash's Journal",
@@ -7,11 +7,11 @@
     "photo": "profile/subhash.jpg",
     "collage": [
       {
-        "file": "all-events/2026/2026-09-camping-with-vijay-and-prasadee/images/photo-04.jpg",
-        "title": "Out in the golden hills",
+        "file": "all-events/2026/2026-09-camping-with-vijay-and-prasadee/images/photo-01.jpg",
+        "title": "Unloading at the campsite",
         "subtitle": "Camping with Vijay and Prasadee · Sep 2026",
         "w": 1600,
-        "h": 900,
+        "h": 899,
         "focus": [
           0.5,
           0.4
@@ -19,20 +19,8 @@
         "event": "2026-09-camping-with-vijay-and-prasadee"
       },
       {
-        "file": "all-events/2026/2026-08-maya-rao-wedding/images/photo-20.jpg",
-        "title": "The whole crew",
-        "subtitle": "Maya Rao's Wedding · Aug 2026",
-        "w": 1600,
-        "h": 1200,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-08-maya-rao-wedding"
-      },
-      {
-        "file": "all-events/2026/2026-11-subhash-58th-birthday/images/photo-12.jpg",
-        "title": "Fire, food and family",
+        "file": "all-events/2026/2026-11-subhash-58th-birthday/images/photo-03.jpg",
+        "title": "Smiles over the fire",
         "subtitle": "Subhash's 58th Birthday · Nov 2026",
         "w": 0,
         "h": 0,
@@ -43,23 +31,11 @@
         "event": "2026-11-subhash-58th-birthday"
       },
       {
-        "file": "all-events/2026/2026-10-lcpo-offsite/images/photo-03.jpg",
-        "title": "New friends",
-        "subtitle": "LCPO Offsite · Oct 2026",
-        "w": 1600,
-        "h": 900,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-10-lcpo-offsite"
-      },
-      {
-        "file": "all-events/2025/2025-12-isha-samyama-program/images/photo-14.jpg",
-        "title": "Evening at the Adiyogi",
+        "file": "all-events/2025/2025-12-isha-samyama-program/images/photo-01.jpg",
+        "title": "Arriving at the Adiyogi",
         "subtitle": "Isha - Samyama Program · Dec 2025",
-        "w": 1600,
-        "h": 900,
+        "w": 900,
+        "h": 1600,
         "focus": [
           0.5,
           0.4
@@ -67,11 +43,23 @@
         "event": "2025-12-isha-samyama-program"
       },
       {
-        "file": "all-events/2026/2026-11-yosemite-national-park/images/photo-27.jpg",
-        "title": "Maple on granite",
-        "subtitle": "Yosemite National Park · Nov 2026",
+        "file": "all-events/2026/2026-08-maya-rao-wedding/images/photo-19.jpg",
+        "title": "Golden hour",
+        "subtitle": "Maya Rao's Wedding · Aug 2026",
         "w": 900,
         "h": 1600,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-08-maya-rao-wedding"
+      },
+      {
+        "file": "all-events/2026/2026-11-yosemite-national-park/images/photo-01.jpg",
+        "title": "With Anupa's parents",
+        "subtitle": "Yosemite National Park · Nov 2026",
+        "w": 1600,
+        "h": 900,
         "focus": [
           0.5,
           0.4
@@ -79,20 +67,8 @@
         "event": "2026-11-yosemite-national-park"
       },
       {
-        "file": "all-events/2026/2026-12-santa-monica-visit/images/photo-01.jpg",
-        "title": "Sunshine and palm trees",
-        "subtitle": "Santa Monica Visit · Dec 2026",
-        "w": 1600,
-        "h": 1600,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-12-santa-monica-visit"
-      },
-      {
-        "file": "all-events/2026/2026-09-hike-to-mt-wilson/images/photo-01.jpg",
-        "title": "Ready at the trailhead",
+        "file": "all-events/2026/2026-09-hike-to-mt-wilson/images/photo-05.jpg",
+        "title": "Back at the bottom",
         "subtitle": "Hike to Mt. Wilson · Sep 2026",
         "w": 1600,
         "h": 900,
@@ -101,13 +77,38 @@
           0.4
         ],
         "event": "2026-09-hike-to-mt-wilson"
+      },
+      {
+        "file": "all-events/2026/2026-06-vishnu-graduation/images/photo-04.jpg",
+        "title": "The final walk",
+        "subtitle": "Vishnu Graduation · Jun 2026",
+        "w": 900,
+        "h": 1600,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-06-vishnu-graduation"
+      },
+      {
+        "file": "all-events/2026/2026-12-santa-monica-visit/images/photo-04.jpg",
+        "title": "The sketch takes shape",
+        "subtitle": "Santa Monica Visit · Dec 2026",
+        "w": 1600,
+        "h": 900,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-12-santa-monica-visit"
       }
     ]
   },
-  "event_count": 8,
+  "event_count": 9,
   "types": [
     "Birthday",
     "Camping",
+    "Graduation",
     "Hike",
     "Meditation Retreat",
     "National Park",
@@ -124,6 +125,7 @@
     "Friends",
     "Hiking",
     "Meditation",
+    "Milestone",
     "Outdoors",
     "Spiritual",
     "Team",
@@ -142,9 +144,11 @@
     "camping",
     "caricature",
     "ceremony",
+    "class of 2026",
     "cocktails",
     "coimbatore",
     "colleagues",
+    "commencement",
     "coronado",
     "curry village",
     "dance floor",
@@ -155,6 +159,7 @@
     "family",
     "ferris wheel",
     "fire pit",
+    "graduation",
     "half dome",
     "hammock",
     "hiking",
@@ -168,6 +173,8 @@
     "los angeles",
     "madera",
     "mandap",
+    "masters",
+    "materials science",
     "maya rao",
     "meditation",
     "mirror lake",
@@ -200,10 +207,13 @@
     "squirrel",
     "string lights",
     "summit",
+    "sunny day",
     "sunset",
     "team",
     "tent",
     "trail",
+    "uc san diego",
+    "ucsd",
     "uno",
     "us and uk",
     "valley loop",
@@ -211,6 +221,7 @@
     "vernal fall",
     "vijay",
     "violin",
+    "vishnu",
     "wedding",
     "wedding anniversary",
     "weekend getaway",
@@ -1638,6 +1649,136 @@
         }
       ],
       "closing": "Congratulations to the happy couple, and thank you for a day we'll be talking about for years."
+    },
+    {
+      "id": "2026-06-vishnu-graduation",
+      "name": "Vishnu Graduation",
+      "folder": "all-events/2026/2026-06-vishnu-graduation/",
+      "description": "A sunny commencement day at UC San Diego, cheering for Vishnu as he walked the final walk with a Master's in Materials Science, with his friends and Anitha.",
+      "story": "June 12 was a perfect San Diego day: blue sky, bright sun and a field full of white chairs facing the big UC San Diego stage.\n\nThousands of graduates walked the final walk that morning, each one leaving one of the most popular universities in the country with a degree in hand and a new adventure ahead.\n\nThen Vishnu's name came up on the big screen: Master of Science, Materials Science and Engineering. A proud, happy moment.\n\nAfter the ceremony we found him out on the lawn in his gown and gold-and-blue stole, and we spent the rest of the day celebrating with Vishnu, his friends and Anitha.",
+      "location": "UC San Diego, La Jolla, CA",
+      "date_range": {
+        "start": "2026-06-12",
+        "end": "2026-06-12"
+      },
+      "type": "Graduation",
+      "categories": [
+        "Family",
+        "Celebration",
+        "Milestone"
+      ],
+      "tags": [
+        "vishnu",
+        "anitha",
+        "graduation",
+        "commencement",
+        "ucsd",
+        "uc san diego",
+        "class of 2026",
+        "masters",
+        "materials science",
+        "sunny day"
+      ],
+      "cover": "all-events/2026/2026-06-vishnu-graduation/images/photo-03.jpg",
+      "page": "all-events/2026/2026-06-vishnu-graduation/index.html",
+      "photo_count": 5,
+      "video_count": 2,
+      "media": [
+        {
+          "file": "all-events/2026/2026-06-vishnu-graduation/videos/video-01.mp4",
+          "type": "video",
+          "title": "Waiting for the ceremony (part 1 of 2)",
+          "description": "The crowd settling in on the field in front of the UC San Diego stages.",
+          "poster": "all-events/2026/2026-06-vishnu-graduation/images/video-01-poster.jpg",
+          "chapter": "stands",
+          "time": "Jun 12, 10:13 AM",
+          "w": 1920,
+          "h": 1080
+        },
+        {
+          "file": "all-events/2026/2026-06-vishnu-graduation/videos/video-02.mp4",
+          "type": "video",
+          "title": "Waiting for the ceremony (part 2 of 2)",
+          "description": "The crowd settling in on the field in front of the UC San Diego stages.",
+          "poster": "all-events/2026/2026-06-vishnu-graduation/images/video-02-poster.jpg",
+          "chapter": "stands",
+          "time": "Jun 12, 10:13 AM",
+          "w": 1920,
+          "h": 1080
+        },
+        {
+          "file": "all-events/2026/2026-06-vishnu-graduation/images/photo-01.jpg",
+          "type": "photo",
+          "title": "Class of 2026",
+          "description": "Subhash and Anitha in the stands under a bright blue sky, with a Class of 2026 button and a blue-and-gold lei.",
+          "chapter": "stands",
+          "time": "Jun 12, 10:56 AM",
+          "w": 1600,
+          "h": 900
+        },
+        {
+          "file": "all-events/2026/2026-06-vishnu-graduation/images/photo-02.jpg",
+          "type": "photo",
+          "title": "On the big screen",
+          "description": "Vishnu Subhash, MS, Materials Science and Engineering, on the UC San Diego Commencement 2026 screen.",
+          "chapter": "degree",
+          "time": "Jun 12, 12:14 PM",
+          "w": 1600,
+          "h": 900
+        },
+        {
+          "file": "all-events/2026/2026-06-vishnu-graduation/images/photo-03.jpg",
+          "type": "photo",
+          "title": "With Anitha",
+          "description": "Vishnu in his gown and UC San Diego stole, holding a yellow rose, with Anitha.",
+          "chapter": "walk",
+          "time": "Jun 12, 12:23 PM",
+          "w": 900,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2026/2026-06-vishnu-graduation/images/photo-04.jpg",
+          "type": "photo",
+          "title": "The final walk",
+          "description": "Vishnu walking across the lawn after the ceremony.",
+          "chapter": "walk",
+          "time": "Jun 12, 12:32 PM",
+          "w": 900,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2026/2026-06-vishnu-graduation/images/photo-05.jpg",
+          "type": "photo",
+          "title": "Congrats, Grads",
+          "description": "Vishnu in front of the Congrats Grads backdrop.",
+          "chapter": "walk",
+          "time": "Jun 12, 12:32 PM",
+          "w": 1600,
+          "h": 900
+        }
+      ],
+      "hero": "all-events/2026/2026-06-vishnu-graduation/images/photo-05.jpg",
+      "chapters": [
+        {
+          "id": "stands",
+          "title": "Taking Our Seats",
+          "time": "10:13 AM",
+          "text": "A sea of white chairs, sun hats and families facing the stage, with the Class of 2026 buttons already on."
+        },
+        {
+          "id": "degree",
+          "title": "Conferring of Degrees",
+          "time": "12:14 PM",
+          "text": "Vishnu's name up on the big screen: Master of Science, Materials Science and Engineering."
+        },
+        {
+          "id": "walk",
+          "title": "The Final Walk",
+          "time": "12:23 PM",
+          "text": "Out on the lawn after the ceremony, in his gown and stole, ready for the next adventure."
+        }
+      ],
+      "closing": "Congratulations, Vishnu! On to the next adventure."
     },
     {
       "id": "2025-12-isha-samyama-program",
