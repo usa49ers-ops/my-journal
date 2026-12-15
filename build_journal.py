@@ -366,6 +366,8 @@ def build(verbose: bool = True) -> dict:
             "categories": as_list(ev.get("categories")),
             "tags": as_list(ev.get("tags")),
             "cover": base + cover if cover else "",
+            # optional crop for the master-page cover, e.g. "50% 15%" (CSS object-position)
+            **({"cover_focus": ev["cover_focus"]} if ev.get("cover_focus") else {}),
             "page": base + page if page else f"event.html?e={slugify(folder.name)}",
             "photo_count": sum(1 for m in media if m.get("type") == "photo"),
             "video_count": sum(1 for m in media if m.get("type") == "video"),

@@ -27,6 +27,7 @@
     "san diego"
   ],
   "cover": "images/photo-02.jpg",
+  "cover_focus": "50% 5%",
   "hero": "images/photo-06.jpg",
   "page": "index.html",
   "closing": "Welcome home, Mocha. Our bundle of joy (and trouble).",

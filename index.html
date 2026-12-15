@@ -200,7 +200,7 @@
     const max = 6, extra = strip.length - (max - 1);
     const hits = mediaHits(e);
     return `<article class="post" id="ev-${esc(e.id)}">
-      ${e.cover ? `<a class="post-cover" href="${url(e.page)}"><img src="${url(e.cover)}" alt="${esc(e.name)}" loading="lazy">
+      ${e.cover ? `<a class="post-cover" href="${url(e.page)}"><img src="${url(e.cover)}" alt="${esc(e.name)}" loading="lazy"${e.cover_focus ? ` style="object-position:${esc(e.cover_focus)}"` : ""}>
         ${mediaCount(e) ? `<span class="count">${mediaCount(e)}</span>` : ""}</a>` : ""}
       <div class="post-body">
         <div class="post-date">${esc(formatRange(e.date_range))}</div>

@@ -1,0 +1,78 @@
+{
+  "name": "Neha's High School Graduation",
+  "description": "We travelled from San Diego to Pleasanton to cheer for Neha as she graduated from Foothill High School. Next stop for her: Pitzer College, one of the Claremont Colleges, for her Bachelor's.",
+  "story": "We travelled from San Diego up to Pleasanton, CA for a very special day: Neha's high school graduation.\n\nWe had a blast at the ceremony, cheering as Neha crossed the stage at Foothill High in her blue cap and gown and leis, with her diploma in hand.\n\nAfterwards we celebrated with Thai food, and spent a wonderful evening with Neha's parents and her brother Neil.\n\nNeha is heading to the Claremont Colleges, to Pitzer College in Southern California, for her Bachelor's. We wish her the very best in the next part of her journey.\n\nNext to graduate in our family is Neil. Or maybe Mocha, from a puppy to a gentle giant Bernese Mountain Dog!",
+  "location": "Pleasanton, CA",
+  "date_start": "2026-05-29",
+  "date_end": "2026-05-29",
+  "type": "Graduation",
+  "categories": [
+    "Family",
+    "Celebration",
+    "Milestone",
+    "Travel"
+  ],
+  "tags": [
+    "neha",
+    "neil",
+    "graduation",
+    "high school",
+    "foothill high",
+    "class of 2026",
+    "pitzer college",
+    "claremont colleges",
+    "thai food",
+    "pleasanton",
+    "road trip",
+    "mocha"
+  ],
+  "cover": "images/photo-06.jpg",
+  "cover_focus": "50% 0%",
+  "hero": "images/photo-08.jpg",
+  "page": "index.html",
+  "closing": "Congratulations, Neha! Pitzer, here she comes. We wish you the very best.",
+  "chapters": [
+    {
+      "id": "ready",
+      "title": "Ready, Set, Graduate",
+      "time": "4:20 PM",
+      "text": "Cap, gown, a decorated mortarboard and a bunch of GRAD balloons at home."
+    },
+    {
+      "id": "foothill",
+      "title": "Foothill High",
+      "time": "4:53 PM",
+      "text": "The Falcons' Class of '26 on the senior wall, and the big FOOTHILL sign."
+    },
+    {
+      "id": "ceremony",
+      "title": "Diploma in Hand",
+      "time": "6:10 PM",
+      "text": "Across the stage, then hugs, leis, photos and a Pitzer sign under a clear blue sky."
+    },
+    {
+      "id": "dinner",
+      "title": "Thai Dinner",
+      "time": "8:06 PM",
+      "text": "Celebrating with Thai food and time with Neha's parents and Neil."
+    }
+  ],
+  "media": [
+    { "file": "images/photo-01.jpg", "type": "photo", "title": "Ready to go", "description": "Neha on the stairs at home in her blue gown, holding her decorated cap.", "chapter": "ready", "time": "May 29, 4:20 PM", "w": 1200, "h": 1600 },
+    { "file": "videos/video-01.mp4", "type": "video", "title": "Family photo with the GRAD balloons", "description": "Neha with her family at home before the ceremony, holding GRAD balloons.", "poster": "images/video-01-poster.jpg", "chapter": "ready", "time": "May 29, 4:22 PM", "w": 1080, "h": 1920 },
+    { "file": "images/photo-02.jpg", "type": "photo", "title": "The senior wall", "description": "Rows of senior portraits of the Class of 2026.", "chapter": "foothill", "time": "May 29, 4:53 PM", "w": 1600, "h": 1200 },
+    { "file": "images/photo-03.jpg", "type": "photo", "title": "FHS Falcons, Class of '26", "description": "The big FOOTHILL banner with Falcons Class of '26 letters.", "chapter": "foothill", "time": "May 29, 4:54 PM", "w": 1600, "h": 1200 },
+    { "file": "images/photo-04.jpg", "type": "photo", "title": "Crossing the stage", "description": "Neha holding up her decorated cap as she crosses the stage.", "chapter": "ceremony", "time": "May 29, 6:10 PM", "w": 1059, "h": 1206 },
+    { "file": "images/photo-05.jpg", "type": "photo", "title": "Big hugs", "description": "A happy hug for Neha, covered in leis, after the ceremony.", "chapter": "ceremony", "time": "May 29, 6:56 PM", "w": 1600, "h": 1200 },
+    { "file": "images/photo-06.jpg", "type": "photo", "title": "Pitzer bound!", "description": "Neha with family, holding her diploma and a Pitzer College sign.", "chapter": "ceremony", "time": "May 29, 7:00 PM", "w": 1600, "h": 1200 },
+    { "file": "images/photo-07.jpg", "type": "photo", "title": "Cap, gown and leis", "description": "Neha in her cap and gown with her diploma, among the rows of chairs.", "chapter": "ceremony", "time": "May 29, 7:04 PM", "w": 1200, "h": 1600 },
+    { "file": "images/photo-08.jpg", "type": "photo", "title": "Foothill graduate", "description": "Neha with her diploma in front of the Foothill High School banner.", "chapter": "ceremony", "time": "May 29, 7:09 PM", "w": 1200, "h": 1600 },
+    { "file": "images/photo-09.jpg", "type": "photo", "title": "Surrounded by love", "description": "Neha with a group of family and friends after the ceremony.", "chapter": "ceremony", "time": "May 29, 7:25 PM", "w": 1600, "h": 1200 },
+    { "file": "images/photo-10.jpg", "type": "photo", "title": "Blessings", "description": "Neha with two elders by the Foothill fence.", "chapter": "ceremony", "time": "May 29, 7:25 PM", "w": 1600, "h": 1200 },
+    { "file": "images/photo-11.jpg", "type": "photo", "title": "Dinner smiles", "description": "Neha at the Thai dinner, between two smiling faces.", "chapter": "dinner", "time": "May 29, 8:06 PM", "w": 1600, "h": 900 },
+    { "file": "images/photo-12.jpg", "type": "photo", "title": "Around the table", "description": "Everyone gathered around the table with blue and white balloons.", "chapter": "dinner", "time": "May 29, 8:06 PM", "w": 1600, "h": 900 },
+    { "file": "images/photo-13.jpg", "type": "photo", "title": "One more photo", "description": "Neha with two guests by the flower wall at the restaurant.", "chapter": "dinner", "time": "May 29, 9:11 PM", "w": 900, "h": 1600 },
+    { "file": "images/photo-14.jpg", "type": "photo", "title": "Balloons and leis", "description": "Neha with her balloons outside after dinner.", "chapter": "dinner", "time": "May 29, 9:13 PM", "w": 900, "h": 1600 },
+    { "file": "images/photo-15.jpg", "type": "photo", "title": "Goodnight, graduate", "description": "Neha in her gown and leis under the night sky.", "chapter": "dinner", "time": "May 29, 9:13 PM", "w": 900, "h": 1600 }
+  ]
+}

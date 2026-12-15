@@ -24,6 +24,7 @@
     "sunny day"
   ],
   "cover": "images/photo-03.jpg",
+  "cover_focus": "50% 25%",
   "hero": "images/photo-05.jpg",
   "page": "index.html",
   "closing": "Congratulations, Vishnu! On to the next adventure.",
