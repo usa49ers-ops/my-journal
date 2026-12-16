@@ -105,9 +105,8 @@ h2{font:700 clamp(2rem,4.4vw,3.2rem)/1.08 var(--slab);letter-spacing:-.015em;tex
 .env{position:relative;display:block;width:min(560px,100%);min-height:330px;margin:34px auto 0;border:0;background:#c99a5b;cursor:pointer;padding:0;overflow:hidden;box-shadow:0 18px 34px rgba(30,30,30,.28)}
 .env .flap{position:absolute;inset:0 0 auto;height:200px;background:#b98747;clip-path:polygon(0 0,100% 0,50% 100%);transition:transform .7s,opacity .5s;transform-origin:top}
 .env .wax{position:absolute;left:50%;top:140px;width:96px;height:96px;margin-left:-48px;border-radius:50%;background:var(--margin);color:#fff;display:grid;place-items:center;font:700 1rem/1.1 var(--slab);box-shadow:inset 0 0 0 7px #bb382f,0 4px 8px rgba(0,0,0,.3);transition:.5s}
-.env .lbl{position:absolute;inset:auto 0 26px;font:700 1.15rem/1.3 var(--type);color:#3b2509;transition:.3s}
 .env .letter{position:absolute;inset:22px 26px;background:var(--pad);display:grid;place-items:center;padding:24px;font:400 clamp(1.45rem,4.6vw,1.9rem)/1.3 var(--hand);transform:translateY(110%);transition:transform .8s .35s;visibility:hidden}
-.env.open .flap{transform:scaleY(-1);opacity:0}.env.open .wax{transform:scale(1.7);opacity:0}.env.open .lbl{opacity:0}.env.open .letter{transform:none;visibility:visible}
+.env.open .flap{transform:scaleY(-1);opacity:0}.env.open .wax{transform:scale(1.7);opacity:0}.env.open .letter{transform:none;visibility:visible}
 
 .end{background:var(--desk);color:#eceef0;padding:70px 0;text-align:center}
 .end .c{font:400 clamp(3rem,8vw,5rem)/1 var(--hand);color:var(--pad)}
@@ -202,7 +201,7 @@ h2{font:700 clamp(2rem,4.4vw,3.2rem)/1.08 var(--slab);letter-spacing:-.015em;tex
 
   <section class="music"><div class="wrap"><div class="lp" aria-hidden="true"></div><div><h2>The Foreigner setlist</h2><p class="lead">The lawyers were big fans, so the day gets its own soundtrack.</p><ul class="set">${SET.map(([a, b]) => `<li><span>${a}</span><b>${b}</b></li>`).join("")}</ul></div></div></section>
 
-  <section class="sealed"><div class="wrap"><h2>One document under seal</h2><button class="env" id="env" aria-expanded="false"><span class="letter">${esc(sealed)}</span><span class="flap"></span><span class="wax">Break<br>seal</span><span class="lbl">Do not show Anitha</span></button></div></section>
+  <section class="sealed"><div class="wrap"><h2>One document under seal</h2><button class="env" id="env" aria-expanded="false"><span class="letter">${esc(sealed)}</span><span class="flap"></span><span class="wax">Break<br>seal</span></button></div></section>
 
   <footer class="end"><div class="wrap"><p class="c">${esc(e.closing)}</p><div class="tags">${K.chipLinks().map(c => `<a href="${c.href}">${esc(c.label)}</a>`).join("")}</div>
     <nav class="nav">${K.prev ? `<a href="${src(K.prev.page)}">Earlier: ${esc(K.prev.name)}</a>` : ""}<a href="${K.home}">Back to ${esc(K.journalTitle)}</a>${K.next ? `<a href="${src(K.next.page)}">Later: ${esc(K.next.name)}</a>` : ""}</nav></div></footer>`;
