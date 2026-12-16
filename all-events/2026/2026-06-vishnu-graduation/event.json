@@ -21,7 +21,10 @@
     "class of 2026",
     "masters",
     "materials science",
-    "sunny day"
+    "sunny day",
+    "mocha",
+    "geisel library",
+    "graduation portraits"
   ],
   "cover": "images/photo-03.jpg",
   "cover_focus": "50% 25%",
@@ -46,15 +49,306 @@
       "title": "The Final Walk",
       "time": "12:23 PM",
       "text": "Out on the lawn after the ceremony, in his gown and stole, ready for the next adventure."
+    },
+    {
+      "id": "portraits",
+      "title": "Portraits with Mocha",
+      "time": "June 19, 6:14 PM",
+      "text": "A week later, back on campus for graduation portraits around Geisel Library. Mocha came along and stole half the pictures."
     }
   ],
   "media": [
-    { "file": "videos/video-01.mp4", "type": "video", "title": "Waiting for the ceremony (part 1 of 2)", "description": "The crowd settling in on the field in front of the UC San Diego stages.", "poster": "images/video-01-poster.jpg", "chapter": "stands", "time": "Jun 12, 10:13 AM", "w": 1920, "h": 1080 },
-    { "file": "videos/video-02.mp4", "type": "video", "title": "Waiting for the ceremony (part 2 of 2)", "description": "The crowd settling in on the field in front of the UC San Diego stages.", "poster": "images/video-02-poster.jpg", "chapter": "stands", "time": "Jun 12, 10:13 AM", "w": 1920, "h": 1080 },
-    { "file": "images/photo-01.jpg", "type": "photo", "title": "Class of 2026", "description": "Subhash and Anitha in the stands under a bright blue sky, with a Class of 2026 button and a blue-and-gold lei.", "chapter": "stands", "time": "Jun 12, 10:56 AM", "w": 1600, "h": 900 },
-    { "file": "images/photo-02.jpg", "type": "photo", "title": "On the big screen", "description": "Vishnu Subhash, MS, Materials Science and Engineering, on the UC San Diego Commencement 2026 screen.", "chapter": "degree", "time": "Jun 12, 12:14 PM", "w": 1600, "h": 900 },
-    { "file": "images/photo-03.jpg", "type": "photo", "title": "With Anitha", "description": "Vishnu in his gown and UC San Diego stole, holding a yellow rose, with Anitha.", "chapter": "walk", "time": "Jun 12, 12:23 PM", "w": 900, "h": 1600 },
-    { "file": "images/photo-04.jpg", "type": "photo", "title": "The final walk", "description": "Vishnu walking across the lawn after the ceremony.", "chapter": "walk", "time": "Jun 12, 12:32 PM", "w": 900, "h": 1600 },
-    { "file": "images/photo-05.jpg", "type": "photo", "title": "Congrats, Grads", "description": "Vishnu in front of the Congrats Grads backdrop.", "chapter": "walk", "time": "Jun 12, 12:32 PM", "w": 1600, "h": 900 }
+    {
+      "file": "videos/video-01.mp4",
+      "type": "video",
+      "title": "Waiting for the ceremony (part 1 of 2)",
+      "description": "The crowd settling in on the field in front of the UC San Diego stages.",
+      "poster": "images/video-01-poster.jpg",
+      "chapter": "stands",
+      "time": "Jun 12, 10:13 AM",
+      "w": 1920,
+      "h": 1080
+    },
+    {
+      "file": "videos/video-02.mp4",
+      "type": "video",
+      "title": "Waiting for the ceremony (part 2 of 2)",
+      "description": "The crowd settling in on the field in front of the UC San Diego stages.",
+      "poster": "images/video-02-poster.jpg",
+      "chapter": "stands",
+      "time": "Jun 12, 10:13 AM",
+      "w": 1920,
+      "h": 1080
+    },
+    {
+      "file": "images/photo-01.jpg",
+      "type": "photo",
+      "title": "Class of 2026",
+      "description": "Subhash and Anitha in the stands under a bright blue sky, with a Class of 2026 button and a blue-and-gold lei.",
+      "chapter": "stands",
+      "time": "Jun 12, 10:56 AM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-02.jpg",
+      "type": "photo",
+      "title": "On the big screen",
+      "description": "Vishnu Subhash, MS, Materials Science and Engineering, on the UC San Diego Commencement 2026 screen.",
+      "chapter": "degree",
+      "time": "Jun 12, 12:14 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-03.jpg",
+      "type": "photo",
+      "title": "With Anitha",
+      "description": "Vishnu in his gown and UC San Diego stole, holding a yellow rose, with Anitha.",
+      "chapter": "walk",
+      "time": "Jun 12, 12:23 PM",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-06.jpg",
+      "type": "photo",
+      "title": "With the graduates",
+      "description": "Vishnu, far right, lined up with fellow graduates, flowers, roses and a teddy bear.",
+      "chapter": "walk",
+      "time": "Jun 12, 12:27 PM",
+      "w": 1800,
+      "h": 1200
+    },
+    {
+      "file": "images/photo-07.jpg",
+      "type": "photo",
+      "title": "Too cool for school",
+      "description": "Sunglasses on, yellow rose in hand.",
+      "chapter": "walk",
+      "time": "Jun 12, 12:28 PM",
+      "w": 1200,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-08.jpg",
+      "type": "photo",
+      "title": "Class of 2026",
+      "description": "The stole, the lei and the smile.",
+      "chapter": "walk",
+      "time": "Jun 12, 12:28 PM",
+      "w": 1200,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-09.jpg",
+      "type": "photo",
+      "title": "Done and done",
+      "description": "A hand sign for the camera.",
+      "chapter": "walk",
+      "time": "Jun 12, 12:28 PM",
+      "w": 1200,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-10.jpg",
+      "type": "photo",
+      "title": "Caps on",
+      "description": "Vishnu and a fellow graduate, with a bouquet and a teddy bear.",
+      "chapter": "walk",
+      "time": "Jun 12, 12:29 PM",
+      "w": 1200,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-04.jpg",
+      "type": "photo",
+      "title": "The final walk",
+      "description": "Vishnu walking across the lawn after the ceremony.",
+      "chapter": "walk",
+      "time": "Jun 12, 12:32 PM",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-05.jpg",
+      "type": "photo",
+      "title": "Congrats, Grads",
+      "description": "Vishnu in front of the Congrats Grads backdrop.",
+      "chapter": "walk",
+      "time": "Jun 12, 12:32 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-11.jpg",
+      "type": "photo",
+      "title": "The three of us",
+      "description": "Anitha, Vishnu and Subhash in front of the Congrats Grads wall.",
+      "chapter": "walk",
+      "time": "Jun 12, 12:32 PM",
+      "w": 1800,
+      "h": 1200
+    },
+    {
+      "file": "images/photo-12.jpg",
+      "type": "photo",
+      "title": "Good company",
+      "description": "Vishnu with one of his cheering crowd.",
+      "chapter": "walk",
+      "time": "Jun 12, 12:33 PM",
+      "w": 1800,
+      "h": 1200
+    },
+    {
+      "file": "images/photo-13.jpg",
+      "type": "photo",
+      "title": "Mocha reports for duty",
+      "description": "The photo assistant, ready on her mark.",
+      "chapter": "portraits",
+      "time": "Jun 19, 6:14 PM",
+      "w": 1200,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-14.jpg",
+      "type": "photo",
+      "title": "Special delivery",
+      "description": "Vishnu carrying Mocha across the street.",
+      "chapter": "portraits",
+      "time": "Jun 19, 6:17 PM",
+      "w": 1214,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-15.jpg",
+      "type": "photo",
+      "title": "Deep in thought",
+      "description": "Vishnu in front of Geisel Library, with Mocha supervising from the grass.",
+      "chapter": "portraits",
+      "time": "Jun 19, 6:22 PM",
+      "w": 1305,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-16.jpg",
+      "type": "photo",
+      "title": "Class of 2026 portrait",
+      "description": "White shirt, blue and gold stole, and Geisel Library behind.",
+      "chapter": "portraits",
+      "time": "Jun 19, 6:22 PM",
+      "w": 1200,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-17.jpg",
+      "type": "photo",
+      "title": "Break time",
+      "description": "Mocha lying in the clover.",
+      "chapter": "portraits",
+      "time": "Jun 19, 6:29 PM",
+      "w": 1357,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-18.jpg",
+      "type": "photo",
+      "title": "Free at last",
+      "description": "Arms wide open on the lawn.",
+      "chapter": "portraits",
+      "time": "Jun 19, 6:35 PM",
+      "w": 1200,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-19.jpg",
+      "type": "photo",
+      "title": "Look who sneaked in",
+      "description": "Same pose, with Mocha sitting between his feet.",
+      "chapter": "portraits",
+      "time": "Jun 19, 6:47 PM",
+      "w": 1200,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-20.jpg",
+      "type": "photo",
+      "title": "On top of the world",
+      "description": "Up high, with the tilted Fallen Star house on the roof behind him.",
+      "chapter": "portraits",
+      "time": "Jun 19, 7:05 PM",
+      "w": 1321,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-21.jpg",
+      "type": "photo",
+      "title": "Puppy cuddles",
+      "description": "Vishnu and Mocha on a garden bench.",
+      "chapter": "portraits",
+      "time": "Jun 19, 7:10 PM",
+      "w": 1200,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-22.jpg",
+      "type": "photo",
+      "title": "The two bosses",
+      "description": "One with sunglasses, one with fur.",
+      "chapter": "portraits",
+      "time": "Jun 19, 7:11 PM",
+      "w": 1200,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-23.jpg",
+      "type": "photo",
+      "title": "The Lion King moment",
+      "description": "Mocha held high for the whole campus to see.",
+      "chapter": "portraits",
+      "time": "Jun 19, 7:13 PM",
+      "w": 1200,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-24.jpg",
+      "type": "photo",
+      "title": "Under the library",
+      "description": "Standing under the great concrete wings of Geisel.",
+      "chapter": "portraits",
+      "time": "Jun 19, 7:19 PM",
+      "w": 1200,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-25.jpg",
+      "type": "photo",
+      "title": "A quiet thank you",
+      "description": "Hands together at the library entrance.",
+      "chapter": "portraits",
+      "time": "Jun 19, 7:24 PM",
+      "w": 1200,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-26.jpg",
+      "type": "photo",
+      "title": "Cap and gown again",
+      "description": "One more time in full dress.",
+      "chapter": "portraits",
+      "time": "Jun 19, 7:30 PM",
+      "w": 1236,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-27.jpg",
+      "type": "photo",
+      "title": "Graduate and puppy",
+      "description": "Vishnu in cap and gown, with Mocha in his arms.",
+      "chapter": "portraits",
+      "time": "Jun 19, 7:33 PM",
+      "w": 1304,
+      "h": 1800
+    }
   ]
 }

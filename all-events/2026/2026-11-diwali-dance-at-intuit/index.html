@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diwali Dance at Intuit</title>
+<!--
+  Style: the dance seen from above. Ten twirling skirts circle on the blue sports court, then each section
+  stands on a floor from the photos: skirt yellow, gym wood, court blue, the Diwali backdrop drapes.
+  "Clack the sticks" flips through three photos taken a second apart.
+  Text and captions come from event.json (edit it, then run python3 build_journal.py).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Hind:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--court:#1d5fae;--deep:#0e2f5e;--skirt:#f4bf2a;--line:#ffd34d;--pink:#c8186f;--red:#a92a1c;--ink:#15233f;--wood:#e9c792;
+  --disp:"Baloo 2","Arial Rounded MT Bold",system-ui,sans-serif;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--deep);color:var(--ink);font:400 18px/1.6 Hind,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:var(--disp);font-weight:800;line-height:.98;margin:0;text-wrap:balance;letter-spacing:-.015em}
+h2{font-size:clamp(2.4rem,5.6vw,4.4rem)}
+p{margin:0;text-wrap:pretty}img{display:block;max-width:100%}figure{margin:0}
+:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 3px var(--ink)}
+.wrap{max-width:1240px;margin:0 auto;padding:clamp(60px,8vw,112px) var(--pad)}
+.head{max-width:40rem;margin-bottom:clamp(24px,3.5vw,44px)}.head p{font-size:1.2rem;margin-top:12px}
+[data-k]{cursor:zoom-in}
+
+/* opening: the court from above */
+.hero{position:relative;background:var(--court);color:#fff;overflow:hidden;min-height:min(100vh,880px);display:grid;align-items:center}
+.lines{position:absolute;inset:0;width:100%;height:100%;-webkit-mask:linear-gradient(90deg,transparent 42%,#000 54%);mask:linear-gradient(90deg,transparent 42%,#000 54%)}
+.hero .in{position:relative;width:100%;max-width:1400px;margin:0 auto;padding:84px var(--pad) 48px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(16px,3vw,48px);align-items:center}
+.hero h1{font-size:clamp(3.4rem,8.4vw,7.6rem);line-height:.88}
+.hero p{font-size:clamp(1.15rem,1.7vw,1.4rem);max-width:30ch;margin-top:24px}
+.hero .when{font-weight:600;color:var(--line)}
+.back{position:absolute;z-index:5;left:var(--pad);top:24px;color:#fff;font-weight:600;background:var(--deep);padding:8px 16px;border-radius:8px;text-decoration:none}
+.back:hover{background:var(--pink)}
+.ring{width:100%;height:auto;max-height:82vh;overflow:visible;display:block}
+.go{transform-origin:400px 400px;animation:go 46s linear infinite}
+.tw{transform-box:fill-box;transform-origin:center;animation:go 7s linear infinite}
+@keyframes go{to{transform:rotate(360deg)}}
+
+.story{background:var(--skirt)}
+.story .wrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:end}
+.story p{font-size:1.25rem;max-width:34em}.story p+p{margin-top:.9em}
+.story p:first-child{font:800 clamp(1.7rem,3.3vw,2.7rem)/1.12 var(--disp);margin-bottom:.7em}
+dl{margin:0}dl div{padding:12px 0;border-top:2px solid var(--ink)}dt{font-size:15px}dd{margin:0;font-weight:600;font-size:1.15rem;line-height:1.35}
+
+/* gym floor */
+.gym{background-color:var(--wood);background-image:repeating-linear-gradient(0deg,rgba(120,70,20,.22) 0 1px,transparent 1px 46px),repeating-linear-gradient(90deg,rgba(120,70,20,.16) 0 1px,transparent 1px 310px)}
+.gym .cols{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.gym img{width:100%;height:auto}
+figcaption{padding-top:12px;line-height:1.45}figcaption b{display:block;font:800 1.3rem/1.2 var(--disp)}
+.card{background:#1c2026;color:#fff;border-radius:10px;padding:clamp(22px,3vw,36px)}
+.card h3{font:800 1.9rem/1 var(--disp);margin:0 0 4px}.card>p{opacity:.85}
+.card ul{list-style:none;margin:20px 0 0;padding:0}
+.card button{display:grid;grid-template-columns:1fr auto;gap:2px 14px;width:100%;text-align:left;background:none;border:0;border-top:1px solid #4a525e;color:inherit;font:inherit;line-height:1.4;padding:13px 0}
+.card button b{font-weight:600;font-size:1.1rem}.card button span{grid-column:1;color:#c3cbd6;font-size:1rem}
+.card button i{grid-row:1/3;grid-column:2;align-self:center;font-style:normal;color:var(--line);font-weight:600;text-decoration:underline;text-underline-offset:3px;font-size:1rem}
+.card button:hover b{color:var(--line)}
+
+/* court */
+.court{background:var(--court);color:#fff;position:relative}
+.court .wide img{width:100%;height:auto;border:4px solid #fff}
+.flip{margin-top:clamp(56px,8vw,104px)}
+.stage{position:relative;aspect-ratio:16/9;width:100%;padding:0;border:4px solid var(--line);background:var(--deep);overflow:hidden;display:block;cursor:pointer}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
+.stage img.on{opacity:1}
+.ctl{display:flex;flex-wrap:wrap;gap:12px 14px;align-items:center;margin-top:18px}
+.ctl button{font:800 1.15rem/1 var(--disp);border:0;border-radius:8px;padding:17px 24px 14px;background:var(--line);color:var(--ink);cursor:pointer}
+.ctl button+button{background:#fff}.ctl button:hover{background:#fff}.ctl button+button:hover{background:var(--line)}
+.ctl svg{width:76px;height:54px;overflow:visible}
+.st{transform-origin:50% 92%;transform-box:view-box}
+.s1{transform:rotate(-24deg)}.s2{transform:rotate(24deg)}
+.clack .s1{animation:c1 .2s}.clack .s2{animation:c2 .2s}
+@keyframes c1{50%{transform:rotate(9deg)}}@keyframes c2{50%{transform:rotate(-9deg)}}
+.cap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,28px);margin-top:26px}
+.cap div{border-top:4px solid rgba(255,255,255,.35);padding-top:10px;line-height:1.45}.cap div.on{border-color:var(--line)}
+.cap b{display:block;font:800 1.25rem/1.2 var(--disp)}.cap button{background:none;border:0;padding:6px 0;color:var(--line);font:600 1rem Hind,sans-serif;text-decoration:underline;text-underline-offset:3px}
+
+/* backdrop drapes */
+.final{background:var(--pink);background-image:repeating-linear-gradient(90deg,rgba(0,0,0,.2) 0,rgba(255,255,255,.1) 14px,rgba(0,0,0,.12) 30px,rgba(0,0,0,.2) 38px),linear-gradient(90deg,#1a3fae 0 13%,#c8186f 13% 30%,#c98a1c 30% 36%,#b3145f 36% 64%,#c98a1c 64% 70%,#c8186f 70% 87%,#1a3fae 87%)}
+.final .wrap{display:grid;justify-items:center}
+.final figure{background:#fff;padding:clamp(10px,1.4vw,18px);max-width:940px;width:100%}
+.final figure img{width:100%;height:auto}.final .top{padding:8px 6px 18px}.final .top p{font-size:1.2rem;margin-top:8px}
+.final figcaption{padding:14px 6px 4px}
+
+.end{background:var(--deep);color:#fff;text-align:center}
+.end nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;margin:30px 0 24px}.end a{color:var(--line);text-underline-offset:4px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;font-size:16px}.chips a{color:#c9d8f0}
+@media(max-width:800px){.lines{display:none}.hero{min-height:0}.hero .in,.story .wrap,.gym .cols{grid-template-columns:minmax(0,1fr)}.hero .in{padding-bottom:36px}.cap{grid-template-columns:minmax(0,1fr)}
+  .court .wide,.flip .stage{margin-inline:calc(var(--pad)*-1);width:calc(100% + 2*var(--pad))}.court .wide figcaption{padding-inline:var(--pad)}.court .wide img,.stage{border-inline:0}.ctl button{flex:1 1 40%}.ctl svg{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.go,.tw,.clack .st{animation:none}}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script src="../../../journal.js"></script>
+<script src="../../../assets/event-kit.js"></script>
+<script>
+const K = EventKit.init();
+if (K) {
+  const { e, esc, src } = K, k = m => K.order.indexOf(m);
+  const ch = id => K.chapters.find(c => c.id === id) || { title: "", text: "", items: [] };
+  const [gym] = ch("practice").items, [circle, ...poses] = ch("court").items, [group] = ch("final").items;
+  const img = (m, lazy = true) => `<img src="${src(m.file)}" width="${m.w}" height="${m.h}" alt="${esc(m.description)}"${lazy ? ' loading="lazy"' : ""}>`;
+  const open = m => `data-k="${k(m)}" tabindex="0" role="button" aria-label="Open photo: ${esc(m.title)}"`;
+  const cap = m => `<figcaption><b>${esc(m.title)}</b>${esc(m.description)}</figcaption>`;
+  const head = c => `<header class="head"><h2>${esc(c.title)}</h2><p>${esc(c.text)}</p></header>`;
+
+  /* the ten dancers from above, in the colors they wore: skirt, top, hair (or cap) */
+  const Y = "#f4bf2a", H = "#1d1512";
+  const who = [[Y, "#c8186f", "#d9ab6b"], [Y, "#17171c", H], ["#a92a1c", "#c2371f", "#ffffff"], [Y, "#0f7f94", H], ["#8d1746", "#a81f55", H],
+    ["#d9930f", "#e0ad34", H], [Y, "#f4f4f2", H], ["#17244f", "#a3243b", H], [Y, "#3a4054", H], [Y, "#221a1a", H]];
+  const stick = (x1, y1, x2, y2, c = "#d8371f") => `<path d="M${x1} ${y1}L${x2} ${y2}" stroke="${c}" stroke-width="6" stroke-linecap="round"/><path d="M${x1} ${y1}L${x2} ${y2}" stroke="#ffe27a" stroke-width="6" stroke-dasharray="4 9"/>`;
+  const dancer = ([sk, top, hair], i) => {
+    const full = sk === Y || sk === "#d9930f", R = full ? 76 : 46, n = full ? 13 : 8; let d = "", pl = "";
+    for (let a = 0; a <= 120; a++) { const t = a / 120 * Math.PI * 2, r = R * (1 + .055 * Math.sin(n * t) + .03 * Math.sin(3 * t + i)); d += (a ? "L" : "M") + (r * Math.cos(t)).toFixed(1) + " " + (r * Math.sin(t)).toFixed(1); }
+    for (let j = 0; j < n; j++) { const t = (j + .75) / n * Math.PI * 2; pl += `M${(22 * Math.cos(t)).toFixed(1)} ${(22 * Math.sin(t)).toFixed(1)}Q${(R * .6 * Math.cos(t + .12)).toFixed(1)} ${(R * .6 * Math.sin(t + .12)).toFixed(1)} ${(R * .92 * Math.cos(t)).toFixed(1)} ${(R * .92 * Math.sin(t)).toFixed(1)}`; }
+    const t = i / who.length * Math.PI * 2, x = 400 + 290 * Math.cos(t), y = 400 + 290 * Math.sin(t);
+    return `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)})"><path d="${d}Z" transform="translate(9 12)" fill="#0a2750" opacity=".45"/>
+      <g class="tw" style="animation-duration:${6 + i % 3}s;animation-delay:-${i * .9}s"><path d="${d}Z" fill="${sk}"/><path d="${pl}" fill="none" stroke="#000" stroke-opacity=".2" stroke-width="2.5"/>${full ? `<circle r="${R * .62}" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="2.5"/>` : ""}
+      <path d="M-20 0Q-34 -16 -30 -38M20 0Q34 -16 30 -38" fill="none" stroke="#a8693f" stroke-width="9" stroke-linecap="round"/>${stick(-32, -34, -12, -74)}${stick(32, -34, 12, -74, "#23408f")}
+      <ellipse rx="25" ry="17" fill="${top}"/><circle r="13.5" cy="-2" fill="${hair}"/>${hair === "#ffffff" ? '<path d="M-11 -10Q0 -27 11 -10Z" fill="#e3e6ea"/>' : ""}</g></g>`;
+  };
+  const pile = [[-34, -8, 30, -20], [-30, 14, 34, 4], [-22, -22, 16, 24], [20, -26, -8, 26]].map((s, i) => stick(...s.map(v => v + 400), i % 2 ? "#23408f" : "#d8371f")).join("");
+
+  const moves = [["Arm raises", "Sticks overhead, and hold", poses[2]], ["Lunges", "One per beat, in a kurta", poses[1]], ["Squats", "Smile while you are down there", gym], ["Cardio", "Circle, twirl, circle again", circle], ["Cool down", "The group photo", group]].filter(x => x[2]);
+
+  document.getElementById("app").innerHTML = `
+  <header class="hero">
+    <svg class="lines" viewBox="0 0 1400 880" preserveAspectRatio="xMidYMid slice" fill="none" stroke-width="5" aria-hidden="true"><g stroke="#fff" opacity=".5"><path d="M0 800H1400"/><circle cx="985" cy="440" r="395"/></g><path d="M985 0V880M0 440H1400" stroke="#ffd34d" opacity=".6"/></svg>
+    <a class="back" href="${K.home}">← Back to the journal</a>
+    <div class="in"><div><h1>${esc(e.name)}</h1><p>${esc(e.description)}</p><p class="when">${esc(K.longDate)}</p></div>
+      <svg class="ring" viewBox="0 0 800 800" role="img" aria-label="Ten dancers seen from above, twirling in a circle around a pile of dandiya sticks"><circle cx="400" cy="400" r="120" fill="none" stroke="#fff" stroke-width="5" opacity=".75"/>${pile}<g class="go">${who.map(dancer).join("")}</g></svg></div>
+  </header>
+  <section class="story"><div class="wrap"><div>${K.paras.map(p => `<p>${esc(p)}</p>`).join("")}</div>
+    <dl><div><dt>Led by</dt><dd>Shalima Sidhik</dd></div><div><dt>Danced by</dt><dd>The Intuit dance group</dd></div><div><dt>Where</dt><dd>${esc(e.location)}</dd></div><div><dt>Me</dt><dd>Red kurta, white cap</dd></div></dl></div></section>
+  <section class="gym" id="practice"><div class="wrap">${head(ch("practice"))}<div class="cols">
+    <figure><div ${open(gym)}>${img(gym)}</div>${cap(gym)}</figure>
+    <div class="card"><h3>Today's workout</h3><p>Technically, it counts.</p><ul>${moves.map(([a, b, m]) => `<li><button type="button" data-k="${k(m)}"><b>${a}</b><span>${b}</span><i>See it</i></button></li>`).join("")}</ul></div></div></div></section>
+  <section class="court" id="court"><div class="wrap">${head(ch("court"))}
+    <figure class="wide"><div ${open(circle)}>${img(circle)}</div>${cap(circle)}</figure>
+    <div class="flip"><header class="head"><h2>One second of dancing</h2><p>Three photos, taken about a second apart. Clack the sticks to make us move.</p></header>
+      <button class="stage" type="button" id="stage" aria-label="Clack the sticks to see the next pose">${poses.map((m, i) => `<img src="${src(m.file)}" alt="${esc(m.description)}" class="${i ? "" : "on"}">`).join("")}</button>
+      <div class="ctl" id="ctl"><svg viewBox="0 0 76 54" aria-hidden="true"><g class="st s1">${stick(38, 50, 38, 4)}</g><g class="st s2">${stick(38, 50, 38, 4, "#8fb4ff")}</g></svg><button type="button" id="one">Clack the sticks</button><button type="button" id="play" aria-pressed="false">Play the rhythm</button></div>
+      <div class="cap" id="cap">${poses.map((m, i) => `<div class="${i ? "" : "on"}"><b>${esc(m.title)}</b>${esc(m.description)}<br><button type="button" data-k="${k(m)}">Open photo</button></div>`).join("")}</div></div></div></section>
+  <section class="final" id="final"><div class="wrap"><figure><header class="top"><h2>${esc(ch("final").title)}</h2><p>${esc(ch("final").text)}</p></header><div ${open(group)}>${img(group)}</div>${cap(group)}</figure></div></section>
+  <footer class="end"><div class="wrap"><h2>${esc(e.closing)}</h2>
+    <nav>${K.prev ? `<a href="${src(K.prev.page)}">Earlier: ${esc(K.prev.name)}</a>` : ""}<a href="${K.home}">Back to the journal</a>${K.next ? `<a href="${src(K.next.page)}">Next: ${esc(K.next.name)}</a>` : ""}</nav>
+    <div class="chips">${K.chipLinks().map(c => `<a href="${c.href}">${esc(c.label)}</a>`).join("")}</div></div></footer>`;
+
+  /* clack: a short wooden knock, and the next pose */
+  let ac, cur = 0, timer = 0;
+  const $ = id => document.getElementById(id), pics = [...$("stage").children], caps = [...$("cap").children];
+  function knock(f) {
+    ac = ac || new (window.AudioContext || window.webkitAudioContext)(); ac.resume();
+    const t = ac.currentTime;
+    [[f, .5, .07], [f * 2.4, .22, .035]].forEach(([hz, v, len]) => { const o = ac.createOscillator(), g = ac.createGain(); o.type = "triangle"; o.frequency.value = hz; g.gain.setValueAtTime(v, t); g.gain.exponentialRampToValueAtTime(.001, t + len); o.connect(g).connect(ac.destination); o.start(t); o.stop(t + len); });
+  }
+  function clack() {
+    cur = (cur + 1) % pics.length;
+    pics.forEach((p, i) => p.classList.toggle("on", i === cur)); caps.forEach((p, i) => p.classList.toggle("on", i === cur));
+    $("ctl").classList.remove("clack"); void $("ctl").offsetWidth; $("ctl").classList.add("clack");
+    knock(cur ? 900 : 680);
+  }
+  function stop() { clearInterval(timer); timer = 0; $("play").textContent = "Play the rhythm"; $("play").setAttribute("aria-pressed", "false"); }
+  $("stage").onclick = $("one").onclick = () => { stop(); clack(); };
+  $("play").onclick = () => { if (timer) return stop(); clack(); timer = setInterval(clack, 480); $("play").textContent = "Stop"; $("play").setAttribute("aria-pressed", "true"); };
+  document.addEventListener("click", ev => { if (timer && ev.target.closest("[data-k]")) stop(); });
+  document.addEventListener("visibilitychange", () => { if (document.hidden && timer) stop(); });
+  new IntersectionObserver(([x]) => { if (!x.isIntersecting && timer) stop(); }).observe($("stage"));
+
+  document.querySelectorAll("div[data-k]").forEach(t => t.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); t.click(); } }));
+  EventKit.lightbox(K, { accent: "#ffd34d", font: "Hind, system-ui, sans-serif", titleFont: '800 1.7rem/1.1 "Baloo 2", system-ui, sans-serif', bg: "rgba(9,28,58,.97)", radius: 0 });
+  EventKit.reveal();
+}
+</script>
+</body>
+</html>

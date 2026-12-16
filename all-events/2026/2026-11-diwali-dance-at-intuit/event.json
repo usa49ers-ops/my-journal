@@ -1,0 +1,112 @@
+{
+  "name": "Diwali Dance at Intuit",
+  "description": "Ten dancers, yellow skirts and dandiya sticks: the practice and the final show.",
+  "story": "I danced for Diwali at Intuit with the Intuit dance group, led by Shalima Sidhik.\n\nFirst came the preparation in the gym, then the final show in full costume. I enjoyed the dance and the practices.\n\nTechnically, it was a good workout.",
+  "location": "Intuit campus, San Diego, CA",
+  "date_start": "2026-11-04",
+  "date_end": "",
+  "type": "Celebration",
+  "categories": [
+    "Dance",
+    "Festival",
+    "Team"
+  ],
+  "tags": [
+    "diwali",
+    "dandiya",
+    "dance",
+    "intuit",
+    "intuit dance group",
+    "shalima sidhik",
+    "san diego",
+    "practice",
+    "workout"
+  ],
+  "cover": "images/photo-06.jpg",
+  "cover_focus": "50% 58%",
+  "hero": "images/photo-05.jpg",
+  "page": "index.html",
+  "closing": "Sticks down. Happy Diwali!",
+  "chapters": [
+    {
+      "id": "practice",
+      "title": "The practice",
+      "time": "",
+      "text": "We learned the steps in the gym, which turned out to be exactly the right room for it."
+    },
+    {
+      "id": "court",
+      "title": "Out on the court",
+      "time": "11:31 AM",
+      "text": "Wednesday, November 4. Costumes on, blue court below, big clouds above."
+    },
+    {
+      "id": "final",
+      "title": "The final show",
+      "time": "",
+      "text": "Ten dancers, and a backdrop as bright as the skirts."
+    }
+  ],
+  "media": [
+    {
+      "file": "images/photo-01.jpg",
+      "type": "photo",
+      "title": "Strike a pose",
+      "description": "Practice in the gym between the exercise balls and the weights. I am the one at the back, asking what comes next.",
+      "chapter": "practice",
+      "time": "",
+      "w": 2400,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-02.jpg",
+      "type": "photo",
+      "title": "Round and round",
+      "description": "Sticks down in the middle, hands free, and the yellow skirts already flying.",
+      "chapter": "court",
+      "time": "Nov 4, 11:31 AM",
+      "w": 2400,
+      "h": 1350
+    },
+    {
+      "file": "images/photo-03.jpg",
+      "type": "photo",
+      "title": "Sticks low",
+      "description": "Everyone turns, sticks down by the side. I am in the red kurta and white cap.",
+      "chapter": "court",
+      "time": "Nov 4, 11:32 AM",
+      "w": 2400,
+      "h": 1350
+    },
+    {
+      "file": "images/photo-04.jpg",
+      "type": "photo",
+      "title": "Step and swing",
+      "description": "A big step forward and the sticks come up.",
+      "chapter": "court",
+      "time": "Nov 4, 11:32 AM",
+      "w": 2400,
+      "h": 1350
+    },
+    {
+      "file": "images/photo-05.jpg",
+      "type": "photo",
+      "title": "Sticks high",
+      "description": "All ten of us with our arms up.",
+      "chapter": "court",
+      "time": "Nov 4, 11:32 AM",
+      "w": 2400,
+      "h": 1350
+    },
+    {
+      "file": "images/photo-06.jpg",
+      "type": "photo",
+      "title": "The whole group",
+      "description": "All ten dancers with their dandiya sticks, in front of the Diwali backdrop.",
+      "chapter": "final",
+      "time": "",
+      "w": 2400,
+      "h": 1979
+    }
+  ]
+}
