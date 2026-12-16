@@ -1,0 +1,464 @@
+{
+  "name": "Half Dome Hike with Lawyers",
+  "description": "No permit, three lawyers with extras, and a 70-degree climb up the cables of Half Dome.",
+  "story": "I drove to Yosemite from the Bay Area at 2 AM the night before, slept in the car, and got up at 5 AM to start this hike without a permit.\n\nFortunately, I found Chris, Alan Manzagol and Kirk on my way. I tagged along with these gentlemen and could use their extra permits.\n\nThe last part of Half Dome is all about climbing a 70-degree big rock, pulling yourself up with your upper body. Definitely challenging, but worth it once you reach the top.\n\nI had a good time with my lawyer friends, who also happened to be music fans, and big fans of the group Foreigner.\n\nLate that night, after a social drink with the lawyers, I drove down to Oakhurst for a short nap before starting the drive to San Diego.\n\nAnitha was kept in the dark the whole time. Otherwise she would not have let me go on this hike.",
+  "location": "Half Dome, Yosemite National Park, CA",
+  "date_start": "2024-09-20",
+  "date_end": "",
+  "type": "Hike",
+  "categories": [
+    "Hiking",
+    "Friends",
+    "Outdoors"
+  ],
+  "tags": [
+    "half dome",
+    "yosemite",
+    "cables",
+    "lawyers",
+    "chris",
+    "alan manzagol",
+    "kirk",
+    "foreigner",
+    "clouds rest",
+    "nevada fall",
+    "day hike"
+  ],
+  "cover": "images/photo-18.jpg",
+  "cover_focus": "50% 45%",
+  "hero": "images/photo-18.jpg",
+  "page": "index.html",
+  "closing": "Case closed.",
+  "chapters": [
+    {
+      "id": "approach",
+      "title": "The approach",
+      "time": "8:02 AM to noon",
+      "text": "No permit, and a long way up. Somewhere along the trail I met three lawyers with permits to spare."
+    },
+    {
+      "id": "base",
+      "title": "The foot of the dome",
+      "time": "12:37 to 12:47 PM",
+      "text": "From here you can see the whole problem: one big rock, and a line of very small people going up it."
+    },
+    {
+      "id": "cables",
+      "title": "The cables",
+      "time": "12:59 to 1:10 PM",
+      "text": "The last part of Half Dome is all about climbing a 70-degree big rock, pulling yourself up with your upper body. Definitely challenging."
+    },
+    {
+      "id": "summit",
+      "title": "The top",
+      "time": "1:57 to 2:15 PM",
+      "text": "Worth every pull."
+    },
+    {
+      "id": "down",
+      "title": "Back down",
+      "time": "2:15 to 6:29 PM",
+      "text": "The same cables in reverse, then the long walk to the valley floor."
+    }
+  ],
+  "media": [
+    {
+      "file": "images/photo-01.jpg",
+      "type": "photo",
+      "title": "Still in the shade",
+      "description": "Looking back down the canyon, with the sun just reaching the far wall.",
+      "chapter": "approach",
+      "time": "8:02 AM",
+      "ft": 4719,
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-02.jpg",
+      "type": "photo",
+      "title": "Nevada Fall",
+      "description": "The second big waterfall on the way up.",
+      "chapter": "approach",
+      "time": "8:40 AM",
+      "ft": 5260,
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "videos/video-01.mp4",
+      "type": "video",
+      "title": "There it is",
+      "description": "The first good look at the dome, from the forest.",
+      "poster": "images/video-01-poster.jpg",
+      "chapter": "approach",
+      "time": "10:38 AM",
+      "ft": 6980,
+      "w": 899,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-03.jpg",
+      "type": "photo",
+      "title": "Getting closer",
+      "description": "Half Dome over my shoulder.",
+      "chapter": "approach",
+      "time": "11:40 AM",
+      "ft": 7698,
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-04.jpg",
+      "type": "photo",
+      "title": "Four on the trail",
+      "description": "Me and my new lawyer friends, with Clouds Rest behind us.",
+      "chapter": "approach",
+      "w": 1200,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-05.jpg",
+      "type": "photo",
+      "title": "Clouds Rest",
+      "description": "Bare granite and blue sky across the valley.",
+      "chapter": "approach",
+      "time": "11:43 AM",
+      "ft": 7788,
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-06.jpg",
+      "type": "photo",
+      "title": "The high country",
+      "description": "The Sierra peaks, off in the distance.",
+      "chapter": "approach",
+      "time": "11:44 AM",
+      "ft": 7789,
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-07.jpg",
+      "type": "photo",
+      "title": "That is where we are going",
+      "description": "The thin line up the rock is people.",
+      "chapter": "base",
+      "time": "12:37 PM",
+      "ft": 8430,
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-08.jpg",
+      "type": "photo",
+      "title": "Ready",
+      "description": "Last flat ground for a while.",
+      "chapter": "base",
+      "time": "12:40 PM",
+      "ft": 8433,
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-09.jpg",
+      "type": "photo",
+      "title": "Arms up",
+      "description": "They will be needed shortly.",
+      "chapter": "base",
+      "time": "12:40 PM",
+      "ft": 8433,
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-10.jpg",
+      "type": "photo",
+      "title": "Gloves in hand",
+      "description": "The cables are steel, so the gloves matter.",
+      "chapter": "base",
+      "time": "12:47 PM",
+      "ft": 8391,
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-11.jpg",
+      "type": "photo",
+      "title": "Hands on hips",
+      "description": "Pretending to be calm.",
+      "chapter": "base",
+      "time": "12:47 PM",
+      "ft": 8390,
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-12.jpg",
+      "type": "photo",
+      "title": "Where the cables start",
+      "description": "Two steel cables, straight up.",
+      "chapter": "base",
+      "w": 1200,
+      "h": 1600
+    },
+    {
+      "file": "videos/video-02-1.mp4",
+      "type": "video",
+      "title": "On the cables (part 1 of 3)",
+      "description": "One wooden plank at a time.",
+      "poster": "images/video-02-1-poster.jpg",
+      "chapter": "cables",
+      "time": "12:59 PM",
+      "ft": 8427,
+      "w": 899,
+      "h": 1600
+    },
+    {
+      "file": "videos/video-02-2.mp4",
+      "type": "video",
+      "title": "On the cables (part 2 of 3)",
+      "description": "A look around at the view, then back to the rock.",
+      "poster": "images/video-02-2-poster.jpg",
+      "chapter": "cables",
+      "time": "12:59 PM",
+      "ft": 8427,
+      "w": 899,
+      "h": 1600
+    },
+    {
+      "file": "videos/video-02-3.mp4",
+      "type": "video",
+      "title": "On the cables (part 3 of 3)",
+      "description": "Hands in the air, with the whole rock still above.",
+      "poster": "images/video-02-3-poster.jpg",
+      "chapter": "cables",
+      "time": "12:59 PM",
+      "ft": 8427,
+      "w": 899,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-13.jpg",
+      "type": "photo",
+      "title": "Looking up",
+      "description": "Posts, planks and a lot of sky.",
+      "chapter": "cables",
+      "w": 1200,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-14.jpg",
+      "type": "photo",
+      "title": "Steel and granite",
+      "description": "All you have to hold on to.",
+      "chapter": "cables",
+      "w": 1200,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-15.jpg",
+      "type": "photo",
+      "title": "Resting spot",
+      "description": "A quick selfie on the slope.",
+      "chapter": "cables",
+      "time": "1:10 PM",
+      "ft": 8462,
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-16.jpg",
+      "type": "photo",
+      "title": "Still smiling",
+      "description": "With the next climber right above me.",
+      "chapter": "cables",
+      "time": "1:10 PM",
+      "ft": 8463,
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-17.jpg",
+      "type": "photo",
+      "title": "Looking down",
+      "description": "The way back, seen from the cables.",
+      "chapter": "cables",
+      "w": 1200,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-18.jpg",
+      "type": "photo",
+      "title": "We made it",
+      "description": "The whole team on top of Half Dome. My T-shirt says “Talk data to me.”",
+      "chapter": "summit",
+      "w": 1600,
+      "h": 1382
+    },
+    {
+      "file": "images/photo-19.jpg",
+      "type": "photo",
+      "title": "Tree pose",
+      "description": "Me, on one leg, a very long way above the valley.",
+      "chapter": "summit",
+      "w": 1200,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-20.jpg",
+      "type": "photo",
+      "title": "Victory",
+      "description": "One of my lawyer friends, resting his case.",
+      "chapter": "summit",
+      "time": "1:57 PM",
+      "ft": 8849,
+      "w": 2400,
+      "h": 1350
+    },
+    {
+      "file": "images/photo-21.jpg",
+      "type": "photo",
+      "title": "The edge",
+      "description": "A row of hikers along the top of the cliff.",
+      "chapter": "summit",
+      "time": "1:57 PM",
+      "ft": 8846,
+      "w": 2400,
+      "h": 1350
+    },
+    {
+      "file": "images/photo-22.jpg",
+      "type": "photo",
+      "title": "Holding it",
+      "description": "Same pose, same rock.",
+      "chapter": "summit",
+      "w": 1200,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-23.jpg",
+      "type": "photo",
+      "title": "The drop",
+      "description": "How far down it goes.",
+      "chapter": "summit",
+      "w": 1200,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-24.jpg",
+      "type": "photo",
+      "title": "The Visor",
+      "description": "The ledge that sticks out over the valley.",
+      "chapter": "summit",
+      "w": 1200,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-25.jpg",
+      "type": "photo",
+      "title": "Handstand",
+      "description": "Someone went one better than my tree pose.",
+      "chapter": "summit",
+      "w": 1200,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-26.jpg",
+      "type": "photo",
+      "title": "Yosemite Valley",
+      "description": "The whole valley, from the top.",
+      "chapter": "summit",
+      "time": "1:59 PM",
+      "ft": 8841,
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-27.jpg",
+      "type": "photo",
+      "title": "A well-earned seat",
+      "description": "Boots on granite, taking it in.",
+      "chapter": "summit",
+      "time": "1:59 PM",
+      "ft": 8840,
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-28.jpg",
+      "type": "photo",
+      "title": "Quiet corner",
+      "description": "Plenty of room up here.",
+      "chapter": "summit",
+      "time": "1:59 PM",
+      "ft": 8840,
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-29.jpg",
+      "type": "photo",
+      "title": "Lunch with a view",
+      "description": "Yellow rice and a wooden spoon.",
+      "chapter": "summit",
+      "time": "2:05 PM",
+      "ft": 8823,
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-30.jpg",
+      "type": "photo",
+      "title": "Two of the three",
+      "description": "My lawyer friends at the top.",
+      "chapter": "summit",
+      "w": 1600,
+      "h": 1200
+    },
+    {
+      "file": "images/photo-31.jpg",
+      "type": "photo",
+      "title": "Back to the cables",
+      "description": "Two of the team, about to start down.",
+      "chapter": "down",
+      "time": "2:15 PM",
+      "ft": 8823,
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-32.jpg",
+      "type": "photo",
+      "title": "Mount Starr King",
+      "description": "A pointed dome, all on its own.",
+      "chapter": "down",
+      "time": "2:41 PM",
+      "ft": 8443,
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "images/photo-33.jpg",
+      "type": "photo",
+      "title": "Late light",
+      "description": "The river slides over smooth granite above Vernal Fall.",
+      "chapter": "down",
+      "time": "5:51 PM",
+      "ft": 5179,
+      "w": 1200,
+      "h": 1600
+    },
+    {
+      "file": "images/photo-34.jpg",
+      "type": "photo",
+      "title": "The footbridge",
+      "description": "Nearly done, and still walking tall.",
+      "chapter": "down",
+      "time": "6:29 PM",
+      "ft": 4416,
+      "w": 900,
+      "h": 1600
+    }
+  ]
+}

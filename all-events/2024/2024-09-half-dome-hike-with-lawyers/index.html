@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subhash's Journal</title>
+<!--
+  Half Dome Hike with Lawyers: a lawyer's case file. Legal pad cover, story on numbered
+  pleading paper, time sheet with the altitude saved in each photo, photos as exhibits,
+  cables you pull yourself up, a Foreigner setlist and a sealed envelope.
+  Text and photos come from event.json (via ../../../journal.js). The LAST story paragraph goes in the envelope.
+-->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚖️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Courier+Prime:wght@400;700&family=Zilla+Slab:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--pad:#fcea7e;--rule:#9cc3d6;--margin:#d9483f;--ink:#17264d;--desk:#2c3138;--rock:#d5d8d8;--rock2:#b4b9bb;--white:#fdfdfb;--sky:#1c59b8;
+  --hand:'Caveat Brush',cursive;--type:'Courier Prime',ui-monospace,monospace;--slab:'Zilla Slab',Georgia,serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--rock);color:var(--ink);font:400 18px/1.6 var(--slab);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}a{color:inherit}h1,h2,h3,p,figure{margin:0}button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--margin);outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+h2{font:700 clamp(2rem,4.4vw,3.2rem)/1.08 var(--slab);letter-spacing:-.015em;text-wrap:balance}
+.lead{max-width:36em;margin-top:12px;font-size:1.12rem}
+
+/* cover: the legal pad on a desk */
+.desk{background:var(--desk);padding:26px 0 90px}
+.top{display:flex;justify-content:space-between;gap:16px;color:#e8eaec;font-size:1rem;margin-bottom:26px}
+.pad{--r:46px;position:relative;background:var(--pad);border-radius:4px 4px 10px 10px;box-shadow:0 8px 0 -3px #e6d163,0 14px 0 -5px #cfba50,0 34px 60px rgba(0,0,0,.45);
+  background-image:linear-gradient(90deg,transparent 92px,var(--margin) 92px 94px,transparent 94px 98px,var(--margin) 98px 100px,transparent 100px),repeating-linear-gradient(transparent 0 calc(var(--r) - 1.5px),var(--rule) calc(var(--r) - 1.5px) var(--r));
+  background-position:0 0,0 38px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:30px;padding:calc(38px + var(--r)) 44px calc(var(--r)*1.5) 124px}
+.pad::before{content:"";position:absolute;inset:0 0 auto;height:38px;background:#7c2f2a;border-radius:4px 4px 0 0}
+.pad h1{font:400 clamp(4rem,7.4vw,6.2rem)/calc(var(--r)*2) var(--hand);position:relative;top:12px}
+.pad .d{font:400 1.75rem/var(--r) var(--hand);position:relative;top:9px;margin-top:var(--r)}
+.clip{position:relative;transform:rotate(2deg);align-self:center}
+.clip button{display:block;width:100%;padding:12px;background:var(--white);border:0;cursor:zoom-in;box-shadow:0 14px 30px rgba(40,30,0,.35)}
+.clip img{width:100%}
+.clip svg{position:absolute;left:44px;top:-34px;width:30px;z-index:2}
+
+/* exhibit sticker */
+.ex{position:absolute;right:10px;bottom:10px;background:var(--white);border:2px solid var(--margin);color:var(--margin);font:700 .86rem/1 var(--type);padding:7px 8px 4px;text-align:center;pointer-events:none}
+
+/* pleading paper */
+.plead{background:var(--white);padding:84px 0 92px}
+.plead .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:64px;align-items:start}
+.lines{position:relative;font:400 1.08rem/32px var(--type);padding-left:66px;margin-top:32px;overflow:hidden}
+.lines::before{content:"";position:absolute;left:46px;top:0;bottom:0;width:4px;border-inline:1px solid var(--ink)}
+.lines ol{position:absolute;left:0;top:0;margin:0;padding:0;width:34px;list-style:none;text-align:right;color:#6b7690}
+.lines p{margin-bottom:32px}.lines p:last-child{margin:0}
+.parties{border:1.5px solid var(--ink);padding:26px 28px;margin-top:8px}
+.parties h3{font:700 1.4rem/1.2 var(--slab)}
+.parties dl{margin:14px 0 0}.parties dt{font-weight:700;border-top:1px solid #c6cbd6;padding-top:10px;margin-top:10px}.parties dd{margin:0 0 4px;color:#45516d}
+
+/* time sheet */
+.sheet{padding:86px 0 70px}
+.tbl{margin-top:30px;border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:132px minmax(0,1.1fr) minmax(0,1.3fr);gap:20px;align-items:center;border-bottom:1px solid #a2a9ae;padding:11px 0}
+.row time{font:700 1rem/1.3 var(--type)}
+.bar{display:flex;align-items:center;gap:10px;font:400 .95rem/1 var(--type);white-space:nowrap}
+.bar i{display:block;height:16px;background:var(--ink);width:calc(var(--f)*(100% - 90px));min-width:3px}
+.row.peak i{background:var(--margin)}.row.peak{font-weight:700}
+.note{font-size:.98rem;margin-top:14px;color:#3c4760}
+
+/* photos, laid out in rows */
+.chap{padding:76px 0 30px}
+.grid{margin-top:30px}.r{display:flex;gap:12px}
+.p{flex:calc(var(--a)*10) 1 0;min-width:0}
+.p button{display:block;position:relative;width:100%;border:0;padding:0;cursor:zoom-in;background:var(--rock2);overflow:hidden}
+.p img{width:100%;aspect-ratio:var(--a);object-fit:cover;transition:transform .5s}
+.p button:hover img{transform:scale(1.03)}
+.p .play{position:absolute;inset:0;margin:auto;width:66px;height:66px;border-radius:50%;background:var(--pad);display:grid;place-items:center;padding-left:5px;font-size:1.5rem}
+.p figcaption{padding:9px 2px 16px;line-height:1.35}.p figcaption b{display:block}.p figcaption span{font-size:.98rem;color:#3c4760}
+
+/* cables */
+.cables{background:linear-gradient(#1c59b8,#5f97de 46%,#a9cbee);color:#fff;margin-top:50px;padding:84px 0 70px}
+.cables .p figcaption span{color:#14264c}.cables .p figcaption{color:#0c1a38}
+.two{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:44px;margin-top:36px;align-items:stretch}
+.vid video{width:100%;aspect-ratio:9/16;background:#0c1a38;object-fit:cover}
+.parts{display:flex;gap:8px;margin-top:10px}
+.parts button{flex:1;border:2px solid #fff;background:none;padding:8px 4px;cursor:pointer;font-weight:700}
+.parts button[aria-pressed=true]{background:#fff;color:var(--ink)}
+.climb{position:relative;background:#86b3e3;color:var(--ink);display:flex;flex-direction:column;height:692px;overflow:hidden}
+.climb svg{overflow:visible;background:#86b3e3;flex:1 1 0;height:0;width:100%;min-height:0;display:block}
+.ctl{position:relative;z-index:1;display:flex;align-items:center;gap:20px;padding:16px 22px;background:var(--white)}
+.pull{background:var(--margin);color:#fff;border:0;padding:14px 30px;font:700 1.3rem/1 var(--slab);cursor:pointer;flex:none;box-shadow:0 5px 0 #952a23}
+.pull:active{transform:translateY(4px);box-shadow:0 1px 0 #952a23}
+.ctl output{line-height:1.3}.ctl output b{display:block;font:700 1.5rem/1.1 var(--type)}
+#man{transition:transform .38s cubic-bezier(.3,1.5,.5,1)}
+#man .up{display:none}#man.top .up{display:inline}#man.top .grip{display:none}
+
+/* setlist */
+.music{background:#14161a;color:#f3f1ea;margin-top:60px;padding:90px 0}
+.music .wrap{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:70px;align-items:center}
+.lp{width:100%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#14161a 0 2.2%,var(--margin) 2.6% 17%,#0a0b0d 17.5% 19%,transparent 19.4%),repeating-radial-gradient(circle,#23262c 0 2px,#0c0d10 2px 5px);position:relative;animation:spin 9s linear infinite;box-shadow:0 0 0 1px #33373e}
+.lp::after{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 20deg,transparent,rgba(255,255,255,.16) 24deg,transparent 60deg,transparent 180deg,rgba(255,255,255,.13) 210deg,transparent 245deg)}
+@keyframes spin{to{transform:rotate(1turn)}}
+.set{list-style:none;margin:26px 0 0;padding:0}
+.set li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:18px;border-top:1px solid #3a3e46;padding:12px 0;align-items:baseline}
+.set span{color:#b9bcc2}.set b{font:400 1.6rem/1.15 var(--hand);color:var(--pad)}
+
+/* sealed */
+.sealed{background:var(--rock);padding:92px 0;text-align:center}
+.env{position:relative;display:block;width:min(560px,100%);min-height:330px;margin:34px auto 0;border:0;background:#c99a5b;cursor:pointer;padding:0;overflow:hidden;box-shadow:0 18px 34px rgba(30,30,30,.28)}
+.env .flap{position:absolute;inset:0 0 auto;height:200px;background:#b98747;clip-path:polygon(0 0,100% 0,50% 100%);transition:transform .7s,opacity .5s;transform-origin:top}
+.env .wax{position:absolute;left:50%;top:140px;width:96px;height:96px;margin-left:-48px;border-radius:50%;background:var(--margin);color:#fff;display:grid;place-items:center;font:700 1rem/1.1 var(--slab);box-shadow:inset 0 0 0 7px #bb382f,0 4px 8px rgba(0,0,0,.3);transition:.5s}
+.env .lbl{position:absolute;inset:auto 0 26px;font:700 1.15rem/1.3 var(--type);color:#3b2509;transition:.3s}
+.env .letter{position:absolute;inset:22px 26px;background:var(--pad);display:grid;place-items:center;padding:24px;font:400 clamp(1.45rem,4.6vw,1.9rem)/1.3 var(--hand);transform:translateY(110%);transition:transform .8s .35s;visibility:hidden}
+.env.open .flap{transform:scaleY(-1);opacity:0}.env.open .wax{transform:scale(1.7);opacity:0}.env.open .lbl{opacity:0}.env.open .letter{transform:none;visibility:visible}
+
+.end{background:var(--desk);color:#eceef0;padding:70px 0;text-align:center}
+.end .c{font:400 clamp(3rem,8vw,5rem)/1 var(--hand);color:var(--pad)}
+.tags{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:center;max-width:760px;margin:26px auto 36px}
+.tags a{text-decoration:none;color:#c6cbd1}.tags a:hover{text-decoration:underline}
+.nav{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:center}
+
+@media(max-width:860px){
+ .pad{grid-template-columns:minmax(0,1fr);padding:calc(38px + var(--r)) 18px 60px 62px;background-image:linear-gradient(90deg,transparent 42px,var(--margin) 42px 44px,transparent 44px 47px,var(--margin) 47px 49px,transparent 49px),repeating-linear-gradient(transparent 0 calc(var(--r) - 1.5px),var(--rule) calc(var(--r) - 1.5px) var(--r))}
+ .pad h1{font-size:clamp(3.6rem,17vw,5rem)}.clip{margin-left:-40px}
+ .plead .wrap,.two,.music .wrap{grid-template-columns:minmax(0,1fr);gap:40px}
+ .lines{padding-left:44px;font-size:1rem}.lines::before{left:30px}.lines ol{width:22px;font-size:.85rem}
+ .row{grid-template-columns:92px minmax(0,1fr);gap:4px 14px}.row .bar{grid-column:2}
+ .lp{width:240px;margin:auto}.ctl{padding:14px}.pull{padding:14px 22px}
+ .vid{max-width:340px;margin:auto}.climb{height:540px}.ex{font-size:.75rem;right:6px;bottom:6px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../../../journal.js"></script>
+<script src="../../../assets/event-kit.js"></script>
+<script>
+(function () {
+  const K = EventKit.init(); if (!K) return;
+  const { e, esc, src } = K;
+  const num = m => K.order.indexOf(m);
+  const ch = id => K.chapters.find(c => c.id === id) || { title: "", text: "", items: [] };
+  const heroM = e.media.find(m => src(m.file) === src(K.hero));
+  const sealed = K.paras[K.paras.length - 1], facts = K.paras.slice(0, -1);
+
+  const pic = m => `<figure class="p" style="--a:${K.ratio(m).toFixed(3)}"><button data-k="${num(m)}" aria-label="Open ${esc(m.title)}"><img src="${K.thumb(m)}" alt="${esc(m.description)}" loading="lazy">${m.type === "video" ? '<span class="play" aria-hidden="true">▶</span>' : ""}<span class="ex">EXHIBIT ${num(m) + 1}</span></button><figcaption><b>${esc(m.title)}</b><span>${esc(m.description)}</span></figcaption></figure>`;
+  // full-width rows: split the photos so every row is close to the same height
+  const rows = a => { const wide = innerWidth > 860, T = wide ? 3.1 : 1.2, best = [0], cut = [0];
+    for (let i = 1; i <= a.length; i++) { best[i] = 1e9; let w = 0, lo = 9; for (let j = i - 1; j >= 0; j--) { w += K.ratio(a[j]); lo = Math.min(lo, K.ratio(a[j])); const c = best[j] + Math.log(w / T) ** 2 + (!wide && lo / w < .4 ? 50 : 0); if (c < best[i]) { best[i] = c; cut[i] = j; } } }
+    const out = []; for (let i = a.length; i > 0; i = cut[i]) out.unshift(a.slice(cut[i], i)); return out.map(r => `<div class="r">${r.map(pic).join("")}</div>`).join(""); };
+  const grids = [], grid = a => `<div class="grid">${(grids.push(a), rows(a))}</div>`;
+  const chap = id => { const c = ch(id); return `<section class="chap" id="${id}"><div class="wrap"><h2>${esc(c.title)}</h2><p class="lead">${esc(c.text)}</p>${grid(c.items)}</div></section>`; };
+
+  // Time sheet. Feet are the altitudes the phone saved in the photos taken at that time.
+  const SHEET = [["2:00 AM", "Driving in from the Bay Area, then asleep in the car"], ["5:00 AM", "Up for the hike, no permit"],
+    ["8:02 AM", "First photo, canyon still in shade", 4719], ["8:40 AM", "Nevada Fall", 5260], ["11:40 AM", "Half Dome in sight", 7698],
+    ["12:37 PM", "Foot of the dome", 8430], ["1:10 PM", "On the cables", 8462], ["1:57 PM", "The top", 8849, 1], ["2:41 PM", "Back below the cables", 8443],
+    ["5:51 PM", "Above Vernal Fall", 5179], ["6:29 PM", "The footbridge", 4416], ["Late night", "A social drink with the lawyers"], ["After that", "Short nap in Oakhurst, then on to San Diego"]];
+  const row = ([t, w, ft, pk]) => `<div class="row ${pk ? "peak" : ""}"><time>${t}</time><div>${w}</div>${ft ? `<div class="bar" style="--f:${((ft - 4000) / 4849).toFixed(3)}"><i></i>${ft.toLocaleString("en-US")} ft</div>` : ""}</div>`;
+
+  const SET = [["2 AM, driving in from the Bay Area", "Long, Long Way from Home"], ["No permit in my pocket", "Urgent"], ["Meeting three strangers on the trail", "Feels Like the First Time"],
+    ["Halfway up the cables", "Head Games"], ["Arms in the air at the top", "Juke Box Hero"], ["When Anitha finds out", "Cold as Ice"]];
+
+  // The climb: planks up a 70-degree line
+  const N = 10, A = 70 * Math.PI / 180, X0 = 150, Y0 = 520, L = 490;
+  const at = i => [X0 + Math.cos(A) * L * i / N, Y0 - Math.sin(A) * L * i / N];
+  const [xt, yt] = at(N), planks = Array.from({ length: N + 1 }, (_, i) => { const [x, y] = at(i), a = -20;
+    return `<g transform="translate(${x} ${y}) rotate(${a})"><path d="M-34 0V4" stroke="#6b747b" stroke-width="2"/><rect x="-5" y="-4" width="17" height="7" fill="#a5733d"/><path d="M0 0h-46" stroke="#59636b" stroke-width="4"/></g>`; }).join("");
+  const cab = d => `M${at(0)[0] - 43 * Math.cos(.35)} ${at(0)[1] + 43 * Math.sin(.35)}L${xt - 43 * Math.cos(.35)} ${yt + 43 * Math.sin(.35)}`;
+  const climb = `<div class="climb"><svg viewBox="0 -100 560 700" preserveAspectRatio="xMidYMax meet" role="img" aria-label="A hiker on the cables of Half Dome">
+      <path d="M-400 600V440Q-120 400 130 480L200 600Z" fill="#8fa0ae"/><path d="M-400 600V500Q-200 470 -60 540L60 600Z" fill="#7d8f9e"/>
+      <path d="M${X0 - 60} 600L${X0} ${Y0}L${xt} ${yt}Q${xt + 60} ${yt - 14} 1100 ${yt - 4}V600Z" fill="#bcc1c3"/>
+      <g stroke="#9ba2a6" stroke-width="3" fill="none"><path d="M260 420l60 180M330 250l90 230M400 130l70 190M520 90l60 260"/></g>
+      ${planks}<path d="${cab()}" stroke="#3c454c" stroke-width="3"/>
+      <g fill="#17264d" font-family="Zilla Slab" font-weight="700" font-size="19"><text x="${X0 + 62}" y="572">70° of granite</text></g>
+      <g id="man"><g transform="rotate(8)" stroke-linecap="round" stroke-width="9" fill="none">
+        <path d="M-14 -38L-2 -20L-4 -2M-16 -38L-20 -18L-14 0" stroke="#eef0ee"/><path d="M-15 -42L-20 -72" stroke="#17181b" stroke-width="15"/><path d="M-28 -46L-32 -68" stroke="#c8323d" stroke-width="11"/>
+        <path class="grip" d="M-19 -72L-34 -86L-42 -100M-18 -70L2 -78L6 -92" stroke="#a3683f" stroke-width="7"/><path class="up" d="M-21 -74L-40 -108M-19 -74L2 -108" stroke="#a3683f" stroke-width="7"/>
+        <circle cx="-21" cy="-92" r="10" fill="#a3683f" stroke="none"/><path d="M-32 -94a11 11 0 0 1 22 0z" fill="#fff" stroke="#c9cdd0" stroke-width="1.5"/></g></g>
+    </svg><div class="ctl"><button class="pull" id="pull">Pull</button><output id="alt" aria-live="polite"></output></div></div>`;
+
+  const cb = ch("cables"), vids = cb.items.filter(m => m.type === "video");
+  document.getElementById("app").innerHTML = `
+  <header class="desk"><div class="wrap">
+    <div class="top"><a href="${K.home}">← ${esc(K.journalTitle)}</a></div>
+    <div class="pad"><div><h1>${esc(e.name)}</h1><p class="d">${esc(K.longDate)}<br>${esc(e.location.split(",").slice(0, 2).join(","))}</p></div>
+      <figure class="clip"><svg viewBox="0 0 30 84" fill="none" stroke="#8d969e" stroke-width="4" stroke-linecap="round" aria-hidden="true"><path d="M8 24V66a7 7 0 0 0 14 0V14a10 10 0 0 0-19 0V62"/></svg>
+      <button data-k="${num(heroM)}" aria-label="Open the group photo"><img src="${src(K.hero)}" alt="${esc(heroM.description)}"></button></figure></div>
+  </div></header>
+
+  <section class="plead"><div class="wrap">
+    <div><h2>Statement of facts</h2><div class="lines"><ol aria-hidden="true"></ol>${facts.map(p => `<p>${esc(p)}</p>`).join("")}</div></div>
+    <aside class="parties"><h3>The parties</h3><dl><dt>Subhash</dt><dd>Hiker. No permit, plenty of confidence.</dd><dt>Chris, Alan Manzagol and Kirk</dt><dd>Lawyers, Foreigner fans, and holders of the extra permits.</dd><dt>Half Dome</dt><dd>One big rock. Would not settle.</dd></dl></aside>
+  </div></section>
+
+  <section class="sheet"><div class="wrap"><h2>Time sheet</h2><p class="lead">A very long day, with none of it billed.</p><div class="tbl">${SHEET.map(row).join("")}</div><p class="note">Heights come from my phone, so they are close rather than exact.</p></div></section>
+
+  ${chap("approach")}${chap("base")}
+
+  <section class="cables" id="cables"><div class="wrap"><h2>${esc(cb.title)}</h2><p class="lead">${esc(cb.text)}</p>
+    <div class="two"><div class="vid"><video id="v" playsinline controls preload="metadata"></video><div class="parts">${vids.map((v, i) => `<button data-v="${i}">Part ${i + 1}</button>`).join("")}</div></div>${climb}</div>
+    ${grid(cb.items.filter(m => m.type !== "video"))}</div></section>
+
+  ${chap("summit")}${chap("down")}
+
+  <section class="music"><div class="wrap"><div class="lp" aria-hidden="true"></div><div><h2>The Foreigner setlist</h2><p class="lead">The lawyers were big fans, so the day gets its own soundtrack.</p><ul class="set">${SET.map(([a, b]) => `<li><span>${a}</span><b>${b}</b></li>`).join("")}</ul></div></div></section>
+
+  <section class="sealed"><div class="wrap"><h2>One document under seal</h2><button class="env" id="env" aria-expanded="false"><span class="letter">${esc(sealed)}</span><span class="flap"></span><span class="wax">Break<br>seal</span><span class="lbl">Do not show Anitha</span></button></div></section>
+
+  <footer class="end"><div class="wrap"><p class="c">${esc(e.closing)}</p><div class="tags">${K.chipLinks().map(c => `<a href="${c.href}">${esc(c.label)}</a>`).join("")}</div>
+    <nav class="nav">${K.prev ? `<a href="${src(K.prev.page)}">Earlier: ${esc(K.prev.name)}</a>` : ""}<a href="${K.home}">Back to ${esc(K.journalTitle)}</a>${K.next ? `<a href="${src(K.next.page)}">Later: ${esc(K.next.name)}</a>` : ""}</nav></div></footer>`;
+
+  matchMedia("(max-width:860px)").addEventListener("change", () => document.querySelectorAll(".grid").forEach((g, i) => g.innerHTML = rows(grids[i])));
+  // number every line of the pleading paper
+  const lines = document.querySelector(".lines"), ol = lines.querySelector("ol");
+  const number = () => { ol.innerHTML = ""; const n = Math.round(lines.clientHeight / 32); ol.innerHTML = Array.from({ length: n }, (_, i) => `<li>${i + 1}</li>`).join(""); };
+  number(); addEventListener("resize", number); document.fonts && document.fonts.ready.then(number);
+
+  // video parts play back to back
+  const v = document.getElementById("v"), pb = [...document.querySelectorAll("[data-v]")]; let cur = 0;
+  const part = (i, play) => { cur = i; v.src = src(vids[i].file); v.poster = src(vids[i].poster); pb.forEach((b, j) => b.setAttribute("aria-pressed", j === i)); if (play) v.play().catch(() => {}); };
+  if (vids.length) { part(0); pb.forEach((b, i) => b.onclick = () => part(i, true)); v.onended = () => cur < vids.length - 1 && part(cur + 1, true); }
+
+  // pull up the cables
+  const man = document.getElementById("man"), alt = document.getElementById("alt"), btn = document.getElementById("pull"); let step = 0;
+  const SAY = ["Gloves on. Grab the cables.", "Easy so far.", "Do not look down.", "You looked down.", "Arms are complaining.", "Halfway. Wave to the camera.", "Forearms on fire.", "Objection!", "Overruled. Keep pulling.", "One more plank.", "The top. Worth it."];
+  const draw = () => { const [x, y] = at(step); man.style.transform = `translate(${step === N ? x + 40 : x}px,${step === N ? y - 6 : y}px)`; man.classList.toggle("top", step === N);
+    alt.innerHTML = `<b>${Math.round(8430 + 419 * step / N).toLocaleString("en-US")} ft</b>${SAY[step]}`; btn.textContent = step === N ? "Again" : "Pull"; };
+  btn.onclick = () => { step = step === N ? 0 : step + 1; draw(); }; draw();
+
+  const env = document.getElementById("env"); env.onclick = () => env.setAttribute("aria-expanded", env.classList.toggle("open"));
+  EventKit.reveal(".reveal");
+  EventKit.lightbox(K, { bg: "rgba(25,28,33,.97)", accent: "#fcea7e", radius: 0, font: "'Zilla Slab',serif", titleFont: "700 1.6rem/1.2 'Zilla Slab',serif" });
+  document.addEventListener("click", ev => { if (ev.target.closest("[data-k]")) v.pause(); });
+})();
+</script>
+</body>
+</html>

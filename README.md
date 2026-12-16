@@ -108,6 +108,7 @@ Each designed event has its own look, matched to the event:
 | `2026-09-hike-to-mt-wilson` | trail log: contour lines, elevation profile, waypoints with each photo's live clip |
 | `2026-09-camping-with-vijay-and-prasadee` | campfire scrapbook: kraft paper, taped prints, handwriting, campfire |
 | `2025-12-new-year-2026` | carnival, two midnights: flat carnival colors, light-wall rings, Carnival arch with marquee bulbs, one bold color per chapter, confetti at midnight |
+| `2026-06-hike-with-the-intuit-data-team` | sandstone layers and ocean blue: title in the sky, a group photo you can "query" (hats, sunglasses) with rings on the matching people |
 | `2026-04-mexico-city` | Mexican fiesta: papel picado strips, talavera tiles, a lotería table where every chapter is a card (pick one, drop a bean), sunrise sky for the balloon ride, Casa Azul cobalt, trajinera arch |
 | `2026-02-camping-with-inder-family-at-guajome` | one night outdoors: sunset sky opening, dark firelit middle with a live campfire ("Add a log"), misty morning ending |
 | `2026-01-thaipusam-in-the-bay-area` | temple walk: title in the sky above the temple, walk-sign orange, footprints from Danville to Concord, garland-framed shrine, vel markers |
@@ -118,6 +119,7 @@ Each designed event has its own look, matched to the event:
 | `2026-06-vishnu-graduation` | commencement day: sunny sky with confetti, arch photo frame, keepsake diploma, final-walk path, framed photos, caps tossed in the footer; "(part N of M)" videos play back to back |
 | `2026-10-lcpo-offsite` | conference by the sea: swinging lanyard badge, agenda, US ↔ UK map, sessions as slides with inline video, sticky-note takeaways |
 | `2026-11-yosemite-national-park` | vintage park poster: poster + park pass, trail map, wooden trail signs, falling leaves; "(part N of M)" videos play back to back |
+| `2024-09-half-dome-hike-with-lawyers` | lawyer's case file: yellow legal pad, story on numbered pleading paper, time sheet with altitudes, photos as exhibits, cables you pull yourself up, Foreigner setlist, sealed envelope (the last story paragraph) |
 | `2025-12-isha-samyama-program` | quiet and minimal: breathing circle, day line with the silent days, saffron accents |
 
 All of them except the birthday page read their text and photos from `event.json` (through

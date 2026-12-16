@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hike with the Intuit Data Team</title>
+<!--
+  Style: Torrey Pines in sandstone layers and ocean blue, for a data team.
+  The group photo can be "queried": each question rings the matching people.
+  HIKERS below holds one row per person, left to right: [x, y, hat, sunglasses], x and y in pixels of the 2400 x 1275 photo.
+  Text and captions come from event.json (edit it, then run python3 build_journal.py).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--sand:#eebd78;--clay:#c9793a;--rust:#8d4320;--ocean:#0c3763;--ink:#14243a;--lime:#dcff5a;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box}body{margin:0;background:var(--sand);color:var(--ink);font:400 19px/1.55 "Bricolage Grotesque",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-weight:800;line-height:.95;letter-spacing:-.035em;margin:0;text-wrap:balance}h2{font-size:clamp(2.6rem,6vw,5rem)}p{margin:0;text-wrap:pretty}img,svg{display:block}a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:4px solid var(--lime);outline-offset:3px}.wrap{max-width:1300px;margin:0 auto;padding:0 var(--pad)}
+.hero{position:relative;height:max(100svh,620px);overflow:hidden;color:#fff;background:#2c5aa0}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:49% 100%;cursor:zoom-in}
+.hero .wrap{position:relative;padding-top:26px;pointer-events:none}.hero a{pointer-events:auto;font-weight:600}
+h1{font-size:clamp(3rem,7.4vw,7.2rem);max-width:12ch;margin-top:clamp(18px,3.5vh,36px)}
+.hero p{font-size:clamp(1.1rem,1.6vw,1.4rem);margin-top:16px;max-width:52ch;line-height:1.4}
+.layers{width:100%;height:clamp(90px,13vw,190px);margin-top:calc(-1*clamp(60px,8vw,120px));position:relative}
+.team{padding:clamp(28px,4vw,56px) 0 clamp(60px,8vw,110px)}
+.team .say{font-size:1.25rem;margin-top:14px;max-width:44ch}
+.qs{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 18px}
+.qs button{font:600 1.05rem/1 "Bricolage Grotesque",system-ui,sans-serif;border:2px solid var(--ink);background:transparent;color:var(--ink);border-radius:8px;padding:13px 16px;cursor:pointer}
+.qs button:hover{background:#ffffff59}.qs button[aria-pressed=true]{background:var(--ink);color:var(--lime)}
+.shot{position:relative;border-radius:8px;overflow:hidden;cursor:zoom-in;background:var(--ocean)}.shot img{width:100%;height:auto}
+.shot i{position:absolute;width:4.3%;aspect-ratio:1;border:clamp(2px,.28vw,4px) solid var(--lime);border-radius:50%;translate:-50% -50%;scale:0;opacity:0;transition:scale .35s cubic-bezier(.3,1.6,.5,1),opacity .2s;box-shadow:0 0 0 1px #14243a80;pointer-events:none}
+.shot i.on{scale:1;opacity:1}
+.out{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 22px;align-items:center;margin-top:20px;min-height:6.2rem}
+.out b{font-size:clamp(3.6rem,7vw,5.8rem);line-height:1;letter-spacing:-.05em;min-width:1.15em;grid-row:span 2}
+.out code{font:500 clamp(.85rem,1.4vw,1.05rem)/1.4 "DM Mono",monospace;align-self:end;overflow-wrap:anywhere}.out span{font-size:1.15rem;align-self:start}
+.over{background:var(--ocean);color:#fff;padding:clamp(50px,7vw,100px) 0}
+.over .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:clamp(28px,4.5vw,70px);align-items:center}
+.over h2{color:var(--sand)}.over p{font-size:1.2rem;margin-top:18px}
+figure{margin:0}figure img{width:100%;height:auto;border-radius:8px;cursor:zoom-in}figcaption{padding-top:12px;font-size:1.05rem}figcaption strong{display:block}
+.end{background:var(--rust);color:#fff;padding:clamp(54px,7vw,96px) 0 60px}.end nav{display:flex;flex-wrap:wrap;gap:12px 28px;margin:30px 0 20px;font-weight:600}.chips{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:16px}
+@media(max-width:820px){.over .wrap{grid-template-columns:minmax(0,1fr)}.shot{margin-inline:calc(-1*var(--pad));border-radius:0}.shot i{width:5.4%}}
+@media(prefers-reduced-motion:reduce){.shot i{transition:none}}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script src="../../../journal.js"></script>
+<script src="../../../assets/event-kit.js"></script>
+<script>
+const K = EventKit.init();
+if (K) {
+  const { e, esc, src } = K, k = m => K.order.indexOf(m), ch = id => K.chapters.find(c => c.id === id);
+  const [m1, m2] = ch("overlook").items, m3 = ch("team").items[0];
+  const HIKERS = [[325,420,1,1],[410,395,0,1],[513,465,1,1],[590,435,0,1],[645,505,1,1],[707,415,1,1],[812,445,0,1],[850,630,1,1],[888,450,1,1],[962,485,1,1],[1047,505,1,1],
+    [1178,460,1,1],[1247,485,0,0],[1392,490,1,1],[1440,440,0,1],[1557,515,0,0],[1637,435,1,1],[1757,435,0,1],[1902,430,0,1],[1975,505,1,1],[2140,510,0,1],[2220,420,1,1]];
+  const ASK = [["Everyone", "", () => 1, "hikers, one ocean and zero laptops."], ["Hats", " where hat = true", h => h[2], "wore a hat. One of them is straw, and it is a big one."],
+    ["Sunglasses", " where sunglasses = true", h => h[3], "wore sunglasses. It was that kind of sky."], ["Hat but no sunglasses", " where hat = true and sunglasses = false", h => h[2] && !h[3], "rows. Everyone who brought a hat brought shades too."],
+    ["Neither", " where hat = false and sunglasses = false", h => !h[2] && !h[3], "brave souls, facing the sun bareheaded."]];
+  const open = m => `data-k="${k(m)}" tabindex="0" role="button"`;
+  document.getElementById("app").innerHTML = `
+  <header class="hero"><img src="${src(m1.file)}" alt="${esc(m1.description)}" ${open(m1)}><div class="wrap"><a href="${K.home}">← Back to the journal</a><h1>${esc(e.name)}</h1><p><b>${esc(K.longDate)}</b><br>${esc(e.location)}</p></div></header>
+  <svg class="layers" viewBox="0 0 1400 190" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60Q180 10 380 48T800 40T1400 20V190H0z" fill="#8d4320"/><path d="M0 92Q240 44 470 82T930 74T1400 58V190H0z" fill="#c9793a"/><path d="M0 128Q260 88 560 118T1060 108T1400 98V190H0z" fill="#dd9c55"/><path d="M0 162Q300 128 640 152T1400 138V190H0z" fill="#eebd78"/></svg>
+  <section class="team" id="team"><div class="wrap"><h2>${esc(ch("team").title)}</h2><p class="say">${esc(K.paras[0])} ${esc(ch("team").text)}</p>
+    <div class="qs">${ASK.map((a, i) => `<button type="button" data-q="${i}" aria-pressed="false">${a[0]}</button>`).join("")}</div>
+    <div class="shot" ${open(m3)}><img src="${src(m3.file)}" width="${m3.w}" height="${m3.h}" alt="${esc(m3.description)}">${HIKERS.map(h => `<i style="left:${(h[0] / 24).toFixed(2)}%;top:${(h[1] / 12.75).toFixed(2)}%"></i>`).join("")}</div>
+    <div class="out" aria-live="polite"><b id="n"></b><code id="sql"></code><span id="ans"></span></div></div></section>
+  <section class="over" id="overlook"><div class="wrap"><div><h2>${esc(ch("overlook").title)}</h2><p>${esc(ch("overlook").text)}</p><p>${esc(K.paras[1] || "")}</p></div>
+    <figure><img src="${src(m2.file)}" width="${m2.w}" height="${m2.h}" alt="${esc(m2.description)}" loading="lazy" ${open(m2)}><figcaption><strong>${esc(m2.title)}</strong>${esc(m2.description)}</figcaption></figure></div></section>
+  <footer class="end"><div class="wrap"><h2>${esc(e.closing)}</h2><nav>${K.prev ? `<a href="${src(K.prev.page)}">Earlier: ${esc(K.prev.name)}</a>` : ""}<a href="${K.home}">Back to the journal</a>${K.next ? `<a href="${src(K.next.page)}">Next: ${esc(K.next.name)}</a>` : ""}</nav>
+    <div class="chips">${K.chipLinks().map(c => `<a href="${c.href}">${esc(c.label)}</a>`).join("")}</div></div></footer>`;
+
+  const rings = [...document.querySelectorAll(".shot i")], $ = id => document.getElementById(id);
+  const ask = (q, show = true) => {
+    const a = ASK[q]; let n = 0;
+    HIKERS.forEach((h, i) => { const hit = !!a[2](h); rings[i].style.transitionDelay = hit ? n * 22 + "ms" : "0ms"; rings[i].classList.toggle("on", hit && show); n += hit; });
+    document.querySelectorAll(".qs button").forEach((b, i) => b.setAttribute("aria-pressed", i === q && show));
+    $("n").textContent = n; $("sql").textContent = "select count(*) from hikers" + a[1]; $("ans").textContent = a[3];
+  };
+  ask(0, false);
+  document.querySelector(".qs").addEventListener("click", ev => { const b = ev.target.closest("button"); if (b) ask(+b.dataset.q, b.getAttribute("aria-pressed") !== "true"); });
+  document.addEventListener("keydown", ev => { if ((ev.key === "Enter" || ev.key === " ") && ev.target.matches("[data-k]")) { ev.preventDefault(); ev.target.click(); } });
+  EventKit.lightbox(K, { accent: "#dcff5a", font: '"Bricolage Grotesque", system-ui, sans-serif', titleFont: '800 1.8rem/1.1 "Bricolage Grotesque", sans-serif', bg: "rgba(10,26,46,.97)", radius: 6 });
+  EventKit.reveal();
+}
+</script>
+</body>
+</html>

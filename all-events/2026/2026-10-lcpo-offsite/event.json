@@ -18,6 +18,11 @@
     "coronado",
     "san diego",
     "team",
+    "my team",
+    "tabby",
+    "carol lee",
+    "corina",
+    "peter",
     "colleagues",
     "us and uk",
     "information sessions",
@@ -31,6 +36,12 @@
   "page": "index.html",
   "closing": "A lot to learn and a lot of new friends. Thank you, LCPO, from the US to the UK.",
   "chapters": [
+    {
+      "id": "myteam",
+      "title": "My Team",
+      "time": "",
+      "text": "This is my team."
+    },
     {
       "id": "beach",
       "title": "Beach Day",
@@ -51,6 +62,9 @@
     }
   ],
   "media": [
+    { "file": "images/photo-09.jpg", "type": "photo", "title": "My team", "description": "Left to right: Subhash, Tabby, Carol Lee, Corina and Peter, at dusk by the bay.", "chapter": "myteam", "w": 2400, "h": 1800,
+      "people": [ { "name": "Subhash", "x": 10.4, "y": 35.6 }, { "name": "Tabby", "x": 31.2, "y": 43.8 }, { "name": "Carol Lee", "x": 42.6, "y": 41.8 }, { "name": "Corina", "x": 60.2, "y": 35.4 }, { "name": "Peter", "x": 76.6, "y": 25.2 } ] },
+    { "file": "images/photo-10.jpg", "type": "photo", "title": "Squeeze in", "description": "My team again, shoulder to shoulder. I'm the one in the hat.", "chapter": "myteam", "collage": false, "w": 386, "h": 240 },
     { "file": "images/photo-01.jpg", "type": "photo", "title": "Party on the sand", "description": "The LCPO team gathering under umbrellas and balloon lights on the beach.", "chapter": "beach", "time": "Oct 14, 6:02 PM", "w": 1600, "h": 900 },
     { "file": "videos/video-02.mp4", "type": "video", "title": "Sunset on the beach", "description": "A slow look around the beach party as the sky turns orange.", "poster": "images/video-02-poster.jpg", "chapter": "beach", "time": "Oct 14, sunset", "w": 1920, "h": 1080 },
     { "file": "images/photo-02.jpg", "type": "photo", "title": "Band at sunset", "description": "A three-piece band playing on a small stage with the Pacific glowing behind them.", "chapter": "beach", "time": "Oct 14, 6:46 PM", "w": 1600, "h": 900 },

@@ -88,6 +88,25 @@ h2 em{color:var(--coral)}
 .stat b{display:block;font:400 3rem/1 var(--serif);color:var(--navy)}
 .stat span{font:500 .72rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 
+/* ---------- my team ---------- */
+/* name tags come from "people" in event.json: x and y are percent of the photo, at the top of each head */
+.myteam{padding:20px 24px 100px}
+.named{position:relative;border-radius:18px;overflow:hidden;cursor:zoom-in;box-shadow:0 18px 40px rgba(15,42,68,.22)}
+.named img{width:100%;height:auto}
+.named span{position:absolute;translate:-50% calc(-100% - 12px);background:var(--paper);color:var(--navy);font:600 1.15rem/1 var(--sans);padding:10px 14px;border-radius:8px;border-top:5px solid var(--coral);white-space:nowrap;box-shadow:0 6px 16px rgba(0,0,0,.35)}
+.named span::after{content:"";position:absolute;left:50%;top:100%;translate:-50% -1px;border:8px solid transparent;border-top-color:var(--paper);border-bottom:0}
+.named span i{display:none;font-style:normal}
+.roster{display:none}
+.print{display:grid;grid-template-columns:minmax(0,386px) minmax(0,1fr);gap:34px;align-items:center;margin-top:34px}
+.print div{background:#fff;padding:12px 12px 34px;rotate:-2deg;box-shadow:0 12px 26px rgba(15,42,68,.2);cursor:zoom-in}.print img{width:100%;height:auto}
+.print p{font:700 1.6rem/1.35 var(--hand);max-width:24ch;margin:0;color:var(--navy)}
+@media (max-width:860px){
+  .named{margin-inline:-24px;border-radius:0}
+  .named span{font-size:.95rem;padding:5px 9px;border-top-width:3px;translate:-50% calc(-100% - 9px)}.named span b{display:none}.named span i{display:inline}
+  .roster{display:flex;flex-wrap:wrap;gap:6px 18px;margin:16px 0 0;padding:0;list-style:none;font-weight:600;font-size:1.1rem}.roster i{font-style:normal;color:#b8401f;margin-right:5px}
+  .print{grid-template-columns:1fr;gap:22px}
+}
+
 /* ---------- notes ---------- */
 .notes{background:var(--navy);color:#e9f0f6;padding:90px 24px}
 .notes .doc{display:grid;grid-template-columns:240px 1fr;gap:40px}
@@ -189,9 +208,11 @@ if (K) {
   const nPhotos = e.media.filter(m => m.type === "photo").length, nVids = e.media.length - nPhotos;
 
   /* slides */
+  const mine = K.chapters.find(c => c.id === "myteam"), sessions = K.chapters.filter(c => c !== mine);  // "myteam" has its own section
+  const total = sessions.reduce((n, c) => n + c.items.length, 0);
   let slideNo = 0;
   const slide = (m, big) => {
-    const k = K.order.indexOf(m), port = K.ratio(m) < 1.2, no = String(++slideNo).padStart(2, "0") + " / " + String(e.media.length).padStart(2, "0");
+    const k = K.order.indexOf(m), port = K.ratio(m) < 1.2, no = String(++slideNo).padStart(2, "0") + " / " + String(total).padStart(2, "0");
     const thumb = K.thumb(m);
     const cap = `<figcaption><span>${esc(m.time || "")}</span><b>${esc(m.title || "")}</b></figcaption>`;
     if (m.type === "video") return `<figure class="slide vid ${big ? "big" : ""}" data-video="${src(m.file)}" tabindex="0" aria-label="Play: ${esc(m.title)}">
@@ -199,6 +220,17 @@ if (K) {
     return `<figure class="slide ${port ? "port" : ""} ${big ? "big" : ""}" data-k="${k}" tabindex="0">
         ${port ? `<div class="blur" style="background-image:url('${thumb}')"></div>` : ""}
         <img src="${thumb}" alt="${esc(m.description || m.title)}" loading="lazy">${cap}<span class="no">${no}</span></figure>`;
+  };
+
+  const open = m => `data-k="${K.order.indexOf(m)}" tabindex="0" role="button" aria-label="Open photo: ${esc(m.title)}"`;
+  const myTeam = c => {
+    const [a, b] = c.items, who = a.people || [];
+    return `<section class="myteam" id="myteam"><div class="wrap">
+      <div class="kicker">Left to right</div><h2>My <em>team</em></h2>
+      <div class="named reveal" ${open(a)}><img src="${src(a.file)}" width="${a.w}" height="${a.h}" alt="${esc(a.description)}">${who.map((p, i) => `<span style="left:${p.x}%;top:${p.y}%"><b>${esc(p.name)}</b><i>${i + 1}</i></span>`).join("")}</div>
+      <ol class="roster">${who.map((p, i) => `<li><i>${i + 1}</i>${esc(p.name)}</li>`).join("")}</ol>
+      ${b ? `<div class="print reveal"><div ${open(b)}><img src="${src(b.file)}" alt="${esc(b.description)}"></div><p>${esc(b.description)}</p></div>` : ""}
+    </div></section>`;
   };
 
   const atlantic = `<svg viewBox="0 0 600 230" aria-label="The team came from the US and the UK">
@@ -254,6 +286,8 @@ if (K) {
     </div>
   </div></section>
 
+  ${mine ? myTeam(mine) : ""}
+
   <section class="notes"><div class="wrap doc">
     <div class="side reveal">
       <b>Meeting notes</b><br>Event: ${esc(e.name)}<br>Where: ${esc(e.location)}<br>When: ${esc(K.shortDate)}<br>Attendees: LCPO, US &amp; UK
@@ -262,7 +296,7 @@ if (K) {
       <div class="story">${K.paras.map(p => `<p>${esc(p)}</p>`).join("")}</div></div>
   </div></section>
 
-  ${K.chapters.map((c, i) => `
+  ${sessions.map((c, i) => `
   <section class="session" id="${esc(c.id)}"><div class="wrap">
     <div class="s-head reveal"><div class="num">${String(i + 1).padStart(2, "0")}</div>
       <div class="kicker">Session ${i + 1} · ${esc(c.time || "")}</div><h3>${esc(c.title)}</h3>
@@ -301,7 +335,7 @@ if (K) {
     s.addEventListener("click", play);
     s.addEventListener("keydown", ev => (ev.key === "Enter" || ev.key === " ") && (ev.preventDefault(), play()));
   });
-  document.querySelectorAll(".slide[data-k]").forEach(t => t.addEventListener("keydown", ev => ev.key === "Enter" && t.click()));
+  document.querySelectorAll("[data-k]").forEach(t => t.addEventListener("keydown", ev => ev.key === "Enter" && t.click()));
 
   EventKit.lightbox(K, { accent: "#ffc15e", font: "Outfit, system-ui, sans-serif", titleFont: "400 1.8rem/1.2 'Instrument Serif', Georgia, serif", bg: "rgba(10,28,46,.96)", radius: 10 });
   EventKit.reveal();

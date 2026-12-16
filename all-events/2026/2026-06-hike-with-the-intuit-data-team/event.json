@@ -1,0 +1,74 @@
+{
+  "name": "Hike with the Intuit Data Team",
+  "description": "A relaxed hike with data folks at Torrey Pines.",
+  "story": "A relaxed hike at Torrey Pines with data folks from Intuit.\n\nNo dashboards and no deadlines, just blue sky, sandstone cliffs and good company by the ocean.",
+  "location": "Torrey Pines State Natural Reserve, San Diego, CA",
+  "date_start": "2026-06-26",
+  "date_end": "",
+  "type": "Hike",
+  "categories": [
+    "Hiking",
+    "Team",
+    "Outdoors"
+  ],
+  "tags": [
+    "hiking",
+    "intuit",
+    "data team",
+    "torrey pines",
+    "san diego",
+    "ocean",
+    "day hike"
+  ],
+  "cover": "images/photo-03.jpg",
+  "cover_focus": "50% 48%",
+  "hero": "images/photo-01.jpg",
+  "page": "index.html",
+  "closing": "Same trail, more data next time?",
+  "chapters": [
+    {
+      "id": "overlook",
+      "title": "The overlook",
+      "time": "9:46 AM",
+      "text": "Pines on the ridge, sandstone in the canyon and the Pacific all the way to the horizon."
+    },
+    {
+      "id": "team",
+      "title": "The whole team",
+      "time": "",
+      "text": "Down by the beach. Pick a question and the photo answers it."
+    }
+  ],
+  "media": [
+    {
+      "file": "images/photo-01.jpg",
+      "type": "photo",
+      "title": "Blue on blue",
+      "description": "Sky over ocean from the overlook, with the sandstone cliffs behind.",
+      "chapter": "overlook",
+      "time": "Jun 26, 9:46 AM",
+      "w": 2800,
+      "h": 1575
+    },
+    {
+      "file": "images/photo-02.jpg",
+      "type": "photo",
+      "title": "Closer to the cliffs",
+      "description": "White cap, red shirt and a very easy smile.",
+      "chapter": "overlook",
+      "time": "Jun 26, 9:46 AM",
+      "w": 2000,
+      "h": 1125
+    },
+    {
+      "file": "images/photo-03.jpg",
+      "type": "photo",
+      "title": "The whole team",
+      "description": "Twenty-two hikers together by the beach.",
+      "chapter": "team",
+      "time": "Jun 26",
+      "w": 2400,
+      "h": 1275
+    }
+  ]
+}

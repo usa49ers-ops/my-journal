@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T11:20:54",
+  "generated": "2026-12-15T16:55:01",
   "profile": {
     "name": "Subhash",
     "title": "Subhash's Journal",
@@ -7,11 +7,83 @@
     "photo": "profile/subhash.jpg",
     "collage": [
       {
-        "file": "all-events/2026/2026-09-camping-with-vijay-and-prasadee/images/photo-04.jpg",
-        "title": "Out in the golden hills",
-        "subtitle": "Camping with Vijay and Prasadee · Sep 2026",
+        "file": "all-events/2026/2026-01-thaipusam-in-the-bay-area/images/photo-03.jpg",
+        "title": "Lord Murugan",
+        "subtitle": "Thaipusam in the Bay Area · Jan 2026",
+        "w": 900,
+        "h": 1600,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-01-thaipusam-in-the-bay-area"
+      },
+      {
+        "file": "all-events/2026/2026-09-hike-to-mt-wilson/images/photo-04.jpg",
+        "title": "The view that made the climb worth it",
+        "subtitle": "Hike to Mt. Wilson · Sep 2026",
         "w": 1600,
         "h": 900,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-09-hike-to-mt-wilson"
+      },
+      {
+        "file": "all-events/2026/2026-12-santa-monica-visit/images/photo-04.jpg",
+        "title": "The sketch takes shape",
+        "subtitle": "Santa Monica Visit · Dec 2026",
+        "w": 1600,
+        "h": 900,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-12-santa-monica-visit"
+      },
+      {
+        "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-27.jpg",
+        "title": "A well-earned seat",
+        "subtitle": "Half Dome Hike with Lawyers · Sep 2024",
+        "w": 900,
+        "h": 1600,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2024-09-half-dome-hike-with-lawyers"
+      },
+      {
+        "file": "all-events/2026/2026-02-camping-with-inder-family-at-guajome/images/photo-02.jpg",
+        "title": "Getting the fire going",
+        "subtitle": "Camping with the Inder Family at Guajome Regional Park · Feb 2026",
+        "w": 900,
+        "h": 1600,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-02-camping-with-inder-family-at-guajome"
+      },
+      {
+        "file": "all-events/2026/2026-06-hike-with-the-intuit-data-team/images/photo-03.jpg",
+        "title": "The whole team",
+        "subtitle": "Hike with the Intuit Data Team · Jun 2026",
+        "w": 2400,
+        "h": 1275,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-06-hike-with-the-intuit-data-team"
+      },
+      {
+        "file": "all-events/2026/2026-09-camping-with-vijay-and-prasadee/images/photo-01.jpg",
+        "title": "Unloading at the campsite",
+        "subtitle": "Camping with Vijay and Prasadee · Sep 2026",
+        "w": 1600,
+        "h": 899,
         "focus": [
           0.5,
           0.4
@@ -29,82 +101,10 @@
           0.4
         ],
         "event": "2026-05-nehas-high-school-graduation"
-      },
-      {
-        "file": "all-events/2026/2026-11-yosemite-national-park/images/photo-09.jpg",
-        "title": "Among the giants",
-        "subtitle": "Yosemite National Park · Nov 2026",
-        "w": 900,
-        "h": 1600,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-11-yosemite-national-park"
-      },
-      {
-        "file": "all-events/2026/2026-04-mexico-city/images/photo-51.jpg",
-        "title": "Through the gate",
-        "subtitle": "Mexico City · Apr 2026",
-        "w": 900,
-        "h": 1600,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-04-mexico-city"
-      },
-      {
-        "file": "all-events/2026/2026-02-final-goodbye-to-our-snowy/images/photo-01.jpg",
-        "title": "Snowy",
-        "subtitle": "Final Goodbye to Our Snowy · Feb 2026",
-        "w": 1178,
-        "h": 1600,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-02-final-goodbye-to-our-snowy"
-      },
-      {
-        "file": "all-events/2025/2025-12-new-year-2026/images/photo-04.jpg",
-        "title": "Center stage",
-        "subtitle": "New Year 2026 · Dec 2025",
-        "w": 900,
-        "h": 1600,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2025-12-new-year-2026"
-      },
-      {
-        "file": "all-events/2026/2026-06-vishnu-graduation/images/photo-02.jpg",
-        "title": "On the big screen",
-        "subtitle": "Vishnu Graduation · Jun 2026",
-        "w": 1600,
-        "h": 900,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-06-vishnu-graduation"
-      },
-      {
-        "file": "all-events/2026/2026-01-nareshs-granddaughters-naming-ceremony/images/photo-03.jpg",
-        "title": "Hands up",
-        "subtitle": "Naresh's Granddaughter's Naming Ceremony · Jan 2026",
-        "w": 900,
-        "h": 1600,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-01-nareshs-granddaughters-naming-ceremony"
       }
     ]
   },
-  "event_count": 17,
+  "event_count": 19,
   "types": [
     "Birthday",
     "Camping",
@@ -146,6 +146,7 @@
     "2026",
     "58th",
     "adiyogi",
+    "alan manzagol",
     "amar",
     "anitha",
     "anup",
@@ -158,25 +159,31 @@
     "beach day",
     "berkeley",
     "birthday",
+    "cables",
     "campfire",
     "camping",
     "caricature",
+    "carol lee",
     "casa azul",
     "ceremony",
     "chapultepec",
+    "chris",
     "claremont colleges",
     "class of 2026",
+    "clouds rest",
     "cocktails",
     "coimbatore",
     "colleagues",
     "commencement",
     "concord",
+    "corina",
     "coronado",
     "curry village",
     "dad",
     "dance",
     "dance floor",
     "danville",
+    "data team",
     "day hike",
     "deepaka",
     "dhol",
@@ -188,6 +195,7 @@
     "ferris wheel",
     "fire pit",
     "foothill high",
+    "foreigner",
     "frida kahlo",
     "garden",
     "goodbye",
@@ -204,10 +212,13 @@
     "inder family",
     "india",
     "information sessions",
+    "intuit",
     "isha",
     "isha yoga center",
     "jaki",
     "john muir trail",
+    "kirk",
+    "lawyers",
     "lcpo",
     "live music",
     "los angeles",
@@ -227,6 +238,7 @@
     "mt wilson",
     "murugan",
     "museums",
+    "my team",
     "naming ceremony",
     "napa valley",
     "naresh",
@@ -236,6 +248,7 @@
     "nevada fall",
     "new year",
     "oak trees",
+    "ocean",
     "oceanside",
     "offsite",
     "orchard",
@@ -243,6 +256,7 @@
     "pacific park",
     "party",
     "pasta",
+    "peter",
     "pitzer college",
     "pizza",
     "pleasanton",
@@ -276,12 +290,14 @@
     "summit",
     "sunny day",
     "sunset",
+    "tabby",
     "team",
     "temple",
     "tent",
     "teotihuacan",
     "thai food",
     "thaipusam",
+    "torrey pines",
     "trail",
     "uc san diego",
     "ucsd",
@@ -1026,6 +1042,11 @@
         "coronado",
         "san diego",
         "team",
+        "my team",
+        "tabby",
+        "carol lee",
+        "corina",
+        "peter",
         "colleagues",
         "us and uk",
         "information sessions",
@@ -1036,9 +1057,55 @@
       ],
       "cover": "all-events/2026/2026-10-lcpo-offsite/images/photo-02.jpg",
       "page": "all-events/2026/2026-10-lcpo-offsite/index.html",
-      "photo_count": 8,
+      "photo_count": 10,
       "video_count": 4,
       "media": [
+        {
+          "file": "all-events/2026/2026-10-lcpo-offsite/images/photo-09.jpg",
+          "type": "photo",
+          "title": "My team",
+          "description": "Left to right: Subhash, Tabby, Carol Lee, Corina and Peter, at dusk by the bay.",
+          "chapter": "myteam",
+          "w": 2400,
+          "h": 1800,
+          "people": [
+            {
+              "name": "Subhash",
+              "x": 10.4,
+              "y": 35.6
+            },
+            {
+              "name": "Tabby",
+              "x": 31.2,
+              "y": 43.8
+            },
+            {
+              "name": "Carol Lee",
+              "x": 42.6,
+              "y": 41.8
+            },
+            {
+              "name": "Corina",
+              "x": 60.2,
+              "y": 35.4
+            },
+            {
+              "name": "Peter",
+              "x": 76.6,
+              "y": 25.2
+            }
+          ]
+        },
+        {
+          "file": "all-events/2026/2026-10-lcpo-offsite/images/photo-10.jpg",
+          "type": "photo",
+          "title": "Squeeze in",
+          "description": "My team again, shoulder to shoulder. I'm the one in the hat.",
+          "chapter": "myteam",
+          "collage": false,
+          "w": 386,
+          "h": 240
+        },
         {
           "file": "all-events/2026/2026-10-lcpo-offsite/images/photo-01.jpg",
           "type": "photo",
@@ -1166,6 +1233,12 @@
       ],
       "hero": "all-events/2026/2026-10-lcpo-offsite/images/photo-01.jpg",
       "chapters": [
+        {
+          "id": "myteam",
+          "title": "My Team",
+          "time": "",
+          "text": "This is my team."
+        },
         {
           "id": "beach",
           "title": "Beach Day",
@@ -1725,6 +1798,86 @@
         }
       ],
       "closing": "Congratulations to the happy couple, and thank you for a day we'll be talking about for years."
+    },
+    {
+      "id": "2026-06-hike-with-the-intuit-data-team",
+      "name": "Hike with the Intuit Data Team",
+      "folder": "all-events/2026/2026-06-hike-with-the-intuit-data-team/",
+      "description": "A relaxed hike with data folks at Torrey Pines.",
+      "story": "A relaxed hike at Torrey Pines with data folks from Intuit.\n\nNo dashboards and no deadlines, just blue sky, sandstone cliffs and good company by the ocean.",
+      "location": "Torrey Pines State Natural Reserve, San Diego, CA",
+      "date_range": {
+        "start": "2026-06-26",
+        "end": "2026-06-26"
+      },
+      "type": "Hike",
+      "categories": [
+        "Hiking",
+        "Team",
+        "Outdoors"
+      ],
+      "tags": [
+        "hiking",
+        "intuit",
+        "data team",
+        "torrey pines",
+        "san diego",
+        "ocean",
+        "day hike"
+      ],
+      "cover": "all-events/2026/2026-06-hike-with-the-intuit-data-team/images/photo-03.jpg",
+      "cover_focus": "50% 48%",
+      "page": "all-events/2026/2026-06-hike-with-the-intuit-data-team/index.html",
+      "photo_count": 3,
+      "video_count": 0,
+      "media": [
+        {
+          "file": "all-events/2026/2026-06-hike-with-the-intuit-data-team/images/photo-01.jpg",
+          "type": "photo",
+          "title": "Blue on blue",
+          "description": "Sky over ocean from the overlook, with the sandstone cliffs behind.",
+          "chapter": "overlook",
+          "time": "Jun 26, 9:46 AM",
+          "w": 2800,
+          "h": 1575
+        },
+        {
+          "file": "all-events/2026/2026-06-hike-with-the-intuit-data-team/images/photo-02.jpg",
+          "type": "photo",
+          "title": "Closer to the cliffs",
+          "description": "White cap, red shirt and a very easy smile.",
+          "chapter": "overlook",
+          "time": "Jun 26, 9:46 AM",
+          "w": 2000,
+          "h": 1125
+        },
+        {
+          "file": "all-events/2026/2026-06-hike-with-the-intuit-data-team/images/photo-03.jpg",
+          "type": "photo",
+          "title": "The whole team",
+          "description": "Twenty-two hikers together by the beach.",
+          "chapter": "team",
+          "time": "Jun 26",
+          "w": 2400,
+          "h": 1275
+        }
+      ],
+      "hero": "all-events/2026/2026-06-hike-with-the-intuit-data-team/images/photo-01.jpg",
+      "chapters": [
+        {
+          "id": "overlook",
+          "title": "The overlook",
+          "time": "9:46 AM",
+          "text": "Pines on the ridge, sandstone in the canyon and the Pacific all the way to the horizon."
+        },
+        {
+          "id": "team",
+          "title": "The whole team",
+          "time": "",
+          "text": "Down by the beach. Pick a question and the photo answers it."
+        }
+      ],
+      "closing": "Same trail, more data next time?"
     },
     {
       "id": "2026-06-vishnu-graduation",
@@ -5010,6 +5163,476 @@
         }
       ],
       "closing": "Eight days of silence, and a handful of friends for life. Thank you, Deepaka, Ravi and everyone in Samyama."
+    },
+    {
+      "id": "2024-09-half-dome-hike-with-lawyers",
+      "name": "Half Dome Hike with Lawyers",
+      "folder": "all-events/2024/2024-09-half-dome-hike-with-lawyers/",
+      "description": "No permit, three lawyers with extras, and a 70-degree climb up the cables of Half Dome.",
+      "story": "I drove to Yosemite from the Bay Area at 2 AM the night before, slept in the car, and got up at 5 AM to start this hike without a permit.\n\nFortunately, I found Chris, Alan Manzagol and Kirk on my way. I tagged along with these gentlemen and could use their extra permits.\n\nThe last part of Half Dome is all about climbing a 70-degree big rock, pulling yourself up with your upper body. Definitely challenging, but worth it once you reach the top.\n\nI had a good time with my lawyer friends, who also happened to be music fans, and big fans of the group Foreigner.\n\nLate that night, after a social drink with the lawyers, I drove down to Oakhurst for a short nap before starting the drive to San Diego.\n\nAnitha was kept in the dark the whole time. Otherwise she would not have let me go on this hike.",
+      "location": "Half Dome, Yosemite National Park, CA",
+      "date_range": {
+        "start": "2024-09-20",
+        "end": "2024-09-20"
+      },
+      "type": "Hike",
+      "categories": [
+        "Hiking",
+        "Friends",
+        "Outdoors"
+      ],
+      "tags": [
+        "half dome",
+        "yosemite",
+        "cables",
+        "lawyers",
+        "chris",
+        "alan manzagol",
+        "kirk",
+        "foreigner",
+        "clouds rest",
+        "nevada fall",
+        "day hike"
+      ],
+      "cover": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-18.jpg",
+      "cover_focus": "50% 45%",
+      "page": "all-events/2024/2024-09-half-dome-hike-with-lawyers/index.html",
+      "photo_count": 34,
+      "video_count": 4,
+      "media": [
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-01.jpg",
+          "type": "photo",
+          "title": "Still in the shade",
+          "description": "Looking back down the canyon, with the sun just reaching the far wall.",
+          "chapter": "approach",
+          "time": "8:02 AM",
+          "ft": 4719,
+          "w": 900,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-02.jpg",
+          "type": "photo",
+          "title": "Nevada Fall",
+          "description": "The second big waterfall on the way up.",
+          "chapter": "approach",
+          "time": "8:40 AM",
+          "ft": 5260,
+          "w": 900,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/videos/video-01.mp4",
+          "type": "video",
+          "title": "There it is",
+          "description": "The first good look at the dome, from the forest.",
+          "poster": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/video-01-poster.jpg",
+          "chapter": "approach",
+          "time": "10:38 AM",
+          "ft": 6980,
+          "w": 899,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-03.jpg",
+          "type": "photo",
+          "title": "Getting closer",
+          "description": "Half Dome over my shoulder.",
+          "chapter": "approach",
+          "time": "11:40 AM",
+          "ft": 7698,
+          "w": 900,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-04.jpg",
+          "type": "photo",
+          "title": "Four on the trail",
+          "description": "Me and my new lawyer friends, with Clouds Rest behind us.",
+          "chapter": "approach",
+          "w": 1200,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-05.jpg",
+          "type": "photo",
+          "title": "Clouds Rest",
+          "description": "Bare granite and blue sky across the valley.",
+          "chapter": "approach",
+          "time": "11:43 AM",
+          "ft": 7788,
+          "w": 1600,
+          "h": 900
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-06.jpg",
+          "type": "photo",
+          "title": "The high country",
+          "description": "The Sierra peaks, off in the distance.",
+          "chapter": "approach",
+          "time": "11:44 AM",
+          "ft": 7789,
+          "w": 1600,
+          "h": 900
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-07.jpg",
+          "type": "photo",
+          "title": "That is where we are going",
+          "description": "The thin line up the rock is people.",
+          "chapter": "base",
+          "time": "12:37 PM",
+          "ft": 8430,
+          "w": 1600,
+          "h": 900
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-08.jpg",
+          "type": "photo",
+          "title": "Ready",
+          "description": "Last flat ground for a while.",
+          "chapter": "base",
+          "time": "12:40 PM",
+          "ft": 8433,
+          "w": 900,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-09.jpg",
+          "type": "photo",
+          "title": "Arms up",
+          "description": "They will be needed shortly.",
+          "chapter": "base",
+          "time": "12:40 PM",
+          "ft": 8433,
+          "w": 1600,
+          "h": 900
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-10.jpg",
+          "type": "photo",
+          "title": "Gloves in hand",
+          "description": "The cables are steel, so the gloves matter.",
+          "chapter": "base",
+          "time": "12:47 PM",
+          "ft": 8391,
+          "w": 900,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-11.jpg",
+          "type": "photo",
+          "title": "Hands on hips",
+          "description": "Pretending to be calm.",
+          "chapter": "base",
+          "time": "12:47 PM",
+          "ft": 8390,
+          "w": 900,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-12.jpg",
+          "type": "photo",
+          "title": "Where the cables start",
+          "description": "Two steel cables, straight up.",
+          "chapter": "base",
+          "w": 1200,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/videos/video-02-1.mp4",
+          "type": "video",
+          "title": "On the cables (part 1 of 3)",
+          "description": "One wooden plank at a time.",
+          "poster": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/video-02-1-poster.jpg",
+          "chapter": "cables",
+          "time": "12:59 PM",
+          "ft": 8427,
+          "w": 899,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/videos/video-02-2.mp4",
+          "type": "video",
+          "title": "On the cables (part 2 of 3)",
+          "description": "A look around at the view, then back to the rock.",
+          "poster": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/video-02-2-poster.jpg",
+          "chapter": "cables",
+          "time": "12:59 PM",
+          "ft": 8427,
+          "w": 899,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/videos/video-02-3.mp4",
+          "type": "video",
+          "title": "On the cables (part 3 of 3)",
+          "description": "Hands in the air, with the whole rock still above.",
+          "poster": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/video-02-3-poster.jpg",
+          "chapter": "cables",
+          "time": "12:59 PM",
+          "ft": 8427,
+          "w": 899,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-13.jpg",
+          "type": "photo",
+          "title": "Looking up",
+          "description": "Posts, planks and a lot of sky.",
+          "chapter": "cables",
+          "w": 1200,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-14.jpg",
+          "type": "photo",
+          "title": "Steel and granite",
+          "description": "All you have to hold on to.",
+          "chapter": "cables",
+          "w": 1200,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-15.jpg",
+          "type": "photo",
+          "title": "Resting spot",
+          "description": "A quick selfie on the slope.",
+          "chapter": "cables",
+          "time": "1:10 PM",
+          "ft": 8462,
+          "w": 1600,
+          "h": 900
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-16.jpg",
+          "type": "photo",
+          "title": "Still smiling",
+          "description": "With the next climber right above me.",
+          "chapter": "cables",
+          "time": "1:10 PM",
+          "ft": 8463,
+          "w": 1600,
+          "h": 900
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-17.jpg",
+          "type": "photo",
+          "title": "Looking down",
+          "description": "The way back, seen from the cables.",
+          "chapter": "cables",
+          "w": 1200,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-18.jpg",
+          "type": "photo",
+          "title": "We made it",
+          "description": "The whole team on top of Half Dome. My T-shirt says “Talk data to me.”",
+          "chapter": "summit",
+          "w": 1600,
+          "h": 1382
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-19.jpg",
+          "type": "photo",
+          "title": "Tree pose",
+          "description": "Me, on one leg, a very long way above the valley.",
+          "chapter": "summit",
+          "w": 1200,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-20.jpg",
+          "type": "photo",
+          "title": "Victory",
+          "description": "One of my lawyer friends, resting his case.",
+          "chapter": "summit",
+          "time": "1:57 PM",
+          "ft": 8849,
+          "w": 2400,
+          "h": 1350
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-21.jpg",
+          "type": "photo",
+          "title": "The edge",
+          "description": "A row of hikers along the top of the cliff.",
+          "chapter": "summit",
+          "time": "1:57 PM",
+          "ft": 8846,
+          "w": 2400,
+          "h": 1350
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-22.jpg",
+          "type": "photo",
+          "title": "Holding it",
+          "description": "Same pose, same rock.",
+          "chapter": "summit",
+          "w": 1200,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-23.jpg",
+          "type": "photo",
+          "title": "The drop",
+          "description": "How far down it goes.",
+          "chapter": "summit",
+          "w": 1200,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-24.jpg",
+          "type": "photo",
+          "title": "The Visor",
+          "description": "The ledge that sticks out over the valley.",
+          "chapter": "summit",
+          "w": 1200,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-25.jpg",
+          "type": "photo",
+          "title": "Handstand",
+          "description": "Someone went one better than my tree pose.",
+          "chapter": "summit",
+          "w": 1200,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-26.jpg",
+          "type": "photo",
+          "title": "Yosemite Valley",
+          "description": "The whole valley, from the top.",
+          "chapter": "summit",
+          "time": "1:59 PM",
+          "ft": 8841,
+          "w": 900,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-27.jpg",
+          "type": "photo",
+          "title": "A well-earned seat",
+          "description": "Boots on granite, taking it in.",
+          "chapter": "summit",
+          "time": "1:59 PM",
+          "ft": 8840,
+          "w": 900,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-28.jpg",
+          "type": "photo",
+          "title": "Quiet corner",
+          "description": "Plenty of room up here.",
+          "chapter": "summit",
+          "time": "1:59 PM",
+          "ft": 8840,
+          "w": 900,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-29.jpg",
+          "type": "photo",
+          "title": "Lunch with a view",
+          "description": "Yellow rice and a wooden spoon.",
+          "chapter": "summit",
+          "time": "2:05 PM",
+          "ft": 8823,
+          "w": 900,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-30.jpg",
+          "type": "photo",
+          "title": "Two of the three",
+          "description": "My lawyer friends at the top.",
+          "chapter": "summit",
+          "w": 1600,
+          "h": 1200
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-31.jpg",
+          "type": "photo",
+          "title": "Back to the cables",
+          "description": "Two of the team, about to start down.",
+          "chapter": "down",
+          "time": "2:15 PM",
+          "ft": 8823,
+          "w": 900,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-32.jpg",
+          "type": "photo",
+          "title": "Mount Starr King",
+          "description": "A pointed dome, all on its own.",
+          "chapter": "down",
+          "time": "2:41 PM",
+          "ft": 8443,
+          "w": 1600,
+          "h": 900
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-33.jpg",
+          "type": "photo",
+          "title": "Late light",
+          "description": "The river slides over smooth granite above Vernal Fall.",
+          "chapter": "down",
+          "time": "5:51 PM",
+          "ft": 5179,
+          "w": 1200,
+          "h": 1600
+        },
+        {
+          "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-34.jpg",
+          "type": "photo",
+          "title": "The footbridge",
+          "description": "Nearly done, and still walking tall.",
+          "chapter": "down",
+          "time": "6:29 PM",
+          "ft": 4416,
+          "w": 900,
+          "h": 1600
+        }
+      ],
+      "hero": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-18.jpg",
+      "chapters": [
+        {
+          "id": "approach",
+          "title": "The approach",
+          "time": "8:02 AM to noon",
+          "text": "No permit, and a long way up. Somewhere along the trail I met three lawyers with permits to spare."
+        },
+        {
+          "id": "base",
+          "title": "The foot of the dome",
+          "time": "12:37 to 12:47 PM",
+          "text": "From here you can see the whole problem: one big rock, and a line of very small people going up it."
+        },
+        {
+          "id": "cables",
+          "title": "The cables",
+          "time": "12:59 to 1:10 PM",
+          "text": "The last part of Half Dome is all about climbing a 70-degree big rock, pulling yourself up with your upper body. Definitely challenging."
+        },
+        {
+          "id": "summit",
+          "title": "The top",
+          "time": "1:57 to 2:15 PM",
+          "text": "Worth every pull."
+        },
+        {
+          "id": "down",
+          "title": "Back down",
+          "time": "2:15 to 6:29 PM",
+          "text": "The same cables in reverse, then the long walk to the valley floor."
+        }
+      ],
+      "closing": "Case closed."
     }
   ]
 }
