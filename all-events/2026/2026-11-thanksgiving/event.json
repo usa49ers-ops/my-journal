@@ -1,0 +1,149 @@
+{
+  "name": "Thanksgiving",
+  "description": "Thanksgiving night with family and friends: photos by the Christmas tree, a fire pit on the patio, and a long table of food and pie.",
+  "story": "We spent Thanksgiving evening with family and friends.\n\nThe Christmas tree was already up, so everyone took their turn in front of it. The men took their chairs out to the fire pit, and the kitchen island filled up with trays of food.\n\nIt ended the way it should: with a cake that said Happy Thanksgiving, and pumpkin and pecan pie.",
+  "location": "San Diego, CA",
+  "date_start": "2026-11-26",
+  "date_end": "",
+  "type": "Celebration",
+  "categories": [
+    "Family",
+    "Friends",
+    "Festival"
+  ],
+  "tags": [
+    "thanksgiving",
+    "family",
+    "friends",
+    "vishnu",
+    "sohan",
+    "anitha",
+    "fire pit",
+    "pie",
+    "dinner",
+    "san diego",
+    "pankaj",
+    "bindu",
+    "ambika",
+    "vishal",
+    "neil",
+    "neha"
+  ],
+  "cover": "images/photo-02.jpg",
+  "cover_focus": "50% 18%",
+  "hero": "images/photo-01.jpg",
+  "page": "index.html",
+  "closing": "Grateful for all of you.",
+  "chapters": [
+    {
+      "id": "tree",
+      "title": "By the tree",
+      "time": "8:47 to 8:59 PM",
+      "text": "The tree was already up, so everyone took a turn in front of it."
+    },
+    {
+      "id": "fire",
+      "title": "Round the fire",
+      "time": "8:51 PM",
+      "text": "Out on the patio, the chairs went in a circle."
+    },
+    {
+      "id": "table",
+      "title": "The table",
+      "time": "9:07 to 10:01 PM",
+      "text": "Dinner first, then cake and pie."
+    }
+  ],
+  "media": [
+    {
+      "file": "images/photo-01.jpg",
+      "type": "photo",
+      "title": "The four of us",
+      "description": "Vishnu, Anitha, me and Sohan in front of the Christmas tree.",
+      "chapter": "tree",
+      "time": "Nov 26, 8:47 PM",
+      "w": 934,
+      "h": 2000
+    },
+    {
+      "file": "images/photo-02.jpg",
+      "type": "photo",
+      "title": "Neil and Neha join in",
+      "description": "Vishnu, Neil, Anitha, me, Sohan and Neha in front of the Christmas tree.",
+      "chapter": "tree",
+      "time": "Nov 26, 8:47 PM",
+      "w": 934,
+      "h": 2000
+    },
+    {
+      "file": "images/photo-03.jpg",
+      "type": "photo",
+      "title": "Around the fire pit",
+      "description": "The men pull their chairs around the fire pit, with the fireplace going behind them.",
+      "chapter": "fire",
+      "time": "Nov 26, 8:51 PM",
+      "w": 2000,
+      "h": 934
+    },
+    {
+      "file": "images/photo-04.jpg",
+      "type": "photo",
+      "title": "Two dads in the middle",
+      "description": "Ambika and Bindu on the left, then Bindu's dad and Pankaj's dad in the middle, and Pankaj and Vishal on the right, by the tree.",
+      "chapter": "tree",
+      "time": "Nov 26, 8:53 PM",
+      "w": 2000,
+      "h": 934
+    },
+    {
+      "file": "images/photo-05.jpg",
+      "type": "photo",
+      "title": "Pankaj and Bindu",
+      "description": "Pankaj and Bindu by the tree: she in teal and black, he in a tan suede jacket.",
+      "chapter": "tree",
+      "time": "Nov 26, 8:58 PM",
+      "w": 1500,
+      "h": 2000
+    },
+    {
+      "file": "images/photo-06.jpg",
+      "type": "photo",
+      "title": "A family of four",
+      "description": "Pankaj, Bindu, Ambika and Vishal by the Christmas tree.",
+      "chapter": "tree",
+      "time": "Nov 26, 8:59 PM",
+      "w": 1500,
+      "h": 2000
+    },
+    {
+      "file": "images/photo-07.jpg",
+      "type": "photo",
+      "title": "The spread",
+      "description": "Trays of curry, rice and vegetables down the kitchen island, with poinsettias and roses.",
+      "chapter": "table",
+      "time": "Nov 26, 9:07 PM",
+      "w": 1500,
+      "h": 2000
+    },
+    {
+      "file": "images/photo-08.jpg",
+      "type": "photo",
+      "title": "Happy Thanksgiving!",
+      "description": "A chocolate cake that says it all, beside a vase of orange roses.",
+      "chapter": "table",
+      "time": "Nov 26, 10:01 PM",
+      "w": 2000,
+      "h": 1973
+    },
+    {
+      "file": "images/photo-09.jpg",
+      "type": "photo",
+      "title": "Pies for dessert",
+      "description": "The cake with a pumpkin pie, a pecan pie, a white sheet cake and coffee.",
+      "chapter": "table",
+      "time": "Nov 26, 10:01 PM",
+      "w": 2000,
+      "h": 934
+    }
+  ]
+}

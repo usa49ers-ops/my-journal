@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diwali at Rajesh's Home</title>
+<!--
+  Style: a retro firecracker-box label. Hot pink, marigold, parrot green and royal blue, sunburst rays,
+  an ornate double border, a "Deepavali Special" ribbon and small print. Eleven clay lamps light up,
+  one for each photo, and the sparkler section has a dark patch you can write on with a sparkler.
+  Text and captions come from event.json (edit it, then run python3 build_journal.py).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#d4126f;--mari:#ffb703;--green:#14924a;--blue:#1d3b9a;--cream:#fff4d6;--ink:#2a0d24;--night:#160a1e;
+  --disp:"Rozha One",Georgia,serif;--pad:clamp(18px,5vw,64px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--pink);color:var(--ink);font:400 17px/1.65 Karla,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:var(--disp);font-weight:400;line-height:1;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}img{display:block}figure{margin:0}
+:focus-visible{outline:3px solid var(--mari);outline-offset:3px}
+[data-k]{cursor:zoom-in}
+.wrap{max-width:1140px;margin:0 auto;padding:clamp(48px,7vw,96px) var(--pad)}
+.rays{background:repeating-conic-gradient(from 0deg at 50% 46%,var(--c1) 0 7.5deg,var(--c2) 7.5deg 15deg)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+/* ---------- the box label ---------- */
+.label{position:relative;padding:clamp(10px,2vw,22px);background:var(--mari)}
+.label .box{position:relative;border:6px double var(--ink);outline:3px solid var(--cream);outline-offset:-14px;--c1:#ff5c8a;--c2:var(--pink);overflow:hidden}
+.label .box::before,.label .box::after{content:"";position:absolute;width:64px;height:64px;border-radius:50%;background:radial-gradient(circle,var(--mari) 0 9px,var(--green) 9px 15px,var(--cream) 15px 19px,var(--blue) 19px 26px,transparent 27px);z-index:2}
+.label .box::before{top:-22px;left:-22px}.label .box::after{bottom:-22px;right:-22px}
+.back{position:absolute;top:22px;left:26px;z-index:3;color:var(--cream);font-weight:700;text-decoration:none;background:var(--ink);padding:6px 14px;border-radius:999px;font-size:.9rem}
+.back:hover{background:var(--blue)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:clamp(20px,4vw,56px);padding:clamp(76px,9vw,110px) clamp(22px,5vw,70px) clamp(40px,6vw,76px)}
+.ribbon{display:inline-block;background:var(--green);color:var(--cream);font:700 .82rem/1 Karla,sans-serif;letter-spacing:.22em;text-transform:uppercase;padding:10px 26px;clip-path:polygon(0 0,100% 0,94% 50%,100% 100%,0 100%,6% 50%);margin-bottom:18px}
+.hero h1{font-size:clamp(3rem,8.4vw,6.8rem);color:var(--cream);text-shadow:4px 4px 0 var(--ink),-1px -1px 0 var(--ink),1px -1px 0 var(--ink),-1px 1px 0 var(--ink)}
+.hero h1 span{display:block;color:var(--mari);font-size:.52em;margin-top:.12em}
+.hero .lead{margin-top:20px;background:var(--cream);padding:14px 18px;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);max-width:34rem;font-size:1.05rem}
+.small{margin-top:18px;color:var(--cream);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;display:flex;flex-wrap:wrap;gap:6px 18px}
+.small b{color:var(--mari)}
+.medal{position:relative;aspect-ratio:1;border-radius:50%;padding:clamp(10px,1.6vw,18px);background:conic-gradient(var(--mari) 0 25%,var(--green) 0 50%,var(--mari) 0 75%,var(--green) 0);
+  -webkit-mask:radial-gradient(circle,#000 66%,transparent 66.5%),repeating-conic-gradient(#000 0 5deg,transparent 5deg 10deg);mask:radial-gradient(circle,#000 66%,transparent 66.5%),repeating-conic-gradient(#000 0 5deg,transparent 5deg 10deg);-webkit-mask-composite:source-over}
+.medal img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;border-radius:50%;border:5px solid var(--cream)}
+.fuse{margin-top:24px;display:inline-flex;align-items:center;gap:10px;font:700 1rem Karla,sans-serif;background:var(--ink);color:var(--mari);border:2px solid var(--mari);padding:12px 22px;border-radius:999px;cursor:pointer}
+.fuse:hover{background:var(--blue)}
+#burst{position:absolute;inset:0;pointer-events:none;z-index:2;width:100%;height:100%}
+
+/* ---------- story ---------- */
+.story{background:var(--cream);border-top:6px double var(--ink);border-bottom:6px double var(--ink)}
+.story .wrap{max-width:780px;font-size:1.2rem}
+.story p+p{margin-top:1em}
+.story p:first-child::first-letter{font-family:var(--disp);float:left;font-size:4.4em;line-height:.8;padding:.08em .1em 0 0;color:var(--pink)}
+
+/* ---------- eleven lamps ---------- */
+.lamps{background:var(--night);color:var(--cream);text-align:center}
+.lamps h2{font-size:clamp(2.2rem,5vw,3.6rem);color:var(--mari)}
+.lamps p{margin:12px auto 0;max-width:36rem;opacity:.85}
+.row-lamps{margin-top:40px;display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(8px,2vw,22px)}
+.lamp{position:relative;width:clamp(58px,8vw,84px);aspect-ratio:1/1.25;background:none;border:0;padding:0;cursor:pointer}
+.lamp svg{width:100%;height:100%;overflow:visible}
+.lamp .flame{transform-origin:50% 100%;transform:scale(0);transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+.lamp .glow{opacity:0;transition:opacity .6s}
+.lamp.lit .flame{transform:scale(1);animation:flick 1.6s ease-in-out infinite alternate}
+.lamp.lit .glow{opacity:1}
+.lamp:hover .flame{transform:scale(1.15)}
+@keyframes flick{0%{transform:scale(1) rotate(-3deg)}50%{transform:scale(1.08,.94) rotate(2deg)}100%{transform:scale(.96,1.06) rotate(-1deg)}}
+@media (prefers-reduced-motion:reduce){.lamp.lit .flame{animation:none}}
+
+/* ---------- chapters as box labels ---------- */
+.ch{position:relative;--c1:var(--a);--c2:var(--b)}
+.ch.puja{--a:#ffc533;--b:var(--mari);--bg:var(--mari);--tag:var(--pink)}
+.ch.colors{--a:#2a8f5a;--b:var(--green);--bg:var(--green);--tag:var(--mari)}
+.ch.sparklers{--a:#26174a;--b:var(--night);--bg:var(--night);--tag:var(--pink)}
+.ch .head{background:var(--cream);border:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink);padding:clamp(18px,3vw,30px);max-width:620px;margin:0 auto 46px;text-align:center;position:relative}
+.ch .head .t{display:inline-block;background:var(--tag);color:var(--cream);font-weight:700;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;padding:6px 16px;margin-bottom:12px}
+.ch .head h2{font-size:clamp(2.2rem,5.4vw,3.9rem)}
+.ch .head p{margin-top:10px}
+.row{display:flex;gap:clamp(14px,2.6vw,30px);margin-bottom:clamp(14px,2.6vw,30px);align-items:flex-start}
+.ph{min-width:0;background:var(--cream);padding:10px 10px 14px;border:2px solid var(--ink);box-shadow:6px 6px 0 rgba(0,0,0,.55)}
+.ph:nth-child(odd){transform:rotate(-.8deg)}.ph:nth-child(even){transform:rotate(.9deg)}
+.ph img{width:100%;height:auto;background:#ddd}
+.ph figcaption{padding-top:10px;line-height:1.4;font-size:.95rem}
+.ph figcaption b{display:block;font-family:var(--disp);font-weight:400;font-size:1.35rem;color:var(--pink)}
+.ph figcaption span{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;opacity:.65}
+
+/* write with a sparkler */
+.pad{position:relative;margin:0 auto 46px;max-width:920px;height:clamp(200px,30vw,300px);border:3px solid var(--mari);border-radius:6px;background:radial-gradient(ellipse at 50% 120%,#3b1a4f,#0b0512 70%);overflow:hidden;touch-action:none;cursor:crosshair}
+.pad canvas{position:absolute;inset:0;width:100%;height:100%}
+.pad .hint{position:absolute;inset:auto 0 14px;text-align:center;color:var(--cream);opacity:.75;font-size:.95rem;pointer-events:none;transition:opacity .6s}
+.pad.used .hint{opacity:0}
+
+/* ---------- footer ---------- */
+.end{background:var(--blue);color:var(--cream);text-align:center;border-top:6px double var(--ink)}
+.end h2{font-size:clamp(2.6rem,7vw,5rem);color:var(--mari);text-shadow:3px 3px 0 var(--ink)}
+.end nav{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.end nav a{color:var(--ink);background:var(--mari);text-decoration:none;font-weight:700;padding:9px 18px;border:2px solid var(--ink)}
+.end nav a:hover{background:var(--cream)}
+.chips{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.chips a{color:var(--cream);font-size:.85rem;text-decoration:none;border:1px solid rgba(255,244,214,.5);padding:4px 12px;border-radius:999px}
+.chips a:hover{background:var(--pink)}
+
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr;padding-top:84px}
+  .medal{max-width:340px;width:100%;margin:0 auto;order:-1}
+  .row{flex-direction:column}.row .ph{flex:none!important;width:100%}
+  .ph:nth-child(n){transform:none}
+}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../../../journal.js"></script>
+<script src="../../../assets/event-kit.js"></script>
+<script>
+const K = EventKit.init();
+if (K) {
+  const { e, esc, src } = K, k = m => K.order.indexOf(m);
+  const heroM = e.media.find(m => m.file === K.hero) || e.media[0];
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const n = e.media.length;
+
+  const lampSvg = `<svg viewBox="0 0 80 100" aria-hidden="true">
+    <circle class="glow" cx="40" cy="42" r="34" fill="url(#g)"/>
+    <path class="flame" d="M40 20c7 12 9 18 9 24a9 9 0 0 1-18 0c0-6 2-12 9-24z" fill="#ffb703"/>
+    <path class="flame" d="M40 32c3 6 4 9 4 12a4 4 0 0 1-8 0c0-3 1-6 4-12z" fill="#fff4d6"/>
+    <path d="M6 56h68c-3 18-17 28-34 28S9 74 6 56z" fill="#b5532a"/><path d="M6 56h68l-4 6H10z" fill="#d9773f"/>
+    <path d="M18 70c7 4 37 4 44 0" stroke="#ffb703" stroke-width="2.5" fill="none" stroke-dasharray="3 4"/></svg>`;
+
+  const photo = m => `<figure class="ph reveal" style="flex:${(K.ratio(m) * 10).toFixed(2)} 1 0"><div data-k="${k(m)}" tabindex="0" role="button" aria-label="Open photo: ${esc(m.title)}"><img src="${src(m.file)}" width="${m.w}" height="${m.h}" alt="${esc(m.description)}" loading="lazy"></div>
+    <figcaption><b>${esc(m.title)}</b>${esc(m.description)}<br><span>${esc(m.time || "")}</span></figcaption></figure>`;
+  const rowsOf = a => { let h = ""; for (let i = 0; i < a.length; i += 2) h += `<div class="row">${a.slice(i, i + 2).map(photo).join("")}</div>`; return h; };
+  const chapter = c => `<section class="ch rays ${esc(c.id)}" id="${esc(c.id)}"><div class="wrap">
+    <header class="head reveal"><div class="t">${esc(c.time)}</div><h2>${esc(c.title)}</h2><p>${esc(c.text)}</p></header>
+    ${c.id === "sparklers" ? `<div class="pad reveal" id="pad" aria-label="A dark patch to draw on with a sparkler"><canvas></canvas><p class="hint">Move your finger or mouse here to write with a sparkler</p></div>` : ""}
+    ${rowsOf(c.items)}</div></section>`;
+  const [t1, t2] = e.name.split(/ at /);
+
+  document.getElementById("app").innerHTML = `
+  <header class="label"><div class="box rays">
+    <canvas id="burst"></canvas>
+    <a class="back" href="${K.home}">← Back to the journal</a>
+    <div class="hero">
+      <div><div class="ribbon">Deepavali Special</div>
+        <h1>${esc(t1)}<span>at ${esc(t2 || "")}</span></h1>
+        <p class="lead">${esc(e.description)}</p>
+        <p class="small"><span>Lit on <b>${esc(K.longDate)}</b></span><span>Contents: <b>${n} photographs</b></span>${e.location ? `<span>Packed in <b>${esc(e.location)}</b></span>` : ""}</p>
+        <button class="fuse" type="button" id="fuse">✦ Light the fuse</button></div>
+      <figure class="medal" data-k="${k(heroM)}" tabindex="0" role="button" aria-label="Open photo: ${esc(heroM.title)}"><img src="${src(heroM.file)}" width="${heroM.w}" height="${heroM.h}" alt="${esc(heroM.description)}"></figure>
+    </div></div></header>
+  <section class="story"><div class="wrap reveal">${K.paras.map(p => `<p>${esc(p)}</p>`).join("")}</div></section>
+  <svg width="0" height="0" style="position:absolute"><defs><radialGradient id="g"><stop offset="0" stop-color="#ffb703" stop-opacity=".55"/><stop offset="1" stop-color="#ffb703" stop-opacity="0"/></radialGradient></defs></svg>
+  <section class="lamps"><div class="wrap">
+    <h2 class="reveal">${n} lamps, one for each photo</h2><p class="reveal">They light up as you scroll. Tap a lamp to see its photo.</p>
+    <div class="row-lamps">${K.order.map((m, i) => `<button type="button" class="lamp" data-k="${i}" aria-label="Lamp ${i + 1}: open the photo ${esc(m.title)}">${lampSvg}</button>`).join("")}</div></div></section>
+  ${K.chapters.map(chapter).join("")}
+  <footer class="end"><div class="wrap"><h2>${esc(e.closing)}</h2>
+    <nav>${K.prev ? `<a href="${src(K.prev.page)}">Earlier: ${esc(K.prev.name)}</a>` : ""}<a href="${K.home}">Back to the journal</a>${K.next ? `<a href="${src(K.next.page)}">Next: ${esc(K.next.name)}</a>` : ""}</nav>
+    <div class="chips">${K.chipLinks().map(c => `<a href="${c.href}">${esc(c.label)}</a>`).join("")}</div></div></footer>`;
+
+  /* lamps light one after another when the row comes into view */
+  const lamps = [...document.querySelectorAll(".lamp")];
+  new IntersectionObserver((ents, ob) => ents.forEach(x => { if (x.isIntersecting) { lamps.forEach((l, i) => setTimeout(() => l.classList.add("lit"), reduce ? 0 : 180 * i)); ob.disconnect(); } }), { threshold: .4 }).observe(document.querySelector(".row-lamps"));
+
+  /* sparks: one small particle system shared by the fuse burst and the sparkler pad */
+  function sparks(canvas) {
+    const ctx = canvas.getContext("2d"); let P = [], run = false;
+    const size = () => { const r = canvas.getBoundingClientRect(), d = devicePixelRatio || 1; canvas.width = r.width * d; canvas.height = r.height * d; ctx.setTransform(d, 0, 0, d, 0, 0); };
+    size(); addEventListener("resize", size);
+    const cols = ["#ffb703", "#fff4d6", "#ffd166", "#ff7aa8", "#ffffff"];
+    function tick() {
+      const r = canvas.getBoundingClientRect(); ctx.clearRect(0, 0, r.width, r.height);
+      ctx.globalCompositeOperation = "lighter";
+      P = P.filter(p => (p.life -= p.decay) > 0);
+      for (const p of P) { p.vy += .06; p.x += p.vx; p.y += p.vy; ctx.strokeStyle = p.c; ctx.globalAlpha = p.life; ctx.lineWidth = 2.4; ctx.shadowBlur = 8; ctx.shadowColor = "#ffb703";
+        ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(p.x - p.vx * 4.5, p.y - p.vy * 4.5); ctx.stroke(); }
+      ctx.shadowBlur = 0; ctx.globalAlpha = 1; ctx.globalCompositeOperation = "source-over";
+      if (P.length) requestAnimationFrame(tick); else run = false;
+    }
+    return (x, y, count, speed) => {
+      for (let i = 0; i < count; i++) { const a = Math.random() * 6.283, s = Math.random() * speed;
+        P.push({ x, y, vx: Math.cos(a) * s, vy: Math.sin(a) * s - speed * .2, life: 1, decay: .01 + Math.random() * .022, c: cols[i % cols.length] }); }
+      if (!run) { run = true; requestAnimationFrame(tick); }
+    };
+  }
+  const burstC = document.getElementById("burst"), burst = sparks(burstC);
+  document.getElementById("fuse").addEventListener("click", () => {
+    const r = burstC.getBoundingClientRect();
+    [[.25, .3], [.75, .25], [.5, .55], [.15, .7], [.85, .65]].forEach(([fx, fy], i) =>
+      setTimeout(() => burst(r.width * fx, r.height * fy, reduce ? 40 : 140, 7), reduce ? 0 : i * 260));
+  });
+  const pad = document.getElementById("pad");
+  if (pad) {
+    const fire = sparks(pad.querySelector("canvas"));
+    const at = ev => { const r = pad.getBoundingClientRect(); return [ev.clientX - r.left, ev.clientY - r.top]; };
+    pad.addEventListener("pointermove", ev => { pad.classList.add("used"); const [x, y] = at(ev); fire(x, y, 14, 3.6); });
+    pad.addEventListener("pointerdown", ev => { pad.classList.add("used"); const [x, y] = at(ev); fire(x, y, 40, 4.5); });
+  }
+
+  document.querySelectorAll("[data-k]").forEach(t => t.addEventListener("keydown", ev => { if (t.tagName !== "BUTTON" && (ev.key === "Enter" || ev.key === " ")) { ev.preventDefault(); t.click(); } }));
+  EventKit.lightbox(K, { accent: "#ffb703", font: "Karla, system-ui, sans-serif", titleFont: '400 1.8rem/1.1 "Rozha One", Georgia, serif', bg: "rgba(22,10,30,.97)", radius: 0 });
+  EventKit.reveal();
+}
+</script>
+</body>
+</html>

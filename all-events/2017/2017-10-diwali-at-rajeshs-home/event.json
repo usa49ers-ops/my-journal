@@ -1,0 +1,161 @@
+{
+  "name": "Diwali at Rajesh's Home",
+  "description": "Diwali night at Rajesh's home: a puja table for Lakshmi, the brightest silks of the year, and sparklers by the fireplace.",
+  "story": "We spent Diwali night at Rajesh's home.\n\nThe puja table was ready for Lakshmi: a coconut on the kalash, fruit, and plates of sweets and savories.\n\nEveryone came in their most colorful clothes: peacock blue, turmeric yellow, red silk woven with gold. And after the photos, out came the sparklers.",
+  "location": "San Diego, CA",
+  "date_start": "2017-10-19",
+  "date_end": "",
+  "type": "Celebration",
+  "categories": [
+    "Festival",
+    "Friends"
+  ],
+  "tags": [
+    "diwali",
+    "deepavali",
+    "rajesh",
+    "puja",
+    "lakshmi",
+    "sparklers",
+    "sarees",
+    "silk",
+    "san diego"
+  ],
+  "cover": "images/photo-11.jpg",
+  "cover_focus": "50% 35%",
+  "hero": "images/photo-11.jpg",
+  "page": "index.html",
+  "closing": "Happy Diwali.",
+  "chapters": [
+    {
+      "id": "puja",
+      "title": "The puja table",
+      "time": "6:38 PM",
+      "text": "Lakshmi's place, set before the guests arrived."
+    },
+    {
+      "id": "colors",
+      "title": "Everyone in color",
+      "time": "7:48 to 8:47 PM",
+      "text": "Peacock blue, sky blue, yellow, and red silk woven with gold."
+    },
+    {
+      "id": "sparklers",
+      "title": "Sparklers",
+      "time": "9:08 to 9:13 PM",
+      "text": "Then everyone lit a sparkler, by the fireplace and all together."
+    }
+  ],
+  "media": [
+    {
+      "file": "images/photo-01.jpg",
+      "type": "photo",
+      "title": "Ready for Lakshmi",
+      "description": "The puja table: two little Lakshmi idols, a coconut on the kalash, fruit, and trays of sweets and savories.",
+      "chapter": "puja",
+      "time": "Oct 19, 6:38 PM",
+      "w": 2000,
+      "h": 1500
+    },
+    {
+      "file": "images/photo-02.jpg",
+      "type": "photo",
+      "title": "Peacock blue, twice",
+      "description": "A couple in matching peacock blue: his silk kurta and her saree, under the tinsel.",
+      "chapter": "colors",
+      "time": "Oct 19, 7:48 PM",
+      "w": 2000,
+      "h": 1325
+    },
+    {
+      "file": "images/photo-03.jpg",
+      "type": "photo",
+      "title": "Sky-blue silk",
+      "description": "A smiling couple, she in a sky-blue saree with a gold border.",
+      "chapter": "colors",
+      "time": "Oct 19, 7:51 PM",
+      "w": 1325,
+      "h": 2000
+    },
+    {
+      "file": "images/photo-04.jpg",
+      "type": "photo",
+      "title": "Red and gold",
+      "description": "A couple by the fireplace, she in a red silk saree woven with gold.",
+      "chapter": "colors",
+      "time": "Oct 19, 8:47 PM",
+      "w": 2000,
+      "h": 1325
+    },
+    {
+      "file": "images/photo-05.jpg",
+      "type": "photo",
+      "title": "The whole saree",
+      "description": "The same couple, with all of the red and gold in view.",
+      "chapter": "colors",
+      "time": "Oct 19, 8:47 PM",
+      "w": 1325,
+      "h": 2000
+    },
+    {
+      "file": "images/photo-06.jpg",
+      "type": "photo",
+      "title": "Three smiles",
+      "description": "A friend in a peacock-blue saree joins them.",
+      "chapter": "colors",
+      "time": "Oct 19, 8:47 PM",
+      "w": 2000,
+      "h": 1325
+    },
+    {
+      "file": "images/photo-07.jpg",
+      "type": "photo",
+      "title": "First sparklers",
+      "description": "A couple by the stone wall, she in bright yellow, both holding sparklers.",
+      "chapter": "sparklers",
+      "time": "Oct 19, 9:08 PM",
+      "w": 1325,
+      "h": 2000
+    },
+    {
+      "file": "images/photo-08.jpg",
+      "type": "photo",
+      "title": "Sparks fly",
+      "description": "The couple in red and gold light theirs.",
+      "chapter": "sparklers",
+      "time": "Oct 19, 9:09 PM",
+      "w": 1325,
+      "h": 2000
+    },
+    {
+      "file": "images/photo-09.jpg",
+      "type": "photo",
+      "title": "Writing with light",
+      "description": "Sparklers waving, barefoot on the tiles.",
+      "chapter": "sparklers",
+      "time": "Oct 19, 9:09 PM",
+      "w": 1325,
+      "h": 2000
+    },
+    {
+      "file": "images/photo-10.jpg",
+      "type": "photo",
+      "title": "Laughing at the sparks",
+      "description": "Still going, and still laughing.",
+      "chapter": "sparklers",
+      "time": "Oct 19, 9:09 PM",
+      "w": 1325,
+      "h": 2000
+    },
+    {
+      "file": "images/photo-11.jpg",
+      "type": "photo",
+      "title": "All the sparklers together",
+      "description": "Eight friends in their brightest sarees touch sparklers together over a little potted plant.",
+      "chapter": "sparklers",
+      "time": "Oct 19, 9:13 PM",
+      "w": 2000,
+      "h": 1325
+    }
+  ]
+}

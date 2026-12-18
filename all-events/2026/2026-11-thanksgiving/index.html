@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thanksgiving</title>
+<!--
+  Style: the Thanksgiving table. A cranberry gingham tablecloth, a handwritten place card, and a pie
+  whose slices are the photos of the night: lift a slice to see it. A menu card lists the evening,
+  and each part of the night is served as a course on butter-cream linen with falling maple leaves.
+  Text and captions come from event.json (edit it, then run python3 build_journal.py).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Work+Sans:wght@400;600&family=Homemade+Apple&display=swap" rel="stylesheet">
+<style>
+:root{--pumpkin:#d6651d;--cran:#8c1d30;--sage:#6f8250;--cream:#f8eedb;--crust:#c08445;--walnut:#3a2416;--ink:#2e1d12;
+  --disp:"Playfair Display",Georgia,serif;--hand:"Homemade Apple",cursive;--pad:clamp(18px,5vw,64px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.7 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:var(--disp);font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}img{display:block}figure{margin:0}
+:focus-visible{outline:3px solid var(--pumpkin);outline-offset:3px}
+[data-k]{cursor:zoom-in}
+.wrap{max-width:1120px;margin:0 auto;padding:clamp(52px,7vw,96px) var(--pad)}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+/* ---------- the table ---------- */
+.table{position:relative;background-color:#f4e6cf;
+  background-image:linear-gradient(90deg,rgba(140,29,48,.55) 50%,transparent 50%),linear-gradient(rgba(140,29,48,.55) 50%,transparent 50%);
+  background-size:56px 56px;overflow:hidden}
+.table::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 60% 50%,transparent 30%,rgba(40,15,10,.45));pointer-events:none}
+.back{position:absolute;top:20px;left:22px;z-index:3;color:var(--cream);background:var(--walnut);text-decoration:none;font-weight:600;font-size:.9rem;padding:7px 15px;border-radius:999px}
+.back:hover{background:var(--cran)}
+.hero{position:relative;z-index:1;display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(18px,4vw,60px);align-items:center;max-width:1240px;margin:0 auto;padding:clamp(80px,9vw,120px) var(--pad) clamp(50px,7vw,90px)}
+.card{background:var(--cream);padding:clamp(22px,3vw,38px);border-radius:4px;box-shadow:0 18px 40px rgba(30,10,5,.45);transform:rotate(-2.5deg);position:relative}
+.card::before{content:"";position:absolute;left:50%;top:-14px;width:84px;height:28px;margin-left:-42px;background:rgba(214,101,29,.35);transform:rotate(3deg)}
+.card .who{font-family:var(--hand);color:var(--cran);font-size:clamp(1rem,1.8vw,1.25rem)}
+.card h1{font-size:clamp(2.8rem,6.6vw,5.4rem);color:var(--walnut);margin:12px 0 4px}
+.card .lead{margin-top:14px;font-size:1.05rem}
+.card .when{margin-top:16px;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--pumpkin);font-weight:600}
+.pie-wrap{position:relative;text-align:center}
+.pie{width:min(100%,560px);height:auto;overflow:visible;filter:drop-shadow(0 22px 26px rgba(30,10,5,.5))}
+.slice{cursor:pointer;transition:transform .35s cubic-bezier(.3,1.5,.5,1)}
+.slice:hover,.slice:focus-visible{transform:translate(var(--dx),var(--dy))}
+.slice:focus-visible{outline:none}.slice:focus-visible path.edge{stroke:var(--pumpkin);stroke-width:6}
+@media (prefers-reduced-motion:reduce){.slice{transition:none}}
+.pie-note{position:relative;z-index:1;margin-top:10px;display:inline-block;background:var(--cream);font-family:var(--hand);color:var(--cran);font-size:.95rem;padding:8px 16px;border-radius:3px;transform:rotate(1.5deg)}
+
+/* ---------- story ---------- */
+.story .wrap{max-width:760px;font-size:1.2rem}
+.story p+p{margin-top:1em}
+.story p:first-child{font-family:var(--disp);font-style:italic;font-size:1.6rem;line-height:1.35;color:var(--cran)}
+
+/* ---------- menu card ---------- */
+.menu{background:var(--sage)}
+.menu .m{max-width:620px;margin:0 auto;background:var(--cream);padding:clamp(28px,5vw,56px);border:1px solid var(--crust);outline:1px solid var(--crust);outline-offset:-10px;text-align:center;box-shadow:0 16px 34px rgba(20,30,10,.35)}
+.menu .m h2{font-size:clamp(2rem,4.4vw,3rem);font-style:italic;font-weight:500}
+.menu .m .sub{margin-top:6px;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--pumpkin)}
+.menu ol{list-style:none;margin:28px 0 0;padding:0;text-align:left}
+.menu li a{display:flex;align-items:baseline;gap:10px;padding:10px 0;color:var(--ink);text-decoration:none}
+.menu li a:hover .name{color:var(--cran)}
+.menu .course{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sage);min-width:5.6em}
+.menu .name{font-family:var(--disp);font-size:1.3rem}
+.menu .dots{flex:1;border-bottom:2px dotted var(--crust);transform:translateY(-5px)}
+.menu .tm{font-size:.9rem;color:var(--pumpkin);font-weight:600;white-space:nowrap}
+
+/* ---------- courses ---------- */
+.course-sec{position:relative}
+.course-sec:nth-of-type(even){background:#f2e2c4}
+.head{text-align:center;max-width:640px;margin:0 auto 44px}
+.head .t{font-family:var(--hand);color:var(--pumpkin);font-size:1.05rem}
+.head h2{font-size:clamp(2.3rem,5.4vw,3.9rem);color:var(--walnut);margin-top:8px}
+.head p{margin-top:10px}
+.leaf{width:34px;height:34px;margin:0 auto 10px;display:block}
+.row{display:flex;gap:clamp(14px,2.6vw,28px);margin-bottom:clamp(14px,2.6vw,28px);align-items:flex-start}
+.ph{min-width:0}
+.row.solo{justify-content:center}.row.solo .ph{flex:0 1 460px!important}
+.ph img{width:100%;height:auto;border-radius:6px;box-shadow:0 10px 24px rgba(58,36,22,.25);background:#e8d8bd}
+.ph figcaption{padding:12px 4px 0;line-height:1.45;font-size:.95rem}
+.ph figcaption b{display:block;font-family:var(--disp);font-size:1.3rem;color:var(--cran)}
+.ph figcaption span{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--pumpkin)}
+
+/* falling leaves along the edges, only where there is room */
+.fall{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.fall i{position:absolute;top:-40px;width:22px;height:22px;opacity:.55;animation:drop linear infinite;background:var(--c);
+  -webkit-mask:var(--leaf) center/contain no-repeat;mask:var(--leaf) center/contain no-repeat}
+@keyframes drop{to{transform:translate(var(--x),110vh) rotate(540deg)}}
+@media (prefers-reduced-motion:reduce),(max-width:900px){.fall{display:none}}
+main{position:relative;z-index:1}
+
+/* ---------- footer ---------- */
+.end{background:var(--walnut);color:var(--cream);text-align:center}
+.end h2{font-family:var(--hand);font-weight:400;font-size:clamp(1.8rem,4.6vw,3rem);color:#f5b77a;line-height:1.5}
+.end nav{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.end nav a{color:var(--walnut);background:var(--cream);text-decoration:none;font-weight:600;padding:9px 18px;border-radius:999px}
+.end nav a:hover{background:#f5b77a}
+.chips{margin-top:24px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.chips a{color:var(--cream);font-size:.85rem;text-decoration:none;border:1px solid rgba(248,238,219,.4);padding:4px 12px;border-radius:999px}
+.chips a:hover{background:var(--cran)}
+
+@media (max-width:780px){
+  .hero{grid-template-columns:1fr;padding-top:76px}
+  .card{transform:rotate(-1.5deg)}
+  .row{flex-direction:column}.row .ph,.row.solo .ph{flex:none!important;width:100%}
+  .menu .course{display:none}
+}
+</style>
+</head>
+<body>
+<div class="fall" aria-hidden="true"></div>
+<main id="app"></main>
+<script src="../../../journal.js"></script>
+<script src="../../../assets/event-kit.js"></script>
+<script>
+const K = EventKit.init();
+if (K) {
+  const { e, esc, src } = K, k = m => K.order.indexOf(m);
+  const LEAF = "M16 1l3 7 6-3-2 7 7 1-5 5 4 6-7-1-1 7-4-5-1 6-1-6-4 5-1-7-7 1 4-6-5-5 7-1-2-7 6 3z";
+  const leafSvg = c => `<svg class="leaf" viewBox="0 0 32 32" aria-hidden="true"><path d="${LEAF}" fill="${c}"/><path d="M16 14v17" stroke="${c}" stroke-width="1.6"/></svg>`;
+
+  /* the pie: one slice per photo, each photo clipped to its wedge */
+  const N = K.order.length, R = 200, step = 360 / N, rad = a => (a - 90) * Math.PI / 180;
+  const pt = (a, r) => [(Math.cos(rad(a)) * r).toFixed(1), (Math.sin(rad(a)) * r).toFixed(1)];
+  const slices = K.order.map((m, i) => {
+    const a0 = i * step, a1 = a0 + step, mid = a0 + step / 2, [x0, y0] = pt(a0, R), [x1, y1] = pt(a1, R), [cx, cy] = pt(mid, R * .55), [dx, dy] = pt(mid, 16);
+    const d = `M0 0L${x0} ${y0}A${R} ${R} 0 0 1 ${x1} ${y1}Z`;
+    return `<g class="slice" style="--dx:${dx}px;--dy:${dy}px" data-k="${i}" tabindex="0" role="button" aria-label="Slice ${i + 1}: open the photo ${esc(m.title)}">
+      <clipPath id="w${i}"><path d="${d}"/></clipPath>
+      <image href="${src(m.file)}" x="${cx - 125}" y="${cy - 125}" width="250" height="250" preserveAspectRatio="xMidYMid slice" clip-path="url(#w${i})"/>
+      <path class="edge" d="${d}" fill="none" stroke="#f3d9a6" stroke-width="4" stroke-linejoin="round"/></g>`;
+  }).join("");
+  const crimps = Array.from({ length: 40 }, (_, i) => { const [x, y] = pt(i * 9, R + 12); return `<circle cx="${x}" cy="${y}" r="13"/>`; }).join("");
+  const pie = `<svg class="pie" viewBox="-250 -250 500 500" role="group" aria-label="A pie with ${N} slices, one for each photo">
+    <circle r="244" fill="#f8eedb" stroke="#d9c7a5" stroke-width="3"/><circle r="232" fill="none" stroke="#e6d6b6" stroke-width="2"/>
+    <g fill="#c08445" stroke="#a3692f" stroke-width="2">${crimps}</g><circle r="${R + 6}" fill="#b3743a"/>${slices}</svg>`;
+
+  const photo = m => `<figure class="ph reveal" style="flex:${(K.ratio(m) * 10).toFixed(2)} 1 0"><div data-k="${k(m)}" tabindex="0" role="button" aria-label="Open photo: ${esc(m.title)}"><img src="${src(m.file)}" width="${m.w}" height="${m.h}" alt="${esc(m.description)}" loading="lazy"></div>
+    <figcaption><b>${esc(m.title)}</b>${esc(m.description)}<br><span>${esc(m.time || "")}</span></figcaption></figure>`;
+  const rowsOf = a => { let h = ""; for (let i = 0; i < a.length; i += 2) { const r = a.slice(i, i + 2); h += `<div class="row${r.length === 1 && K.ratio(r[0]) < 1.2 ? " solo" : ""}">${r.map(photo).join("")}</div>`; } return h; };
+  const COURSES = ["First course", "Second course", "Dessert"], LEAFC = ["#d6651d", "#8c1d30", "#6f8250"];
+  const course = (c, i) => `<section class="course-sec" id="${esc(c.id)}"><div class="wrap">
+    <header class="head reveal">${leafSvg(LEAFC[i % 3])}<div class="t">${esc(COURSES[i] || "And more")} · ${esc(c.time)}</div><h2>${esc(c.title)}</h2><p>${esc(c.text)}</p></header>${rowsOf(c.items)}</div></section>`;
+
+  document.getElementById("app").innerHTML = `
+  <header class="table"><a class="back" href="${K.home}">← Back to the journal</a>
+    <div class="hero">
+      <div class="card"><div class="who">A seat at the table, ${esc(K.longDate)}</div><h1>${esc(e.name)}</h1><p class="lead">${esc(e.description)}</p>${e.location ? `<p class="when">${esc(e.location)}</p>` : ""}</div>
+      <div class="pie-wrap">${pie}<div class="pie-note">Lift a slice: every one is a photo</div></div>
+    </div></header>
+  <section class="story"><div class="wrap reveal">${K.paras.map(p => `<p>${esc(p)}</p>`).join("")}</div></section>
+  <section class="menu"><div class="wrap"><div class="m reveal"><h2>Tonight's menu</h2><div class="sub">${esc(K.longDate)}</div>
+    <ol>${K.chapters.map((c, i) => `<li><a href="#${esc(c.id)}"><span class="course">${esc(COURSES[i] || "")}</span><span class="name">${esc(c.title)}</span><span class="dots"></span><span class="tm">${esc(c.time)}</span></a></li>`).join("")}</ol></div></div></section>
+  ${K.chapters.map(course).join("")}
+  <footer class="end"><div class="wrap"><h2>${esc(e.closing)}</h2>
+    <nav>${K.prev ? `<a href="${src(K.prev.page)}">Earlier: ${esc(K.prev.name)}</a>` : ""}<a href="${K.home}">Back to the journal</a>${K.next ? `<a href="${src(K.next.page)}">Next: ${esc(K.next.name)}</a>` : ""}</nav>
+    <div class="chips">${K.chipLinks().map(c => `<a href="${c.href}">${esc(c.label)}</a>`).join("")}</div></div></footer>`;
+
+  /* a few maple leaves drifting down the page edges */
+  const fall = document.querySelector(".fall"), leafUrl = `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='${LEAF}'/></svg>`)}")`;
+  fall.style.setProperty("--leaf", leafUrl);
+  fall.innerHTML = Array.from({ length: 10 }, (_, i) => { const left = i % 2 ? 92 + Math.random() * 6 : 1 + Math.random() * 6;
+    return `<i style="left:${left.toFixed(1)}%;--c:${LEAFC[i % 3]};--x:${(Math.random() * 80 - 40).toFixed(0)}px;animation-duration:${(14 + Math.random() * 12).toFixed(1)}s;animation-delay:-${(Math.random() * 20).toFixed(1)}s"></i>`; }).join("");
+
+  document.querySelectorAll("[data-k]").forEach(t => t.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); t.dispatchEvent(new MouseEvent("click", { bubbles: true })); } }));
+  EventKit.lightbox(K, { accent: "#d6651d", font: '"Work Sans", system-ui, sans-serif', titleFont: '700 1.8rem/1.1 "Playfair Display", Georgia, serif', bg: "rgba(42,24,14,.97)", radius: 6 });
+  EventKit.reveal();
+}
+</script>
+</body>
+</html>
