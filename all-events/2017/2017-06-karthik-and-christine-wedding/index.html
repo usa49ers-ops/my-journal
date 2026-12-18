@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karthik and Christine Wedding</title>
+<!--
+  Style: silk and zari. A woven maroon silk ground, gold temple borders like a Kanjeevaram saree,
+  and each part of the day as a saree panel in its own color: kumkum red, turmeric, peacock blue.
+  "Threads of the day": one silk thread for each saree color in the photos; pull one to see it worn.
+  Text and captions come from event.json (edit it, then run python3 build_journal.py).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Mulish:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--maroon:#5c0f22;--red:#9e1b32;--tur:#e5a11a;--peacock:#13284f;--zari:#d9ad55;--cream:#fbf3e4;--ink:#2a1414;
+  --disp:"Gloock",Georgia,serif;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--maroon);color:var(--cream);font:400 17px/1.7 Mulish,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:var(--disp);font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(2.3rem,5vw,4rem)}
+p{margin:0;text-wrap:pretty}img{display:block}figure{margin:0}
+:focus-visible{outline:3px solid var(--zari);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:clamp(56px,8vw,104px) var(--pad)}
+[data-k]{cursor:zoom-in}
+/* woven silk: fine warp and weft */
+.silk{background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(0,0,0,.08) 0 1px,transparent 1px 3px),linear-gradient(115deg,rgba(255,255,255,.07),transparent 40%,rgba(255,255,255,.05) 70%,transparent)}
+/* zari temple border */
+.zari{height:46px;background:var(--zari);background-image:linear-gradient(var(--zari) 0 6px,transparent 6px calc(100% - 6px),var(--zari) calc(100% - 6px)),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='46'%3E%3Cpath d='M0 40L18 8L36 40Z' fill='%238a5a12'/%3E%3Cpath d='M8 40L18 22L28 40Z' fill='%23f3d58e'/%3E%3Ccircle cx='18' cy='13' r='2' fill='%23f3d58e'/%3E%3C/svg%3E");background-repeat:repeat-x;background-position:0 0,0 0}
+.zari.flip{transform:scaleY(-1)}
+
+.back{position:absolute;z-index:5;left:var(--pad);top:62px;color:var(--cream);font-weight:700;text-decoration:none;font-size:15px;border:1px solid rgba(217,173,85,.6);padding:6px 14px;border-radius:99px}
+.back:hover{background:var(--zari);color:var(--ink)}
+.hero{position:relative}
+.hero .in{max-width:1240px;margin:0 auto;padding:clamp(100px,10vw,130px) var(--pad) clamp(48px,6vw,80px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(3rem,6.8vw,6rem);color:var(--zari)}
+.hero h1 span{display:block;font-size:.5em;color:var(--cream)}
+.hero .lead{font-size:1.2rem;max-width:30ch;margin-top:22px}
+.hero .when{margin-top:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px;color:var(--zari)}
+.couple{border:10px solid var(--zari);outline:2px solid var(--zari);outline-offset:6px;background:#000}
+.couple img{width:100%;height:auto}
+
+/* threads */
+.threads{background:#3e0916}
+.threads .head p{opacity:.85}
+.loom{display:grid;gap:6px;margin-top:28px}
+.loom button{position:relative;display:block;width:100%;height:26px;border:0;padding:0;cursor:pointer;border-radius:13px;transition:height .25s,transform .25s;background:var(--c);box-shadow:inset 0 -6px 8px rgba(0,0,0,.25),inset 0 5px 6px rgba(255,255,255,.22)}
+.loom button::after{content:"";position:absolute;inset:0;border-radius:inherit;background:repeating-linear-gradient(100deg,rgba(255,255,255,.12) 0 2px,transparent 2px 7px)}
+.loom button span{position:absolute;z-index:1;left:18px;top:50%;translate:0 -50%;font-weight:700;font-size:15px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6);opacity:0;transition:opacity .2s;white-space:nowrap}
+.loom button:hover,.loom button:focus-visible{height:46px;transform:translateX(14px)}
+.loom button:hover span,.loom button:focus-visible span{opacity:1}
+
+/* chapters, each a saree panel */
+.panel .head{max-width:40rem;margin-bottom:clamp(28px,4vw,48px)}
+.head .t{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px;color:var(--zari)}
+.head p{font-size:1.15rem;margin-top:10px}
+.sangeet{background-color:#43235f}.bay{background-color:#0c5470}.sunset{background-color:#9c3f2c}
+.ceremony{background-color:var(--red)}
+.afternoon{background-color:var(--tur);color:var(--ink)}.afternoon .head .t{color:#6e1010}
+.evening{background-color:var(--peacock)}
+.row{display:flex;gap:clamp(14px,2vw,24px);align-items:flex-start;margin-bottom:clamp(18px,3vw,32px)}
+.ph{min-width:0}
+.ph img,.ph video{display:block;width:100%;height:auto;border:5px solid var(--zari);background:#000}
+.ph figcaption{padding-top:10px;line-height:1.45;font-size:15px}.ph figcaption b{display:block;font:400 1.3rem/1.2 var(--disp)}.ph figcaption span{opacity:.7;font-size:13px}
+
+.story{background:var(--cream);color:var(--ink)}
+.story .wrap{max-width:52rem}
+.story p{font-size:1.2rem}.story p+p{margin-top:1em}.story p:first-child{font:400 clamp(1.8rem,3.4vw,2.6rem)/1.2 var(--disp);color:var(--red)}
+
+.end{text-align:center}
+.end nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;margin:28px 0 22px}.end a{color:var(--zari);text-underline-offset:4px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;font-size:15px}.chips a{color:#f0c9cf}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.reveal.in{opacity:1;transform:none}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}.row{flex-direction:column}.row .ph{width:100%}.loom button:hover,.loom button:focus-visible{transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.loom button{transition:none}.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script src="../../../journal.js"></script>
+<script src="../../../assets/event-kit.js"></script>
+<script>
+const K = EventKit.init();
+if (K) {
+  const { e, esc, src } = K, k = m => K.order.indexOf(m);
+  const heroM = e.media.find(m => m.file === K.hero);
+  const byTitle = t => e.media.find(m => m.title === t) || e.media[0];
+
+  /* one thread per saree color seen in the photos, and where to find it */
+  const threads = [["#c8331f", "Kumkum red", "Silk and smiles"], ["#f2b71b", "Turmeric yellow", "Five more sarees"], ["#d63b7a", "Rani pink", "Silk and smiles"],
+    ["#e8734a", "Coral", "Five more sarees"], ["#efe3c6", "Ivory and gold", "Five more sarees"], ["#6a2a7c", "Purple", "Silk and smiles"],
+    ["#1a8a99", "Peacock teal", "Ten sarees in the sun"], ["#9cc21f", "Parrot green", "Ten sarees in the sun"], ["#f59a1c", "Marigold", "Ten sarees in the sun"],
+    ["#a0177a", "Magenta", "Still dressed up"], ["#2c8a7e", "Sea green", "Still dressed up"], ["#1c2350", "Midnight blue", "Still dressed up"], ["#e2c36a", "Gold turban", "Karthik and Christine"], ["#f0b323", "Mango yellow, pink border", "The two of us"], ["#0f8a8a", "Bay teal", "A row of sarees"], ["#c0306a", "Sunset rose", "Sarees at sunset"]];
+
+  const photo = m => m.type === "video" ? `<figure class="ph reveal" style="flex:${(K.ratio(m) * 10).toFixed(2)} 1 0"><video src="${src(m.file)}" poster="${src(m.poster)}" width="${m.w}" height="${m.h}" controls playsinline preload="none" aria-label="${esc(m.description)}"></video>
+    <figcaption><b>${esc(m.title)}</b>${esc(m.description)}<br><span>${esc(m.time || "")}</span></figcaption></figure>` : `<figure class="ph reveal" style="flex:${(K.ratio(m) * 10).toFixed(2)} 1 0"><div data-k="${k(m)}" tabindex="0" role="button" aria-label="Open photo: ${esc(m.title)}"><img src="${src(m.file)}" width="${m.w}" height="${m.h}" alt="${esc(m.description)}" loading="lazy"></div>
+    <figcaption><b>${esc(m.title)}</b>${esc(m.description)}<br><span>${esc(m.time || "")}</span></figcaption></figure>`;
+  /* two photos to a row, so each row fills the width at one height */
+  const rowsOf = a => { let h = ""; for (let i = 0; i < a.length; i += 2) h += `<div class="row">${a.slice(i, i + 2).map(photo).join("")}</div>`; return h; };
+  const panel = c => `<div class="zari" aria-hidden="true"></div><section class="panel silk ${esc(c.id)}" id="${esc(c.id)}"><div class="wrap">
+    <header class="head reveal"><div class="t">${esc(c.time)}</div><h2>${esc(c.title)}</h2><p>${esc(c.text)}</p></header>${rowsOf(c.items.filter(m => m !== heroM))}</div></section>`;
+  const [first, second] = e.name.replace(/ Wedding$/, "").split(/ and /);
+
+  document.getElementById("app").innerHTML = `
+  <header class="hero silk"><div class="zari" aria-hidden="true"></div>
+    <a class="back" href="${K.home}">← Back to the journal</a>
+    <div class="in"><div><h1>${esc(first)} <span>and</span> ${esc(second || "")}</h1><p class="lead">${esc(e.description)}</p><p class="when">${esc(K.longDate)}${e.location ? " · " + esc(e.location) : ""}</p></div>
+      <figure class="couple" data-k="${k(heroM)}" tabindex="0" role="button" aria-label="Open photo: ${esc(heroM.title)}"><img src="${src(heroM.file)}" width="${heroM.w}" height="${heroM.h}" alt="${esc(heroM.description)}"></figure></div></header>
+  <section class="story"><div class="wrap reveal">${K.paras.map(p => `<p>${esc(p)}</p>`).join("")}</div></section>
+  <div class="zari" aria-hidden="true"></div>
+  <section class="threads silk"><div class="wrap"><header class="head reveal"><div class="t">Threads of the day</div><h2>Every color in the room</h2><p>One silk thread for each saree color over the two days. Pull a thread to see it being worn.</p></header>
+    <div class="loom reveal">${threads.map(([c, n, t]) => `<button type="button" style="--c:${c}" data-k="${k(byTitle(t))}" aria-label="${esc(n)}: open the photo ${esc(t)}"><span>${esc(n)} · ${esc(t)}</span></button>`).join("")}</div></div></section>
+  ${K.chapters.map(panel).join("")}
+  <div class="zari" aria-hidden="true"></div>
+  <footer class="end silk"><div class="wrap"><h2>${esc(e.closing)}</h2>
+    <nav>${K.prev ? `<a href="${src(K.prev.page)}">Earlier: ${esc(K.prev.name)}</a>` : ""}<a href="${K.home}">Back to the journal</a>${K.next ? `<a href="${src(K.next.page)}">Next: ${esc(K.next.name)}</a>` : ""}</nav>
+    <div class="chips">${K.chipLinks().map(c => `<a href="${c.href}">${esc(c.label)}</a>`).join("")}</div></div></footer>`;
+
+  const vids = [...document.querySelectorAll("video")];
+  vids.forEach(v => v.addEventListener("play", () => vids.forEach(o => o !== v && o.pause())));
+  document.querySelectorAll("[data-k]").forEach(t => t.addEventListener("keydown", ev => { if (t.tagName !== "BUTTON" && (ev.key === "Enter" || ev.key === " ")) { ev.preventDefault(); t.click(); } }));
+  EventKit.lightbox(K, { accent: "#d9ad55", font: "Mulish, system-ui, sans-serif", titleFont: '400 1.7rem/1.15 Gloock, Georgia, serif', bg: "rgba(40,6,14,.97)", radius: 0 });
+  EventKit.reveal();
+}
+</script>
+</body>
+</html>

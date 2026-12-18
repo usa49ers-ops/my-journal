@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T06:32:37",
+  "generated": "2026-12-18T07:06:40",
   "profile": {
     "name": "Subhash",
     "title": "Subhash's Journal",
@@ -7,47 +7,11 @@
     "photo": "profile/subhash.jpg",
     "collage": [
       {
-        "file": "all-events/2025/2025-12-isha-samyama-program/images/photo-05.jpg",
-        "title": "Eight days later",
-        "subtitle": "Isha - Samyama Program · Dec 2025",
-        "w": 1600,
-        "h": 900,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2025-12-isha-samyama-program"
-      },
-      {
-        "file": "all-events/2026/2026-11-yosemite-national-park/images/photo-25.jpg",
-        "title": "The view down the canyon",
-        "subtitle": "Yosemite National Park · Nov 2026",
-        "w": 1600,
-        "h": 900,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-11-yosemite-national-park"
-      },
-      {
-        "file": "all-events/2026/2026-02-final-goodbye-to-our-snowy/images/photo-01.jpg",
-        "title": "Snowy",
-        "subtitle": "Final Goodbye to Our Snowy · Feb 2026",
-        "w": 1178,
-        "h": 1600,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-02-final-goodbye-to-our-snowy"
-      },
-      {
-        "file": "all-events/2026/2026-06-hike-with-the-intuit-data-team/images/photo-02.jpg",
-        "title": "Closer to the cliffs",
+        "file": "all-events/2026/2026-06-hike-with-the-intuit-data-team/images/photo-01.jpg",
+        "title": "Blue on blue",
         "subtitle": "Hike with the Intuit Data Team · Jun 2026",
-        "w": 2000,
-        "h": 1125,
+        "w": 2800,
+        "h": 1575,
         "focus": [
           0.5,
           0.4
@@ -55,10 +19,46 @@
         "event": "2026-06-hike-with-the-intuit-data-team"
       },
       {
-        "file": "all-events/2026/2026-04-mexico-city/images/photo-39.jpg",
-        "title": "El Caballito",
-        "subtitle": "Mexico City · Apr 2026",
+        "file": "all-events/2026/2026-08-maya-rao-wedding/images/photo-02.jpg",
+        "title": "Front-row seats",
+        "subtitle": "Maya Rao's Wedding · Aug 2026",
+        "w": 1600,
+        "h": 900,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-08-maya-rao-wedding"
+      },
+      {
+        "file": "all-events/2026/2026-05-mochas-entry-into-our-life/images/photo-11.jpg",
+        "title": "Two pups",
+        "subtitle": "Mocha's Entry into Our Life · May 2026",
         "w": 900,
+        "h": 1600,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-05-mochas-entry-into-our-life"
+      },
+      {
+        "file": "all-events/2026/2026-11-diwali-dance-at-intuit/images/photo-01.jpg",
+        "title": "Strike a pose",
+        "subtitle": "Diwali Dance at Intuit · Nov 2026",
+        "w": 2400,
+        "h": 1800,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-11-diwali-dance-at-intuit"
+      },
+      {
+        "file": "all-events/2026/2026-04-mexico-city/images/photo-01.jpg",
+        "title": "Love is in the air",
+        "subtitle": "Mexico City · Apr 2026",
+        "w": 1200,
         "h": 1600,
         "focus": [
           0.5,
@@ -67,44 +67,44 @@
         "event": "2026-04-mexico-city"
       },
       {
-        "file": "all-events/2026/2026-11-diwali-dance-at-intuit/images/photo-03.jpg",
-        "title": "Sticks low",
-        "subtitle": "Diwali Dance at Intuit · Nov 2026",
-        "w": 2400,
-        "h": 1350,
+        "file": "all-events/2026/2026-11-subhash-58th-birthday/images/photo-13.jpg",
+        "title": "Beanie selfie",
+        "subtitle": "Subhash's 58th Birthday · Nov 2026",
+        "w": 0,
+        "h": 0,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2026-11-diwali-dance-at-intuit"
+        "event": "2026-11-subhash-58th-birthday"
       },
       {
-        "file": "all-events/2025/2025-11-787-deodar-housewarming/images/photo-17.jpg",
-        "title": "Bowing down",
-        "subtitle": "787 Deodar Housewarming · Nov 2025",
-        "w": 1800,
-        "h": 841,
+        "file": "all-events/2026/2026-05-nehas-high-school-graduation/images/photo-09.jpg",
+        "title": "Surrounded by love",
+        "subtitle": "Neha's High School Graduation · May 2026",
+        "w": 1600,
+        "h": 1200,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2025-11-787-deodar-housewarming"
+        "event": "2026-05-nehas-high-school-graduation"
       },
       {
-        "file": "all-events/2026/2026-06-vishnu-graduation/images/photo-15.jpg",
-        "title": "Deep in thought",
-        "subtitle": "Vishnu Graduation · Jun 2026",
-        "w": 1305,
-        "h": 1800,
+        "file": "all-events/2026/2026-01-thaipusam-in-the-bay-area/images/photo-06.jpg",
+        "title": "9.2 miles done",
+        "subtitle": "Thaipusam in the Bay Area · Jan 2026",
+        "w": 900,
+        "h": 1600,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2026-06-vishnu-graduation"
+        "event": "2026-01-thaipusam-in-the-bay-area"
       }
     ]
   },
-  "event_count": 21,
+  "event_count": 22,
   "types": [
     "Birthday",
     "Camping",
@@ -174,6 +174,7 @@
     "ceremony",
     "chapultepec",
     "chris",
+    "christine",
     "claremont colleges",
     "class of 2026",
     "clouds rest",
@@ -186,6 +187,7 @@
     "coronado",
     "curry village",
     "dad",
+    "damodar uncle",
     "dance",
     "dance floor",
     "dandiya",
@@ -232,6 +234,7 @@
     "jaki",
     "jim",
     "john muir trail",
+    "karthik",
     "kelly",
     "kirk",
     "lawyers",
@@ -249,6 +252,7 @@
     "mexico",
     "mexico city",
     "mirror lake",
+    "mission valley",
     "mist trail",
     "mocha",
     "morning walk",
@@ -257,6 +261,7 @@
     "museums",
     "my team",
     "naming ceremony",
+    "nandini nadig",
     "napa valley",
     "naresh",
     "national park",
@@ -283,28 +288,38 @@
     "prasadee",
     "puja",
     "puppy",
+    "pushpa aunty",
     "pyramids",
     "raji",
     "raju",
     "rama",
+    "ramesh",
     "ramona",
+    "rashmi ananth",
     "ravi",
     "road trip",
+    "rohini heroor",
     "samyama",
     "san diego",
+    "san diego bay",
     "san diego county",
     "san gabriel mountains",
+    "sangeet",
     "santa monica pier",
     "santa monica visit",
+    "sarees",
     "sari",
     "satvik food",
     "seafood",
     "selfies",
     "shalima sidhik",
     "shankar dada",
+    "shelter island",
     "shetty",
+    "shilpa rajiv",
     "shiva murugan temple",
     "silence",
+    "silk",
     "snowy",
     "sohan",
     "squirrel",
@@ -330,6 +345,8 @@
     "velliangiri",
     "vernal fall",
     "vijay",
+    "vijay balakrishna",
+    "vijay nadig",
     "violin",
     "vishnu",
     "walk",
@@ -6431,6 +6448,441 @@
         }
       ],
       "closing": "Case closed."
+    },
+    {
+      "id": "2017-06-karthik-and-christine-wedding",
+      "name": "Karthik and Christine Wedding",
+      "folder": "all-events/2017/2017-06-karthik-and-christine-wedding/",
+      "description": "Three days in San Diego: a sangeet with a dance by the bride and groom, a ceremony under flowers by the bay, and a Hindu wedding with garlands and a sea of silk sarees.",
+      "story": "Karthik and Christine got married in San Diego, over three days.\n\nOn June 16 came the sangeet in Mission Valley: great food, and a dance by the groom and the bride.\n\nOn June 17 there was a function on the lawn by the bay at Shelter Island: a walk across the grass, a ceremony under a floral arch, and family photos as the sun went down over the water.\n\nOn June 18 came the Hindu-style wedding: garlands in the morning, a sunny afternoon with friends dressed in their brightest silks, and an evening that went on late into the night.",
+      "location": "Mission Valley and Shelter Island, San Diego, CA",
+      "date_range": {
+        "start": "2017-06-16",
+        "end": "2017-06-18"
+      },
+      "type": "Wedding",
+      "categories": [
+        "Celebration",
+        "Friends"
+      ],
+      "tags": [
+        "wedding",
+        "karthik",
+        "christine",
+        "sarees",
+        "silk",
+        "shelter island",
+        "san diego",
+        "san diego bay",
+        "anitha",
+        "vijay nadig",
+        "vijay balakrishna",
+        "vishnu",
+        "pushpa aunty",
+        "damodar uncle",
+        "rashmi ananth",
+        "rohini heroor",
+        "nandini nadig",
+        "shilpa rajiv",
+        "vijay",
+        "ramesh",
+        "prasadee",
+        "sangeet",
+        "mission valley",
+        "dance"
+      ],
+      "cover": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-02.jpg",
+      "cover_focus": "55% 35%",
+      "page": "all-events/2017/2017-06-karthik-and-christine-wedding/index.html",
+      "photo_count": 27,
+      "video_count": 4,
+      "media": [
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/videos/video-03.mp4",
+          "type": "video",
+          "title": "The couple's dance",
+          "description": "Karthik and Christine dance for their guests, seen past the tables. The last 15 seconds.",
+          "chapter": "sangeet",
+          "time": "Jun 16, evening",
+          "poster": "all-events/2017/2017-06-karthik-and-christine-wedding/images/video-03-poster.jpg",
+          "w": 1080,
+          "h": 1920,
+          "location": "Mission Valley, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/videos/video-04.mp4",
+          "type": "video",
+          "title": "From our table",
+          "description": "The same dance from the crowd, with phones up all around. The first 15 seconds.",
+          "chapter": "sangeet",
+          "time": "Jun 16, evening",
+          "poster": "all-events/2017/2017-06-karthik-and-christine-wedding/images/video-04-poster.jpg",
+          "w": 1920,
+          "h": 1080,
+          "location": "Mission Valley, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-26.jpg",
+          "type": "photo",
+          "title": "A full dance floor",
+          "description": "Everyone up and dancing after dinner.",
+          "chapter": "sangeet",
+          "time": "Jun 16, 9:26 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Mission Valley, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-27.jpg",
+          "type": "photo",
+          "title": "Dressed for the sangeet",
+          "description": "Anitha with family friends.",
+          "chapter": "sangeet",
+          "time": "Jun 16, 9:28 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Mission Valley, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/videos/video-01.mp4",
+          "type": "video",
+          "title": "Across the lawn",
+          "description": "The walk across the grass at Shelter Island, with palms and the white hotel behind. The first seconds of the video.",
+          "chapter": "bay",
+          "time": "Jun 17, 5:00 PM",
+          "poster": "all-events/2017/2017-06-karthik-and-christine-wedding/images/video-01-poster.jpg",
+          "w": 1920,
+          "h": 1080,
+          "location": "Shelter Island, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-08.jpg",
+          "type": "photo",
+          "title": "Seats by the water",
+          "description": "Guests watching the ceremony, with the bay beyond.",
+          "chapter": "bay",
+          "time": "Jun 17, 5:01 PM",
+          "w": 2000,
+          "h": 1336,
+          "location": "Shelter Island, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/videos/video-02.mp4",
+          "type": "video",
+          "title": "Under the floral arch",
+          "description": "The ceremony under the flowers, with San Diego Bay behind. The first seconds of the video.",
+          "chapter": "bay",
+          "time": "Jun 17, 5:01 PM",
+          "poster": "all-events/2017/2017-06-karthik-and-christine-wedding/images/video-02-poster.jpg",
+          "w": 1920,
+          "h": 1080,
+          "location": "Shelter Island, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-09.jpg",
+          "type": "photo",
+          "title": "On the lawn",
+          "description": "Boys in their best shirts, out on the grass.",
+          "chapter": "bay",
+          "time": "Jun 17, 5:05 PM",
+          "w": 2000,
+          "h": 1336,
+          "location": "Shelter Island, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-10.jpg",
+          "type": "photo",
+          "title": "A row of sarees",
+          "description": "Ladies in bright silk sarees, lined up along the water.",
+          "chapter": "bay",
+          "time": "Jun 17, 5:21 PM",
+          "w": 2000,
+          "h": 1336,
+          "location": "Shelter Island, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-11.jpg",
+          "type": "photo",
+          "title": "Selfie in silk",
+          "description": "Anitha, on the right, with a friend.",
+          "chapter": "sunset",
+          "time": "Jun 17, 5:32 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Shelter Island, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-12.jpg",
+          "type": "photo",
+          "title": "Suits on",
+          "description": "The gentlemen by the gazebo, in suits this time.",
+          "chapter": "sunset",
+          "time": "Jun 17, 5:57 PM",
+          "w": 2000,
+          "h": 1336,
+          "location": "Shelter Island, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-13.jpg",
+          "type": "photo",
+          "title": "Evening walk",
+          "description": "Fluffy dogs out for a walk along the bay.",
+          "chapter": "sunset",
+          "time": "Jun 17, 6:05 PM",
+          "w": 2000,
+          "h": 1336,
+          "location": "Shelter Island, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-14.jpg",
+          "type": "photo",
+          "title": "The two of us",
+          "description": "Anitha and me by the bay.",
+          "chapter": "sunset",
+          "time": "Jun 17, 6:06 PM",
+          "w": 1336,
+          "h": 2000,
+          "location": "Shelter Island, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-15.jpg",
+          "type": "photo",
+          "title": "Sea breeze",
+          "description": "Anitha and me, with the wind in our hair.",
+          "chapter": "sunset",
+          "time": "Jun 17, 6:06 PM",
+          "w": 2000,
+          "h": 1336,
+          "location": "Shelter Island, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-16.jpg",
+          "type": "photo",
+          "title": "Under the flowers",
+          "description": "Anitha, Vishnu and me under the floral arch.",
+          "chapter": "sunset",
+          "time": "Jun 17, 6:06 PM",
+          "w": 2000,
+          "h": 1336,
+          "location": "Shelter Island, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-17.jpg",
+          "type": "photo",
+          "title": "Standing tall",
+          "description": "The three of us under the arch, the bay behind.",
+          "chapter": "sunset",
+          "time": "Jun 17, 6:07 PM",
+          "w": 1336,
+          "h": 2000,
+          "location": "Shelter Island, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-18.jpg",
+          "type": "photo",
+          "title": "By the rocks",
+          "description": "The three of us on the rocks by the water.",
+          "chapter": "sunset",
+          "time": "Jun 17, 6:35 PM",
+          "w": 2000,
+          "h": 1336,
+          "location": "Shelter Island, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-19.jpg",
+          "type": "photo",
+          "title": "Anitha and Vishnu",
+          "description": "Mother and son, all smiles by the bay.",
+          "chapter": "sunset",
+          "time": "Jun 17, 6:35 PM",
+          "w": 1336,
+          "h": 2000,
+          "location": "Shelter Island, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-20.jpg",
+          "type": "photo",
+          "title": "Golden hour",
+          "description": "Anitha and me as the sun goes down.",
+          "chapter": "sunset",
+          "time": "Jun 17, 6:35 PM",
+          "w": 1336,
+          "h": 2000,
+          "location": "Shelter Island, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-21.jpg",
+          "type": "photo",
+          "title": "Big smiles",
+          "description": "Anitha and me, close up.",
+          "chapter": "sunset",
+          "time": "Jun 17, 6:35 PM",
+          "w": 2000,
+          "h": 1336,
+          "location": "Shelter Island, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-22.jpg",
+          "type": "photo",
+          "title": "Sarees at sunset",
+          "description": "The ladies again, in the evening light.",
+          "chapter": "sunset",
+          "time": "Jun 17, 6:38 PM",
+          "w": 2000,
+          "h": 1336,
+          "location": "Shelter Island, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-23.jpg",
+          "type": "photo",
+          "title": "On his own",
+          "description": "Vishnu under the floral arch.",
+          "chapter": "sunset",
+          "time": "Jun 17, 7:07 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Shelter Island, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-24.jpg",
+          "type": "photo",
+          "title": "The boys",
+          "description": "A row of boys in shirts and ties.",
+          "chapter": "sunset",
+          "time": "Jun 17, 7:24 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Shelter Island, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-25.jpg",
+          "type": "photo",
+          "title": "Last light",
+          "description": "Pushpa Aunty and Damodar Uncle under the arch as the sky turns pink.",
+          "chapter": "sunset",
+          "time": "Jun 17, 7:52 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Shelter Island, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-01.jpg",
+          "type": "photo",
+          "title": "Silk and smiles",
+          "description": "Five friends in their best silk sarees inside the wedding tent.",
+          "chapter": "ceremony",
+          "time": "Jun 18, 11:51 AM",
+          "w": 1328,
+          "h": 2000,
+          "location": "Shelter Island, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-02.jpg",
+          "type": "photo",
+          "title": "Karthik and Christine",
+          "description": "The bride and groom in their wedding garlands, Karthik in a gold turban, with family beside them.",
+          "chapter": "ceremony",
+          "time": "Jun 18, 12:34 PM",
+          "w": 2000,
+          "h": 1029,
+          "location": "Shelter Island, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-03.jpg",
+          "type": "photo",
+          "title": "Five more sarees",
+          "description": "Rashmi Ananth, Rohini Heroor, Anitha, Nandini Nadig and Shilpa Rajiv, in coral, ivory, turmeric, red and pink.",
+          "chapter": "ceremony",
+          "time": "Jun 18, 1:31 PM",
+          "w": 2000,
+          "h": 1328,
+          "location": "Shelter Island, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-04.jpg",
+          "type": "photo",
+          "title": "The gentlemen",
+          "description": "Vijay Nadig, Vijay Balakrishna and me, in kurtas and scarves.",
+          "chapter": "ceremony",
+          "time": "Jun 18, 1:34 PM",
+          "w": 2000,
+          "h": 1328,
+          "location": "Shelter Island, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-05.jpg",
+          "type": "photo",
+          "title": "Ten sarees in the sun",
+          "description": "Ten ladies, ten colors, under the orange umbrellas.",
+          "chapter": "afternoon",
+          "time": "Jun 18, 2:55 PM",
+          "w": 2000,
+          "h": 1357,
+          "location": "Shelter Island, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-06.jpg",
+          "type": "photo",
+          "title": "Still dressed up",
+          "description": "Five friends late in the evening, still in their silks.",
+          "chapter": "evening",
+          "time": "Jun 18, 11:01 PM",
+          "w": 1328,
+          "h": 2000,
+          "location": "Shelter Island, San Diego, CA"
+        },
+        {
+          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-07.jpg",
+          "type": "photo",
+          "title": "Ties loosened",
+          "description": "Vijay, Ramesh, Prasadee and me at the end of the night, jackets off and ties loose.",
+          "chapter": "evening",
+          "time": "Jun 18, 11:02 PM",
+          "w": 2000,
+          "h": 1626,
+          "location": "Shelter Island, San Diego, CA"
+        }
+      ],
+      "hero": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-02.jpg",
+      "chapters": [
+        {
+          "id": "sangeet",
+          "title": "June 16: the sangeet",
+          "time": "Evening, Mission Valley",
+          "text": "Great food, and then the floor belonged to the groom and the bride."
+        },
+        {
+          "id": "bay",
+          "title": "June 17: by the bay",
+          "time": "5:00 to 5:21 PM",
+          "text": "A walk across the lawn, a ceremony under a floral arch, and San Diego Bay behind it all."
+        },
+        {
+          "id": "sunset",
+          "title": "June 17: golden hour",
+          "time": "5:32 to 7:52 PM",
+          "text": "Family photos by the water, under the flowers, until the sky turned pink."
+        },
+        {
+          "id": "ceremony",
+          "title": "June 18: the Hindu wedding",
+          "time": "11:51 AM to 1:34 PM",
+          "text": "Garlands for the couple, and silk everywhere you look."
+        },
+        {
+          "id": "afternoon",
+          "title": "June 18: the afternoon",
+          "time": "2:55 PM",
+          "text": "Out in the sun, the sarees looked even brighter."
+        },
+        {
+          "id": "evening",
+          "title": "June 18: the evening",
+          "time": "11 PM",
+          "text": "Late, happy and still dressed up."
+        }
+      ],
+      "closing": "To Karthik and Christine."
     }
   ]
 }
