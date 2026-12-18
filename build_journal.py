@@ -266,7 +266,7 @@ def event_folders() -> list[Path]:
 
 
 YEAR_RE = re.compile(r"\d{4}")
-PREFIX_RE = re.compile(r"^\d{4}-\d{2}(-\d{2})?[-_\s]*")
+PREFIX_RE = re.compile(r"^\d{4}-\d{2}(-\d{2}(?=[-_\s]|$))?[-_\s]*")  # a day only when a separator follows, so "2025-11-787-deodar" keeps "787"
 
 
 def rel(folder: Path) -> str:

@@ -1,0 +1,419 @@
+{
+  "name": "787 Deodar Housewarming",
+  "description": "A puja at the door, milk boiled in the new kitchen, and blessings for our new home.",
+  "story": "Before we moved in to 787 Deodar, we did a puja before entering the home.\n\nPriest Srikanta Sastry did the puja and the rituals. We invited Ganesh, Manish, Pankaj and Bindu.\n\nBoth kids, Vishnu and Sohan, were there for the puja, along with Snowy.",
+  "location": "San Diego, CA",
+  "date_start": "2025-11-14",
+  "date_end": "",
+  "type": "Celebration",
+  "categories": [
+    "Family",
+    "Home",
+    "Spiritual"
+  ],
+  "tags": [
+    "housewarming",
+    "gruha pravesha",
+    "puja",
+    "787 deodar",
+    "new home",
+    "srikanta sastry",
+    "ganesh",
+    "manish",
+    "pankaj",
+    "bindu",
+    "vishnu",
+    "sohan",
+    "anitha",
+    "snowy"
+  ],
+  "cover": "images/photo-03.jpg",
+  "cover_focus": "50% 40%",
+  "hero": "images/photo-01.jpg",
+  "page": "index.html",
+  "closing": "Welcome home.",
+  "chapters": [
+    {
+      "id": "door",
+      "title": "At the door",
+      "time": "12:27 to 12:40 PM",
+      "text": "Nobody walks straight in. First the door is blessed, a flame is lit on the threshold, and then we step over the rangoli."
+    },
+    {
+      "id": "inside",
+      "title": "Stepping inside",
+      "time": "12:43 to 12:55 PM",
+      "text": "Flowers on the puja shelf, a bow to the floor, and a walk through every empty room."
+    },
+    {
+      "id": "milk",
+      "title": "Boiling the milk",
+      "time": "1:01 PM",
+      "text": "The first thing made in the new kitchen is milk, boiled until it spills over: a home that overflows."
+    },
+    {
+      "id": "puja",
+      "title": "The puja",
+      "time": "1:03 to 2:16 PM",
+      "text": "Priest Srikanta Sastry led the puja and the rituals, with family and friends around."
+    },
+    {
+      "id": "bless",
+      "title": "Blessings",
+      "time": "2:20 to 3:44 PM",
+      "text": "Blessings from the elders and the priest, and a puja corner full of flowers."
+    },
+    {
+      "id": "home",
+      "title": "Our home",
+      "time": "",
+      "text": "787 Deodar, a month later in the December sun, with Snowy at the door."
+    }
+  ],
+  "media": [
+    {
+      "file": "images/photo-01.jpg",
+      "type": "photo",
+      "title": "Ready to go in",
+      "description": "Sohan, me and Vishnu at the front door, holding the framed deity for the puja.",
+      "chapter": "door",
+      "time": "Nov 14, 12:27 PM",
+      "w": 841,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-02.jpg",
+      "type": "photo",
+      "title": "At the door",
+      "description": "In a white dhoti, with a fresh rangoli at my feet.",
+      "chapter": "door",
+      "time": "Nov 14, 12:28 PM",
+      "w": 841,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-03.jpg",
+      "type": "photo",
+      "title": "Everyone at the door",
+      "description": "Anitha with the puja plate, Sohan in teal, Vishnu in red with a framed deity, and a guest in a green kurta.",
+      "chapter": "door",
+      "time": "Nov 14, 12:33 PM",
+      "w": 1800,
+      "h": 841
+    },
+    {
+      "file": "images/photo-04.jpg",
+      "type": "photo",
+      "title": "What happens next",
+      "description": "Priest Srikanta Sastry explains the next step while we wait on the path.",
+      "chapter": "door",
+      "time": "Nov 14, 12:33 PM",
+      "w": 1800,
+      "h": 841
+    },
+    {
+      "file": "images/photo-05.jpg",
+      "type": "photo",
+      "title": "On the doorstep",
+      "description": "Anitha and I on the mat, waiting for our cue.",
+      "chapter": "door",
+      "time": "Nov 14, 12:34 PM",
+      "w": 841,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-06.jpg",
+      "type": "photo",
+      "title": "Blessing the door",
+      "description": "The priest marks the new front door.",
+      "chapter": "door",
+      "time": "Nov 14, 12:35 PM",
+      "w": 841,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-07.jpg",
+      "type": "photo",
+      "title": "Light at the threshold",
+      "description": "A flame on the threshold, before anyone steps inside.",
+      "chapter": "door",
+      "time": "Nov 14, 12:39 PM",
+      "w": 841,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-08.jpg",
+      "type": "photo",
+      "title": "Over the rangoli",
+      "description": "Anitha bends down at the threshold with the puja plate.",
+      "chapter": "door",
+      "time": "Nov 14, 12:40 PM",
+      "w": 841,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-09.jpg",
+      "type": "photo",
+      "title": "A blessing",
+      "description": "A blessing for Anitha as she steps inside.",
+      "chapter": "door",
+      "time": "Nov 14, 12:40 PM",
+      "w": 841,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-10.jpg",
+      "type": "photo",
+      "title": "The puja corner",
+      "description": "Anitha at the new puja shelf, with marigolds already in place.",
+      "chapter": "inside",
+      "time": "Nov 14, 12:43 PM",
+      "w": 841,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-11.jpg",
+      "type": "photo",
+      "title": "First offerings",
+      "description": "Anitha and Sohan at the puja shelf.",
+      "chapter": "inside",
+      "time": "Nov 14, 12:44 PM",
+      "w": 841,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-12.jpg",
+      "type": "photo",
+      "title": "Namaskara",
+      "description": "Vishnu and me flat on the floor, bowing to the new home.",
+      "chapter": "inside",
+      "time": "Nov 14, 12:45 PM",
+      "w": 841,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-13.jpg",
+      "type": "photo",
+      "title": "Through every room",
+      "description": "Walking through the empty rooms, one after another.",
+      "chapter": "inside",
+      "time": "Nov 14, 12:53 PM",
+      "w": 1800,
+      "h": 841
+    },
+    {
+      "file": "images/photo-14.jpg",
+      "type": "photo",
+      "title": "The four of us",
+      "description": "Anitha, me, Vishnu and Sohan in the new living room.",
+      "chapter": "inside",
+      "time": "Nov 14, 12:55 PM",
+      "w": 841,
+      "h": 1800
+    },
+    {
+      "file": "videos/video-01-1.mp4",
+      "type": "video",
+      "title": "Boiling the milk (part 1 of 4)",
+      "description": "The first thing made in the new kitchen: milk, boiled until it rises over the rim.",
+      "chapter": "milk",
+      "time": "Nov 14, 1:01 PM",
+      "poster": "images/video-01-1-poster.jpg",
+      "w": 720,
+      "h": 1280
+    },
+    {
+      "file": "videos/video-01-2.mp4",
+      "type": "video",
+      "title": "Boiling the milk (part 2 of 4)",
+      "description": "The first thing made in the new kitchen: milk, boiled until it rises over the rim.",
+      "chapter": "milk",
+      "time": "Nov 14, 1:01 PM",
+      "poster": "images/video-01-2-poster.jpg",
+      "w": 720,
+      "h": 1280
+    },
+    {
+      "file": "videos/video-01-3.mp4",
+      "type": "video",
+      "title": "Boiling the milk (part 3 of 4)",
+      "description": "The first thing made in the new kitchen: milk, boiled until it rises over the rim.",
+      "chapter": "milk",
+      "time": "Nov 14, 1:01 PM",
+      "poster": "images/video-01-3-poster.jpg",
+      "w": 720,
+      "h": 1280
+    },
+    {
+      "file": "videos/video-01-4.mp4",
+      "type": "video",
+      "title": "Boiling the milk (part 4 of 4)",
+      "description": "The first thing made in the new kitchen: milk, boiled until it rises over the rim.",
+      "chapter": "milk",
+      "time": "Nov 14, 1:01 PM",
+      "poster": "images/video-01-4-poster.jpg",
+      "w": 720,
+      "h": 1280
+    },
+    {
+      "file": "images/photo-15.jpg",
+      "type": "photo",
+      "title": "At the new stove",
+      "description": "Anitha and I at the stove, watching the pot.",
+      "chapter": "milk",
+      "time": "Nov 14, 1:02 PM",
+      "w": 841,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-16.jpg",
+      "type": "photo",
+      "title": "Hands folded",
+      "description": "At the puja shelf as the puja begins.",
+      "chapter": "puja",
+      "time": "Nov 14, 1:03 PM",
+      "w": 1800,
+      "h": 841
+    },
+    {
+      "file": "images/photo-17.jpg",
+      "type": "photo",
+      "title": "Bowing down",
+      "description": "A namaskara before the shelf, among the flowers and fruit.",
+      "chapter": "puja",
+      "time": "Nov 14, 1:03 PM",
+      "w": 1800,
+      "h": 841
+    },
+    {
+      "file": "images/photo-18.jpg",
+      "type": "photo",
+      "title": "Sitting down for the puja",
+      "description": "Priest Srikanta Sastry leads the puja, with Anitha and me beside him.",
+      "chapter": "puja",
+      "time": "Nov 14, 1:23 PM",
+      "w": 1800,
+      "h": 841
+    },
+    {
+      "file": "images/photo-19.jpg",
+      "type": "photo",
+      "title": "The rituals",
+      "description": "Flowers, coconuts and lamps all around, and the priest at work.",
+      "chapter": "puja",
+      "time": "Nov 14, 1:44 PM",
+      "w": 841,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-20.jpg",
+      "type": "photo",
+      "title": "Following along",
+      "description": "Anitha and I following the priest's words.",
+      "chapter": "puja",
+      "time": "Nov 14, 1:44 PM",
+      "w": 841,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-21.jpg",
+      "type": "photo",
+      "title": "An offering together",
+      "description": "Anitha, me, Vishnu and Sohan, making an offering together.",
+      "chapter": "puja",
+      "time": "Nov 14, 2:10 PM",
+      "w": 1800,
+      "h": 841
+    },
+    {
+      "file": "images/photo-22.jpg",
+      "type": "photo",
+      "title": "Aarti with our guests",
+      "description": "Everyone standing with folded hands while the aarti goes around.",
+      "chapter": "puja",
+      "time": "Nov 14, 2:16 PM",
+      "w": 1800,
+      "h": 841
+    },
+    {
+      "file": "images/photo-23.jpg",
+      "type": "photo",
+      "title": "Blessings from the elders",
+      "description": "Bowing down to an elder for his blessing.",
+      "chapter": "bless",
+      "time": "Nov 14, 2:20 PM",
+      "w": 841,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-24.jpg",
+      "type": "photo",
+      "title": "The priest's blessing",
+      "description": "Priest Srikanta Sastry blesses me at the end of the puja.",
+      "chapter": "bless",
+      "time": "Nov 14, 2:22 PM",
+      "w": 841,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-25.jpg",
+      "type": "photo",
+      "title": "Thank you",
+      "description": "The family thanks the priest.",
+      "chapter": "bless",
+      "time": "Nov 14, 2:22 PM",
+      "w": 841,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-26.jpg",
+      "type": "photo",
+      "title": "All done",
+      "description": "The puja corner after everything was over: flowers, fruit, lamps and the new shrine.",
+      "chapter": "bless",
+      "time": "Nov 14, 3:44 PM",
+      "w": 1012,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-27.jpg",
+      "type": "photo",
+      "title": "787 Deodar",
+      "description": "The house, with a green lawn out front.",
+      "chapter": "home",
+      "time": "",
+      "w": 1280,
+      "h": 696
+    },
+    {
+      "file": "images/photo-28.jpg",
+      "type": "photo",
+      "title": "Home, a month later",
+      "description": "787 in the December sun.",
+      "chapter": "home",
+      "time": "Dec 11, 9:12 AM",
+      "w": 1800,
+      "h": 1013
+    },
+    {
+      "file": "images/photo-29.jpg",
+      "type": "photo",
+      "title": "The driveway",
+      "description": "The long driveway up to the house.",
+      "chapter": "home",
+      "time": "Dec 11, 9:12 AM",
+      "w": 1012,
+      "h": 1800
+    },
+    {
+      "file": "images/photo-30.jpg",
+      "type": "photo",
+      "title": "Snowy at the door",
+      "description": "Snowy at the new front door, held up for the camera, under the 787 plaque.",
+      "chapter": "home",
+      "time": "Dec 11, 9:11 AM",
+      "w": 1012,
+      "h": 1800
+    }
+  ]
+}

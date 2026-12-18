@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>787 Deodar Housewarming</title>
+<!--
+  Style: the front door on puja day. A cream stucco wall, the navy door with its three frosted panes,
+  a mango-leaf toran and the 787 plaque; open the door to step in. A kolam draws itself at the threshold.
+  Then the day, room by room: the door, the empty rooms, milk boiling over in the new kitchen
+  (light the stove), the puja in front of the slatted puja wall, the blessings, and the house a month later.
+  Text and captions come from event.json (edit it, then run python3 build_journal.py).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Martel+Sans:wght@400;700&family=Rozha+One&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#efe5d3;--navy:#1f2c4c;--ink:#2a2118;--kum:#b3242c;--tur:#e7a917;--leaf:#3f7d2c;--teal:#1d7f86;--slat:#2b2622;--brass:#d9b25f;
+  --disp:"Rozha One",Georgia,serif;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--wall);color:var(--ink);font:400 17px/1.7 "Martel Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:var(--disp);font-weight:400;line-height:1.02;margin:0;text-wrap:balance}
+h2{font-size:clamp(2.3rem,5vw,4rem)}
+p{margin:0;text-wrap:pretty}img,video{display:block}figure{margin:0}
+:focus-visible{outline:3px solid var(--kum);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:clamp(60px,8vw,108px) var(--pad)}
+.back{position:absolute;z-index:6;left:var(--pad);top:22px;color:var(--ink);font-weight:700;text-decoration:none;font-size:15px;background:rgba(255,255,255,.7);padding:6px 14px;border-radius:99px}
+.back:hover{background:#fff}
+[data-k]{cursor:zoom-in}
+
+/* the front of the house */
+.front{position:relative;background-color:var(--wall);background-image:radial-gradient(rgba(120,90,50,.07) 1px,transparent 1.4px);background-size:7px 7px;overflow:hidden}
+.roof{display:block;width:100%;height:46px}
+.front .in{max-width:1240px;margin:0 auto;padding:clamp(40px,5vw,64px) var(--pad) 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:clamp(24px,5vw,80px);align-items:end}
+.front h1{font-size:clamp(3.2rem,7.6vw,6.6rem);color:var(--navy)}
+.front h1 small{display:block;font-size:.42em;color:var(--kum);margin-bottom:.1em}
+.front .lead{font-size:clamp(1.1rem,1.6vw,1.3rem);max-width:30ch;margin-top:20px}
+.front .when{margin-top:14px;font-weight:700;color:var(--kum)}
+.open{margin:28px 0 clamp(40px,6vw,90px);font:700 17px/1 "Martel Sans",sans-serif;padding:16px 26px 13px;border:0;border-radius:4px;background:var(--navy);color:#fff;cursor:pointer}
+.open:hover{background:var(--kum)}
+.entry{position:relative;display:grid;justify-items:center;padding-top:10px}
+.toran{position:relative;z-index:3;width:min(100%,460px);height:auto;margin-bottom:-38px;overflow:visible}
+.toran .lf{transform-box:fill-box;transform-origin:50% 0;animation:sw 4s ease-in-out infinite alternate}
+@keyframes sw{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+.frame{position:relative;width:min(64vw,300px);aspect-ratio:1/2.05;background:#3b2f27;padding:12px 12px 0;box-shadow:inset 0 0 0 3px #2a211b}
+.doorway{position:relative;height:100%;perspective:1400px;background:#111}
+.doorway .pic{position:absolute;inset:0;overflow:hidden}
+.doorway .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.door{position:absolute;inset:0;transform-origin:0 50%;transition:transform 1.4s cubic-bezier(.6,.05,.25,1);background:var(--navy);box-shadow:inset 0 0 0 7px #172340,inset 0 0 0 9px #2d3c63;display:grid;grid-template-rows:1.15fr .8fr .8fr;gap:9%;padding:16% 20% 26%;transform-style:preserve-3d;cursor:pointer;border:0;width:100%}
+.door i{background:linear-gradient(160deg,#eef2f2,#c9d2d4 60%,#dfe6e6);box-shadow:inset 0 0 0 4px #13203b,inset 0 0 0 6px #44557d}
+.door b{position:absolute;right:9%;top:52%;width:7px;height:52px;border-radius:4px;background:linear-gradient(90deg,#9aa0a6,#e9ecef,#8a9096)}
+.front.opened .door{transform:rotateY(-104deg)}
+.plaque{position:absolute;right:calc(50% - min(64vw,300px)/2 - 66px);top:110px;background:#f7f2e8;border:3px solid #2a211b;font:400 1.4rem/1 var(--disp);padding:7px 7px 4px;letter-spacing:.04em}
+.kolam{width:min(100%,430px);height:auto;margin-top:-4px;background:#bdb2a2;border-radius:2px 2px 0 0}
+.kolam path,.kolam circle.l{fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 3.2s ease}
+.kolam.drawn path,.kolam.drawn circle.l{stroke-dashoffset:0}
+.kolam .red{stroke:#e0474f}.kolam .yel{stroke:#ffcf3f}
+
+/* story */
+.story{background:var(--kum);color:#fff6e6}
+.story .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(32px,6vw,96px)}
+.story p{font-size:1.2rem;max-width:36em}.story p+p{margin-top:.9em}
+.story p:first-child{font:400 clamp(1.7rem,3vw,2.5rem)/1.2 var(--disp)}
+dl{margin:0}dl div{padding:12px 0;border-top:1px solid rgba(255,246,230,.4)}dt{font-size:14px;opacity:.8}dd{margin:0;font-weight:700;font-size:1.08rem;line-height:1.45}
+
+/* chapters */
+.ch .head{max-width:42rem;margin-bottom:clamp(28px,4vw,48px)}
+.ch .head .t{font-weight:700;color:var(--kum);font-size:15px;letter-spacing:.08em;text-transform:uppercase}
+.ch .head p{font-size:1.15rem;margin-top:12px}
+.rows .r{display:flex;gap:16px;margin-bottom:22px;align-items:flex-start}
+.ph{min-width:0}.ph img{width:100%;height:auto;background:#d8cdbb}
+.ph figcaption{padding-top:8px;font-size:15px;line-height:1.45}.ph figcaption b{display:block;font-size:16px}.ph figcaption span{opacity:.7;font-size:13px}
+.door-ch{background:#e6dac4}
+.inside{background:#faf8f4}
+.kitchen{background:linear-gradient(#f6f5f3,#ebe8e3)}
+.puja{background:var(--slat);color:#f4e9d2;background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 14px,transparent 14px 22px)}
+.puja .head .t{color:var(--brass)}
+.bless{background:#f3b62a}.bless .head .t{color:#7a1316}
+.home{background:linear-gradient(#a9cdf0,#e6f1fb 60%,#f6f1e6)}
+
+/* milk on the stove */
+.milk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.stove svg{width:100%;height:auto;overflow:visible}
+.stove button,.vid button{font:700 16px/1 "Martel Sans",sans-serif;padding:14px 22px 11px;border:0;border-radius:4px;background:var(--navy);color:#fff;cursor:pointer;margin-top:12px}
+.stove button:hover{background:var(--kum)}
+.stove .note{margin-top:12px;min-height:3em}
+.flame{opacity:0;transform-origin:50% 100%;transform-box:fill-box;transition:opacity .4s}
+.lit .flame{opacity:1;animation:fl .18s ease-in-out infinite alternate}@keyframes fl{to{transform:scaleY(.82)}}
+.milkup{transform:translateY(36px);transition:transform 4.5s ease-in}
+.lit .milkup{transform:translateY(-10px)}
+.drip{opacity:0;transition:opacity .5s 4.3s}.lit .drip{opacity:1}
+.steam{opacity:0}.lit .steam{animation:st 2.4s 1.5s ease-out infinite}@keyframes st{0%{opacity:0;transform:translateY(0)}40%{opacity:.7}100%{opacity:0;transform:translateY(-34px)}}
+.vid video{width:100%;aspect-ratio:9/16;background:#000;border-radius:6px}
+.vid .bar{display:flex;gap:6px;margin-top:10px}.vid .bar span{flex:1;height:5px;border-radius:3px;background:#cfcac2}.vid .bar span.on{background:var(--kum)}
+.vid p{font-size:14px;margin-top:6px}
+
+.end{background:var(--navy);color:#fff;text-align:center}
+.end nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;margin:28px 0 22px}.end a{color:#ffd77a;text-underline-offset:4px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;font-size:15px}.chips a{color:#c4cde4}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.reveal.in{opacity:1;transform:none}
+@media(max-width:860px){.front .in,.story .wrap{grid-template-columns:minmax(0,1fr)}.open{margin-bottom:8px}.milk{grid-template-columns:minmax(0,1fr)}.vid{max-width:340px}.plaque{right:6px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.toran .lf,.lit .flame,.lit .steam{animation:none}.door,.milkup,.kolam path,.kolam circle.l{transition:none}.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script src="../../../journal.js"></script>
+<script src="../../../assets/event-kit.js"></script>
+<script>
+const K = EventKit.init();
+if (K) {
+  const { e, esc, src } = K, k = m => K.order.indexOf(m);
+  const ch = id => K.chapters.find(c => c.id === id) || { title: "", time: "", text: "", items: [] };
+  const heroM = e.media.find(m => m.file === K.hero);
+
+  /* mango-leaf toran: leaves hanging from a string, a flower between each pair */
+  let tor = `<path d="M0 10Q230 30 460 10" stroke="#8a5a2b" stroke-width="3" fill="none"/>`;
+  for (let i = 0; i < 13; i++) {
+    const x = 18 + i * 35, y = 10 + 20 * Math.sin(Math.PI * x / 460) * .9;
+    tor += `<g class="lf" style="animation-delay:-${(i * .37).toFixed(2)}s"><path d="M${x} ${y}q-12 22 0 50q12-28 0-50z" fill="${i % 2 ? "#4d8f33" : "#2f6a22"}"/><path d="M${x} ${y + 4}v42" stroke="#9ccc6e" stroke-width="1.2"/></g>`;
+    if (i < 12) tor += `<circle cx="${x + 17.5}" cy="${y + 5}" r="6.5" fill="${i % 2 ? "#ff9b1f" : "#f2c12e"}"/>`;
+  }
+  const roof = Array.from({ length: 70 }, (_, i) => `<path d="M${i * 30} 0h30v30a15 15 0 0 1-30 0z" fill="${i % 2 ? "#a9502f" : "#b85e38"}"/>`).join("");
+
+  /* the kolam: a dot grid with petals and loops, drawn in rice-flour white */
+  const kx = 215, ky = 70; let kol = "";
+  for (let r = -2; r <= 2; r++) for (let c = -4; c <= 4; c++) if (Math.abs(r) + Math.abs(c) / 2 <= 2.6) kol += `<circle cx="${kx + c * 22}" cy="${ky + r * 22}" r="2.4" fill="#fff"/>`;
+  for (let a = 0; a < 8; a++) { const t = a * Math.PI / 4, x = kx + 34 * Math.cos(t), y = ky + 34 * Math.sin(t) * .62; kol += `<path pathLength="1" class="${a % 2 ? "red" : ""}" d="M${kx} ${ky}Q${(kx + 55 * Math.cos(t - .5)).toFixed(1)} ${(ky + 55 * Math.sin(t - .5) * .62).toFixed(1)} ${x.toFixed(1)} ${y.toFixed(1)}Q${(kx + 55 * Math.cos(t + .5)).toFixed(1)} ${(ky + 55 * Math.sin(t + .5) * .62).toFixed(1)} ${kx} ${ky}"/>`; }
+  kol += `<circle class="l yel" pathLength="1" cx="${kx}" cy="${ky}" r="10"/><path pathLength="1" d="M${kx - 150} ${ky}C${kx - 110} ${ky - 50} ${kx - 70} ${ky - 50} ${kx - 52} ${ky}C${kx - 70} ${ky + 50} ${kx - 110} ${ky + 50} ${kx - 150} ${ky}Z"/><path pathLength="1" d="M${kx + 150} ${ky}C${kx + 110} ${ky - 50} ${kx + 70} ${ky - 50} ${kx + 52} ${ky}C${kx + 70} ${ky + 50} ${kx + 110} ${ky + 50} ${kx + 150} ${ky}Z"/>
+    <path pathLength="1" class="red" d="M${kx - 190} ${ky + 50}Q${kx} ${ky - 120} ${kx + 190} ${ky + 50}"/><path pathLength="1" class="yel" d="M${kx - 200} ${ky - 50}Q${kx} ${ky + 120} ${kx + 200} ${ky - 50}"/>`;
+
+  const photo = m => `<figure class="ph reveal" style="flex:${(K.ratio(m) * 10).toFixed(2)} 1 0"><div data-k="${k(m)}" tabindex="0" role="button" aria-label="Open photo: ${esc(m.title)}"><img src="${src(m.file)}" width="${m.w}" height="${m.h}" alt="${esc(m.description)}" loading="lazy"></div>
+    <figcaption><b>${esc(m.title)}</b>${esc(m.description)}${m.time ? `<br><span>${esc(m.time)}</span>` : ""}</figcaption></figure>`;
+  /* full-width rows of similar height */
+  const rows = a => {
+    const wide = innerWidth > 860, T = wide ? 2.6 : 1.25, best = [0], cut = [0];
+    for (let i = 1; i <= a.length; i++) {
+      best[i] = 1e9; let w = 0, lo = 9;
+      for (let j = i - 1; j >= 0; j--) {
+        w += K.ratio(a[j]); lo = Math.min(lo, K.ratio(a[j]));
+        const c = best[j] + Math.log(w / T) ** 2 + (!wide && lo / w < .4 ? 50 : 0);
+        if (c < best[i]) { best[i] = c; cut[i] = j; }
+      }
+    }
+    const out = [];
+    for (let i = a.length; i > 0; i = cut[i]) out.unshift(a.slice(cut[i], i));
+    return out.map(r => `<div class="r">${r.map(photo).join("")}</div>`).join("");
+  };
+  const photosOf = id => ch(id).items.filter(m => m.type === "photo" && m !== heroM);
+  const head = c => `<header class="head reveal">${c.time ? `<div class="t">${esc(c.time)}</div>` : ""}<h2>${esc(c.title)}</h2><p>${esc(c.text)}</p></header>`;
+  const section = (id, cls, extra = "") => `<section class="ch ${cls}" id="${id}"><div class="wrap">${head(ch(id))}${extra}<div class="rows" data-ch="${id}">${rows(photosOf(id))}</div></div></section>`;
+
+  const parts = ch("milk").items.filter(m => m.type === "video");
+  const stove = `<div class="milk">
+    <div class="stove reveal"><svg id="pot" viewBox="0 0 300 260" role="img" aria-label="A pot of milk on the stove">
+      <defs><clipPath id="pc"><path d="M70 96h160v104a20 20 0 0 1-20 20H90a20 20 0 0 1-20-20z"/></clipPath></defs>
+      ${[0, 1, 2].map(i => `<path class="steam" style="animation-delay:${1.5 + i * .7}s" d="M${125 + i * 25} 70q-10-14 0-26t0-26" stroke="#b9b4ad" stroke-width="4" fill="none" stroke-linecap="round"/>`).join("")}
+      <rect x="20" y="232" width="260" height="14" rx="4" fill="#2c2c30"/>
+      ${[100, 130, 150, 170, 200].map(x => `<path class="flame" d="M${x} 232q-9-14 0-30q9 16 0 30z" fill="#3d7bff"/>`).join("")}
+      <g clip-path="url(#pc)"><rect class="milkup" x="60" y="110" width="180" height="140" fill="#fffdf6"/></g>
+      <path d="M70 96h160v104a20 20 0 0 1-20 20H90a20 20 0 0 1-20-20z" fill="none" stroke="#9aa0a6" stroke-width="8"/>
+      <path d="M58 96h184" stroke="#c3c8cc" stroke-width="10" stroke-linecap="round"/><path d="M230 120h40" stroke="#4a4a4f" stroke-width="10" stroke-linecap="round"/>
+      <path class="drip" d="M64 92q-10 4-6 40q4 16 8 0q2-20 8-30M236 92q12 6 6 34q-4 14-8 0q-2-18-6-28" fill="#fffdf6" stroke="#e6e1d6" stroke-width="2"/>
+      <path class="drip" d="M62 88q40-22 88-8t88 8" fill="#fffdf6" stroke="#e6e1d6" stroke-width="2"/></svg>
+      <button type="button" id="light">Light the stove</button><p class="note" id="note" aria-live="polite">In a new home the first pot of milk is meant to boil over.</p></div>
+    <div class="vid reveal"><video id="mv" controls playsinline preload="none" poster="${src(parts[0].poster)}" src="${src(parts[0].file)}" aria-label="${esc(parts[0].description)}"></video>
+      <div class="bar" id="bar">${parts.map((_, i) => `<span class="${i ? "" : "on"}"></span>`).join("")}</div><p id="pn">Part 1 of ${parts.length}, plays straight through</p></div>
+    <div>${photosOf("milk").map(photo).join("")}</div></div>`;
+
+  document.getElementById("app").innerHTML = `
+  <header class="front" id="front">
+    <svg class="roof" viewBox="0 0 2100 46" preserveAspectRatio="xMinYMin slice" aria-hidden="true">${roof}</svg>
+    <a class="back" href="${K.home}">← Back to the journal</a>
+    <div class="in"><div><h1><small>Housewarming</small>787 Deodar</h1><p class="lead">${esc(e.description)}</p><p class="when">${esc(K.longDate)}</p>
+      <button class="open" type="button" id="open">Open the door</button></div>
+      <div class="entry"><svg class="toran" viewBox="0 0 460 80" aria-hidden="true">${tor}</svg>
+        <div class="frame"><div class="doorway"><div class="pic" data-k="${k(heroM)}" tabindex="-1" role="button" aria-label="Open photo: ${esc(heroM.title)}"><img src="${src(heroM.file)}" alt="${esc(heroM.description)}"></div>
+          <button class="door" type="button" id="door" aria-label="Open the door"><i></i><i></i><i></i><b></b></button></div></div>
+        <div class="plaque" aria-hidden="true">787</div>
+        <svg class="kolam" id="kolam" viewBox="0 0 430 140" role="img" aria-label="A kolam drawn in white, red and yellow at the doorstep">${kol}</svg></div></div>
+  </header>
+  <section class="story"><div class="wrap"><div class="reveal">${K.paras.map(p => `<p>${esc(p)}</p>`).join("")}</div>
+    <dl class="reveal"><div><dt>Puja and rituals</dt><dd>Priest Srikanta Sastry</dd></div><div><dt>Family</dt><dd>Anitha, Vishnu, Sohan, Snowy and me</dd></div><div><dt>Guests</dt><dd>Ganesh, Manish, Pankaj and Bindu</dd></div><div><dt>When</dt><dd>${esc(K.longDate)}</dd></div></dl></div></section>
+  ${section("door", "door-ch")}
+  ${section("inside", "inside")}
+  <section class="ch kitchen" id="milk"><div class="wrap">${head(ch("milk"))}${stove}</div></section>
+  ${section("puja", "puja")}
+  ${section("bless", "bless")}
+  ${section("home", "home")}
+  <footer class="end"><div class="wrap"><h2>${esc(e.closing)}</h2>
+    <nav>${K.prev ? `<a href="${src(K.prev.page)}">Earlier: ${esc(K.prev.name)}</a>` : ""}<a href="${K.home}">Back to the journal</a>${K.next ? `<a href="${src(K.next.page)}">Next: ${esc(K.next.name)}</a>` : ""}</nav>
+    <div class="chips">${K.chipLinks().map(c => `<a href="${c.href}">${esc(c.label)}</a>`).join("")}</div></div></footer>`;
+
+  const $ = id => document.getElementById(id);
+  /* the door */
+  const open = () => { $("front").classList.add("opened"); $("open").textContent = "Step inside ↓"; $("door").tabIndex = -1; document.querySelector(".doorway .pic").tabIndex = 0; };
+  $("door").onclick = open;
+  $("open").onclick = () => $("front").classList.contains("opened") ? $("door-ch").scrollIntoView() : open();
+  requestAnimationFrame(() => setTimeout(() => $("kolam").classList.add("drawn"), 300));
+
+  /* milk */
+  $("light").onclick = () => {
+    const p = $("pot"); p.classList.remove("lit"); void p.getBoundingClientRect(); p.classList.add("lit");
+    $("light").textContent = "Light it again"; $("note").textContent = "Boiling…";
+    setTimeout(() => { $("note").textContent = "It overflowed! A home that overflows with plenty."; }, 4700);
+  };
+  /* the four parts play back to back */
+  const mv = $("mv"); let part = 0;
+  const go = (i, play) => { part = i; mv.poster = src(parts[i].poster); mv.src = src(parts[i].file); [...$("bar").children].forEach((s, j) => s.classList.toggle("on", j <= i)); $("pn").textContent = `Part ${i + 1} of ${parts.length}, plays straight through`; if (play) mv.play(); };
+  mv.addEventListener("ended", () => { if (part < parts.length - 1) go(part + 1, true); else go(0, false); });
+  [...$("bar").children].forEach((s, i) => { s.style.cursor = "pointer"; s.onclick = () => go(i, true); });
+
+  matchMedia("(max-width:860px)").addEventListener("change", () => {
+    document.querySelectorAll(".rows").forEach(g => { g.innerHTML = rows(photosOf(g.dataset.ch)); g.querySelectorAll(".reveal").forEach(x => x.classList.add("in")); });
+  });
+  document.querySelectorAll("[data-k]").forEach(t => t.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); t.click(); } }));
+  EventKit.lightbox(K, { accent: "#ffd77a", font: '"Martel Sans", system-ui, sans-serif', titleFont: '400 1.7rem/1.15 "Rozha One", Georgia, serif', bg: "rgba(24,20,16,.96)", radius: 4 });
+  EventKit.reveal();
+}
+</script>
+</body>
+</html>

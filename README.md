@@ -121,6 +121,7 @@ Each designed event has its own look, matched to the event:
 | `2026-11-diwali-dance-at-intuit` | the dance from above: ten twirling skirts circling on the blue sports court, gym-floor practice with a workout card, "Clack the sticks" flips three photos taken a second apart, group photo on Diwali drapes |
 | `2026-11-yosemite-national-park` | vintage park poster: poster + park pass, trail map, wooden trail signs, falling leaves; "(part N of M)" videos play back to back |
 | `2024-09-half-dome-hike-with-lawyers` | lawyer's case file: yellow legal pad, story on numbered pleading paper, time sheet with altitudes, photos as exhibits, cables you pull yourself up, Foreigner setlist, sealed envelope (the last story paragraph) |
+| `2025-11-787-deodar-housewarming` | the front door on puja day: cream stucco, terracotta roof, mango-leaf toran, 787 plaque, a navy door you open to step in, a kolam that draws itself, a stove you light so the milk boils over, the puja in front of the slatted wall |
 | `2025-12-isha-samyama-program` | quiet and minimal: breathing circle, day line with the silent days, saffron accents |
 
 All of them except the birthday page read their text and photos from `event.json` (through
