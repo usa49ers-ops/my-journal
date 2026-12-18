@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Road Trip to Southern National Parks</title>
+<!--
+  Style: a road trip with no destination, told in national park stickers. The hero is the silver roof box
+  covered in park stickers (drag them around; the real Saguaro sticker is the newest one). The route is a road
+  of green highway signs with a little car that drives along as you scroll. Each part of the trip opens with a
+  highway sign, photos are die-cut stickers with a peeling corner, and the trip ends in a sticker book with one
+  sticker earned and the other slots still waiting: "where next?"
+  Text and captions come from event.json (edit it, then run python3 build_journal.py).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Overpass:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--sign:#0f6b3c;--signdk:#0a4d2b;--sand:#f1dcb5;--clay:#c8552b;--sun:#f4a52a;--dusk:#3b2a5c;--navy:#17243f;--asphalt:#2c2e33;--cream:#fff8ea;--ink:#2a1d14;
+  --disp:"Shrikhand",Georgia,serif;--road:"Overpass",system-ui,sans-serif;--pad:clamp(18px,5vw,64px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--sand);color:var(--ink);font:400 17px/1.65 var(--road);overflow-x:clip}
+h1,h2{margin:0;line-height:1.05;text-wrap:balance}
+p{margin:0;text-wrap:pretty}img,video{display:block}figure{margin:0}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+[data-k]{cursor:zoom-in}
+.wrap{max-width:1140px;margin:0 auto;padding:clamp(52px,7vw,96px) var(--pad)}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+/* ---------- hero: the roof box ---------- */
+.hero{position:relative;background:linear-gradient(#2b3a6b 0%,#7a4a7a 38%,#e0754a 70%,#f4b44a 100%);color:var(--cream);overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:26%;background:
+  radial-gradient(120% 100% at 20% 100%,#5a3a2c 60%,transparent 61%),radial-gradient(90% 80% at 85% 100%,#6b4330 60%,transparent 61%);pointer-events:none}
+.sun{position:absolute;right:12%;top:46%;width:clamp(90px,14vw,190px);aspect-ratio:1;border-radius:50%;background:#ffd36b;box-shadow:0 0 80px #ffb347}
+.cacti{position:absolute;left:0;right:0;bottom:0;height:42%;z-index:1;pointer-events:none}
+.back{position:absolute;top:20px;left:22px;z-index:5;color:var(--cream);background:rgba(23,36,63,.85);text-decoration:none;font-weight:700;font-size:.9rem;padding:7px 15px;border-radius:999px}
+.back:hover{background:var(--sign)}
+.hero .in{position:relative;z-index:2;max-width:1240px;margin:0 auto;padding:clamp(80px,9vw,120px) var(--pad) clamp(70px,9vw,120px);display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(20px,4vw,56px);align-items:center}
+.title-sign{background:var(--sign);border:4px solid var(--cream);outline:4px solid var(--sign);border-radius:14px;padding:clamp(18px,2.6vw,30px);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.title-sign .kicker{font-weight:900;letter-spacing:.18em;text-transform:uppercase;font-size:.8rem;color:#bfe8cf}
+.title-sign h1{font:900 clamp(2.2rem,4.8vw,3.8rem)/1.02 var(--road);margin-top:8px}
+.title-sign .lead{margin-top:14px;font-size:1.02rem;color:#e7f5ec}
+.title-sign .when{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+.title-sign .when span{background:var(--cream);color:var(--sign);font-weight:900;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:6px}
+.rack{position:relative}
+.box{position:relative;aspect-ratio:2.5/1;border-radius:46% 54% 18% 22%/60% 60% 30% 30%;background:
+  linear-gradient(175deg,rgba(255,255,255,.65),transparent 30%),repeating-linear-gradient(90deg,transparent 0 18%,rgba(0,0,0,.05) 18% 18.6%),linear-gradient(#dfe3e6,#a9b0b6 60%,#8c9399);
+  box-shadow:inset 0 -10px 18px rgba(0,0,0,.25),0 24px 30px rgba(0,0,0,.35);touch-action:none}
+.bars{display:flex;justify-content:space-around;margin:0 14%;height:16px}
+.bars i{width:12%;background:#1c1f24;border-radius:0 0 6px 6px}
+.hint{margin-top:14px;text-align:center;font-weight:700;font-size:.9rem;color:var(--cream);text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.stk{position:absolute;width:var(--w);transform:translate(-50%,-50%) rotate(var(--r));cursor:grab;filter:drop-shadow(0 3px 3px rgba(0,0,0,.35));touch-action:none;user-select:none;-webkit-user-select:none}
+.stk svg,.stk img{width:100%;height:auto;pointer-events:none}
+.stk.drag{cursor:grabbing;filter:drop-shadow(0 12px 14px rgba(0,0,0,.4));z-index:9}
+.stk.real{--w:17%}
+.stk.real img{border-radius:0}
+
+/* ---------- route ---------- */
+.route{background:var(--asphalt);color:var(--cream)}
+.route h2{font:900 clamp(2rem,4.6vw,3.2rem)/1 var(--road);text-align:center}
+.route .sub{text-align:center;opacity:.75;margin-top:8px}
+.stops{position:relative;margin-top:48px;display:grid;grid-template-columns:repeat(8,1fr);gap:12px;padding-bottom:70px}
+.stops::after{content:"";position:absolute;left:0;right:0;bottom:22px;height:30px;background:linear-gradient(90deg,#3d4047,#3d4047 88%,transparent);
+  border-top:3px solid #e9e3d3;border-bottom:3px solid #e9e3d3}
+.stops::before{content:"";position:absolute;left:0;right:12%;bottom:36px;height:3px;z-index:1;background:repeating-linear-gradient(90deg,var(--sun) 0 24px,transparent 24px 44px)}
+.stop{position:relative;text-align:center}
+.stop .s{display:inline-block;background:var(--sign);border:3px solid var(--cream);border-radius:9px;padding:9px 8px;min-width:86%}
+.stop.q .s{background:transparent;border-style:dashed}
+.stop b{display:block;font-weight:900;font-size:.98rem;line-height:1.15}
+.stop small{display:block;font-size:.78rem;opacity:.85;margin-top:3px}
+.stop .post{width:6px;height:40px;margin:0 auto;background:#9aa0a6}
+.car{position:absolute;bottom:26px;left:calc(var(--p,0) * 86%);width:64px;z-index:2;transition:left .15s linear}
+@media (prefers-reduced-motion:reduce){.car{transition:none}}
+
+/* ---------- chapters ---------- */
+.ch{position:relative}
+.ch.prep{background:#d6d1c8}
+.ch.road{background:#3a3d44;color:var(--cream)}
+.ch.saguaro{background:var(--sand)}
+.ch.sunset{background:linear-gradient(#f2b45a,#d9673a 40%,#6b3a6b 85%,#3b2a5c)}
+.ch.sticker{background:var(--navy);color:var(--cream)}
+.ch.east{background:#e9cf9f}
+.ch.tochiri{background:#3a3d44;color:var(--cream)}
+.ch.chiricahua{background:linear-gradient(#8fa0b8,#55657f 45%,#2b3650);color:var(--cream)}
+.ch.paint{background:#efe4d4;background-image:radial-gradient(circle at 12% 18%,rgba(40,120,220,.35) 0 38px,transparent 40px),radial-gradient(circle at 88% 30%,rgba(230,40,90,.3) 0 54px,transparent 56px),radial-gradient(circle at 20% 82%,rgba(30,170,120,.28) 0 46px,transparent 48px),radial-gradient(circle at 80% 88%,rgba(250,170,30,.32) 0 40px,transparent 42px)}
+.ch.plains{background:linear-gradient(#5a6f96,#c76a4a 30%,#e89a4a 55%,#3a2b4a);color:var(--cream)}
+.ch.aframe{background:radial-gradient(ellipse at 50% 0%,#24305a,#0c1020 70%);color:var(--cream)}
+.ch.morning{background:linear-gradient(#bcd9ec,#f3e3c3)}
+.ch.willie{background:#e6cfa4}
+.sign{max-width:600px;margin:0 auto 46px;text-align:center;position:relative}
+.sign .board{background:var(--sign);color:var(--cream);border:4px solid var(--cream);outline:4px solid var(--sign);border-radius:14px;padding:clamp(18px,3vw,28px)}
+.sign .tab{position:absolute;top:-22px;right:18px;background:var(--sign);color:var(--cream);border:3px solid var(--cream);border-bottom:0;border-radius:8px 8px 0 0;padding:3px 12px 6px;font-weight:900;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase}
+.sign h2{font:900 clamp(2rem,4.8vw,3.4rem)/1 var(--road)}
+.sign p{margin-top:10px;color:#e3f3e9}
+.sign .posts{display:flex;justify-content:space-around;margin:0 26%}.sign .posts i{width:8px;height:30px;background:#8d9399}
+.row{display:flex;gap:clamp(16px,2.8vw,32px);margin-bottom:clamp(18px,3vw,34px);align-items:flex-start}
+.row.solo{justify-content:center}.row.solo .ph{flex:0 1 460px!important}
+.ph{min-width:0}
+.ph .die{position:relative;background:#fff;padding:9px;border-radius:16px;box-shadow:0 8px 20px rgba(0,0,0,.28)}
+.ph:nth-child(odd) .die{transform:rotate(-1.2deg)}.ph:nth-child(even) .die{transform:rotate(1.1deg)}
+.ph .die::after{content:"";position:absolute;right:0;bottom:0;width:34px;height:34px;border-radius:0 0 16px 0;background:linear-gradient(135deg,transparent 48%,#e8e4dc 50%,#fff 70%);box-shadow:-3px -3px 6px rgba(0,0,0,.12);transition:width .3s,height .3s}
+.ph .die:hover::after{width:52px;height:52px}
+.ph img,.ph video{width:100%;height:auto;border-radius:9px;background:#ccc}
+.ph figcaption{padding:12px 6px 0;line-height:1.45;font-size:.96rem}
+.ph figcaption b{display:block;font-family:var(--disp);font-weight:400;font-size:1.35rem;color:var(--clay)}
+.ch.road .ph figcaption b,.ch.tochiri .ph figcaption b,.ch.plains .ph figcaption b,.ch.aframe .ph figcaption b,.ch.chiricahua .ph figcaption b,.ch.sunset .ph figcaption b,.ch.sticker .ph figcaption b{color:var(--sun)}
+.ch.plains .ph figcaption,.ch.chiricahua .ph figcaption,.ch.sunset .ph figcaption{color:var(--cream);background:rgba(43,26,52,.72);border-radius:10px;padding:10px 14px;margin-top:12px}
+.ph figcaption span{font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;opacity:.7}
+
+/* sticker book */
+.book{margin-top:20px;background:#f7efe0;color:var(--ink);border-radius:10px;padding:clamp(20px,3.4vw,40px);box-shadow:0 20px 40px rgba(0,0,0,.35);
+  background-image:repeating-linear-gradient(#f7efe0 0 30px,#e9ddc7 30px 31px)}
+.book h3{font:400 clamp(1.6rem,3.4vw,2.4rem)/1 var(--disp);color:var(--clay);margin:0 0 4px;text-align:center}
+.book .bsub{text-align:center;margin-bottom:24px}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:18px}
+.slot{aspect-ratio:3/4;border:3px dashed #c9b898;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:10px;color:#8b7a5c;font-weight:700;font-size:.9rem;line-height:1.2}
+.slot em{font:400 2rem var(--disp);font-style:normal;color:#c9b898}
+.slot.got{border:0;padding:0;cursor:zoom-in}
+.slot.next{border-color:var(--clay);color:var(--clay);background:rgba(200,85,43,.08)}.slot.next em{color:var(--clay)}
+.slot.got.drawn{cursor:default}.slot.got svg{width:92%;height:auto;filter:drop-shadow(0 6px 8px rgba(0,0,0,.3));transform:rotate(4deg)}
+.slot.got img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 6px 8px rgba(0,0,0,.3));animation:slap .6s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes slap{from{transform:scale(1.6) rotate(-14deg);opacity:0}to{transform:rotate(-3deg);opacity:1}}
+@media (prefers-reduced-motion:reduce){.slot.got img{animation:none;transform:rotate(-3deg)}}
+
+/* ---------- footer ---------- */
+.end{background:var(--asphalt);color:var(--cream);text-align:center}
+.end h2{font:400 clamp(2rem,5vw,3.4rem)/1.1 var(--disp);color:var(--sun)}
+.end nav{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.end nav a{color:var(--cream);background:var(--sign);border:2px solid var(--cream);text-decoration:none;font-weight:700;padding:9px 18px;border-radius:9px}
+.end nav a:hover{background:var(--signdk)}
+.chips{margin-top:24px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.chips a{color:var(--cream);font-size:.85rem;text-decoration:none;border:1px solid rgba(255,248,234,.4);padding:4px 12px;border-radius:999px}
+.chips a:hover{background:var(--clay)}
+
+@media (max-width:780px){
+  .hero .in{grid-template-columns:1fr;padding-top:76px}
+  .rack{order:-1}
+  .stops{grid-template-columns:1fr;gap:18px;padding:0 0 0 64px}
+  .stops::after{left:0;right:auto;top:0;bottom:0;width:34px;height:auto;border:0;border-left:3px solid #e9e3d3;border-right:3px solid #e9e3d3;background:#3d4047}
+  .stops::before{left:15px;right:auto;top:0;bottom:15%;width:3px;height:auto;background:repeating-linear-gradient(var(--sun) 0 22px,transparent 22px 40px)}
+  .stop{text-align:left}.stop .s{min-width:0;width:100%}.stop .post{display:none}
+  .car{left:-2px;bottom:auto;top:calc(var(--p,0) * 80%);width:38px;transform:rotate(90deg)}
+  .row{flex-direction:column}.row .ph,.row.solo .ph{flex:none!important;width:100%}
+}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../../../journal.js"></script>
+<script src="../../../assets/event-kit.js"></script>
+<script>
+const K = EventKit.init();
+if (K) {
+  const { e, esc, src } = K, k = m => K.order.indexOf(m);
+  const heroM = e.media.find(m => m.file === K.hero) || e.media[0];
+  const stickerM = e.media.find(m => /sticker\.png$/.test(m.file));
+
+  /* home-made park stickers (simple shapes and scenes, not official artwork) */
+  const scene = {
+    dunes: c => `<path d="M0 70q25-18 50 0t50 0v40H0z" fill="${c[1]}"/><path d="M0 84q30-14 60 0t60 0v30H0z" fill="${c[2]}"/>`,
+    mesa: c => `<path d="M0 78h18l8-22h30l8 22h56v40H0z" fill="${c[1]}"/><path d="M0 92h120v30H0z" fill="${c[2]}"/>`,
+    peaks: c => `<path d="M0 86l30-38 18 20 22-34 50 52v30H0z" fill="${c[1]}"/><path d="M54 48l16-14 8 12-10-2z" fill="#fff"/>`,
+    joshua: c => `<path d="M0 90h120v30H0z" fill="${c[2]}"/><path d="M58 92V64m0 10l-12-10v-8m12 4l12-14v-6m-24 18l-6-2" stroke="${c[1]}" stroke-width="5" stroke-linecap="round" fill="none"/>`,
+    canyon: c => `<path d="M0 60h40l10 40h20l10-40h40v60H0z" fill="${c[1]}"/><path d="M0 74h34m52 0h34M0 88h40m40 0h40" stroke="${c[2]}" stroke-width="4"/>`,
+    cave: c => `<path d="M0 50h120v70H0z" fill="${c[1]}"/><path d="M30 120q0-50 30-50t30 50z" fill="${c[2]}"/><path d="M44 50l4 12 4-12m16 0l3 9 3-9" fill="${c[1]}" stroke="${c[2]}" stroke-width="2"/>`,
+    hoodoos: c => `<path d="M0 96h120v30H0z" fill="${c[2]}"/><g fill="${c[1]}"><rect x="14" y="58" width="12" height="40" rx="5"/><circle cx="20" cy="54" r="8"/><rect x="34" y="66" width="10" height="32" rx="4"/><rect x="50" y="48" width="14" height="50" rx="6"/><ellipse cx="57" cy="44" rx="11" ry="7"/><rect x="72" y="62" width="11" height="36" rx="4"/><rect x="90" y="54" width="13" height="44" rx="5"/><circle cx="96" cy="50" r="7"/></g>`,
+    arch: c => `<path d="M0 90h120v30H0z" fill="${c[2]}"/><path d="M28 92V62q0-22 32-22t32 22v30H78V66q0-12-18-12T42 66v26z" fill="${c[1]}"/>`
+  };
+  const parks = [
+    ["Joshua Tree", "California", "circle", "joshua", ["#f6d27a", "#3d5a3a", "#c98a4b"], "#2f4a3a", 21, 32, -8],
+    ["Grand Canyon", "Arizona", "arch", "canyon", ["#ffcf8a", "#b8482a", "#7a2f1c"], "#5a2418", 41, 30, 6],
+    ["White Sands", "New Mexico", "oval", "dunes", ["#bfe3f2", "#ffffff", "#e7e2d6"], "#2b6a8a", 63, 28, -4],
+    ["Big Bend", "Texas", "rect", "mesa", ["#f9b46b", "#7a4a8a", "#4a2f5c"], "#3a2a5a", 83, 38, 9],
+    ["Carlsbad Caverns", "New Mexico", "circle", "cave", ["#2f3f5a", "#5a6a8a", "#141c2c"], "#141c2c", 30, 70, 5],
+    ["Death Valley", "California", "pennant", "dunes", ["#ffd9a0", "#e9a25a", "#c4743a"], "#8a3e1c", 77, 72, -6],
+    ["Zion", "Utah", "arch", "peaks", ["#ffd8b0", "#c45a3a", "#8a3a22"], "#6a2a18", 13, 62, 7],
+    ["Arches", "Utah", "rect", "arch", ["#9fd0e6", "#c4572e", "#e0a56a"], "#7a2e14", 92, 66, -10]
+  ];
+  const earned = [["Chiricahua", "Arizona", "circle", "hoodoos", ["#cfd8e8", "#8a6a4a", "#5a4a3a"], "#3a4a6a", 68, 64, 8]];
+  const badge = ([name, st, shape, sc, c, ink]) => {
+    const clip = { circle: '<circle cx="60" cy="60" r="56"/>', oval: '<ellipse cx="60" cy="62" rx="58" ry="48"/>', rect: '<rect x="4" y="10" width="112" height="100" rx="16"/>',
+      arch: '<path d="M6 116V58a54 54 0 0 1 108 0v58z"/>', pennant: '<path d="M4 14h112L60 116z"/>' }[shape];
+    const [ty, maxw] = { circle: [90, 80], oval: [90, 76], rect: [100, 96], arch: [104, 92], pennant: [44, 74] }[shape], id = name.replace(/\W/g, "");
+    const fs = Math.min(13, maxw / (name.length * .7)).toFixed(1);
+    return `<svg viewBox="0 0 120 120" aria-hidden="true"><defs><clipPath id="c${id}">${clip}</clipPath></defs>
+      <g clip-path="url(#c${id})"><rect width="120" height="120" fill="${c[0]}"/><circle cx="86" cy="40" r="12" fill="#fff3c4" opacity=".9"/>${scene[sc](c)}
+      <rect y="${ty - 11}" width="120" height="22" fill="${ink}"/></g>
+      <g fill="none" stroke="#fff" stroke-width="6">${clip}</g>
+      <text x="60" y="${ty}" text-anchor="middle" font-family="Overpass,sans-serif" font-weight="900" font-size="${fs}" dominant-baseline="middle" fill="#fff">${esc(name.toUpperCase())}</text></svg>`;
+  };
+  const stickers = parks.map((p, i) => `<div class="stk" style="--w:${p[2] === "pennant" ? 15 : 14}%;left:${p[6]}%;top:${p[7]}%;--r:${p[8]}deg" role="img" aria-label="Sticker: ${esc(p[0])}, ${esc(p[1])}">${badge(p)}</div>`).join("")
+    + earned.map(p => `<div class="stk" style="--w:15%;left:${p[6]}%;top:${p[7]}%;--r:${p[8]}deg" role="img" aria-label="Sticker: ${esc(p[0])}, ${esc(p[1])} (new)">${badge(p)}</div>`).join("")
+    + (stickerM ? `<div class="stk real" style="left:52%;top:62%;--r:-3deg" role="img" aria-label="Sticker: Saguaro National Park"><img src="${src(stickerM.file)}" alt="" draggable="false"></div>` : "");
+
+  const cactus = (x, h, s) => `<g transform="translate(${x} ${200 - h}) scale(${s})" fill="#3b2418"><rect x="-6" y="0" width="12" height="${h / s}" rx="6"/><path d="M-6 ${40 / s}h-14v-24a6 6 0 0 1 12 0v12h2zM6 ${30 / s}h14v-22a6 6 0 0 0-12 0v10H6z"/></g>`;
+  const cactiSvg = `<svg class="cacti" viewBox="0 0 1000 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${cactus(80, 150, 1.3)}${cactus(190, 90, .9)}${cactus(880, 130, 1.1)}${cactus(960, 80, .8)}${cactus(620, 60, .6)}</svg>`;
+
+  const media = m => m.type === "video"
+    ? `<video src="${src(m.file)}" poster="${src(m.poster)}" width="${m.w}" height="${m.h}" controls playsinline preload="none" aria-label="${esc(m.description)}"></video>`
+    : `<div data-k="${k(m)}" tabindex="0" role="button" aria-label="Open photo: ${esc(m.title)}"><img src="${src(m.file)}" width="${m.w}" height="${m.h}" alt="${esc(m.description)}" loading="lazy"></div>`;
+  const photo = m => `<figure class="ph reveal" style="flex:${(K.ratio(m) * 10).toFixed(2)} 1 0"><div class="die">${media(m)}</div>
+    <figcaption><b>${esc(m.title)}</b>${esc(m.description)}${m.time ? `<br><span>${esc(m.time)}</span>` : ""}</figcaption></figure>`;
+  const rowsOf = a => { let h = ""; for (let i = 0; i < a.length; i += 2) { const r = a.slice(i, i + 2); h += `<div class="row${r.length === 1 && K.ratio(r[0]) < 1.2 ? " solo" : ""}">${r.map(photo).join("")}</div>`; } return h; };
+  const sign = c => `<header class="sign reveal"><div class="tab">${esc(c.time)}</div><div class="board"><h2>${esc(c.title)}</h2><p>${esc(c.text)}</p></div><div class="posts"><i></i><i></i></div></header>`;
+  const book = `<div class="book reveal"><h3>The sticker book</h3><p class="bsub">Southern national parks. Two down, Big Bend next, and no plan after that.</p>
+    <div class="slots">${stickerM ? `<div class="slot got" data-k="${k(stickerM)}" tabindex="0" role="button" aria-label="Open photo: ${esc(stickerM.title)}"><img src="${src(stickerM.file)}" alt="${esc(stickerM.description)}"></div>` : ""}
+    ${earned.map(p => `<div class="slot got drawn" role="img" aria-label="Sticker earned: ${esc(p[0])}">${badge(p)}</div>`).join("")}
+    ${parks.map(p => p[0] === "Big Bend" ? `<div class="slot next"><em>→</em>${esc(p[0])}<br><small>Next up!</small></div>` : `<div class="slot"><em>?</em>${esc(p[0])}<br><small>${esc(p[1])}</small></div>`).join("")}</div></div>`;
+  const chapter = c => `<section class="ch ${esc(c.id)}" id="${esc(c.id)}"><div class="wrap">${sign(c)}
+    ${rowsOf(c.items.filter(m => m !== stickerM))}${c.id === "sticker" ? book : ""}</div></section>`;
+
+  const stops = [["San Diego", "Dec 21 · packing night"], ["El Centro", "Dec 22 · 8:04 AM"], ["Gila Bend", "Dec 22 · 12:38 PM"], ["Saguaro NP", "Dec 22 · 3:01 PM"], ["Chiricahua", "Dec 23 · 5:01 PM"], ["Paint the Rock", "Dec 24 · 1:24 PM"], ["A-frame camp", "Dec 24 · night"], ["Big Bend", "heading there"]];
+  const carSvg = `<svg class="car" viewBox="0 0 64 34" aria-hidden="true"><rect x="12" y="1" width="40" height="7" rx="3.5" fill="#c9ced2"/><path d="M4 22l6-11h40l10 11v6H4z" fill="#4a5568"/><path d="M14 13h14v8H11zm17 0h16l6 8H31z" fill="#9cc3d8"/><circle cx="16" cy="28" r="5" fill="#111"/><circle cx="48" cy="28" r="5" fill="#111"/></svg>`;
+
+  document.getElementById("app").innerHTML = `
+  <header class="hero"><div class="sun"></div>${cactiSvg}<a class="back" href="${K.home}">← Back to the journal</a>
+    <div class="in">
+      <div class="title-sign"><div class="kicker">Southbound · no fixed destination</div><h1>${esc(e.name)}</h1><p class="lead">${esc(e.description)}</p>
+        <div class="when"><span>${esc(K.longDate)}</span><span>3 in the car</span><span>1 roof box</span></div></div>
+      <div class="rack"><div class="box" id="box">${stickers}</div><div class="bars"><i></i><i></i></div><p class="hint">Drag the stickers around the roof box. Saguaro is the new one.</p></div>
+    </div></header>
+  <section class="story"><div class="wrap reveal" style="max-width:760px;font-size:1.2rem">${K.paras.map(p => `<p style="margin-bottom:1em">${esc(p)}</p>`).join("")}</div></section>
+  <section class="route"><div class="wrap"><h2 class="reveal">The route so far</h2><p class="sub reveal">Scroll and the car keeps driving.</p>
+    <div class="stops" id="stops">${stops.map((s, i) => `<div class="stop${i === stops.length - 1 ? " q" : ""}"><div class="s"><b>${esc(s[0])}</b><small>${esc(s[1])}</small></div><div class="post"></div></div>`).join("")}${carSvg}</div></div></section>
+  ${K.chapters.map(chapter).join("")}
+  <footer class="end"><div class="wrap"><h2>${esc(e.closing)}</h2>
+    <nav>${K.prev ? `<a href="${src(K.prev.page)}">Earlier: ${esc(K.prev.name)}</a>` : ""}<a href="${K.home}">Back to the journal</a>${K.next ? `<a href="${src(K.next.page)}">Next: ${esc(K.next.name)}</a>` : ""}</nav>
+    <div class="chips">${K.chipLinks().map(c => `<a href="${c.href}">${esc(c.label)}</a>`).join("")}</div></div></footer>`;
+
+  /* one video at a time; "(part N of M)" videos play on into the next part */
+  const vids = [...document.querySelectorAll("video")];
+  const base = v => v.getAttribute("src").replace(/-\d+\.mp4$/, "");
+  vids.forEach((v, i) => { v.addEventListener("play", () => vids.forEach(o => o !== v && o.pause()));
+    v.addEventListener("ended", () => { const n = vids[i + 1]; if (n && /-\d+-\d+\.mp4$/.test(v.getAttribute("src")) && /-\d+-\d+\.mp4$/.test(n.getAttribute("src")) && base(n) === base(v)) { n.scrollIntoView({ block: "center", behavior: "smooth" }); n.play(); } }); });
+
+  /* drag the stickers around the roof box */
+  const box = document.getElementById("box");
+  box.querySelectorAll(".stk").forEach(s => {
+    s.addEventListener("pointerdown", ev => {
+      ev.preventDefault(); s.setPointerCapture(ev.pointerId); s.classList.add("drag"); box.appendChild(s);
+      const move = mv => { const r = box.getBoundingClientRect();
+        s.style.left = Math.min(96, Math.max(4, (mv.clientX - r.left) / r.width * 100)) + "%"; s.style.top = Math.min(92, Math.max(8, (mv.clientY - r.top) / r.height * 100)) + "%"; };
+      const up = () => { s.classList.remove("drag"); s.removeEventListener("pointermove", move); s.removeEventListener("pointerup", up); s.removeEventListener("pointercancel", up); };
+      s.addEventListener("pointermove", move); s.addEventListener("pointerup", up); s.addEventListener("pointercancel", up);
+    });
+  });
+
+  /* the car drives along the route as the page scrolls past it */
+  const stopsEl = document.getElementById("stops");
+  const drive = () => { const r = stopsEl.getBoundingClientRect(), p = Math.min(1, Math.max(0, (innerHeight * .85 - r.top) / (innerHeight * .7 + r.height * .5)));
+    stopsEl.style.setProperty("--p", p.toFixed(3)); };
+  addEventListener("scroll", drive, { passive: true }); addEventListener("resize", drive); drive();
+
+  document.querySelectorAll("[data-k]").forEach(t => t.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); t.click(); } }));
+  EventKit.lightbox(K, { accent: "#f4a52a", font: "Overpass, system-ui, sans-serif", titleFont: '400 1.7rem/1.15 Shrikhand, Georgia, serif', bg: "rgba(23,36,63,.97)", radius: 12 });
+  EventKit.reveal();
+}
+</script>
+</body>
+</html>
