@@ -60,7 +60,7 @@ p{margin:0;text-wrap:pretty}img,video{display:block}figure{margin:0}
 .route .wrap{max-width:1480px}
 .route h2{font:900 clamp(2rem,4.6vw,3.2rem)/1 var(--road);text-align:center}
 .route .sub{text-align:center;opacity:.75;margin-top:8px}
-.stops{position:relative;margin-top:48px;display:grid;grid-template-columns:repeat(12,1fr);gap:8px;padding-bottom:70px}
+.stops{position:relative;margin-top:48px;display:grid;grid-template-columns:repeat(16,1fr);gap:6px;padding-bottom:70px}
 .stops::after{content:"";position:absolute;left:0;right:0;bottom:22px;height:30px;background:linear-gradient(90deg,#3d4047,#3d4047 88%,transparent);
   border-top:3px solid #e9e3d3;border-bottom:3px solid #e9e3d3}
 .stops::before{content:"";position:absolute;left:0;right:12%;bottom:36px;height:3px;z-index:1;background:repeating-linear-gradient(90deg,var(--sun) 0 24px,transparent 24px 44px)}
@@ -102,6 +102,19 @@ p{margin:0;text-wrap:pretty}img,video{display:block}figure{margin:0}
 .ch.hike{background:#eadcbf;background-image:linear-gradient(transparent 92%,rgba(140,100,60,.12) 92%);background-size:100% 46px}
 .ch.uppama{background:#f6e3a6;background-image:radial-gradient(ellipse 7px 4px at 20% 30%,#d9a65a 90%,transparent),radial-gradient(ellipse 7px 4px at 70% 60%,#d9a65a 90%,transparent);background-size:90px 90px}
 .ch.onward{background:#e3dac6;background-image:linear-gradient(rgba(23,36,63,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(23,36,63,.07) 1px,transparent 1px);background-size:40px 40px}
+.ch.tonm{background:#3a2a22;background-image:radial-gradient(circle at 10% 10%,rgba(255,200,120,.25),transparent 30%),radial-gradient(circle at 90% 60%,rgba(255,200,120,.18),transparent 30%);color:var(--cream)}
+.ch.carlsbad{background:linear-gradient(#9cc8ec,#e9dcc4 45%,#5a4a3e)}
+.ch.underground{background:radial-gradient(ellipse at 50% 0%,#5a4a3a,#1a1512 60%,#0c0a09);color:var(--cream)}
+.ch.gclimb{background:linear-gradient(#9fb6cc,#e4ecf2 60%,#ffffff)}
+.ch.gice{background:#e9f1f7;background-image:radial-gradient(2px 2px at 10% 20%,#fff,transparent),radial-gradient(3px 3px at 30% 60%,#fff,transparent),radial-gradient(2px 2px at 70% 30%,#fff,transparent),radial-gradient(3px 3px at 85% 75%,#fff,transparent),linear-gradient(#c9dbe8,#eef4f8);background-size:180px 180px,220px 220px,160px 160px,240px 240px,100% 100%}
+.ch.gpeak{background:linear-gradient(#2f6fb8,#8cbde6 55%,#e8eef4)}
+.ch.gdown{background:linear-gradient(#e8eef4,#b9c6d2 50%,#8a8f7a)}
+.ch.wsvc{background:#f3e6d0;background-image:linear-gradient(90deg,rgba(200,140,90,.12) 0 50%,transparent 50%);background-size:80px 100%}
+.ch.dunes{background:#fbfaf6;background-image:repeating-radial-gradient(ellipse at 50% 120%,transparent 0 38px,rgba(180,170,150,.18) 38px 40px)}
+.ch.sled{background:linear-gradient(#3f7fd0,#a8cdef 35%,#fbfaf6 70%)}
+.ch.driveback{background:#e7dcc0;background-image:repeating-linear-gradient(90deg,transparent 0 60px,rgba(120,150,60,.12) 60px 64px)}
+.ch.home{background:#2a2238;background-image:radial-gradient(circle at 8% 6%,#ff5a5a 0 4px,transparent 5px),radial-gradient(circle at 22% 6%,#ffd23a 0 4px,transparent 5px),radial-gradient(circle at 36% 6%,#4ad27a 0 4px,transparent 5px),radial-gradient(circle at 50% 6%,#4aa8ff 0 4px,transparent 5px),radial-gradient(circle at 64% 6%,#ff5a5a 0 4px,transparent 5px),radial-gradient(circle at 78% 6%,#ffd23a 0 4px,transparent 5px),radial-gradient(circle at 92% 6%,#4ad27a 0 4px,transparent 5px);background-size:100% 260px;color:var(--cream)}
+.ch.film{background:#111;background-image:repeating-linear-gradient(90deg,#111 0 22px,#2a2a2a 22px 34px);background-size:100% 18px;background-repeat:repeat-x;background-color:#161616;color:var(--cream)}
 .ch.nighttrail{background:radial-gradient(circle at 50% 8%,rgba(255,240,190,.22),transparent 40%),radial-gradient(1px 1px at 20% 30%,#fff,transparent),radial-gradient(1px 1px at 70% 20%,#fff,transparent),radial-gradient(1.5px 1.5px at 85% 60%,#fff,transparent),radial-gradient(1px 1px at 35% 75%,#fff,transparent),#0b0d18;color:var(--cream)}
 .sign{max-width:600px;margin:0 auto 46px;text-align:center;position:relative}
 .sign .board{background:var(--sign);color:var(--cream);border:4px solid var(--cream);outline:4px solid var(--sign);border-radius:14px;padding:clamp(18px,3vw,28px)}
@@ -119,8 +132,8 @@ p{margin:0;text-wrap:pretty}img,video{display:block}figure{margin:0}
 .ph img,.ph video{width:100%;height:auto;border-radius:9px;background:#ccc}
 .ph figcaption{padding:12px 6px 0;line-height:1.45;font-size:.96rem}
 .ph figcaption b{display:block;font-family:var(--disp);font-weight:400;font-size:1.35rem;color:var(--clay)}
-.ch.road .ph figcaption b,.ch.tochiri .ph figcaption b,.ch.plains .ph figcaption b,.ch.aframe .ph figcaption b,.ch.south .ph figcaption b,.ch.nighttrail .ph figcaption b,.ch.bigbend .ph figcaption b,.ch.sunrise .ph figcaption b,.ch.sunrise2 .ph figcaption b,.ch.climb .ph figcaption b,.ch.chiricahua .ph figcaption b,.ch.sunset .ph figcaption b,.ch.sticker .ph figcaption b{color:var(--sun)}
-.ch.plains .ph figcaption,.ch.chiricahua .ph figcaption,.ch.bigbend .ph figcaption,.ch.sunrise .ph figcaption,.ch.sunrise2 .ph figcaption,.ch.climb .ph figcaption,.ch.south .ph figcaption,.ch.sunset .ph figcaption{color:var(--cream);background:rgba(43,26,52,.72);border-radius:10px;padding:10px 14px;margin-top:12px}
+.ch.road .ph figcaption b,.ch.tochiri .ph figcaption b,.ch.plains .ph figcaption b,.ch.aframe .ph figcaption b,.ch.south .ph figcaption b,.ch.film .ph figcaption b,.ch.home .ph figcaption b,.ch.tonm .ph figcaption b,.ch.underground .ph figcaption b,.ch.nighttrail .ph figcaption b,.ch.bigbend .ph figcaption b,.ch.sunrise .ph figcaption b,.ch.gpeak .ph figcaption b,.ch.carlsbad .ph figcaption b,.ch.sunrise2 .ph figcaption b,.ch.climb .ph figcaption b,.ch.chiricahua .ph figcaption b,.ch.sunset .ph figcaption b,.ch.sticker .ph figcaption b{color:var(--sun)}
+.ch.plains .ph figcaption,.ch.gpeak .ph figcaption,.ch.carlsbad .ph figcaption,.ch.chiricahua .ph figcaption,.ch.bigbend .ph figcaption,.ch.sunrise .ph figcaption,.ch.sunrise2 .ph figcaption,.ch.climb .ph figcaption,.ch.south .ph figcaption,.ch.sunset .ph figcaption{color:var(--cream);background:rgba(43,26,52,.72);border-radius:10px;padding:10px 14px;margin-top:12px}
 .ph figcaption span{font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;opacity:.7}
 
 /* sticker book */
@@ -148,7 +161,7 @@ p{margin:0;text-wrap:pretty}img,video{display:block}figure{margin:0}
 .chips a{color:var(--cream);font-size:.85rem;text-decoration:none;border:1px solid rgba(255,248,234,.4);padding:4px 12px;border-radius:999px}
 .chips a:hover{background:var(--clay)}
 
-@media (max-width:1180px){
+@media (max-width:1300px){
   .stops{grid-template-columns:repeat(2,1fr);gap:18px 14px;padding:0 0 0 64px}
   .stops::after{left:0;right:auto;top:0;bottom:0;width:34px;height:auto;border:0;border-left:3px solid #e9e3d3;border-right:3px solid #e9e3d3;background:#3d4047}
   .stops::before{left:15px;right:auto;top:0;bottom:8%;width:3px;height:auto;background:repeating-linear-gradient(var(--sun) 0 22px,transparent 22px 40px)}
@@ -189,14 +202,15 @@ if (K) {
   const parks = [
     ["Joshua Tree", "California", "circle", "joshua", ["#f6d27a", "#3d5a3a", "#c98a4b"], "#2f4a3a", 21, 32, -8],
     ["Grand Canyon", "Arizona", "arch", "canyon", ["#ffcf8a", "#b8482a", "#7a2f1c"], "#5a2418", 41, 30, 6],
-    ["White Sands", "New Mexico", "oval", "dunes", ["#bfe3f2", "#ffffff", "#e7e2d6"], "#2b6a8a", 63, 28, -4],
-    ["Carlsbad Caverns", "New Mexico", "circle", "cave", ["#2f3f5a", "#5a6a8a", "#141c2c"], "#141c2c", 30, 70, 5],
     ["Death Valley", "California", "pennant", "dunes", ["#ffd9a0", "#e9a25a", "#c4743a"], "#8a3e1c", 77, 72, -6],
     ["Zion", "Utah", "arch", "peaks", ["#ffd8b0", "#c45a3a", "#8a3a22"], "#6a2a18", 13, 62, 7],
     ["Arches", "Utah", "rect", "arch", ["#9fd0e6", "#c4572e", "#e0a56a"], "#7a2e14", 92, 66, -10]
   ];
   const earned = [["Chiricahua", "Arizona", "circle", "hoodoos", ["#cfd8e8", "#8a6a4a", "#5a4a3a"], "#3a4a6a", 68, 64, 8],
-    ["Big Bend", "Texas", "rect", "mesa", ["#f9b46b", "#7a4a8a", "#4a2f5c"], "#3a2a5a", 83, 38, 9]];
+    ["Big Bend", "Texas", "rect", "mesa", ["#f9b46b", "#7a4a8a", "#4a2f5c"], "#3a2a5a", 83, 38, 9],
+    ["Carlsbad Caverns", "New Mexico", "circle", "cave", ["#2f3f5a", "#5a6a8a", "#141c2c"], "#141c2c", 30, 70, 5],
+    ["Guadalupe Mountains", "Texas", "arch", "peaks", ["#cfe3f5", "#6a7a8a", "#3a4a5a"], "#2a3a4a", 52, 26, -5],
+    ["White Sands", "New Mexico", "oval", "dunes", ["#bfe3f2", "#ffffff", "#e7e2d6"], "#2b6a8a", 66, 28, -4]];
   const badge = ([name, st, shape, sc, c, ink]) => {
     const clip = { circle: '<circle cx="60" cy="60" r="56"/>', oval: '<ellipse cx="60" cy="62" rx="58" ry="48"/>', rect: '<rect x="4" y="10" width="112" height="100" rx="16"/>',
       arch: '<path d="M6 116V58a54 54 0 0 1 108 0v58z"/>', pennant: '<path d="M4 14h112L60 116z"/>' }[shape];
@@ -222,14 +236,14 @@ if (K) {
     <figcaption><b>${esc(m.title)}</b>${esc(m.description)}${m.time ? `<br><span>${esc(m.time)}</span>` : ""}</figcaption></figure>`;
   const rowsOf = a => { let h = ""; for (let i = 0; i < a.length; i += 2) { const r = a.slice(i, i + 2); h += `<div class="row${r.length === 1 && K.ratio(r[0]) < 1.2 ? " solo" : ""}">${r.map(photo).join("")}</div>`; } return h; };
   const sign = c => `<header class="sign reveal"><div class="tab">${esc(c.time)}</div><div class="board"><h2>${esc(c.title)}</h2><p>${esc(c.text)}</p></div><div class="posts"><i></i><i></i></div></header>`;
-  const book = `<div class="book reveal"><h3>The sticker book</h3><p class="bsub">Southern national parks. Three down, and no plan for what comes next.</p>
+  const book = `<div class="book reveal"><h3>The sticker book</h3><p class="bsub">Southern national parks. Six down, and no plan for what comes next.</p>
     <div class="slots">${stickerM ? `<div class="slot got" data-k="${k(stickerM)}" tabindex="0" role="button" aria-label="Open photo: ${esc(stickerM.title)}"><img src="${src(stickerM.file)}" alt="${esc(stickerM.description)}"></div>` : ""}
     ${earned.map(p => `<div class="slot got drawn" role="img" aria-label="Sticker earned: ${esc(p[0])}">${badge(p)}</div>`).join("")}
     ${parks.map(p => `<div class="slot"><em>?</em>${esc(p[0])}<br><small>${esc(p[1])}</small></div>`).join("")}</div></div>`;
   const chapter = c => `<section class="ch ${esc(c.id)}" id="${esc(c.id)}"><div class="wrap">${sign(c)}
     ${rowsOf(c.items.filter(m => m !== stickerM))}${c.id === "sticker" ? book : ""}</div></section>`;
 
-  const stops = [["San Diego", "Dec 21 · packing night"], ["El Centro", "Dec 22 · 8:04 AM"], ["Gila Bend", "Dec 22 · 12:38 PM"], ["Saguaro NP", "Dec 22 · 3:01 PM"], ["Chiricahua", "Dec 23 · 5:01 PM"], ["Paint the Rock", "Dec 24 · 1:24 PM"], ["A-frame camp", "Dec 24 · night"], ["Big Bend", "Dec 25 · 12:14 PM"], ["Rio Grande camp", "Dec 25 · night"], ["Hot Springs", "Dec 26 · 7:43 AM"], ["Santa Elena", "Dec 26 · 5:05 PM"], ["Uppama hike", "Dec 27 · 12:45 PM"]];
+  const stops = [["San Diego", "Dec 21 · packing night"], ["El Centro", "Dec 22 · 8:04 AM"], ["Gila Bend", "Dec 22 · 12:38 PM"], ["Saguaro NP", "Dec 22 · 3:01 PM"], ["Chiricahua", "Dec 23 · 5:01 PM"], ["Paint the Rock", "Dec 24 · 1:24 PM"], ["A-frame camp", "Dec 24 · night"], ["Big Bend", "Dec 25 · 12:14 PM"], ["Rio Grande camp", "Dec 25 · night"], ["Hot Springs", "Dec 26 · 7:43 AM"], ["Santa Elena", "Dec 26 · 5:05 PM"], ["Uppama hike", "Dec 27 · 12:45 PM"], ["Carlsbad Caverns", "Dec 28 · 9:09 AM"], ["Guadalupe Peak", "Dec 29 · 2:08 PM"], ["White Sands", "Dec 30 · 10:05 AM"], ["Home", "Dec 31 · 5:14 PM"]];
   const carSvg = `<svg class="car" viewBox="0 0 64 34" aria-hidden="true"><rect x="12" y="1" width="40" height="7" rx="3.5" fill="#c9ced2"/><path d="M4 22l6-11h40l10 11v6H4z" fill="#4a5568"/><path d="M14 13h14v8H11zm17 0h16l6 8H31z" fill="#9cc3d8"/><circle cx="16" cy="28" r="5" fill="#111"/><circle cx="48" cy="28" r="5" fill="#111"/></svg>`;
 
   document.getElementById("app").innerHTML = `
@@ -237,7 +251,7 @@ if (K) {
     <div class="in">
       <div class="title-sign"><div class="kicker">Southbound · no fixed destination</div><h1>${esc(e.name)}</h1><p class="lead">${esc(e.description)}</p>
         <div class="when"><span>${esc(K.longDate)}</span><span>3 in the car</span><span>1 roof box</span></div></div>
-      <div class="rack"><div class="box" id="box">${stickers}</div><div class="bars"><i></i><i></i></div><p class="hint">Drag the stickers around the roof box. Saguaro, Chiricahua and Big Bend are the new ones.</p></div>
+      <div class="rack"><div class="box" id="box">${stickers}</div><div class="bars"><i></i><i></i></div><p class="hint">Drag the stickers around the roof box. Six of them are new from this trip.</p></div>
     </div></header>
   <section class="story"><div class="wrap reveal" style="max-width:760px;font-size:1.2rem">${K.paras.map(p => `<p style="margin-bottom:1em">${esc(p)}</p>`).join("")}</div></section>
   <section class="route"><div class="wrap"><h2 class="reveal">The route so far</h2><p class="sub reveal">Scroll and the car keeps driving.</p>
