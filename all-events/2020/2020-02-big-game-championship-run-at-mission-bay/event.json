@@ -1,0 +1,125 @@
+{
+  "name": "2020 Big Game Championship Run at Mission Bay",
+  "description": "Super Bowl Sunday morning at Mission Bay: Zack and I ran the Big Game Championship Run for Cubic. An easy run, and a medal at the end.",
+  "story": "On Super Bowl Sunday, Zack and I took part in the Big Game Championship Run at Mission Bay, representing Cubic.\n\nIt was an easy run on a sunny morning, along the path by the water.\n\nAt the finish we got our medals and our photos in front of the champion wall.",
+  "location": "Mission Bay, San Diego, CA",
+  "date_start": "2020-02-02",
+  "date_end": "2020-02-02",
+  "type": "Race",
+  "categories": [
+    "Work",
+    "Team",
+    "Outdoors"
+  ],
+  "tags": [
+    "big game championship run",
+    "super bowl sunday",
+    "mission bay",
+    "running",
+    "race",
+    "cubic",
+    "zack",
+    "medal",
+    "san diego"
+  ],
+  "cover": "images/photo-02.jpg",
+  "cover_focus": "50% 35%",
+  "hero": "images/photo-03.jpg",
+  "page": "index.html",
+  "closing": "Easy run. Champions anyway.",
+  "chapters": [
+    {
+      "id": "kickoff",
+      "title": "Kickoff",
+      "time": "Feb 2, 8:33 to 8:39 AM",
+      "text": "Race morning at Mission Bay. The crowd at the start line, and an easy run along the water."
+    },
+    {
+      "id": "victory",
+      "title": "Victory lap",
+      "time": "Feb 2, 9:16 to 9:23 AM",
+      "text": "Medals on. Zack and I, champions for the day, for Cubic."
+    }
+  ],
+  "media": [
+    {
+      "file": "images/photo-01.jpg",
+      "type": "photo",
+      "title": "Race morning",
+      "description": "Sunshine, green grass and the path along Mission Bay.",
+      "chapter": "kickoff",
+      "time": "Feb 2, 8:33 AM",
+      "w": 2000,
+      "h": 1500,
+      "location": "Mission Bay, San Diego, CA"
+    },
+    {
+      "file": "videos/video-01.mp4",
+      "type": "video",
+      "title": "Hands up at the start",
+      "description": "The crowd at the start line, cheering before the gun.",
+      "chapter": "kickoff",
+      "time": "Feb 2, 8:39 AM",
+      "poster": "images/video-01-poster.jpg",
+      "w": 1280,
+      "h": 720,
+      "location": "Mission Bay, San Diego, CA"
+    },
+    {
+      "file": "videos/video-02.mp4",
+      "type": "video",
+      "title": "Along the water",
+      "description": "The course follows the path beside the bay.",
+      "chapter": "kickoff",
+      "time": "Feb 2, 8:39 AM",
+      "poster": "images/video-02-poster.jpg",
+      "w": 1280,
+      "h": 720,
+      "location": "Mission Bay, San Diego, CA"
+    },
+    {
+      "file": "images/photo-02.jpg",
+      "type": "photo",
+      "title": "Zack and me, medals on",
+      "description": "Zack and I ran for Cubic. An easy run, and a medal each.",
+      "chapter": "victory",
+      "time": "Feb 2, 9:16 AM",
+      "w": 2000,
+      "h": 1500,
+      "location": "Mission Bay, San Diego, CA"
+    },
+    {
+      "file": "images/photo-03.jpg",
+      "type": "photo",
+      "title": "Zack, champion",
+      "description": "Zack in front of the 2020 Big Game Champion wall.",
+      "chapter": "victory",
+      "time": "Feb 2, 9:22 AM",
+      "w": 2000,
+      "h": 1500,
+      "location": "Mission Bay, San Diego, CA"
+    },
+    {
+      "file": "images/photo-04.jpg",
+      "type": "photo",
+      "title": "My turn",
+      "description": "Me in front of the champion wall, medal and bib on.",
+      "chapter": "victory",
+      "time": "Feb 2, 9:22 AM",
+      "w": 2000,
+      "h": 1500,
+      "location": "Mission Bay, San Diego, CA"
+    },
+    {
+      "file": "images/photo-05.jpg",
+      "type": "photo",
+      "title": "Two fans in a backpack",
+      "description": "Two fluffy little dogs came to watch, riding in a backpack.",
+      "chapter": "victory",
+      "time": "Feb 2, 9:23 AM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Mission Bay, San Diego, CA"
+    }
+  ]
+}

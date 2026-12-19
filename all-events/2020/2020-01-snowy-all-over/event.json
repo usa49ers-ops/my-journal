@@ -1,0 +1,412 @@
+{
+  "name": "Snowy All Over",
+  "description": "A year of Snowy in 2020: on guard at home, happy, punk-rock pink, hungry, exploring, sleepy and posing. All the moods of our little white dog.",
+  "story": "2020 was a year at home, and Snowy was everywhere.\n\nHe guarded the house, stared down a tiger statue, went pink for a while, begged for treats, explored the trails and napped in every corner.\n\nHere is Snowy in all his moods.",
+  "location": "San Diego, CA",
+  "date_start": "2020-01-01",
+  "date_end": "2020-11-25",
+  "type": "Pet",
+  "categories": [
+    "Pets",
+    "Family",
+    "Home"
+  ],
+  "tags": [
+    "snowy",
+    "dog",
+    "pet",
+    "moods",
+    "home security",
+    "pink mohawk",
+    "naps",
+    "2020",
+    "san diego"
+  ],
+  "cover": "images/photo-02.jpg",
+  "cover_focus": "50% 40%",
+  "hero": "images/photo-23.jpg",
+  "page": "index.html",
+  "closing": "Snowy, all over our hearts.",
+  "chapters": [
+    {
+      "id": "guard",
+      "title": "On duty",
+      "time": "Jan to Nov",
+      "text": "Our home security system: fluffy, white and always watching. No tiger gets past him."
+    },
+    {
+      "id": "happy",
+      "title": "Happy-go-lucky",
+      "time": "Jan to Apr",
+      "text": "Tongue out, tail up. Grass, flowers, family and a toy to steal."
+    },
+    {
+      "id": "punk",
+      "title": "Punk rock",
+      "time": "Mar to May",
+      "text": "2020 was the year Snowy went pink. A dye job, then a full mohawk."
+    },
+    {
+      "id": "foodie",
+      "title": "Foodie",
+      "time": "Jan to Jun",
+      "text": "He knows exactly how to look at you when there's food around."
+    },
+    {
+      "id": "explorer",
+      "title": "Explorer",
+      "time": "Jun to Aug",
+      "text": "Trails, parks and even a tree to climb."
+    },
+    {
+      "id": "sleepy",
+      "title": "Sleepy head",
+      "time": "Mar to Aug",
+      "text": "Sofa, lap, sunbeam, couch, bed, floor. Snowy can nap anywhere."
+    },
+    {
+      "id": "poser",
+      "title": "Ready for my close-up",
+      "time": "Oct",
+      "text": "Every so often he poses like a model."
+    }
+  ],
+  "media": [
+    {
+      "file": "images/photo-01.jpg",
+      "type": "photo",
+      "title": "Protected by Snowy",
+      "description": "Snowy on guard by the front walk, next to the security sign. My home is protected by Snowy.",
+      "chapter": "guard",
+      "time": "Jan 8, 11:23 AM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-02.jpg",
+      "type": "photo",
+      "title": "Watching the street",
+      "description": "On the front lawn in his black harness, eyes on the neighborhood.",
+      "chapter": "guard",
+      "time": "Mar 29, 5:52 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-03.jpg",
+      "type": "photo",
+      "title": "Porch patrol",
+      "description": "Lying by the front door, keeping an eye on who comes up the path.",
+      "chapter": "guard",
+      "time": "Jun 2, 1:59 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "videos/video-01-1.mp4",
+      "type": "video",
+      "title": "Stare-down with the tiger, part 1",
+      "description": "On the evening walk Snowy spots a white tiger statue across the street, and he will not back down.",
+      "chapter": "guard",
+      "time": "Apr 25, 5:55 PM",
+      "poster": "images/video-01-1-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "San Diego, CA"
+    },
+    {
+      "file": "videos/video-01-2.mp4",
+      "type": "video",
+      "title": "Stare-down with the tiger, part 2",
+      "description": "Still staring. The tiger blinks first (it doesn't, but Snowy thinks so).",
+      "chapter": "guard",
+      "time": "Apr 25, 5:56 PM",
+      "poster": "images/video-01-2-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "San Diego, CA"
+    },
+    {
+      "file": "images/photo-04.jpg",
+      "type": "photo",
+      "title": "Sentry under the banana tree",
+      "description": "Sitting by the side steps under the big banana leaves, standing watch.",
+      "chapter": "guard",
+      "time": "Nov 25, 1:20 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-05.jpg",
+      "type": "photo",
+      "title": "Tongue out at Coronado",
+      "description": "A big happy grin on the grass by the bay, New Year's Day.",
+      "chapter": "happy",
+      "time": "Jan 1, 2:42 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Coronado Ferry Landing, Coronado, CA"
+    },
+    {
+      "file": "images/photo-06.jpg",
+      "type": "photo",
+      "title": "Lounging in the sun",
+      "description": "Flopped on the grass, tongue out, the happiest dog in Coronado.",
+      "chapter": "happy",
+      "time": "Jan 1, 2:42 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Coronado Ferry Landing, Coronado, CA"
+    },
+    {
+      "file": "images/photo-07.jpg",
+      "type": "photo",
+      "title": "Family photo at Coronado",
+      "description": "Sohan holding Snowy, with Vishnu and the family, the San Diego skyline across the bay.",
+      "chapter": "happy",
+      "time": "Jan 1, 4:18 PM",
+      "w": 2000,
+      "h": 1500,
+      "location": "Coronado Ferry Landing, Coronado, CA"
+    },
+    {
+      "file": "images/photo-08.jpg",
+      "type": "photo",
+      "title": "Stop and smell the flowers",
+      "description": "Nose in the bright pink ice plant blossoms by the house.",
+      "chapter": "happy",
+      "time": "Apr 3, 2:47 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-09.jpg",
+      "type": "photo",
+      "title": "Toy thief",
+      "description": "Sitting in the toy bin with his stuffed chicken. Mine, all mine.",
+      "chapter": "happy",
+      "time": "Mar 15, 10:21 AM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-10.jpg",
+      "type": "photo",
+      "title": "Pretty in pink",
+      "description": "A splash of pink on top of his head, looking very pleased about it.",
+      "chapter": "punk",
+      "time": "Mar 16, 10:57 AM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "videos/video-02.mp4",
+      "type": "video",
+      "title": "Getting the rock-star look",
+      "description": "Blue and pink hair dye going on, Snowy calm on the bed through the whole makeover.",
+      "chapter": "punk",
+      "time": "Mar 16, 8:41 PM",
+      "poster": "images/video-02-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-11.jpg",
+      "type": "photo",
+      "title": "The pink mohawk",
+      "description": "Full punk-rock Snowy with a hot-pink mohawk.",
+      "chapter": "punk",
+      "time": "May 25, 10:29 AM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "videos/video-03.mp4",
+      "type": "video",
+      "title": "Mohawk on the couch",
+      "description": "Showing off the pink mohawk on the couch and asking for a scratch.",
+      "chapter": "punk",
+      "time": "May 28, 8:43 PM",
+      "poster": "images/video-03-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-12.jpg",
+      "type": "photo",
+      "title": "The look",
+      "description": "Lying on the wood floor with that look. Is it treat time yet?",
+      "chapter": "foodie",
+      "time": "Jan 27, 11:52 AM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "videos/video-04-1.mp4",
+      "type": "video",
+      "title": "Popsicle time, part 1",
+      "description": "Licking a popsicle, one careful lick at a time.",
+      "chapter": "foodie",
+      "time": "Jun 6, 9:18 PM",
+      "poster": "images/video-04-1-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "videos/video-04-2.mp4",
+      "type": "video",
+      "title": "Popsicle time, part 2",
+      "description": "Down to the stick, and still not giving up.",
+      "chapter": "foodie",
+      "time": "Jun 6, 9:18 PM",
+      "poster": "images/video-04-2-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-13.jpg",
+      "type": "photo",
+      "title": "Down the dirt road",
+      "description": "Trotting ahead on the leash down a dusty trail.",
+      "chapter": "explorer",
+      "time": "Jun 13, 7:21 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "San Diego, CA"
+    },
+    {
+      "file": "images/photo-14.jpg",
+      "type": "photo",
+      "title": "The evening trail",
+      "description": "A small white dog on a long green path at dusk.",
+      "chapter": "explorer",
+      "time": "Jun 13, 8:22 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "San Diego, CA"
+    },
+    {
+      "file": "images/photo-15.jpg",
+      "type": "photo",
+      "title": "Up a tree",
+      "description": "Standing in the fork of a big tree, looking down at the camera.",
+      "chapter": "explorer",
+      "time": "Jul 18, 7:32 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "San Diego, CA"
+    },
+    {
+      "file": "images/photo-16.jpg",
+      "type": "photo",
+      "title": "At the park",
+      "description": "Out on the big lawn at the park, at sunset.",
+      "chapter": "explorer",
+      "time": "Aug 4, 7:27 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "San Diego, CA"
+    },
+    {
+      "file": "images/photo-17.jpg",
+      "type": "photo",
+      "title": "Sofa sprawl",
+      "description": "Stretched out on the black leather sofa, done for the day.",
+      "chapter": "sleepy",
+      "time": "Mar 31, 10:28 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-18.jpg",
+      "type": "photo",
+      "title": "Lap nap",
+      "description": "Fast asleep, chin on an arm.",
+      "chapter": "sleepy",
+      "time": "Apr 11, 9:03 AM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-19.jpg",
+      "type": "photo",
+      "title": "Sunbeam",
+      "description": "Flat out on the wood floor in a patch of warm sun.",
+      "chapter": "sleepy",
+      "time": "Jun 21, 5:25 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-20.jpg",
+      "type": "photo",
+      "title": "Nap buddies",
+      "description": "Snowy and me napping together on the patio couch.",
+      "chapter": "sleepy",
+      "time": "Jun 23, 12:38 PM",
+      "w": 2000,
+      "h": 1500,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-21.jpg",
+      "type": "photo",
+      "title": "Lazy morning",
+      "description": "Curled up on the bed, not quite ready to get up.",
+      "chapter": "sleepy",
+      "time": "Aug 14, 8:16 AM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-22.jpg",
+      "type": "photo",
+      "title": "Night flop",
+      "description": "Belly down on the carpet, legs out, goodnight.",
+      "chapter": "sleepy",
+      "time": "Aug 28, 9:49 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-23.jpg",
+      "type": "photo",
+      "title": "The portrait",
+      "description": "Posing on the bed for a proper camera, a portrait by Vishnu.",
+      "chapter": "poser",
+      "time": "Oct 7, 5:59 PM",
+      "w": 2000,
+      "h": 1388,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-24.jpg",
+      "type": "photo",
+      "title": "Over the shoulder",
+      "description": "A glance back from the sofa: yes, you may take my picture.",
+      "chapter": "poser",
+      "time": "Oct 11, 11:39 AM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Home, San Diego, CA"
+    }
+  ]
+}

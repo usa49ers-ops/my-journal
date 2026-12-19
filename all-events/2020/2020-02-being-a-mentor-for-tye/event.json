@@ -1,0 +1,312 @@
+{
+  "name": "Being a Mentor for TYE (TiE Young Entrepreneurs)",
+  "description": "Mentoring a bunch of extremely smart kids in TiE Young Entrepreneurs: business plans, SWOT analysis, financial estimates and pitches. Some went on to Stanford and Brown.",
+  "story": "In 2020 I was a mentor for TYE, TiE Young Entrepreneurs.\n\nTYE is a competition for young entrepreneurs: teams pitch business ideas backed by a thorough business plan, with a SWOT analysis and financial estimates.\n\nI mentored a bunch of extremely smart kids, and some of them went on to Stanford and Brown University.\n\nI enjoyed every bit of being a mentor, and I was well supported by our program leader, Sandeep Verma.",
+  "location": "San Diego, CA",
+  "date_start": "2020-02-04",
+  "date_end": "2020-06-30",
+  "type": "Mentoring",
+  "categories": [
+    "Community",
+    "Education",
+    "Work"
+  ],
+  "tags": [
+    "tye",
+    "tie young entrepreneurs",
+    "tie san diego",
+    "mentoring",
+    "pitch",
+    "business plan",
+    "swot",
+    "sandeep verma",
+    "stanford",
+    "brown"
+  ],
+  "cover": "images/photo-06.jpg",
+  "cover_focus": "50% 40%",
+  "hero": "images/photo-05.jpg",
+  "page": "index.html",
+  "closing": "Proud mentor. Bright futures.",
+  "chapters": [
+    {
+      "id": "plan",
+      "title": "The business plan",
+      "time": "Feb 4 and sessions",
+      "text": "Turning big ideas into a thorough business plan: the problem, the customer, the numbers."
+    },
+    {
+      "id": "pitch",
+      "title": "Pitch day",
+      "time": "Feb 8",
+      "text": "Suits on. Teams pitch their business ideas to the judges."
+    },
+    {
+      "id": "polish",
+      "title": "Presentation polish",
+      "time": "Feb 22",
+      "text": "A workshop on how to present: posture, voice and clear slides, and how to give each other feedback."
+    },
+    {
+      "id": "finals",
+      "title": "The finals",
+      "time": "Jun 27",
+      "text": "The competition finals, outdoors in Carlsbad, on a stage with balloons."
+    },
+    {
+      "id": "thanks",
+      "title": "Thank you, mentors",
+      "time": "Jun 30",
+      "text": "Trophies for the kids and books for the mentors, from program leader Sandeep Verma."
+    }
+  ],
+  "media": [
+    {
+      "file": "images/photo-01.jpg",
+      "type": "photo",
+      "title": "Mapping the idea",
+      "description": "Whiteboard notes from a planning session: the app flow, a data dictionary, personas and analytics.",
+      "chapter": "plan",
+      "time": "Feb 4, 3:21 PM",
+      "w": 2000,
+      "h": 1500,
+      "location": "San Diego, CA"
+    },
+    {
+      "file": "images/photo-02.jpg",
+      "type": "photo",
+      "title": "At the whiteboard",
+      "description": "Walking the team through the plan on the big screen.",
+      "chapter": "plan",
+      "time": "Mentoring session",
+      "w": 1024,
+      "h": 498,
+      "location": "San Diego, CA"
+    },
+    {
+      "file": "images/photo-03.jpg",
+      "type": "photo",
+      "title": "Around the table",
+      "description": "The team at work around the conference table, laptops open.",
+      "chapter": "plan",
+      "time": "Mentoring session",
+      "w": 1024,
+      "h": 498,
+      "location": "San Diego, CA"
+    },
+    {
+      "file": "images/photo-04.jpg",
+      "type": "photo",
+      "title": "Heads down",
+      "description": "Building the business plan, one section at a time.",
+      "chapter": "plan",
+      "time": "Mentoring session",
+      "w": 1024,
+      "h": 498,
+      "location": "San Diego, CA"
+    },
+    {
+      "file": "images/photo-05.jpg",
+      "type": "photo",
+      "title": "Suited up",
+      "description": "The young entrepreneurs dressed for pitch day.",
+      "chapter": "pitch",
+      "time": "Feb 8, 8:55 AM",
+      "w": 2000,
+      "h": 1500,
+      "location": "UC San Diego, La Jolla, CA"
+    },
+    {
+      "file": "images/photo-06.jpg",
+      "type": "photo",
+      "title": "Team photo",
+      "description": "Six of the team outside the venue, ready to pitch.",
+      "chapter": "pitch",
+      "time": "Feb 8, 8:55 AM",
+      "w": 2000,
+      "h": 1500,
+      "location": "UC San Diego, La Jolla, CA"
+    },
+    {
+      "file": "images/photo-07.jpg",
+      "type": "photo",
+      "title": "Gathering outside",
+      "description": "Teams, mentors and families gathering on the steps before the session.",
+      "chapter": "pitch",
+      "time": "Feb 8, 9:07 AM",
+      "w": 2000,
+      "h": 1500,
+      "location": "UC San Diego, La Jolla, CA"
+    },
+    {
+      "file": "videos/video-01.mp4",
+      "type": "video",
+      "title": "A team pitch",
+      "description": "A team on stage pitching AutoFixx: the problem, how it works and the business behind it.",
+      "chapter": "pitch",
+      "time": "Feb 8, 2:01 PM",
+      "poster": "images/video-01-poster.jpg",
+      "w": 1280,
+      "h": 720,
+      "location": "UC San Diego, La Jolla, CA"
+    },
+    {
+      "file": "images/photo-08.jpg",
+      "type": "photo",
+      "title": "Workshop day",
+      "description": "A full room of young entrepreneurs at a presentation workshop.",
+      "chapter": "polish",
+      "time": "Feb 22, 9:35 AM",
+      "w": 2000,
+      "h": 1500,
+      "location": "UC San Diego, La Jolla, CA"
+    },
+    {
+      "file": "images/photo-09.jpg",
+      "type": "photo",
+      "title": "Visual, vocal, verbal",
+      "description": "The slide on impact: how much of a message comes from what people see and hear, not just the words.",
+      "chapter": "polish",
+      "time": "Feb 22, 10:06 AM",
+      "w": 2000,
+      "h": 1500,
+      "location": "UC San Diego, La Jolla, CA"
+    },
+    {
+      "file": "images/photo-10.jpg",
+      "type": "photo",
+      "title": "My notes",
+      "description": "Six points per slide, six words per sentence. Attitude plus knowledge equals skills.",
+      "chapter": "polish",
+      "time": "Feb 22, 8:38 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "San Diego, CA"
+    },
+    {
+      "file": "images/photo-11.jpg",
+      "type": "photo",
+      "title": "The supportive sandwich",
+      "description": "The feedback form for TYE teammates: what worked, what could help, then encouragement.",
+      "chapter": "polish",
+      "time": "Feb 22, 8:38 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "San Diego, CA"
+    },
+    {
+      "file": "images/photo-12.jpg",
+      "type": "photo",
+      "title": "Finals, outdoors",
+      "description": "The finals moved outdoors: a stage with balloons set up in a parking lot.",
+      "chapter": "finals",
+      "time": "Jun 27, 6:35 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Carlsbad, CA"
+    },
+    {
+      "file": "videos/video-02.mp4",
+      "type": "video",
+      "title": "On stage",
+      "description": "The program on stage at the finals.",
+      "chapter": "finals",
+      "time": "Jun 27, 7:26 PM",
+      "poster": "images/video-02-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Carlsbad, CA"
+    },
+    {
+      "file": "images/photo-13.jpg",
+      "type": "photo",
+      "title": "Stage at sunset",
+      "description": "Blue, white and gold balloons around the stage as the evening goes on.",
+      "chapter": "finals",
+      "time": "Jun 27, 7:27 PM",
+      "w": 2000,
+      "h": 1500,
+      "location": "Carlsbad, CA"
+    },
+    {
+      "file": "videos/video-03.mp4",
+      "type": "video",
+      "title": "Teams on stage",
+      "description": "The young entrepreneurs line up on stage in leis.",
+      "chapter": "finals",
+      "time": "Jun 27, 7:52 PM",
+      "poster": "images/video-03-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Carlsbad, CA"
+    },
+    {
+      "file": "videos/video-04-1.mp4",
+      "type": "video",
+      "title": "The big moment, part 1",
+      "description": "Teams on stage for the results.",
+      "chapter": "finals",
+      "time": "Jun 27, 7:53 PM",
+      "poster": "images/video-04-1-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Carlsbad, CA"
+    },
+    {
+      "file": "videos/video-04-2.mp4",
+      "type": "video",
+      "title": "The big moment, part 2",
+      "description": "Applause on stage as the evening wraps up.",
+      "chapter": "finals",
+      "time": "Jun 27, 7:53 PM",
+      "poster": "images/video-04-2-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Carlsbad, CA"
+    },
+    {
+      "file": "images/photo-14.jpg",
+      "type": "photo",
+      "title": "Trophy time",
+      "description": "Sandeep Verma and I present a trophy to one of the young entrepreneurs, masks on.",
+      "chapter": "thanks",
+      "time": "Jun 30, 7:40 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "San Diego, CA"
+    },
+    {
+      "file": "images/photo-15.jpg",
+      "type": "photo",
+      "title": "Well earned",
+      "description": "A young entrepreneur with her trophy.",
+      "chapter": "thanks",
+      "time": "Jun 30, 7:40 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "San Diego, CA"
+    },
+    {
+      "file": "images/photo-16.jpg",
+      "type": "photo",
+      "title": "A book from Sandeep",
+      "description": "Program leader Sandeep Verma presenting me with a book.",
+      "chapter": "thanks",
+      "time": "Jun 30",
+      "w": 720,
+      "h": 1600,
+      "location": "San Diego, CA"
+    },
+    {
+      "file": "images/photo-17.jpg",
+      "type": "photo",
+      "title": "The mentors",
+      "description": "Mentors and the program team holding their books, with Sandeep Verma on the left.",
+      "chapter": "thanks",
+      "time": "Jun 30",
+      "w": 1600,
+      "h": 720,
+      "location": "San Diego, CA"
+    }
+  ]
+}

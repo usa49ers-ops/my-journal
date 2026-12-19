@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2020 Big Game Championship Run at Mission Bay</title>
+<!--
+  Style: game-day football. The hero is a stadium scoreboard with bulb lights (Home: Cubic, 2 runners, date, a
+  scrolling marquee). The page below is the football field itself: mowed stripes and yard numbers, and a football
+  rides down the sideline as you scroll, from the 10 to the end zone. Chapter headers are referee-striped play
+  cards. It ends at the goalposts: press "Kick it" and the ball sails through. "It's good!"
+  Text and captions come from event.json (edit it, then run python3 build_journal.py).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Graduate&family=Barlow+Condensed:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--turf:#2f8a3e;--turf2:#287935;--chalk:#f7f7ef;--night:#0d1421;--board:#151c2b;--bulb:#ffb526;--red:#d8392f;--blue:#1d5fbf;--ink:#132018;
+  --var:"Graduate",Georgia,serif;--cond:"Barlow Condensed",system-ui,sans-serif;--pad:clamp(18px,5vw,64px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--ink);font:400 19px/1.55 var(--cond);overflow-x:clip}
+h1,h2{margin:0;font-weight:400;line-height:1.05;text-wrap:balance}p{margin:0;text-wrap:pretty}img,video{display:block}figure{margin:0}
+:focus-visible{outline:3px solid var(--bulb);outline-offset:3px}
+[data-k]{cursor:zoom-in}
+.wrap{max-width:1080px;margin:0 auto;padding:clamp(52px,7vw,96px) var(--pad)}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+/* ---------- hero: the scoreboard ---------- */
+.hero{position:relative;background:radial-gradient(ellipse at 50% -10%,#2a3f66,var(--night) 70%);color:var(--chalk);padding:clamp(76px,9vw,110px) var(--pad) 0;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 12% 8%,rgba(255,255,255,.35),transparent 12%),radial-gradient(circle at 88% 8%,rgba(255,255,255,.35),transparent 12%);pointer-events:none}
+.back{position:absolute;top:20px;left:22px;z-index:5;color:var(--chalk);background:rgba(255,255,255,.12);text-decoration:none;font-weight:600;font-size:1rem;padding:6px 15px;border-radius:999px;border:1px solid rgba(255,255,255,.25)}
+.back:hover{background:var(--red)}
+.board{position:relative;max-width:920px;margin:0 auto;background:var(--board);border:8px solid #2a3346;border-radius:12px;padding:clamp(14px,2.4vw,26px);box-shadow:0 30px 60px rgba(0,0,0,.6),inset 0 0 0 2px #000}
+.board .top{display:flex;justify-content:space-between;align-items:center;gap:12px;font:400 clamp(.85rem,1.6vw,1.1rem) var(--var);color:var(--bulb);letter-spacing:.06em}
+.dots{display:flex;gap:6px}.dots i{width:10px;height:10px;border-radius:50%;background:var(--bulb);box-shadow:0 0 8px var(--bulb)}.dots i:nth-child(even){background:var(--red);box-shadow:0 0 8px var(--red)}
+.board h1{margin:14px 0 6px;text-align:center;font:400 clamp(1.7rem,4.6vw,3.3rem)/1.05 var(--var);color:#fff;text-shadow:0 0 14px rgba(255,181,38,.5)}
+.grid{display:grid;grid-template-columns:1fr auto 1fr;gap:clamp(10px,2vw,24px);align-items:center;margin-top:14px}
+.team{text-align:center}
+.team small{display:block;font:400 .9rem var(--var);color:#9fb0cc;letter-spacing:.12em}
+.team b{display:block;font:400 clamp(1.3rem,3vw,2rem) var(--var);color:#fff;margin:4px 0}
+.digits{display:inline-block;min-width:2.2ch;font:400 clamp(2.4rem,6vw,4.4rem)/1 var(--var);color:var(--bulb);background:#05080f;border-radius:6px;padding:6px 10px;
+  text-shadow:0 0 10px var(--bulb);background-image:radial-gradient(circle,rgba(255,255,255,.06) 1px,transparent 1.5px);background-size:6px 6px}
+.mid{display:grid;gap:8px;text-align:center}
+.mid div{background:#05080f;border-radius:6px;padding:6px 12px;font:400 .95rem var(--var);color:#7fe08f;letter-spacing:.06em}
+.mid small{display:block;font-size:.7rem;color:#9fb0cc}
+.marquee{margin-top:16px;background:#05080f;border-radius:6px;overflow:hidden;white-space:nowrap;padding:7px 0}
+.marquee span{display:inline-block;padding-left:100%;font:400 1rem var(--var);color:var(--bulb);letter-spacing:.08em;animation:mq 22s linear infinite}
+@keyframes mq{to{transform:translateX(-100%)}}
+@media (prefers-reduced-motion:reduce){.marquee span{animation:none;padding-left:12px}}
+.legs{display:flex;justify-content:space-between;max-width:700px;margin:0 auto}.legs i{width:18px;height:60px;background:linear-gradient(90deg,#2a3346,#3a4560,#2a3346)}
+.heroimg{position:relative;max-width:1080px;margin:0 auto;border-radius:12px 12px 0 0;overflow:hidden;border:6px solid var(--chalk);border-bottom:0}
+.heroimg img{width:100%;aspect-ratio:2.4/1;object-fit:cover;object-position:50% 40%}
+
+/* ---------- the field ---------- */
+.field{position:relative;background:repeating-linear-gradient(180deg,var(--turf) 0 120px,var(--turf2) 120px 240px)}
+.field::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(180deg,transparent 0 238px,rgba(255,255,255,.55) 238px 241px);pointer-events:none}
+.yards{position:absolute;top:0;bottom:0;left:clamp(6px,2vw,24px);width:60px;pointer-events:none;font:400 2.2rem var(--var);color:rgba(255,255,255,.55)}
+.yards.r{left:auto;right:clamp(6px,2vw,24px);text-align:right}
+.yards span{position:absolute;transform:translateY(-50%) rotate(-90deg)}
+.yards.r span{transform:translateY(-50%) rotate(90deg);right:0}
+.ball{position:fixed;right:clamp(10px,2.5vw,34px);top:calc(14vh + var(--b,0) * 70vh);width:46px;z-index:20;transform:rotate(-30deg);filter:drop-shadow(0 4px 4px rgba(0,0,0,.4));pointer-events:none;opacity:var(--bo,0);transition:opacity .3s}
+.story .wrap{max-width:760px;color:var(--chalk);font-size:1.3rem;text-shadow:0 1px 2px rgba(0,0,0,.4)}
+.story p{margin-bottom:1em}
+.play{max-width:640px;margin:0 auto 44px;background:var(--chalk);border-radius:8px;overflow:hidden;box-shadow:0 18px 36px rgba(0,0,0,.35);text-align:center}
+.play .stripe{height:20px;background:repeating-linear-gradient(90deg,#111 0 20px,#fff 20px 40px)}
+.play .in{padding:clamp(16px,3vw,26px)}
+.play .tag{font:400 .85rem var(--var);color:var(--red);letter-spacing:.14em}
+.play h2{font:400 clamp(2rem,5vw,3.2rem) var(--var);color:var(--ink);margin-top:6px}
+.play p{margin-top:8px;font-size:1.15rem}
+.row{display:flex;gap:clamp(16px,2.8vw,32px);margin-bottom:clamp(18px,3vw,34px);align-items:flex-start}
+.row.solo{justify-content:center}.row.solo .ph{flex:0 1 440px!important}
+.ph{min-width:0}
+.ph .card{background:var(--chalk);padding:8px;border-radius:8px;box-shadow:0 12px 26px rgba(0,0,0,.35)}
+.ph img,.ph video{width:100%;height:auto;border-radius:4px;background:#1d3a25}
+.ph figcaption{margin-top:10px;background:rgba(9,25,14,.72);color:var(--chalk);border-radius:6px;padding:10px 14px;line-height:1.4;font-size:1.05rem}
+.ph figcaption b{display:block;font:400 1.15rem var(--var);color:var(--bulb);margin-bottom:2px}
+.ph figcaption span{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;opacity:.75}
+
+/* ---------- end zone and goalposts ---------- */
+.endzone{position:relative;background:var(--blue);color:#fff;text-align:center;overflow:hidden}
+.endzone::before{content:"CUBIC";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font:400 clamp(6rem,22vw,16rem) var(--var);color:rgba(255,255,255,.08);pointer-events:none;letter-spacing:.06em}
+.posts{position:relative;width:min(360px,80vw);height:230px;margin:0 auto}
+.posts svg{width:100%;height:100%}
+.kickball{position:absolute;left:50%;bottom:0;width:44px;transform:translate(-50%,0) rotate(-30deg)}
+.kickball.go{animation:kick 1.2s cubic-bezier(.3,.6,.4,1) forwards}
+@keyframes kick{0%{transform:translate(-50%,0) rotate(-30deg) scale(1.3)}100%{transform:translate(-50%,-200px) rotate(690deg) scale(.55)}}
+.good{font:400 clamp(2rem,6vw,3.6rem) var(--var);color:var(--bulb);text-shadow:0 0 14px rgba(255,181,38,.7);height:1.3em;opacity:0;transform:scale(.6);transition:.3s}
+.good.on{opacity:1;transform:scale(1)}
+.kick{font:400 1.1rem var(--var);color:var(--ink);background:var(--bulb);border:0;border-radius:999px;padding:12px 28px;cursor:pointer;margin-top:10px;box-shadow:0 6px 0 #b87a00}
+.kick:active{transform:translateY(4px);box-shadow:0 2px 0 #b87a00}
+.endzone h2{margin-top:36px;font:400 clamp(1.6rem,4vw,2.6rem) var(--var)}
+.endzone nav{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.endzone nav a{color:#fff;border:2px solid rgba(255,255,255,.7);text-decoration:none;font-weight:600;font-size:1.05rem;padding:8px 18px;border-radius:999px}
+.endzone nav a:hover{background:var(--red);border-color:var(--red)}
+.chips{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.chips a{color:#fff;font-size:.95rem;text-decoration:none;border:1px solid rgba(255,255,255,.4);padding:3px 12px;border-radius:999px}
+.chips a:hover{background:var(--red)}
+
+@media (max-width:780px){
+  .grid{grid-template-columns:1fr 1fr}.mid{grid-column:1 / -1;grid-template-columns:1fr 1fr 1fr;order:3}
+  .yards{display:none}.ball{display:none}
+  .row{flex-direction:column}.row .ph,.row.solo .ph{flex:none!important;width:100%}
+}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../../../journal.js"></script>
+<script src="../../../assets/event-kit.js"></script>
+<script>
+const K = EventKit.init();
+if (K) {
+  const { e, esc, src } = K, k = m => K.order.indexOf(m);
+  const heroM = e.media.find(m => m.file === K.hero) || e.media[0];
+  const football = cls => `<svg class="${cls}" viewBox="0 0 60 36" aria-hidden="true"><ellipse cx="30" cy="18" rx="28" ry="16" fill="#8a4a22" stroke="#4a2410" stroke-width="2"/>
+    <path d="M10 10q4 8 0 16M50 10q-4 8 0 16" stroke="#fff" stroke-width="2.4" fill="none"/><path d="M20 18h20M24 14v8M28 14v8M32 14v8M36 14v8" stroke="#fff" stroke-width="2"/></svg>`;
+
+  const media = m => m.type === "video"
+    ? `<video src="${src(m.file)}" poster="${src(m.poster)}" width="${m.w}" height="${m.h}" controls playsinline preload="none" aria-label="${esc(m.description)}"></video>`
+    : `<div data-k="${k(m)}" tabindex="0" role="button" aria-label="Open photo: ${esc(m.title)}"><img src="${src(m.file)}" width="${m.w}" height="${m.h}" alt="${esc(m.description)}" loading="lazy"></div>`;
+  const photo = m => `<figure class="ph reveal" style="flex:${(K.ratio(m) * 10).toFixed(2)} 1 0"><div class="card">${media(m)}</div>
+    <figcaption><b>${esc(m.title)}</b>${esc(m.description)}${m.time ? `<br><span>${esc(m.time)}</span>` : ""}</figcaption></figure>`;
+  const rowsOf = a => { let h = ""; for (let i = 0; i < a.length; i += 2) { const r = a.slice(i, i + 2); h += `<div class="row${r.length === 1 && K.ratio(r[0]) < 1.2 ? " solo" : ""}">${r.map(photo).join("")}</div>`; } return h; };
+  const chapter = (c, i) => `<section class="ch" id="${esc(c.id)}"><div class="wrap"><header class="play reveal"><div class="stripe"></div><div class="in">
+    <div class="tag">Play ${i + 1} · ${esc(c.time)}</div><h2>${esc(c.title)}</h2><p>${esc(c.text)}</p></div></header>${rowsOf(c.items)}</div></section>`;
+  const yardNums = side => `<div class="yards${side}" id="y${side}"></div>`;
+
+  document.getElementById("app").innerHTML = `
+  <header class="hero"><a class="back" href="${K.home}">← Back to the journal</a>
+    <div class="board"><div class="top"><div class="dots"><i></i><i></i><i></i><i></i></div><span>MISSION BAY · SAN DIEGO</span><div class="dots"><i></i><i></i><i></i><i></i></div></div>
+      <h1>${esc(e.name)}</h1>
+      <div class="grid"><div class="team"><small>HOME</small><b>CUBIC</b><span class="digits">2</span><small>RUNNERS</small></div>
+        <div class="mid"><div><small>DATE</small>02·02·20</div><div><small>QTR</small>RACE DAY</div><div><small>PACE</small>EASY</div></div>
+        <div class="team"><small>ON THE FIELD</small><b>ZACK + ME</b><span class="digits">2</span><small>MEDALS</small></div></div>
+      <div class="marquee"><span>SUPER BOWL SUNDAY · BIG GAME CHAMPIONSHIP RUN · ZACK AND SUBHASH FOR CUBIC · EASY RUN · MEDALS FOR BOTH · GO TEAM ·</span></div></div>
+    <div class="legs"><i></i><i></i></div>
+    <div class="heroimg"><img src="${src(heroM.file)}" alt="${esc(heroM.description)}"></div>
+  </header>
+  <main class="field" id="field">${yardNums("")}${yardNums(" r")}
+    <section class="story"><div class="wrap reveal">${K.paras.map(p => `<p>${esc(p)}</p>`).join("")}</div></section>
+    ${K.chapters.map(chapter).join("")}
+  </main>
+  ${football("ball")}
+  <footer class="endzone"><div class="wrap">
+    <div class="posts"><svg viewBox="0 0 360 230" aria-hidden="true"><g fill="none" stroke="#ffd23a" stroke-width="9" stroke-linecap="round"><path d="M180 230v-80M70 150h220M70 150V10M290 150V10"/></g></svg>${football("kickball")}</div>
+    <div class="good" id="good" aria-live="polite"></div>
+    <button class="kick" id="kick">Kick it</button>
+    <h2>${esc(e.closing)}</h2>
+    <nav>${K.prev ? `<a href="${src(K.prev.page)}">Earlier: ${esc(K.prev.name)}</a>` : ""}<a href="${K.home}">Back to the journal</a>${K.next ? `<a href="${src(K.next.page)}">Next: ${esc(K.next.name)}</a>` : ""}</nav>
+    <div class="chips">${K.chipLinks().map(c => `<a href="${c.href}">${esc(c.label)}</a>`).join("")}</div></div></footer>`;
+
+  /* yard numbers down both sidelines, one every two stripes */
+  const field = document.getElementById("field");
+  const lay = () => { const n = Math.floor(field.offsetHeight / 240), seq = [10, 20, 30, 40, 50, 40, 30, 20, 10];
+    ["y", "y r"].forEach(id => { const el = document.getElementById(id); el.innerHTML = Array.from({ length: n }, (_, i) => `<span style="top:${(i + 1) * 240 - 1}px">${seq[i % seq.length]}</span>`).join(""); }); };
+  lay(); addEventListener("resize", lay);
+
+  /* the football rides the sideline while the field is on screen */
+  const ball = document.querySelector(".ball");
+  const roll = () => { const r = field.getBoundingClientRect(), p = Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - innerHeight)));
+    ball.style.setProperty("--b", p.toFixed(3)); ball.style.setProperty("--bo", r.top < innerHeight * .5 && r.bottom > innerHeight * .5 ? 1 : 0); };
+  addEventListener("scroll", roll, { passive: true }); roll();
+
+  /* the field goal */
+  const kb = document.querySelector(".kickball"), good = document.getElementById("good");
+  document.getElementById("kick").addEventListener("click", () => {
+    good.classList.remove("on"); kb.classList.remove("go"); void kb.offsetWidth; kb.classList.add("go");
+    setTimeout(() => { good.textContent = "It's good!"; good.classList.add("on"); }, matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 1000);
+  });
+
+  const vids = [...document.querySelectorAll("video")];
+  vids.forEach(v => v.addEventListener("play", () => vids.forEach(o => o !== v && o.pause())));
+  document.querySelectorAll("[data-k]").forEach(t => t.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); t.click(); } }));
+  EventKit.lightbox(K, { accent: "#ffb526", font: "Barlow Condensed, system-ui, sans-serif", titleFont: '400 1.6rem/1.15 Graduate, Georgia, serif', bg: "rgba(13,20,33,.97)", radius: 6 });
+  EventKit.reveal();
+}
+</script>
+</body>
+</html>

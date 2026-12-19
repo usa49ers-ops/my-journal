@@ -1,0 +1,425 @@
+{
+  "name": "The Ultimate Jigsaw Showdown",
+  "description": "Puzzle Mania at home in spring 2020: a coral reef, Zion, a wizard, a canyon panorama and the pyramids of Giza, piece by piece.",
+  "story": "Welcome to Puzzle Mania: 1000 pieces of fun.\n\nOver four weeks in May and June 2020 we took on The Great Puzzle Quest at home: a coral reef, Zion National Park, a wizard among the planets, a canyon panorama and the pyramids of Giza.\n\nEarly mornings, late nights and one missing piece. Piece of cake? Think again!",
+  "location": "Home, San Diego, CA",
+  "date_start": "2020-05-08",
+  "date_end": "2020-06-05",
+  "type": "Puzzle Challenge",
+  "categories": [
+    "Family",
+    "Home",
+    "Games"
+  ],
+  "tags": [
+    "jigsaw",
+    "puzzle",
+    "1000 pieces",
+    "coral reef",
+    "zion",
+    "wizard",
+    "pyramids of giza",
+    "puzzle mania",
+    "2020"
+  ],
+  "cover": "images/photo-09.jpg",
+  "cover_focus": "50% 50%",
+  "hero": "images/photo-09.jpg",
+  "page": "index.html",
+  "closing": "Piece of cake? Think again!",
+  "chapters": [
+    {
+      "id": "reef",
+      "title": "Mission: 1000-Piece Impossible",
+      "time": "May 8 to 13",
+      "text": "The coral reef: 1000 pieces, six days, one dining table."
+    },
+    {
+      "id": "zion",
+      "title": "Mind Over Pieces",
+      "time": "May 17 to 21",
+      "text": "Zion National Park, and the hunt for the missing piece."
+    },
+    {
+      "id": "wizard",
+      "title": "The Thousand-Piece Brainstorm",
+      "time": "May 23",
+      "text": "A wizard among the planets, finished in a single day."
+    },
+    {
+      "id": "canyon",
+      "title": "Piece by Piece Challenge",
+      "time": "May 25 to 26",
+      "text": "A long, thin panorama of an orange canyon full of birds."
+    },
+    {
+      "id": "giza",
+      "title": "The Great 1000-Piece Race",
+      "time": "Jun 1 to 5",
+      "text": "The pyramids of Giza, over three feet wide."
+    }
+  ],
+  "media": [
+    {
+      "file": "images/photo-01.jpg",
+      "type": "photo",
+      "title": "The challenge arrives",
+      "description": "A 1000-piece coral reef puzzle, box open on the table, pencils still lying around.",
+      "chapter": "reef",
+      "time": "May 8, 11:33 AM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-02.jpg",
+      "type": "photo",
+      "title": "A thousand pieces",
+      "description": "Pieces everywhere on the white board, the first fish starting to appear.",
+      "chapter": "reef",
+      "time": "May 8, 11:33 AM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-03.jpg",
+      "type": "photo",
+      "title": "Day two",
+      "description": "The border is done and the reef is filling in from the edges.",
+      "chapter": "reef",
+      "time": "May 9, 9:00 AM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-04.jpg",
+      "type": "photo",
+      "title": "Early-bird session",
+      "description": "A 6:40 AM check-in: the coral and the big fish take shape.",
+      "chapter": "reef",
+      "time": "May 10, 6:40 AM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-05.jpg",
+      "type": "photo",
+      "title": "Closing the gaps",
+      "description": "Most of the reef in place, the last loose pieces sorted below.",
+      "chapter": "reef",
+      "time": "May 11, 7:51 AM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "videos/video-01.mp4",
+      "type": "video",
+      "title": "The last stretch",
+      "description": "A morning pan over the reef: only a few white holes left.",
+      "chapter": "reef",
+      "time": "May 13, 7:24 AM",
+      "poster": "images/video-01-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "videos/video-02.mp4",
+      "type": "video",
+      "title": "Final pieces, together",
+      "description": "Hands from both sides of the table pressing in the last pieces.",
+      "chapter": "reef",
+      "time": "May 13, 12:43 PM",
+      "poster": "images/video-02-poster.jpg",
+      "w": 1280,
+      "h": 720,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-06.jpg",
+      "type": "photo",
+      "title": "Teamwork at the table",
+      "description": "Two puzzlers working the final corner at the dining table.",
+      "chapter": "reef",
+      "time": "May 13, 12:45 PM",
+      "w": 2000,
+      "h": 1500,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-07.jpg",
+      "type": "photo",
+      "title": "Done!",
+      "description": "A big smile behind the finished reef.",
+      "chapter": "reef",
+      "time": "May 13, 12:45 PM",
+      "w": 2000,
+      "h": 1500,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-08.jpg",
+      "type": "photo",
+      "title": "Victory selfie",
+      "description": "A proud selfie with the young champion over the finished puzzle.",
+      "chapter": "reef",
+      "time": "May 13, 12:46 PM",
+      "w": 2000,
+      "h": 1500,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-09.jpg",
+      "type": "photo",
+      "title": "1000 out of 1000",
+      "description": "The complete coral reef: every fish, every coral, every piece.",
+      "chapter": "reef",
+      "time": "May 13, 12:46 PM",
+      "w": 2000,
+      "h": 1500,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-10.jpg",
+      "type": "photo",
+      "title": "Box vs. puzzle",
+      "description": "The box lid laid on top of the finished reef. A perfect match.",
+      "chapter": "reef",
+      "time": "May 13, 12:58 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "videos/video-03-1.mp4",
+      "type": "video",
+      "title": "Victory lap, part 1",
+      "description": "A slow close-up pan across the finished reef, piece by piece.",
+      "chapter": "reef",
+      "time": "May 13, 12:58 PM",
+      "poster": "images/video-03-1-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "videos/video-03-2.mp4",
+      "type": "video",
+      "title": "Victory lap, part 2",
+      "description": "The rest of the pan: fans of coral and the little striped fish.",
+      "chapter": "reef",
+      "time": "May 13, 12:59 PM",
+      "poster": "images/video-03-2-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-11.jpg",
+      "type": "photo",
+      "title": "Into the canyon",
+      "description": "Zion National Park: the canyon walls rising out of the white board.",
+      "chapter": "zion",
+      "time": "May 17, 9:02 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "videos/video-04.mp4",
+      "type": "video",
+      "title": "Canyon check-in",
+      "description": "A look at the Zion puzzle, a pile of dark pieces still waiting at the side.",
+      "chapter": "zion",
+      "time": "May 19, 3:41 PM",
+      "poster": "images/video-04-poster.jpg",
+      "w": 1280,
+      "h": 720,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-12.jpg",
+      "type": "photo",
+      "title": "Holes in the canyon",
+      "description": "Nearly there, with a trail of gaps running through the rocks.",
+      "chapter": "zion",
+      "time": "May 19, 11:40 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-13.jpg",
+      "type": "photo",
+      "title": "The missing piece",
+      "description": "One last empty spot in the whole canyon. Where is it?",
+      "chapter": "zion",
+      "time": "May 20, 6:11 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-14.jpg",
+      "type": "photo",
+      "title": "Found it",
+      "description": "The finished Zion canyon, the river glowing in the narrows.",
+      "chapter": "zion",
+      "time": "May 21, 6:23 AM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-15.jpg",
+      "type": "photo",
+      "title": "Summoning the wizard",
+      "description": "The wizard appears first, with the planets still scattered in pieces.",
+      "chapter": "wizard",
+      "time": "May 23, 8:48 AM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-16.jpg",
+      "type": "photo",
+      "title": "The picture to beat",
+      "description": "The wizard on the box: stars, planets and a crystal ball.",
+      "chapter": "wizard",
+      "time": "May 23, 8:48 AM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "videos/video-05.mp4",
+      "type": "video",
+      "title": "Floor-side brainstorm",
+      "description": "Two puzzlers on the floor holding up pieces and finishing the wizard.",
+      "chapter": "wizard",
+      "time": "May 23, 4:18 PM",
+      "poster": "images/video-05-poster.jpg",
+      "w": 1280,
+      "h": 720,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-17.jpg",
+      "type": "photo",
+      "title": "Spell complete",
+      "description": "The finished wizard, the galaxy swirling behind him.",
+      "chapter": "wizard",
+      "time": "May 23, 4:18 PM",
+      "w": 2000,
+      "h": 1500,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-18.jpg",
+      "type": "photo",
+      "title": "Long and thin",
+      "description": "A panoramic canyon puzzle: half built, orange pieces spread out to the side.",
+      "chapter": "canyon",
+      "time": "May 25, 7:51 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-19.jpg",
+      "type": "photo",
+      "title": "Junior puzzler",
+      "description": "A young helper on the floor beside the finished panorama.",
+      "chapter": "canyon",
+      "time": "May 26, 1:40 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-20.jpg",
+      "type": "photo",
+      "title": "Panorama complete",
+      "description": "The whole canyon with its flowers and birds, the box in front.",
+      "chapter": "canyon",
+      "time": "May 26, 1:42 PM",
+      "w": 2000,
+      "h": 1500,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-21.jpg",
+      "type": "photo",
+      "title": "Over 3 feet wide",
+      "description": "The next challenge: Pyramids of Giza, a 750-piece panoramic puzzle.",
+      "chapter": "giza",
+      "time": "Jun 1, 8:04 AM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-22.jpg",
+      "type": "photo",
+      "title": "Sky first",
+      "description": "The tray of pieces and the first rows of blue sky.",
+      "chapter": "giza",
+      "time": "Jun 1, 8:04 AM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "images/photo-23.jpg",
+      "type": "photo",
+      "title": "Building the pyramids",
+      "description": "The pyramids climbing up the board that evening.",
+      "chapter": "giza",
+      "time": "Jun 1, 7:48 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "videos/video-06-1.mp4",
+      "type": "video",
+      "title": "The last pieces, part 1",
+      "description": "The pyramids nearly done, the last sky pieces lined up in neat rows.",
+      "chapter": "giza",
+      "time": "Jun 5, 6:15 PM",
+      "poster": "images/video-06-1-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "videos/video-06-2.mp4",
+      "type": "video",
+      "title": "The last pieces, part 2",
+      "description": "Rows of pale-blue pieces waiting their turn.",
+      "chapter": "giza",
+      "time": "Jun 5, 6:15 PM",
+      "poster": "images/video-06-2-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Home, San Diego, CA"
+    },
+    {
+      "file": "videos/video-06-3.mp4",
+      "type": "video",
+      "title": "The last pieces, part 3",
+      "description": "Along the board to the box, Pyramids of Giza, Egypt.",
+      "chapter": "giza",
+      "time": "Jun 5, 6:16 PM",
+      "poster": "images/video-06-3-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Home, San Diego, CA"
+    }
+  ]
+}

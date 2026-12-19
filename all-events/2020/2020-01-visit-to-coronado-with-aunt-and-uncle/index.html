@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visit to Coronado with Aunt and Uncle</title>
+<!--
+  Style: a vintage "Greetings from Coronado" large-letter postcard. Each block letter of CORONADO is filled with a
+  different photo from the day. A perforated stamp shows Snowy (click it: he says woof and leaves paw prints), with a
+  round postmark for Jan 1, 2020. Below it the bay: the San Diego skyline in silhouette, and the Coronado ferry crosses
+  the water as you scroll. Each chapter opens with the back of a postcard, handwritten. Photos sit in white postcard
+  borders with a little rotation.
+  Text and captions come from event.json (edit it, then run python3 build_journal.py).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Righteous&family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bay:#1f6fa8;--deep:#123f63;--sky:#bfe3f4;--sand:#f6ead2;--card:#fffaf0;--coral:#d6453d;--gold:#f2b24a;--ink:#23303b;--palm:#2f6b4f;
+  --script:"Pacifico",cursive;--block:"Righteous",Impact,sans-serif;--body:"Josefin Sans",system-ui,sans-serif;--pad:clamp(18px,5vw,64px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--sand);color:var(--ink);font:400 18px/1.6 var(--body);overflow-x:clip}
+h1,h2,h3{margin:0;font-weight:400;line-height:1.05;text-wrap:balance}p{margin:0;text-wrap:pretty}img,video{display:block}figure{margin:0}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+[data-k]{cursor:zoom-in}
+.wrap{max-width:1120px;margin:0 auto;padding:clamp(52px,7vw,96px) var(--pad)}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+/* ---------- hero: the large-letter postcard ---------- */
+.hero{position:relative;background:linear-gradient(#8fd0ef,#cfeaf7 55%,var(--sand));padding:clamp(70px,9vw,110px) var(--pad) clamp(40px,6vw,70px)}
+.back{position:absolute;top:20px;left:22px;z-index:5;color:#fff;background:rgba(18,63,99,.85);text-decoration:none;font-weight:700;font-size:.9rem;padding:7px 15px;border-radius:999px}
+.back:hover{background:var(--coral)}
+.card{position:relative;max-width:1080px;margin:0 auto;background:var(--card);border-radius:6px;padding:clamp(18px,3vw,34px);
+  box-shadow:0 2px 0 #e7dcc6,0 30px 60px rgba(18,63,99,.28);transform:rotate(-1deg)}
+.card::before{content:"";position:absolute;inset:10px;border:2px dashed rgba(31,111,168,.35);border-radius:4px;pointer-events:none}
+.greet{font:400 clamp(1.4rem,4vw,3rem)/1.1 var(--script);color:var(--coral);transform:rotate(-4deg);margin:0 0 .05em 2%;position:relative;z-index:1}
+.letters{display:flex;justify-content:center;gap:.02em;font:400 clamp(3.6rem,13.4vw,11.5rem)/.9 var(--block);letter-spacing:-.01em;user-select:none}
+.letters span{display:inline-block;color:transparent;background-size:cover;background-position:var(--pos,50% 50%);-webkit-background-clip:text;background-clip:text;
+  -webkit-text-stroke:2px #fff;filter:drop-shadow(3px 4px 0 var(--deep)) drop-shadow(0 0 1px var(--deep));transform:translateY(var(--y,0)) rotate(var(--r,0deg));transition:transform .35s}
+.letters span:hover{transform:translateY(-8px) rotate(var(--r,0deg)) scale(1.04)}
+.sub{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px 30px;margin-top:clamp(14px,2.4vw,26px)}
+.sub .txt{flex:1 1 380px}
+.sub h1{font:700 clamp(1.3rem,2.6vw,1.9rem)/1.2 var(--body);color:var(--deep)}
+.sub .lead{margin-top:8px;font-size:1.02rem}
+.sub .meta{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}
+.sub .meta span{font-weight:700;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--bay);padding:5px 11px;border-radius:3px}
+.post{position:relative;display:flex;align-items:center;gap:6px}
+.stamp{position:relative;width:132px;padding:8px;background:#fff;border:6px dotted var(--card);cursor:pointer;font:inherit;
+  filter:drop-shadow(0 2px 3px rgba(0,0,0,.28));transform:rotate(4deg);transition:transform .2s}
+.stamp:hover{transform:rotate(0deg) scale(1.04)}
+.stamp img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 30%}
+.stamp b{display:block;text-align:center;font:400 .95rem var(--script);color:var(--coral);margin-top:4px}
+.stamp i{position:absolute;top:14px;right:15px;font:700 .8rem var(--body);font-style:normal;color:#fff;text-shadow:0 1px 2px #000}
+.mark{width:118px;height:118px;margin-left:-40px;position:relative;z-index:2;pointer-events:none;opacity:.8;transform:rotate(-14deg)}
+.woof{position:absolute;left:-20px;top:-46px;font:400 1.4rem var(--script);color:#fff;background:var(--coral);padding:4px 14px 8px;border-radius:16px;opacity:0;transform:scale(.4);transition:.25s;pointer-events:none}
+.woof::after{content:"";position:absolute;left:30px;bottom:-9px;border:10px solid transparent;border-top-color:var(--coral);border-bottom:0}
+.woof.on{opacity:1;transform:scale(1)}
+.paw{position:fixed;width:26px;height:26px;pointer-events:none;z-index:50;animation:pawfade 2.2s forwards}
+@keyframes pawfade{0%{opacity:0;transform:scale(.3) rotate(var(--pr))}15%{opacity:.85;transform:scale(1) rotate(var(--pr))}100%{opacity:0;transform:scale(1) rotate(var(--pr))}}
+
+/* ---------- the bay: skyline and the ferry ---------- */
+.bay{position:relative;height:clamp(170px,22vw,260px);background:linear-gradient(#f9c98a,#f6dcb1 45%,#cfe6ef 46%);overflow:hidden}
+.bay svg.city{position:absolute;left:0;right:0;bottom:44%;width:100%;height:58%}
+.water{position:absolute;left:0;right:0;bottom:0;height:46%;background:linear-gradient(var(--bay),var(--deep));
+  background-image:repeating-linear-gradient(180deg,transparent 0 10px,rgba(255,255,255,.14) 10px 12px),linear-gradient(var(--bay),var(--deep))}
+.ferry{position:absolute;bottom:34%;left:calc(var(--f,0) * 88% + 1%);width:clamp(80px,10vw,130px);transition:left .2s linear}
+.baylabel{position:absolute;right:var(--pad);bottom:10%;color:#fff;font:400 clamp(1rem,2vw,1.4rem) var(--script);opacity:.9}
+@media (prefers-reduced-motion:reduce){.ferry{transition:none}}
+
+.story{background:var(--sand)}
+.story .wrap{max-width:760px;font-size:1.2rem}
+.story p{margin-bottom:1em}
+
+/* ---------- chapters ---------- */
+.ch{position:relative}
+.ch.grass{background:#e6f1d9;background-image:repeating-linear-gradient(100deg,transparent 0 26px,rgba(47,107,79,.06) 26px 30px)}
+.ch.bay{background:linear-gradient(#d7eef8,#f4f9fb)}
+.ch.golden{background:linear-gradient(#f9d79b,#f2b24a 50%,#e0864d);}
+.pc{max-width:760px;margin:0 auto 48px;background:var(--card);border-radius:5px;padding:clamp(18px,3vw,30px);display:grid;grid-template-columns:1.4fr 1px 1fr;gap:clamp(14px,3vw,30px);
+  box-shadow:0 18px 40px rgba(18,63,99,.2);transform:rotate(.8deg)}
+.pc .msg h2{font:400 clamp(1.8rem,4vw,2.6rem)/1.1 var(--script);color:var(--coral)}
+.pc .msg p{margin-top:10px;font-size:1.06rem}
+.pc .line{background:rgba(31,111,168,.3)}
+.pc .to{position:relative;padding-top:86px}
+.pc .to .tm{position:absolute;top:0;right:0;width:64px;height:78px;border:2px dashed var(--bay);display:grid;place-items:center;text-align:center;font:700 .62rem var(--body);letter-spacing:.08em;color:var(--bay);text-transform:uppercase}
+.pc .to div{border-bottom:1px solid rgba(31,111,168,.35);padding:6px 0 3px;font:400 1rem var(--script);color:var(--deep)}
+.row{display:flex;gap:clamp(16px,2.8vw,34px);margin-bottom:clamp(18px,3vw,34px);align-items:flex-start}
+.row.solo{justify-content:center}.row.solo .ph{flex:0 1 440px!important}
+.ph{min-width:0}
+.ph .frame{background:#fff;padding:10px 10px 12px;border-radius:3px;box-shadow:0 10px 24px rgba(18,63,99,.22)}
+.ph:nth-child(odd) .frame{transform:rotate(-1deg)}.ph:nth-child(even) .frame{transform:rotate(1.2deg)}
+.ph img,.ph video{width:100%;height:auto;background:#cfe0e8}
+.ph figcaption{padding:12px 4px 0;line-height:1.45;font-size:.98rem}
+.ph figcaption b{display:block;font:700 1.12rem var(--body);color:var(--deep)}
+.ph figcaption span{font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;opacity:.65}
+.ch.golden .ph figcaption{background:rgba(255,250,240,.86);border-radius:6px;padding:10px 12px;margin-top:12px}
+
+/* ---------- footer ---------- */
+.end{background:var(--deep);color:#fff;text-align:center}
+.end h2{font:400 clamp(2rem,5vw,3.4rem)/1.2 var(--script);color:var(--gold)}
+.end nav{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.end nav a{color:#fff;border:2px solid rgba(255,255,255,.6);text-decoration:none;font-weight:700;padding:9px 18px;border-radius:999px}
+.end nav a:hover{background:var(--coral);border-color:var(--coral)}
+.chips{margin-top:24px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.chips a{color:#fff;font-size:.85rem;text-decoration:none;border:1px solid rgba(255,255,255,.35);padding:4px 12px;border-radius:999px}
+.chips a:hover{background:var(--bay)}
+
+@media (max-width:780px){
+  .card{transform:none}
+  .letters{font-size:12vw;-webkit-text-stroke:1px #fff}.letters span{-webkit-text-stroke:1px #fff}
+  .stamp{width:110px}
+  .pc{grid-template-columns:1fr;transform:none}.pc .line{display:none}.pc .to{padding-top:0;display:none}
+  .row{flex-direction:column}.row .ph,.row.solo .ph{flex:none!important;width:100%}
+  .mark{display:none}
+}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../../../journal.js"></script>
+<script src="../../../assets/event-kit.js"></script>
+<script>
+const K = EventKit.init();
+if (K) {
+  const { e, esc, src } = K, k = m => K.order.indexOf(m);
+  const photos = e.media.filter(m => m.type === "photo");
+  const snowy = e.media.find(m => m.file.endsWith("photo-03.jpg")) || photos[0];
+
+  /* CORONADO: each letter filled with a different photo from the day */
+  const fill = ["photo-17", "photo-04", "photo-05", "photo-14", "photo-02", "photo-11", "photo-16", "photo-12"]
+    .map(n => photos.find(m => m.file.includes(n)) || photos[0]);
+  const ys = [0, -6, 4, -4, 6, -8, 2, -3], rs = [-3, 2, -2, 3, -1, 2, -3, 1];
+  const letters = "CORONADO".split("").map((c, i) =>
+    `<span style="background-image:url('${src(fill[i].file)}');--y:${ys[i]}px;--r:${rs[i]}deg">${c}</span>`).join("");
+
+  const postmark = `<svg class="mark" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="#1d3c5a" stroke-width="2.4">
+      <circle cx="60" cy="60" r="44"/><circle cx="60" cy="60" r="32"/></g>
+    <defs><path id="pm" d="M60 22a38 38 0 1 1-.1 0"/></defs>
+    <text font-family="Josefin Sans,sans-serif" font-weight="700" font-size="10.5" letter-spacing="2.4" fill="#1d3c5a"><textPath href="#pm">CORONADO · CALIFORNIA ·</textPath></text>
+    <text x="60" y="57" text-anchor="middle" font-family="Josefin Sans,sans-serif" font-weight="700" font-size="11" fill="#1d3c5a">JAN 1</text>
+    <text x="60" y="72" text-anchor="middle" font-family="Josefin Sans,sans-serif" font-weight="700" font-size="11" fill="#1d3c5a">2020</text></svg>`;
+
+  /* the San Diego skyline, simple blocks, and the Coronado ferry */
+  const towers = [[2,30],[5,46],[8,38],[11,62],[14,52],[17,80],[20,58],[23,70],[26,48],[29,92],[32,64],[35,74],[38,56],[41,86],[44,66],[47,100],[50,60],[53,78],[56,52],[59,88],[62,68],[65,58],[68,76],[71,44],[74,62],[77,50],[80,40],[83,54],[86,36],[89,46],[92,30],[95,38]];
+  const city = `<svg class="city" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g fill="#3a5873">${towers.map(([x, h]) =>
+    `<rect x="${x}" y="${100 - h}" width="2.6" height="${h}"/>`).join("")}</g><g fill="#ffe7a8" opacity=".7">${towers.filter((t, i) => i % 3 === 0).map(([x, h]) =>
+    `<rect x="${x + .9}" y="${100 - h + 8}" width=".8" height="3"/>`).join("")}</g></svg>`;
+  const ferry = `<svg class="ferry" viewBox="0 0 130 54" aria-hidden="true"><path d="M4 34h122l-12 16H16z" fill="#fff" stroke="#123f63" stroke-width="2"/>
+    <rect x="22" y="18" width="78" height="16" rx="3" fill="#fff" stroke="#123f63" stroke-width="2"/><rect x="40" y="6" width="34" height="12" rx="2" fill="#d6453d"/>
+    <g fill="#8fd0ef">${[28, 40, 52, 64, 76, 88].map(x => `<rect x="${x}" y="22" width="7" height="7" rx="1"/>`).join("")}</g></svg>`;
+
+  const media = m => m.type === "video"
+    ? `<video src="${src(m.file)}" poster="${src(m.poster)}" width="${m.w}" height="${m.h}" controls playsinline preload="none" aria-label="${esc(m.description)}"></video>`
+    : `<div data-k="${k(m)}" tabindex="0" role="button" aria-label="Open photo: ${esc(m.title)}"><img src="${src(m.file)}" width="${m.w}" height="${m.h}" alt="${esc(m.description)}" loading="lazy"></div>`;
+  const photo = m => `<figure class="ph reveal" style="flex:${(K.ratio(m) * 10).toFixed(2)} 1 0"><div class="frame">${media(m)}</div>
+    <figcaption><b>${esc(m.title)}</b>${esc(m.description)}${m.time ? `<br><span>${esc(m.time)}</span>` : ""}</figcaption></figure>`;
+  const rowsOf = a => { let h = ""; for (let i = 0; i < a.length; i += 2) { const r = a.slice(i, i + 2); h += `<div class="row${r.length === 1 && K.ratio(r[0]) < 1.2 ? " solo" : ""}">${r.map(photo).join("")}</div>`; } return h; };
+  const back = c => `<header class="pc reveal"><div class="msg"><h2>${esc(c.title)}</h2><p>${esc(c.text)}</p></div><div class="line"></div>
+    <div class="to"><span class="tm">${esc(c.time.replace(/^Jan 1, /, ""))}</span><div>To: the family journal</div><div>Coronado Ferry Landing</div><div>Coronado, California</div></div></header>`;
+  const chapter = c => `<section class="ch ${esc(c.id)}" id="${esc(c.id)}"><div class="wrap">${back(c)}${rowsOf(c.items)}</div></section>`;
+
+  document.getElementById("app").innerHTML = `
+  <header class="hero"><a class="back" href="${K.home}">← Back to the journal</a>
+    <div class="card"><p class="greet">Greetings from</p><div class="letters" role="img" aria-label="Coronado">${letters}</div>
+      <div class="sub"><div class="txt"><h1>${esc(e.name)}</h1><p class="lead">${esc(e.description)}</p>
+        <div class="meta"><span>${esc(K.longDate)}</span><span>${esc(e.location)}</span></div></div>
+        <div class="post"><span class="woof" id="woof">Woof!</span>
+          <button class="stamp" id="stamp" aria-label="Snowy stamp: click to hear from Snowy"><img src="${src(snowy.file)}" alt=""><i>2020</i><b>Snowy</b></button>${postmark}</div></div></div>
+  </header>
+  <section class="bay" id="bay" aria-hidden="true">${city}<div class="water"></div>${ferry}<span class="baylabel">San Diego, across the bay</span></section>
+  <section class="story"><div class="wrap reveal">${K.paras.map(p => `<p>${esc(p)}</p>`).join("")}</div></section>
+  ${K.chapters.map(chapter).join("")}
+  <footer class="end"><div class="wrap"><h2>${esc(e.closing)}</h2>
+    <nav>${K.prev ? `<a href="${src(K.prev.page)}">Earlier: ${esc(K.prev.name)}</a>` : ""}<a href="${K.home}">Back to the journal</a>${K.next ? `<a href="${src(K.next.page)}">Next: ${esc(K.next.name)}</a>` : ""}</nav>
+    <div class="chips">${K.chipLinks().map(c => `<a href="${c.href}">${esc(c.label)}</a>`).join("")}</div></div></footer>`;
+
+  /* Snowy's stamp: woof, and a few paw prints */
+  const pawSvg = `<svg viewBox="0 0 26 26"><g fill="#d6453d"><ellipse cx="13" cy="17" rx="6" ry="5"/><circle cx="6" cy="10" r="2.6"/><circle cx="10.5" cy="6" r="2.6"/><circle cx="15.5" cy="6" r="2.6"/><circle cx="20" cy="10" r="2.6"/></g></svg>`;
+  const stamp = document.getElementById("stamp"), woof = document.getElementById("woof");
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  stamp.addEventListener("click", () => {
+    woof.classList.add("on"); clearTimeout(stamp.t); stamp.t = setTimeout(() => woof.classList.remove("on"), 1400);
+    if (reduce) return;
+    const r = stamp.getBoundingClientRect();
+    for (let i = 0; i < 6; i++) setTimeout(() => {
+      const p = document.createElement("div"); p.className = "paw"; p.innerHTML = pawSvg;
+      p.style.left = (r.left + r.width / 2 - 13 - i * 34 + (i % 2) * 10) + "px"; p.style.top = (r.top + r.height + 6 + (i % 2 ? 16 : 0)) + "px"; p.style.setProperty("--pr", (-80 + (i % 2) * 20) + "deg");
+      document.body.appendChild(p); setTimeout(() => p.remove(), 2300);
+    }, i * 160);
+  });
+
+  /* the ferry crosses the bay as the page scrolls */
+  const bay = document.getElementById("bay");
+  const sail = () => { const h = document.documentElement.scrollHeight - innerHeight; bay.style.setProperty("--f", (h > 0 ? Math.min(1, scrollY / h) : 0).toFixed(3)); };
+  addEventListener("scroll", sail, { passive: true }); addEventListener("resize", sail); sail();
+
+  /* one video at a time */
+  const vids = [...document.querySelectorAll("video")];
+  vids.forEach(v => v.addEventListener("play", () => vids.forEach(o => o !== v && o.pause())));
+
+  document.querySelectorAll("[data-k]").forEach(t => t.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); t.click(); } }));
+  EventKit.lightbox(K, { accent: "#d6453d", font: "Josefin Sans, system-ui, sans-serif", titleFont: '400 1.8rem/1.2 Pacifico, cursive', bg: "rgba(18,63,99,.97)", radius: 4 });
+  EventKit.reveal();
+}
+</script>
+</body>
+</html>

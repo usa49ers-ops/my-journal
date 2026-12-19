@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T15:22:31",
+  "generated": "2026-12-18T19:02:01",
   "profile": {
     "name": "Subhash",
     "title": "Subhash's Journal",
@@ -7,11 +7,47 @@
     "photo": "profile/subhash.jpg",
     "collage": [
       {
-        "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-08.jpg",
-        "title": "Ready",
+        "file": "all-events/2026/2026-09-hike-to-mt-wilson/images/photo-05.jpg",
+        "title": "Back at the bottom",
+        "subtitle": "Hike to Mt. Wilson · Sep 2026",
+        "w": 1600,
+        "h": 900,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-09-hike-to-mt-wilson"
+      },
+      {
+        "file": "all-events/2026/2026-11-thanksgiving/images/photo-01.jpg",
+        "title": "The four of us",
+        "subtitle": "Thanksgiving · Nov 2026",
+        "w": 934,
+        "h": 2000,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-11-thanksgiving"
+      },
+      {
+        "file": "all-events/2026/2026-01-thaipusam-in-the-bay-area/images/photo-02.jpg",
+        "title": "Shiva Murugan Temple",
+        "subtitle": "Thaipusam in the Bay Area · Jan 2026",
+        "w": 2000,
+        "h": 1125,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-01-thaipusam-in-the-bay-area"
+      },
+      {
+        "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-07.jpg",
+        "title": "That is where we are going",
         "subtitle": "Half Dome Hike with Lawyers · Sep 2024",
-        "w": 900,
-        "h": 1600,
+        "w": 1600,
+        "h": 900,
         "focus": [
           0.5,
           0.4
@@ -19,103 +55,71 @@
         "event": "2024-09-half-dome-hike-with-lawyers"
       },
       {
-        "file": "all-events/2026/2026-05-mochas-entry-into-our-life/images/photo-01.jpg",
-        "title": "Ready to ride",
-        "subtitle": "Mocha's Entry into Our Life · May 2026",
-        "w": 900,
-        "h": 1600,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-05-mochas-entry-into-our-life"
-      },
-      {
-        "file": "all-events/2026/2026-04-mexico-city/images/photo-15.jpg",
-        "title": "A sky full of balloons",
-        "subtitle": "Mexico City · Apr 2026",
-        "w": 1600,
-        "h": 900,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-04-mexico-city"
-      },
-      {
-        "file": "all-events/2026/2026-06-vishnu-graduation/images/photo-06.jpg",
-        "title": "With the graduates",
-        "subtitle": "Vishnu Graduation · Jun 2026",
-        "w": 1800,
-        "h": 1200,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-06-vishnu-graduation"
-      },
-      {
-        "file": "all-events/2026/2026-11-diwali-dance-at-intuit/images/photo-04.jpg",
-        "title": "Step and swing",
-        "subtitle": "Diwali Dance at Intuit · Nov 2026",
+        "file": "all-events/2026/2026-06-hike-with-the-intuit-data-team/images/photo-03.jpg",
+        "title": "The whole team",
+        "subtitle": "Hike with the Intuit Data Team · Jun 2026",
         "w": 2400,
-        "h": 1350,
+        "h": 1275,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2026-11-diwali-dance-at-intuit"
+        "event": "2026-06-hike-with-the-intuit-data-team"
       },
       {
-        "file": "all-events/2026/2026-08-maya-rao-wedding/images/photo-18.jpg",
-        "title": "Sunset trio",
-        "subtitle": "Maya Rao's Wedding · Aug 2026",
-        "w": 900,
-        "h": 1600,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-08-maya-rao-wedding"
-      },
-      {
-        "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/images/photo-08.jpg",
-        "title": "Three tall ones",
-        "subtitle": "Road Trip to Southern National Parks · Dec 2019",
+        "file": "all-events/2020/2020-02-being-a-mentor-for-tye/images/photo-12.jpg",
+        "title": "Finals, outdoors",
+        "subtitle": "Being a Mentor for TYE (TiE Young Entrepreneurs) · Feb 2020",
         "w": 1500,
         "h": 2000,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2019-12-road-trip-to-southern-national-parks"
+        "event": "2020-02-being-a-mentor-for-tye"
       },
       {
-        "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-06.jpg",
-        "title": "Still dressed up",
-        "subtitle": "Karthik and Christine Wedding · Jun 2017",
-        "w": 1328,
-        "h": 2000,
+        "file": "all-events/2025/2025-12-new-year-2026/images/photo-04.jpg",
+        "title": "Center stage",
+        "subtitle": "New Year 2026 · Dec 2025",
+        "w": 900,
+        "h": 1600,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2017-06-karthik-and-christine-wedding"
+        "event": "2025-12-new-year-2026"
+      },
+      {
+        "file": "all-events/2026/2026-04-mexico-city/images/photo-94.jpg",
+        "title": "Inside the mamey",
+        "subtitle": "Mexico City · Apr 2026",
+        "w": 900,
+        "h": 1600,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-04-mexico-city"
       }
     ]
   },
-  "event_count": 25,
+  "event_count": 30,
   "types": [
     "Birthday",
     "Camping",
     "Celebration",
+    "Family Outing",
     "Graduation",
     "Hike",
     "Meditation Retreat",
+    "Mentoring",
     "Naming Ceremony",
     "National Park",
     "New Year",
     "Pet",
+    "Puzzle Challenge",
+    "Race",
     "Remembrance",
     "Road Trip",
     "Temple Walk",
@@ -128,13 +132,16 @@
     "Beach",
     "Camping",
     "Celebration",
+    "Community",
     "Culture",
     "Dance",
     "Dinner",
+    "Education",
     "Family",
     "Festival",
     "Food",
     "Friends",
+    "Games",
     "Hiking",
     "Home",
     "Meditation",
@@ -148,7 +155,9 @@
     "Work"
   ],
   "tags": [
+    "1000 pieces",
     "14 years",
+    "2020",
     "2026",
     "58th",
     "787 deodar",
@@ -162,6 +171,7 @@
     "anupa",
     "arizona",
     "arun",
+    "aunt",
     "baby",
     "backyard",
     "balanced rock",
@@ -171,8 +181,11 @@
     "berkeley",
     "big bend",
     "big bend national park",
+    "big game championship run",
     "bindu",
     "birthday",
+    "brown",
+    "business plan",
     "cables",
     "cactus",
     "campfire",
@@ -192,6 +205,7 @@
     "chris",
     "christine",
     "christmas",
+    "christmas holidays",
     "claremont colleges",
     "class of 2026",
     "clouds rest",
@@ -200,9 +214,11 @@
     "colleagues",
     "commencement",
     "concord",
+    "coral reef",
     "corina",
     "coronado",
     "coyote",
+    "cubic",
     "curry village",
     "dad",
     "damodar uncle",
@@ -223,7 +239,9 @@
     "dunes",
     "fall colors",
     "family",
+    "family visit",
     "ferris wheel",
+    "ferry landing",
     "fire pit",
     "foothill high",
     "foreigner",
@@ -247,6 +265,7 @@
     "high school",
     "hiking",
     "home",
+    "home security",
     "hoodoos",
     "hot air balloon",
     "hot springs",
@@ -260,6 +279,7 @@
     "isha",
     "isha yoga center",
     "jaki",
+    "jigsaw",
     "jim",
     "john muir trail",
     "karthik",
@@ -278,13 +298,17 @@
     "masters",
     "materials science",
     "maya rao",
+    "medal",
     "meditation",
+    "mentoring",
     "mexico",
     "mexico city",
     "mirror lake",
+    "mission bay",
     "mission valley",
     "mist trail",
     "mocha",
+    "moods",
     "morning walk",
     "mt wilson",
     "murugan",
@@ -293,6 +317,7 @@
     "naming ceremony",
     "nandini nadig",
     "napa valley",
+    "naps",
     "naresh",
     "national park",
     "national parks",
@@ -302,6 +327,7 @@
     "new home",
     "new mexico",
     "new year",
+    "new year's day",
     "new year's eve",
     "night hike",
     "oak trees",
@@ -317,8 +343,11 @@
     "party",
     "pasta",
     "persimmon gap",
+    "pet",
     "peter",
     "pie",
+    "pink mohawk",
+    "pitch",
     "pitzer college",
     "pizza",
     "pleasanton",
@@ -327,7 +356,11 @@
     "puja",
     "puppy",
     "pushpa aunty",
+    "puzzle",
+    "puzzle mania",
     "pyramids",
+    "pyramids of giza",
+    "race",
     "rajesh",
     "raji",
     "raju",
@@ -340,13 +373,16 @@
     "rio grande village",
     "road trip",
     "rohini heroor",
+    "running",
     "saguaro",
     "saguaro national park",
     "samyama",
     "san diego",
     "san diego bay",
     "san diego county",
+    "san diego skyline",
     "san gabriel mountains",
+    "sandeep verma",
     "sangeet",
     "santa elena canyon",
     "santa monica pier",
@@ -373,12 +409,15 @@
     "sparklers",
     "squirrel",
     "srikanta sastry",
+    "stanford",
     "stickers",
     "string lights",
     "summit",
     "sunny day",
     "sunrise",
     "sunset",
+    "super bowl sunday",
+    "swot",
     "tabby",
     "team",
     "temple",
@@ -388,11 +427,15 @@
     "thai food",
     "thaipusam",
     "thanksgiving",
+    "tie san diego",
+    "tie young entrepreneurs",
     "torrey pines",
     "trail",
     "tucson",
+    "tye",
     "uc san diego",
     "ucsd",
+    "uncle",
     "uno",
     "uppama",
     "us and uk",
@@ -415,10 +458,13 @@
     "willcox",
     "willie nelson",
     "window trail",
+    "wizard",
     "workout",
     "xochimilco",
     "yosemite",
-    "yosemite falls"
+    "yosemite falls",
+    "zack",
+    "zion"
   ],
   "events": [
     {
@@ -6667,6 +6713,1634 @@
       "closing": "Case closed."
     },
     {
+      "id": "2020-05-the-ultimate-jigsaw-showdown",
+      "name": "The Ultimate Jigsaw Showdown",
+      "folder": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/",
+      "description": "Puzzle Mania at home in spring 2020: a coral reef, Zion, a wizard, a canyon panorama and the pyramids of Giza, piece by piece.",
+      "story": "Welcome to Puzzle Mania: 1000 pieces of fun.\n\nOver four weeks in May and June 2020 we took on The Great Puzzle Quest at home: a coral reef, Zion National Park, a wizard among the planets, a canyon panorama and the pyramids of Giza.\n\nEarly mornings, late nights and one missing piece. Piece of cake? Think again!",
+      "location": "Home, San Diego, CA",
+      "date_range": {
+        "start": "2020-05-08",
+        "end": "2020-06-05"
+      },
+      "type": "Puzzle Challenge",
+      "categories": [
+        "Family",
+        "Home",
+        "Games"
+      ],
+      "tags": [
+        "jigsaw",
+        "puzzle",
+        "1000 pieces",
+        "coral reef",
+        "zion",
+        "wizard",
+        "pyramids of giza",
+        "puzzle mania",
+        "2020"
+      ],
+      "cover": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-09.jpg",
+      "cover_focus": "50% 50%",
+      "page": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/index.html",
+      "photo_count": 23,
+      "video_count": 9,
+      "media": [
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-01.jpg",
+          "type": "photo",
+          "title": "The challenge arrives",
+          "description": "A 1000-piece coral reef puzzle, box open on the table, pencils still lying around.",
+          "chapter": "reef",
+          "time": "May 8, 11:33 AM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-02.jpg",
+          "type": "photo",
+          "title": "A thousand pieces",
+          "description": "Pieces everywhere on the white board, the first fish starting to appear.",
+          "chapter": "reef",
+          "time": "May 8, 11:33 AM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-03.jpg",
+          "type": "photo",
+          "title": "Day two",
+          "description": "The border is done and the reef is filling in from the edges.",
+          "chapter": "reef",
+          "time": "May 9, 9:00 AM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-04.jpg",
+          "type": "photo",
+          "title": "Early-bird session",
+          "description": "A 6:40 AM check-in: the coral and the big fish take shape.",
+          "chapter": "reef",
+          "time": "May 10, 6:40 AM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-05.jpg",
+          "type": "photo",
+          "title": "Closing the gaps",
+          "description": "Most of the reef in place, the last loose pieces sorted below.",
+          "chapter": "reef",
+          "time": "May 11, 7:51 AM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/videos/video-01.mp4",
+          "type": "video",
+          "title": "The last stretch",
+          "description": "A morning pan over the reef: only a few white holes left.",
+          "chapter": "reef",
+          "time": "May 13, 7:24 AM",
+          "poster": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/video-01-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/videos/video-02.mp4",
+          "type": "video",
+          "title": "Final pieces, together",
+          "description": "Hands from both sides of the table pressing in the last pieces.",
+          "chapter": "reef",
+          "time": "May 13, 12:43 PM",
+          "poster": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/video-02-poster.jpg",
+          "w": 1280,
+          "h": 720,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-06.jpg",
+          "type": "photo",
+          "title": "Teamwork at the table",
+          "description": "Two puzzlers working the final corner at the dining table.",
+          "chapter": "reef",
+          "time": "May 13, 12:45 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-07.jpg",
+          "type": "photo",
+          "title": "Done!",
+          "description": "A big smile behind the finished reef.",
+          "chapter": "reef",
+          "time": "May 13, 12:45 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-08.jpg",
+          "type": "photo",
+          "title": "Victory selfie",
+          "description": "A proud selfie with the young champion over the finished puzzle.",
+          "chapter": "reef",
+          "time": "May 13, 12:46 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-09.jpg",
+          "type": "photo",
+          "title": "1000 out of 1000",
+          "description": "The complete coral reef: every fish, every coral, every piece.",
+          "chapter": "reef",
+          "time": "May 13, 12:46 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-10.jpg",
+          "type": "photo",
+          "title": "Box vs. puzzle",
+          "description": "The box lid laid on top of the finished reef. A perfect match.",
+          "chapter": "reef",
+          "time": "May 13, 12:58 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/videos/video-03-1.mp4",
+          "type": "video",
+          "title": "Victory lap, part 1",
+          "description": "A slow close-up pan across the finished reef, piece by piece.",
+          "chapter": "reef",
+          "time": "May 13, 12:58 PM",
+          "poster": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/video-03-1-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/videos/video-03-2.mp4",
+          "type": "video",
+          "title": "Victory lap, part 2",
+          "description": "The rest of the pan: fans of coral and the little striped fish.",
+          "chapter": "reef",
+          "time": "May 13, 12:59 PM",
+          "poster": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/video-03-2-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-11.jpg",
+          "type": "photo",
+          "title": "Into the canyon",
+          "description": "Zion National Park: the canyon walls rising out of the white board.",
+          "chapter": "zion",
+          "time": "May 17, 9:02 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/videos/video-04.mp4",
+          "type": "video",
+          "title": "Canyon check-in",
+          "description": "A look at the Zion puzzle, a pile of dark pieces still waiting at the side.",
+          "chapter": "zion",
+          "time": "May 19, 3:41 PM",
+          "poster": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/video-04-poster.jpg",
+          "w": 1280,
+          "h": 720,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-12.jpg",
+          "type": "photo",
+          "title": "Holes in the canyon",
+          "description": "Nearly there, with a trail of gaps running through the rocks.",
+          "chapter": "zion",
+          "time": "May 19, 11:40 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-13.jpg",
+          "type": "photo",
+          "title": "The missing piece",
+          "description": "One last empty spot in the whole canyon. Where is it?",
+          "chapter": "zion",
+          "time": "May 20, 6:11 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-14.jpg",
+          "type": "photo",
+          "title": "Found it",
+          "description": "The finished Zion canyon, the river glowing in the narrows.",
+          "chapter": "zion",
+          "time": "May 21, 6:23 AM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-15.jpg",
+          "type": "photo",
+          "title": "Summoning the wizard",
+          "description": "The wizard appears first, with the planets still scattered in pieces.",
+          "chapter": "wizard",
+          "time": "May 23, 8:48 AM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-16.jpg",
+          "type": "photo",
+          "title": "The picture to beat",
+          "description": "The wizard on the box: stars, planets and a crystal ball.",
+          "chapter": "wizard",
+          "time": "May 23, 8:48 AM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/videos/video-05.mp4",
+          "type": "video",
+          "title": "Floor-side brainstorm",
+          "description": "Two puzzlers on the floor holding up pieces and finishing the wizard.",
+          "chapter": "wizard",
+          "time": "May 23, 4:18 PM",
+          "poster": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/video-05-poster.jpg",
+          "w": 1280,
+          "h": 720,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-17.jpg",
+          "type": "photo",
+          "title": "Spell complete",
+          "description": "The finished wizard, the galaxy swirling behind him.",
+          "chapter": "wizard",
+          "time": "May 23, 4:18 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-18.jpg",
+          "type": "photo",
+          "title": "Long and thin",
+          "description": "A panoramic canyon puzzle: half built, orange pieces spread out to the side.",
+          "chapter": "canyon",
+          "time": "May 25, 7:51 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-19.jpg",
+          "type": "photo",
+          "title": "Junior puzzler",
+          "description": "A young helper on the floor beside the finished panorama.",
+          "chapter": "canyon",
+          "time": "May 26, 1:40 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-20.jpg",
+          "type": "photo",
+          "title": "Panorama complete",
+          "description": "The whole canyon with its flowers and birds, the box in front.",
+          "chapter": "canyon",
+          "time": "May 26, 1:42 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-21.jpg",
+          "type": "photo",
+          "title": "Over 3 feet wide",
+          "description": "The next challenge: Pyramids of Giza, a 750-piece panoramic puzzle.",
+          "chapter": "giza",
+          "time": "Jun 1, 8:04 AM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-22.jpg",
+          "type": "photo",
+          "title": "Sky first",
+          "description": "The tray of pieces and the first rows of blue sky.",
+          "chapter": "giza",
+          "time": "Jun 1, 8:04 AM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-23.jpg",
+          "type": "photo",
+          "title": "Building the pyramids",
+          "description": "The pyramids climbing up the board that evening.",
+          "chapter": "giza",
+          "time": "Jun 1, 7:48 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/videos/video-06-1.mp4",
+          "type": "video",
+          "title": "The last pieces, part 1",
+          "description": "The pyramids nearly done, the last sky pieces lined up in neat rows.",
+          "chapter": "giza",
+          "time": "Jun 5, 6:15 PM",
+          "poster": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/video-06-1-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/videos/video-06-2.mp4",
+          "type": "video",
+          "title": "The last pieces, part 2",
+          "description": "Rows of pale-blue pieces waiting their turn.",
+          "chapter": "giza",
+          "time": "Jun 5, 6:15 PM",
+          "poster": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/video-06-2-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/videos/video-06-3.mp4",
+          "type": "video",
+          "title": "The last pieces, part 3",
+          "description": "Along the board to the box, Pyramids of Giza, Egypt.",
+          "chapter": "giza",
+          "time": "Jun 5, 6:16 PM",
+          "poster": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/video-06-3-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Home, San Diego, CA"
+        }
+      ],
+      "hero": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-09.jpg",
+      "chapters": [
+        {
+          "id": "reef",
+          "title": "Mission: 1000-Piece Impossible",
+          "time": "May 8 to 13",
+          "text": "The coral reef: 1000 pieces, six days, one dining table."
+        },
+        {
+          "id": "zion",
+          "title": "Mind Over Pieces",
+          "time": "May 17 to 21",
+          "text": "Zion National Park, and the hunt for the missing piece."
+        },
+        {
+          "id": "wizard",
+          "title": "The Thousand-Piece Brainstorm",
+          "time": "May 23",
+          "text": "A wizard among the planets, finished in a single day."
+        },
+        {
+          "id": "canyon",
+          "title": "Piece by Piece Challenge",
+          "time": "May 25 to 26",
+          "text": "A long, thin panorama of an orange canyon full of birds."
+        },
+        {
+          "id": "giza",
+          "title": "The Great 1000-Piece Race",
+          "time": "Jun 1 to 5",
+          "text": "The pyramids of Giza, over three feet wide."
+        }
+      ],
+      "closing": "Piece of cake? Think again!"
+    },
+    {
+      "id": "2020-02-being-a-mentor-for-tye",
+      "name": "Being a Mentor for TYE (TiE Young Entrepreneurs)",
+      "folder": "all-events/2020/2020-02-being-a-mentor-for-tye/",
+      "description": "Mentoring a bunch of extremely smart kids in TiE Young Entrepreneurs: business plans, SWOT analysis, financial estimates and pitches. Some went on to Stanford and Brown.",
+      "story": "In 2020 I was a mentor for TYE, TiE Young Entrepreneurs.\n\nTYE is a competition for young entrepreneurs: teams pitch business ideas backed by a thorough business plan, with a SWOT analysis and financial estimates.\n\nI mentored a bunch of extremely smart kids, and some of them went on to Stanford and Brown University.\n\nI enjoyed every bit of being a mentor, and I was well supported by our program leader, Sandeep Verma.",
+      "location": "San Diego, CA",
+      "date_range": {
+        "start": "2020-02-04",
+        "end": "2020-06-30"
+      },
+      "type": "Mentoring",
+      "categories": [
+        "Community",
+        "Education",
+        "Work"
+      ],
+      "tags": [
+        "tye",
+        "tie young entrepreneurs",
+        "tie san diego",
+        "mentoring",
+        "pitch",
+        "business plan",
+        "swot",
+        "sandeep verma",
+        "stanford",
+        "brown"
+      ],
+      "cover": "all-events/2020/2020-02-being-a-mentor-for-tye/images/photo-06.jpg",
+      "cover_focus": "50% 40%",
+      "page": "all-events/2020/2020-02-being-a-mentor-for-tye/index.html",
+      "photo_count": 17,
+      "video_count": 5,
+      "media": [
+        {
+          "file": "all-events/2020/2020-02-being-a-mentor-for-tye/images/photo-01.jpg",
+          "type": "photo",
+          "title": "Mapping the idea",
+          "description": "Whiteboard notes from a planning session: the app flow, a data dictionary, personas and analytics.",
+          "chapter": "plan",
+          "time": "Feb 4, 3:21 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-02-being-a-mentor-for-tye/images/photo-02.jpg",
+          "type": "photo",
+          "title": "At the whiteboard",
+          "description": "Walking the team through the plan on the big screen.",
+          "chapter": "plan",
+          "time": "Mentoring session",
+          "w": 1024,
+          "h": 498,
+          "location": "San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-02-being-a-mentor-for-tye/images/photo-03.jpg",
+          "type": "photo",
+          "title": "Around the table",
+          "description": "The team at work around the conference table, laptops open.",
+          "chapter": "plan",
+          "time": "Mentoring session",
+          "w": 1024,
+          "h": 498,
+          "location": "San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-02-being-a-mentor-for-tye/images/photo-04.jpg",
+          "type": "photo",
+          "title": "Heads down",
+          "description": "Building the business plan, one section at a time.",
+          "chapter": "plan",
+          "time": "Mentoring session",
+          "w": 1024,
+          "h": 498,
+          "location": "San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-02-being-a-mentor-for-tye/images/photo-05.jpg",
+          "type": "photo",
+          "title": "Suited up",
+          "description": "The young entrepreneurs dressed for pitch day.",
+          "chapter": "pitch",
+          "time": "Feb 8, 8:55 AM",
+          "w": 2000,
+          "h": 1500,
+          "location": "UC San Diego, La Jolla, CA"
+        },
+        {
+          "file": "all-events/2020/2020-02-being-a-mentor-for-tye/images/photo-06.jpg",
+          "type": "photo",
+          "title": "Team photo",
+          "description": "Six of the team outside the venue, ready to pitch.",
+          "chapter": "pitch",
+          "time": "Feb 8, 8:55 AM",
+          "w": 2000,
+          "h": 1500,
+          "location": "UC San Diego, La Jolla, CA"
+        },
+        {
+          "file": "all-events/2020/2020-02-being-a-mentor-for-tye/images/photo-07.jpg",
+          "type": "photo",
+          "title": "Gathering outside",
+          "description": "Teams, mentors and families gathering on the steps before the session.",
+          "chapter": "pitch",
+          "time": "Feb 8, 9:07 AM",
+          "w": 2000,
+          "h": 1500,
+          "location": "UC San Diego, La Jolla, CA"
+        },
+        {
+          "file": "all-events/2020/2020-02-being-a-mentor-for-tye/videos/video-01.mp4",
+          "type": "video",
+          "title": "A team pitch",
+          "description": "A team on stage pitching AutoFixx: the problem, how it works and the business behind it.",
+          "chapter": "pitch",
+          "time": "Feb 8, 2:01 PM",
+          "poster": "all-events/2020/2020-02-being-a-mentor-for-tye/images/video-01-poster.jpg",
+          "w": 1280,
+          "h": 720,
+          "location": "UC San Diego, La Jolla, CA"
+        },
+        {
+          "file": "all-events/2020/2020-02-being-a-mentor-for-tye/images/photo-08.jpg",
+          "type": "photo",
+          "title": "Workshop day",
+          "description": "A full room of young entrepreneurs at a presentation workshop.",
+          "chapter": "polish",
+          "time": "Feb 22, 9:35 AM",
+          "w": 2000,
+          "h": 1500,
+          "location": "UC San Diego, La Jolla, CA"
+        },
+        {
+          "file": "all-events/2020/2020-02-being-a-mentor-for-tye/images/photo-09.jpg",
+          "type": "photo",
+          "title": "Visual, vocal, verbal",
+          "description": "The slide on impact: how much of a message comes from what people see and hear, not just the words.",
+          "chapter": "polish",
+          "time": "Feb 22, 10:06 AM",
+          "w": 2000,
+          "h": 1500,
+          "location": "UC San Diego, La Jolla, CA"
+        },
+        {
+          "file": "all-events/2020/2020-02-being-a-mentor-for-tye/images/photo-10.jpg",
+          "type": "photo",
+          "title": "My notes",
+          "description": "Six points per slide, six words per sentence. Attitude plus knowledge equals skills.",
+          "chapter": "polish",
+          "time": "Feb 22, 8:38 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-02-being-a-mentor-for-tye/images/photo-11.jpg",
+          "type": "photo",
+          "title": "The supportive sandwich",
+          "description": "The feedback form for TYE teammates: what worked, what could help, then encouragement.",
+          "chapter": "polish",
+          "time": "Feb 22, 8:38 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-02-being-a-mentor-for-tye/images/photo-12.jpg",
+          "type": "photo",
+          "title": "Finals, outdoors",
+          "description": "The finals moved outdoors: a stage with balloons set up in a parking lot.",
+          "chapter": "finals",
+          "time": "Jun 27, 6:35 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Carlsbad, CA"
+        },
+        {
+          "file": "all-events/2020/2020-02-being-a-mentor-for-tye/videos/video-02.mp4",
+          "type": "video",
+          "title": "On stage",
+          "description": "The program on stage at the finals.",
+          "chapter": "finals",
+          "time": "Jun 27, 7:26 PM",
+          "poster": "all-events/2020/2020-02-being-a-mentor-for-tye/images/video-02-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Carlsbad, CA"
+        },
+        {
+          "file": "all-events/2020/2020-02-being-a-mentor-for-tye/images/photo-13.jpg",
+          "type": "photo",
+          "title": "Stage at sunset",
+          "description": "Blue, white and gold balloons around the stage as the evening goes on.",
+          "chapter": "finals",
+          "time": "Jun 27, 7:27 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Carlsbad, CA"
+        },
+        {
+          "file": "all-events/2020/2020-02-being-a-mentor-for-tye/videos/video-03.mp4",
+          "type": "video",
+          "title": "Teams on stage",
+          "description": "The young entrepreneurs line up on stage in leis.",
+          "chapter": "finals",
+          "time": "Jun 27, 7:52 PM",
+          "poster": "all-events/2020/2020-02-being-a-mentor-for-tye/images/video-03-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Carlsbad, CA"
+        },
+        {
+          "file": "all-events/2020/2020-02-being-a-mentor-for-tye/videos/video-04-1.mp4",
+          "type": "video",
+          "title": "The big moment, part 1",
+          "description": "Teams on stage for the results.",
+          "chapter": "finals",
+          "time": "Jun 27, 7:53 PM",
+          "poster": "all-events/2020/2020-02-being-a-mentor-for-tye/images/video-04-1-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Carlsbad, CA"
+        },
+        {
+          "file": "all-events/2020/2020-02-being-a-mentor-for-tye/videos/video-04-2.mp4",
+          "type": "video",
+          "title": "The big moment, part 2",
+          "description": "Applause on stage as the evening wraps up.",
+          "chapter": "finals",
+          "time": "Jun 27, 7:53 PM",
+          "poster": "all-events/2020/2020-02-being-a-mentor-for-tye/images/video-04-2-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Carlsbad, CA"
+        },
+        {
+          "file": "all-events/2020/2020-02-being-a-mentor-for-tye/images/photo-14.jpg",
+          "type": "photo",
+          "title": "Trophy time",
+          "description": "Sandeep Verma and I present a trophy to one of the young entrepreneurs, masks on.",
+          "chapter": "thanks",
+          "time": "Jun 30, 7:40 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-02-being-a-mentor-for-tye/images/photo-15.jpg",
+          "type": "photo",
+          "title": "Well earned",
+          "description": "A young entrepreneur with her trophy.",
+          "chapter": "thanks",
+          "time": "Jun 30, 7:40 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-02-being-a-mentor-for-tye/images/photo-16.jpg",
+          "type": "photo",
+          "title": "A book from Sandeep",
+          "description": "Program leader Sandeep Verma presenting me with a book.",
+          "chapter": "thanks",
+          "time": "Jun 30",
+          "w": 720,
+          "h": 1600,
+          "location": "San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-02-being-a-mentor-for-tye/images/photo-17.jpg",
+          "type": "photo",
+          "title": "The mentors",
+          "description": "Mentors and the program team holding their books, with Sandeep Verma on the left.",
+          "chapter": "thanks",
+          "time": "Jun 30",
+          "w": 1600,
+          "h": 720,
+          "location": "San Diego, CA"
+        }
+      ],
+      "hero": "all-events/2020/2020-02-being-a-mentor-for-tye/images/photo-05.jpg",
+      "chapters": [
+        {
+          "id": "plan",
+          "title": "The business plan",
+          "time": "Feb 4 and sessions",
+          "text": "Turning big ideas into a thorough business plan: the problem, the customer, the numbers."
+        },
+        {
+          "id": "pitch",
+          "title": "Pitch day",
+          "time": "Feb 8",
+          "text": "Suits on. Teams pitch their business ideas to the judges."
+        },
+        {
+          "id": "polish",
+          "title": "Presentation polish",
+          "time": "Feb 22",
+          "text": "A workshop on how to present: posture, voice and clear slides, and how to give each other feedback."
+        },
+        {
+          "id": "finals",
+          "title": "The finals",
+          "time": "Jun 27",
+          "text": "The competition finals, outdoors in Carlsbad, on a stage with balloons."
+        },
+        {
+          "id": "thanks",
+          "title": "Thank you, mentors",
+          "time": "Jun 30",
+          "text": "Trophies for the kids and books for the mentors, from program leader Sandeep Verma."
+        }
+      ],
+      "closing": "Proud mentor. Bright futures."
+    },
+    {
+      "id": "2020-02-big-game-championship-run-at-mission-bay",
+      "name": "2020 Big Game Championship Run at Mission Bay",
+      "folder": "all-events/2020/2020-02-big-game-championship-run-at-mission-bay/",
+      "description": "Super Bowl Sunday morning at Mission Bay: Zack and I ran the Big Game Championship Run for Cubic. An easy run, and a medal at the end.",
+      "story": "On Super Bowl Sunday, Zack and I took part in the Big Game Championship Run at Mission Bay, representing Cubic.\n\nIt was an easy run on a sunny morning, along the path by the water.\n\nAt the finish we got our medals and our photos in front of the champion wall.",
+      "location": "Mission Bay, San Diego, CA",
+      "date_range": {
+        "start": "2020-02-02",
+        "end": "2020-02-02"
+      },
+      "type": "Race",
+      "categories": [
+        "Work",
+        "Team",
+        "Outdoors"
+      ],
+      "tags": [
+        "big game championship run",
+        "super bowl sunday",
+        "mission bay",
+        "running",
+        "race",
+        "cubic",
+        "zack",
+        "medal",
+        "san diego"
+      ],
+      "cover": "all-events/2020/2020-02-big-game-championship-run-at-mission-bay/images/photo-02.jpg",
+      "cover_focus": "50% 35%",
+      "page": "all-events/2020/2020-02-big-game-championship-run-at-mission-bay/index.html",
+      "photo_count": 5,
+      "video_count": 2,
+      "media": [
+        {
+          "file": "all-events/2020/2020-02-big-game-championship-run-at-mission-bay/images/photo-01.jpg",
+          "type": "photo",
+          "title": "Race morning",
+          "description": "Sunshine, green grass and the path along Mission Bay.",
+          "chapter": "kickoff",
+          "time": "Feb 2, 8:33 AM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Mission Bay, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-02-big-game-championship-run-at-mission-bay/videos/video-01.mp4",
+          "type": "video",
+          "title": "Hands up at the start",
+          "description": "The crowd at the start line, cheering before the gun.",
+          "chapter": "kickoff",
+          "time": "Feb 2, 8:39 AM",
+          "poster": "all-events/2020/2020-02-big-game-championship-run-at-mission-bay/images/video-01-poster.jpg",
+          "w": 1280,
+          "h": 720,
+          "location": "Mission Bay, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-02-big-game-championship-run-at-mission-bay/videos/video-02.mp4",
+          "type": "video",
+          "title": "Along the water",
+          "description": "The course follows the path beside the bay.",
+          "chapter": "kickoff",
+          "time": "Feb 2, 8:39 AM",
+          "poster": "all-events/2020/2020-02-big-game-championship-run-at-mission-bay/images/video-02-poster.jpg",
+          "w": 1280,
+          "h": 720,
+          "location": "Mission Bay, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-02-big-game-championship-run-at-mission-bay/images/photo-02.jpg",
+          "type": "photo",
+          "title": "Zack and me, medals on",
+          "description": "Zack and I ran for Cubic. An easy run, and a medal each.",
+          "chapter": "victory",
+          "time": "Feb 2, 9:16 AM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Mission Bay, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-02-big-game-championship-run-at-mission-bay/images/photo-03.jpg",
+          "type": "photo",
+          "title": "Zack, champion",
+          "description": "Zack in front of the 2020 Big Game Champion wall.",
+          "chapter": "victory",
+          "time": "Feb 2, 9:22 AM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Mission Bay, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-02-big-game-championship-run-at-mission-bay/images/photo-04.jpg",
+          "type": "photo",
+          "title": "My turn",
+          "description": "Me in front of the champion wall, medal and bib on.",
+          "chapter": "victory",
+          "time": "Feb 2, 9:22 AM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Mission Bay, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-02-big-game-championship-run-at-mission-bay/images/photo-05.jpg",
+          "type": "photo",
+          "title": "Two fans in a backpack",
+          "description": "Two fluffy little dogs came to watch, riding in a backpack.",
+          "chapter": "victory",
+          "time": "Feb 2, 9:23 AM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Mission Bay, San Diego, CA"
+        }
+      ],
+      "hero": "all-events/2020/2020-02-big-game-championship-run-at-mission-bay/images/photo-03.jpg",
+      "chapters": [
+        {
+          "id": "kickoff",
+          "title": "Kickoff",
+          "time": "Feb 2, 8:33 to 8:39 AM",
+          "text": "Race morning at Mission Bay. The crowd at the start line, and an easy run along the water."
+        },
+        {
+          "id": "victory",
+          "title": "Victory lap",
+          "time": "Feb 2, 9:16 to 9:23 AM",
+          "text": "Medals on. Zack and I, champions for the day, for Cubic."
+        }
+      ],
+      "closing": "Easy run. Champions anyway."
+    },
+    {
+      "id": "2020-01-snowy-all-over",
+      "name": "Snowy All Over",
+      "folder": "all-events/2020/2020-01-snowy-all-over/",
+      "description": "A year of Snowy in 2020: on guard at home, happy, punk-rock pink, hungry, exploring, sleepy and posing. All the moods of our little white dog.",
+      "story": "2020 was a year at home, and Snowy was everywhere.\n\nHe guarded the house, stared down a tiger statue, went pink for a while, begged for treats, explored the trails and napped in every corner.\n\nHere is Snowy in all his moods.",
+      "location": "San Diego, CA",
+      "date_range": {
+        "start": "2020-01-01",
+        "end": "2020-11-25"
+      },
+      "type": "Pet",
+      "categories": [
+        "Pets",
+        "Family",
+        "Home"
+      ],
+      "tags": [
+        "snowy",
+        "dog",
+        "pet",
+        "moods",
+        "home security",
+        "pink mohawk",
+        "naps",
+        "2020",
+        "san diego"
+      ],
+      "cover": "all-events/2020/2020-01-snowy-all-over/images/photo-02.jpg",
+      "cover_focus": "50% 40%",
+      "page": "all-events/2020/2020-01-snowy-all-over/index.html",
+      "photo_count": 24,
+      "video_count": 6,
+      "media": [
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/images/photo-01.jpg",
+          "type": "photo",
+          "title": "Protected by Snowy",
+          "description": "Snowy on guard by the front walk, next to the security sign. My home is protected by Snowy.",
+          "chapter": "guard",
+          "time": "Jan 8, 11:23 AM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/images/photo-02.jpg",
+          "type": "photo",
+          "title": "Watching the street",
+          "description": "On the front lawn in his black harness, eyes on the neighborhood.",
+          "chapter": "guard",
+          "time": "Mar 29, 5:52 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/images/photo-03.jpg",
+          "type": "photo",
+          "title": "Porch patrol",
+          "description": "Lying by the front door, keeping an eye on who comes up the path.",
+          "chapter": "guard",
+          "time": "Jun 2, 1:59 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/videos/video-01-1.mp4",
+          "type": "video",
+          "title": "Stare-down with the tiger, part 1",
+          "description": "On the evening walk Snowy spots a white tiger statue across the street, and he will not back down.",
+          "chapter": "guard",
+          "time": "Apr 25, 5:55 PM",
+          "poster": "all-events/2020/2020-01-snowy-all-over/images/video-01-1-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/videos/video-01-2.mp4",
+          "type": "video",
+          "title": "Stare-down with the tiger, part 2",
+          "description": "Still staring. The tiger blinks first (it doesn't, but Snowy thinks so).",
+          "chapter": "guard",
+          "time": "Apr 25, 5:56 PM",
+          "poster": "all-events/2020/2020-01-snowy-all-over/images/video-01-2-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/images/photo-04.jpg",
+          "type": "photo",
+          "title": "Sentry under the banana tree",
+          "description": "Sitting by the side steps under the big banana leaves, standing watch.",
+          "chapter": "guard",
+          "time": "Nov 25, 1:20 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/images/photo-05.jpg",
+          "type": "photo",
+          "title": "Tongue out at Coronado",
+          "description": "A big happy grin on the grass by the bay, New Year's Day.",
+          "chapter": "happy",
+          "time": "Jan 1, 2:42 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Coronado Ferry Landing, Coronado, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/images/photo-06.jpg",
+          "type": "photo",
+          "title": "Lounging in the sun",
+          "description": "Flopped on the grass, tongue out, the happiest dog in Coronado.",
+          "chapter": "happy",
+          "time": "Jan 1, 2:42 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Coronado Ferry Landing, Coronado, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/images/photo-07.jpg",
+          "type": "photo",
+          "title": "Family photo at Coronado",
+          "description": "Sohan holding Snowy, with Vishnu and the family, the San Diego skyline across the bay.",
+          "chapter": "happy",
+          "time": "Jan 1, 4:18 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Coronado Ferry Landing, Coronado, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/images/photo-08.jpg",
+          "type": "photo",
+          "title": "Stop and smell the flowers",
+          "description": "Nose in the bright pink ice plant blossoms by the house.",
+          "chapter": "happy",
+          "time": "Apr 3, 2:47 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/images/photo-09.jpg",
+          "type": "photo",
+          "title": "Toy thief",
+          "description": "Sitting in the toy bin with his stuffed chicken. Mine, all mine.",
+          "chapter": "happy",
+          "time": "Mar 15, 10:21 AM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/images/photo-10.jpg",
+          "type": "photo",
+          "title": "Pretty in pink",
+          "description": "A splash of pink on top of his head, looking very pleased about it.",
+          "chapter": "punk",
+          "time": "Mar 16, 10:57 AM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/videos/video-02.mp4",
+          "type": "video",
+          "title": "Getting the rock-star look",
+          "description": "Blue and pink hair dye going on, Snowy calm on the bed through the whole makeover.",
+          "chapter": "punk",
+          "time": "Mar 16, 8:41 PM",
+          "poster": "all-events/2020/2020-01-snowy-all-over/images/video-02-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/images/photo-11.jpg",
+          "type": "photo",
+          "title": "The pink mohawk",
+          "description": "Full punk-rock Snowy with a hot-pink mohawk.",
+          "chapter": "punk",
+          "time": "May 25, 10:29 AM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/videos/video-03.mp4",
+          "type": "video",
+          "title": "Mohawk on the couch",
+          "description": "Showing off the pink mohawk on the couch and asking for a scratch.",
+          "chapter": "punk",
+          "time": "May 28, 8:43 PM",
+          "poster": "all-events/2020/2020-01-snowy-all-over/images/video-03-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/images/photo-12.jpg",
+          "type": "photo",
+          "title": "The look",
+          "description": "Lying on the wood floor with that look. Is it treat time yet?",
+          "chapter": "foodie",
+          "time": "Jan 27, 11:52 AM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/videos/video-04-1.mp4",
+          "type": "video",
+          "title": "Popsicle time, part 1",
+          "description": "Licking a popsicle, one careful lick at a time.",
+          "chapter": "foodie",
+          "time": "Jun 6, 9:18 PM",
+          "poster": "all-events/2020/2020-01-snowy-all-over/images/video-04-1-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/videos/video-04-2.mp4",
+          "type": "video",
+          "title": "Popsicle time, part 2",
+          "description": "Down to the stick, and still not giving up.",
+          "chapter": "foodie",
+          "time": "Jun 6, 9:18 PM",
+          "poster": "all-events/2020/2020-01-snowy-all-over/images/video-04-2-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/images/photo-13.jpg",
+          "type": "photo",
+          "title": "Down the dirt road",
+          "description": "Trotting ahead on the leash down a dusty trail.",
+          "chapter": "explorer",
+          "time": "Jun 13, 7:21 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/images/photo-14.jpg",
+          "type": "photo",
+          "title": "The evening trail",
+          "description": "A small white dog on a long green path at dusk.",
+          "chapter": "explorer",
+          "time": "Jun 13, 8:22 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/images/photo-15.jpg",
+          "type": "photo",
+          "title": "Up a tree",
+          "description": "Standing in the fork of a big tree, looking down at the camera.",
+          "chapter": "explorer",
+          "time": "Jul 18, 7:32 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/images/photo-16.jpg",
+          "type": "photo",
+          "title": "At the park",
+          "description": "Out on the big lawn at the park, at sunset.",
+          "chapter": "explorer",
+          "time": "Aug 4, 7:27 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/images/photo-17.jpg",
+          "type": "photo",
+          "title": "Sofa sprawl",
+          "description": "Stretched out on the black leather sofa, done for the day.",
+          "chapter": "sleepy",
+          "time": "Mar 31, 10:28 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/images/photo-18.jpg",
+          "type": "photo",
+          "title": "Lap nap",
+          "description": "Fast asleep, chin on an arm.",
+          "chapter": "sleepy",
+          "time": "Apr 11, 9:03 AM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/images/photo-19.jpg",
+          "type": "photo",
+          "title": "Sunbeam",
+          "description": "Flat out on the wood floor in a patch of warm sun.",
+          "chapter": "sleepy",
+          "time": "Jun 21, 5:25 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/images/photo-20.jpg",
+          "type": "photo",
+          "title": "Nap buddies",
+          "description": "Snowy and me napping together on the patio couch.",
+          "chapter": "sleepy",
+          "time": "Jun 23, 12:38 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/images/photo-21.jpg",
+          "type": "photo",
+          "title": "Lazy morning",
+          "description": "Curled up on the bed, not quite ready to get up.",
+          "chapter": "sleepy",
+          "time": "Aug 14, 8:16 AM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/images/photo-22.jpg",
+          "type": "photo",
+          "title": "Night flop",
+          "description": "Belly down on the carpet, legs out, goodnight.",
+          "chapter": "sleepy",
+          "time": "Aug 28, 9:49 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/images/photo-23.jpg",
+          "type": "photo",
+          "title": "The portrait",
+          "description": "Posing on the bed for a proper camera, a portrait by Vishnu.",
+          "chapter": "poser",
+          "time": "Oct 7, 5:59 PM",
+          "w": 2000,
+          "h": 1388,
+          "location": "Home, San Diego, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-snowy-all-over/images/photo-24.jpg",
+          "type": "photo",
+          "title": "Over the shoulder",
+          "description": "A glance back from the sofa: yes, you may take my picture.",
+          "chapter": "poser",
+          "time": "Oct 11, 11:39 AM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Home, San Diego, CA"
+        }
+      ],
+      "hero": "all-events/2020/2020-01-snowy-all-over/images/photo-23.jpg",
+      "chapters": [
+        {
+          "id": "guard",
+          "title": "On duty",
+          "time": "Jan to Nov",
+          "text": "Our home security system: fluffy, white and always watching. No tiger gets past him."
+        },
+        {
+          "id": "happy",
+          "title": "Happy-go-lucky",
+          "time": "Jan to Apr",
+          "text": "Tongue out, tail up. Grass, flowers, family and a toy to steal."
+        },
+        {
+          "id": "punk",
+          "title": "Punk rock",
+          "time": "Mar to May",
+          "text": "2020 was the year Snowy went pink. A dye job, then a full mohawk."
+        },
+        {
+          "id": "foodie",
+          "title": "Foodie",
+          "time": "Jan to Jun",
+          "text": "He knows exactly how to look at you when there's food around."
+        },
+        {
+          "id": "explorer",
+          "title": "Explorer",
+          "time": "Jun to Aug",
+          "text": "Trails, parks and even a tree to climb."
+        },
+        {
+          "id": "sleepy",
+          "title": "Sleepy head",
+          "time": "Mar to Aug",
+          "text": "Sofa, lap, sunbeam, couch, bed, floor. Snowy can nap anywhere."
+        },
+        {
+          "id": "poser",
+          "title": "Ready for my close-up",
+          "time": "Oct",
+          "text": "Every so often he poses like a model."
+        }
+      ],
+      "closing": "Snowy, all over our hearts."
+    },
+    {
+      "id": "2020-01-visit-to-coronado-with-aunt-and-uncle",
+      "name": "Visit to Coronado with Aunt and Uncle",
+      "folder": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/",
+      "description": "A family visit during Christmas time: a New Year's Day afternoon at the Coronado Ferry Landing with Aunt and Uncle, the San Diego skyline across the bay, and Snowy enjoying the outing.",
+      "story": "A family visit during Christmas time.\n\nOn New Year's Day we took Aunt and Uncle to Coronado. We sat on the benches, walked on the grass by the Ferry Landing, and looked across the bay at the San Diego skyline.\n\nSnowy came too, and he enjoyed the family outing.\n\nWe stayed until the sun went low and turned the whole city gold.",
+      "location": "Coronado Ferry Landing, Coronado, CA",
+      "date_range": {
+        "start": "2020-01-01",
+        "end": "2020-01-01"
+      },
+      "type": "Family Outing",
+      "categories": [
+        "Family",
+        "Pets",
+        "Outdoors"
+      ],
+      "tags": [
+        "coronado",
+        "ferry landing",
+        "san diego skyline",
+        "aunt",
+        "uncle",
+        "snowy",
+        "sohan",
+        "vishnu",
+        "new year's day",
+        "christmas holidays",
+        "family visit"
+      ],
+      "cover": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-14.jpg",
+      "cover_focus": "50% 45%",
+      "page": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/index.html",
+      "photo_count": 18,
+      "video_count": 6,
+      "media": [
+        {
+          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-01.jpg",
+          "type": "photo",
+          "title": "A bench by the bay",
+          "description": "Family on a bench in the sun, with the Coronado condos behind.",
+          "chapter": "grass",
+          "time": "Jan 1, 2:27 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Coronado Ferry Landing, Coronado, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-02.jpg",
+          "type": "photo",
+          "title": "The skyline across the water",
+          "description": "The same bench, and downtown San Diego across the bay.",
+          "chapter": "grass",
+          "time": "Jan 1, 2:27 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Coronado Ferry Landing, Coronado, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-03.jpg",
+          "type": "photo",
+          "title": "Snowy is out",
+          "description": "Tongue out, harness on, very happy to be at the park.",
+          "chapter": "grass",
+          "time": "Jan 1, 2:42 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Coronado Ferry Landing, Coronado, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-04.jpg",
+          "type": "photo",
+          "title": "Snowy on the grass",
+          "description": "Snowy enjoyed the family outing.",
+          "chapter": "grass",
+          "time": "Jan 1, 2:42 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Coronado Ferry Landing, Coronado, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-05.jpg",
+          "type": "photo",
+          "title": "Big sky",
+          "description": "Green grass, white clouds and the city across the water.",
+          "chapter": "grass",
+          "time": "Jan 1, 2:51 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Coronado Ferry Landing, Coronado, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-06.jpg",
+          "type": "photo",
+          "title": "A snack on the lawn",
+          "description": "A little one in a striped shirt, sharing snacks on the grass.",
+          "chapter": "grass",
+          "time": "Jan 1, 2:52 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Coronado Ferry Landing, Coronado, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-07.jpg",
+          "type": "photo",
+          "title": "Skyline and a snack",
+          "description": "A girl in a Cal hoodie, with the whole skyline behind her.",
+          "chapter": "grass",
+          "time": "Jan 1, 2:52 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Coronado Ferry Landing, Coronado, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-08.jpg",
+          "type": "photo",
+          "title": "Piggyback",
+          "description": "Smiles all around by the water.",
+          "chapter": "bay",
+          "time": "Jan 1, 3:22 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Coronado Ferry Landing, Coronado, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-09.jpg",
+          "type": "photo",
+          "title": "Sohan and Aunt",
+          "description": "Sohan and Aunt, bundled up for a cool afternoon.",
+          "chapter": "bay",
+          "time": "Jan 1, 3:22 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Coronado Ferry Landing, Coronado, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-10.jpg",
+          "type": "photo",
+          "title": "Snowy gets a seat",
+          "description": "Sohan holds Snowy, with Aunt and Vishnu next to him.",
+          "chapter": "bay",
+          "time": "Jan 1, 3:23 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Coronado Ferry Landing, Coronado, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/videos/video-01.mp4",
+          "type": "video",
+          "title": "Hello from Aunt and Uncle",
+          "description": "Aunt and Uncle say hello from the park.",
+          "chapter": "bay",
+          "time": "Jan 1, 3:45 PM",
+          "poster": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/video-01-poster.jpg",
+          "w": 1920,
+          "h": 1080,
+          "location": "Coronado Ferry Landing, Coronado, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/videos/video-02.mp4",
+          "type": "video",
+          "title": "A walk in the sun",
+          "description": "Aunt and Uncle by the palms, with the bay behind them.",
+          "chapter": "bay",
+          "time": "Jan 1, 3:46 PM",
+          "poster": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/video-02-poster.jpg",
+          "w": 1920,
+          "h": 1080,
+          "location": "Coronado Ferry Landing, Coronado, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-11.jpg",
+          "type": "photo",
+          "title": "Aunt and Uncle",
+          "description": "The two of them on the lawn, with the skyline across the bay.",
+          "chapter": "bay",
+          "time": "Jan 1, 3:47 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Coronado Ferry Landing, Coronado, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/videos/video-03.mp4",
+          "type": "video",
+          "title": "By the water",
+          "description": "Uncle and Aunt at the edge of the bay.",
+          "chapter": "golden",
+          "time": "Jan 1, 4:06 PM",
+          "poster": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/video-03-poster.jpg",
+          "w": 1920,
+          "h": 1080,
+          "location": "Coronado Ferry Landing, Coronado, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-12.jpg",
+          "type": "photo",
+          "title": "Three by the bay",
+          "description": "Aunt in the middle, with downtown behind.",
+          "chapter": "golden",
+          "time": "Jan 1, 4:13 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Coronado Ferry Landing, Coronado, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-13.jpg",
+          "type": "photo",
+          "title": "Smiles in the sun",
+          "description": "The late light turns everything gold.",
+          "chapter": "golden",
+          "time": "Jan 1, 4:13 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Coronado Ferry Landing, Coronado, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/videos/video-04.mp4",
+          "type": "video",
+          "title": "Four by the bay",
+          "description": "Aunt and Uncle in the middle, posing for the camera.",
+          "chapter": "golden",
+          "time": "Jan 1, 4:14 PM",
+          "poster": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/video-04-poster.jpg",
+          "w": 1920,
+          "h": 1080,
+          "location": "Coronado Ferry Landing, Coronado, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/videos/video-05.mp4",
+          "type": "video",
+          "title": "The four of us and Snowy",
+          "description": "Vishnu, Sohan with Snowy, and me, with the skyline behind.",
+          "chapter": "golden",
+          "time": "Jan 1, 4:32 PM",
+          "poster": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/video-05-poster.jpg",
+          "w": 1280,
+          "h": 720,
+          "location": "Coronado Ferry Landing, Coronado, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-14.jpg",
+          "type": "photo",
+          "title": "The four of us and Snowy",
+          "description": "Vishnu, Sohan holding Snowy, and me on the right.",
+          "chapter": "golden",
+          "time": "Jan 1, 4:18 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Coronado Ferry Landing, Coronado, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-15.jpg",
+          "type": "photo",
+          "title": "By the bay with the ferry",
+          "description": "Four of the family, with a ferry crossing behind them.",
+          "chapter": "golden",
+          "time": "Jan 1, 4:19 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Coronado Ferry Landing, Coronado, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-16.jpg",
+          "type": "photo",
+          "title": "The walk back",
+          "description": "Everyone strolling along the path as the sun goes down.",
+          "chapter": "golden",
+          "time": "Jan 1, 4:36 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Coronado Ferry Landing, Coronado, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-17.jpg",
+          "type": "photo",
+          "title": "Downtown at golden hour",
+          "description": "The towers light up across the water.",
+          "chapter": "golden",
+          "time": "Jan 1, 4:36 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Coronado Ferry Landing, Coronado, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/videos/video-06.mp4",
+          "type": "video",
+          "title": "Walking together",
+          "description": "The whole group, strolling home along the bay.",
+          "chapter": "golden",
+          "time": "Jan 1, 4:36 PM",
+          "poster": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/video-06-poster.jpg",
+          "w": 1920,
+          "h": 1080,
+          "location": "Coronado Ferry Landing, Coronado, CA"
+        },
+        {
+          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-18.jpg",
+          "type": "photo",
+          "title": "On the path",
+          "description": "Aunt with two of the girls, the city glowing behind them.",
+          "chapter": "golden",
+          "time": "Jan 1, 4:36 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Coronado Ferry Landing, Coronado, CA"
+        }
+      ],
+      "hero": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-17.jpg",
+      "chapters": [
+        {
+          "id": "grass",
+          "title": "On the lawn",
+          "time": "Jan 1, 2:27 to 2:52 PM",
+          "text": "Benches, grass, snacks, and Snowy in the sun."
+        },
+        {
+          "id": "bay",
+          "title": "Aunt and Uncle",
+          "time": "Jan 1, 3:22 to 3:47 PM",
+          "text": "A family visit during Christmas time."
+        },
+        {
+          "id": "golden",
+          "title": "Golden hour on the bay",
+          "time": "Jan 1, 4:06 to 4:36 PM",
+          "text": "The sun went low, and the whole city turned gold."
+        }
+      ],
+      "closing": "Happy New Year from Coronado."
+    },
+    {
       "id": "2019-12-road-trip-to-southern-national-parks",
       "name": "Road Trip to Southern National Parks",
       "folder": "all-events/2019/2019-12-road-trip-to-southern-national-parks/",
@@ -9982,7 +11656,7 @@
           "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/images/photo-254.jpg",
           "type": "photo",
           "title": "Snowy and the little guy",
-          "description": "Snowy was lonely without us. Here she is with a tiny figure on the floor.",
+          "description": "Snowy was lonely without us. Here he is with a tiny figure on the floor.",
           "chapter": "home",
           "time": "Dec 31, 8:54 PM",
           "w": 2000,

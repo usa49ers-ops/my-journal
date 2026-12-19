@@ -1,0 +1,324 @@
+{
+  "name": "Visit to Coronado with Aunt and Uncle",
+  "description": "A family visit during Christmas time: a New Year's Day afternoon at the Coronado Ferry Landing with Aunt and Uncle, the San Diego skyline across the bay, and Snowy enjoying the outing.",
+  "story": "A family visit during Christmas time.\n\nOn New Year's Day we took Aunt and Uncle to Coronado. We sat on the benches, walked on the grass by the Ferry Landing, and looked across the bay at the San Diego skyline.\n\nSnowy came too, and he enjoyed the family outing.\n\nWe stayed until the sun went low and turned the whole city gold.",
+  "location": "Coronado Ferry Landing, Coronado, CA",
+  "date_start": "2020-01-01",
+  "date_end": "2020-01-01",
+  "type": "Family Outing",
+  "categories": [
+    "Family",
+    "Pets",
+    "Outdoors"
+  ],
+  "tags": [
+    "coronado",
+    "ferry landing",
+    "san diego skyline",
+    "aunt",
+    "uncle",
+    "snowy",
+    "sohan",
+    "vishnu",
+    "new year's day",
+    "christmas holidays",
+    "family visit"
+  ],
+  "cover": "images/photo-14.jpg",
+  "cover_focus": "50% 45%",
+  "hero": "images/photo-17.jpg",
+  "page": "index.html",
+  "closing": "Happy New Year from Coronado.",
+  "chapters": [
+    {
+      "id": "grass",
+      "title": "On the lawn",
+      "time": "Jan 1, 2:27 to 2:52 PM",
+      "text": "Benches, grass, snacks, and Snowy in the sun."
+    },
+    {
+      "id": "bay",
+      "title": "Aunt and Uncle",
+      "time": "Jan 1, 3:22 to 3:47 PM",
+      "text": "A family visit during Christmas time."
+    },
+    {
+      "id": "golden",
+      "title": "Golden hour on the bay",
+      "time": "Jan 1, 4:06 to 4:36 PM",
+      "text": "The sun went low, and the whole city turned gold."
+    }
+  ],
+  "media": [
+    {
+      "file": "images/photo-01.jpg",
+      "type": "photo",
+      "title": "A bench by the bay",
+      "description": "Family on a bench in the sun, with the Coronado condos behind.",
+      "chapter": "grass",
+      "time": "Jan 1, 2:27 PM",
+      "w": 2000,
+      "h": 1500,
+      "location": "Coronado Ferry Landing, Coronado, CA"
+    },
+    {
+      "file": "images/photo-02.jpg",
+      "type": "photo",
+      "title": "The skyline across the water",
+      "description": "The same bench, and downtown San Diego across the bay.",
+      "chapter": "grass",
+      "time": "Jan 1, 2:27 PM",
+      "w": 2000,
+      "h": 1500,
+      "location": "Coronado Ferry Landing, Coronado, CA"
+    },
+    {
+      "file": "images/photo-03.jpg",
+      "type": "photo",
+      "title": "Snowy is out",
+      "description": "Tongue out, harness on, very happy to be at the park.",
+      "chapter": "grass",
+      "time": "Jan 1, 2:42 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Coronado Ferry Landing, Coronado, CA"
+    },
+    {
+      "file": "images/photo-04.jpg",
+      "type": "photo",
+      "title": "Snowy on the grass",
+      "description": "Snowy enjoyed the family outing.",
+      "chapter": "grass",
+      "time": "Jan 1, 2:42 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Coronado Ferry Landing, Coronado, CA"
+    },
+    {
+      "file": "images/photo-05.jpg",
+      "type": "photo",
+      "title": "Big sky",
+      "description": "Green grass, white clouds and the city across the water.",
+      "chapter": "grass",
+      "time": "Jan 1, 2:51 PM",
+      "w": 2000,
+      "h": 1500,
+      "location": "Coronado Ferry Landing, Coronado, CA"
+    },
+    {
+      "file": "images/photo-06.jpg",
+      "type": "photo",
+      "title": "A snack on the lawn",
+      "description": "A little one in a striped shirt, sharing snacks on the grass.",
+      "chapter": "grass",
+      "time": "Jan 1, 2:52 PM",
+      "w": 2000,
+      "h": 1500,
+      "location": "Coronado Ferry Landing, Coronado, CA"
+    },
+    {
+      "file": "images/photo-07.jpg",
+      "type": "photo",
+      "title": "Skyline and a snack",
+      "description": "A girl in a Cal hoodie, with the whole skyline behind her.",
+      "chapter": "grass",
+      "time": "Jan 1, 2:52 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Coronado Ferry Landing, Coronado, CA"
+    },
+    {
+      "file": "images/photo-08.jpg",
+      "type": "photo",
+      "title": "Piggyback",
+      "description": "Smiles all around by the water.",
+      "chapter": "bay",
+      "time": "Jan 1, 3:22 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Coronado Ferry Landing, Coronado, CA"
+    },
+    {
+      "file": "images/photo-09.jpg",
+      "type": "photo",
+      "title": "Sohan and Aunt",
+      "description": "Sohan and Aunt, bundled up for a cool afternoon.",
+      "chapter": "bay",
+      "time": "Jan 1, 3:22 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Coronado Ferry Landing, Coronado, CA"
+    },
+    {
+      "file": "images/photo-10.jpg",
+      "type": "photo",
+      "title": "Snowy gets a seat",
+      "description": "Sohan holds Snowy, with Aunt and Vishnu next to him.",
+      "chapter": "bay",
+      "time": "Jan 1, 3:23 PM",
+      "w": 2000,
+      "h": 1500,
+      "location": "Coronado Ferry Landing, Coronado, CA"
+    },
+    {
+      "file": "videos/video-01.mp4",
+      "type": "video",
+      "title": "Hello from Aunt and Uncle",
+      "description": "Aunt and Uncle say hello from the park.",
+      "chapter": "bay",
+      "time": "Jan 1, 3:45 PM",
+      "poster": "images/video-01-poster.jpg",
+      "w": 1920,
+      "h": 1080,
+      "location": "Coronado Ferry Landing, Coronado, CA"
+    },
+    {
+      "file": "videos/video-02.mp4",
+      "type": "video",
+      "title": "A walk in the sun",
+      "description": "Aunt and Uncle by the palms, with the bay behind them.",
+      "chapter": "bay",
+      "time": "Jan 1, 3:46 PM",
+      "poster": "images/video-02-poster.jpg",
+      "w": 1920,
+      "h": 1080,
+      "location": "Coronado Ferry Landing, Coronado, CA"
+    },
+    {
+      "file": "images/photo-11.jpg",
+      "type": "photo",
+      "title": "Aunt and Uncle",
+      "description": "The two of them on the lawn, with the skyline across the bay.",
+      "chapter": "bay",
+      "time": "Jan 1, 3:47 PM",
+      "w": 2000,
+      "h": 1500,
+      "location": "Coronado Ferry Landing, Coronado, CA"
+    },
+    {
+      "file": "videos/video-03.mp4",
+      "type": "video",
+      "title": "By the water",
+      "description": "Uncle and Aunt at the edge of the bay.",
+      "chapter": "golden",
+      "time": "Jan 1, 4:06 PM",
+      "poster": "images/video-03-poster.jpg",
+      "w": 1920,
+      "h": 1080,
+      "location": "Coronado Ferry Landing, Coronado, CA"
+    },
+    {
+      "file": "images/photo-12.jpg",
+      "type": "photo",
+      "title": "Three by the bay",
+      "description": "Aunt in the middle, with downtown behind.",
+      "chapter": "golden",
+      "time": "Jan 1, 4:13 PM",
+      "w": 2000,
+      "h": 1500,
+      "location": "Coronado Ferry Landing, Coronado, CA"
+    },
+    {
+      "file": "images/photo-13.jpg",
+      "type": "photo",
+      "title": "Smiles in the sun",
+      "description": "The late light turns everything gold.",
+      "chapter": "golden",
+      "time": "Jan 1, 4:13 PM",
+      "w": 2000,
+      "h": 1500,
+      "location": "Coronado Ferry Landing, Coronado, CA"
+    },
+    {
+      "file": "videos/video-04.mp4",
+      "type": "video",
+      "title": "Four by the bay",
+      "description": "Aunt and Uncle in the middle, posing for the camera.",
+      "chapter": "golden",
+      "time": "Jan 1, 4:14 PM",
+      "poster": "images/video-04-poster.jpg",
+      "w": 1920,
+      "h": 1080,
+      "location": "Coronado Ferry Landing, Coronado, CA"
+    },
+    {
+      "file": "videos/video-05.mp4",
+      "type": "video",
+      "title": "The four of us and Snowy",
+      "description": "Vishnu, Sohan with Snowy, and me, with the skyline behind.",
+      "chapter": "golden",
+      "time": "Jan 1, 4:32 PM",
+      "poster": "images/video-05-poster.jpg",
+      "w": 1280,
+      "h": 720,
+      "location": "Coronado Ferry Landing, Coronado, CA"
+    },
+    {
+      "file": "images/photo-14.jpg",
+      "type": "photo",
+      "title": "The four of us and Snowy",
+      "description": "Vishnu, Sohan holding Snowy, and me on the right.",
+      "chapter": "golden",
+      "time": "Jan 1, 4:18 PM",
+      "w": 2000,
+      "h": 1500,
+      "location": "Coronado Ferry Landing, Coronado, CA"
+    },
+    {
+      "file": "images/photo-15.jpg",
+      "type": "photo",
+      "title": "By the bay with the ferry",
+      "description": "Four of the family, with a ferry crossing behind them.",
+      "chapter": "golden",
+      "time": "Jan 1, 4:19 PM",
+      "w": 2000,
+      "h": 1500,
+      "location": "Coronado Ferry Landing, Coronado, CA"
+    },
+    {
+      "file": "images/photo-16.jpg",
+      "type": "photo",
+      "title": "The walk back",
+      "description": "Everyone strolling along the path as the sun goes down.",
+      "chapter": "golden",
+      "time": "Jan 1, 4:36 PM",
+      "w": 2000,
+      "h": 1500,
+      "location": "Coronado Ferry Landing, Coronado, CA"
+    },
+    {
+      "file": "images/photo-17.jpg",
+      "type": "photo",
+      "title": "Downtown at golden hour",
+      "description": "The towers light up across the water.",
+      "chapter": "golden",
+      "time": "Jan 1, 4:36 PM",
+      "w": 2000,
+      "h": 1500,
+      "location": "Coronado Ferry Landing, Coronado, CA"
+    },
+    {
+      "file": "videos/video-06.mp4",
+      "type": "video",
+      "title": "Walking together",
+      "description": "The whole group, strolling home along the bay.",
+      "chapter": "golden",
+      "time": "Jan 1, 4:36 PM",
+      "poster": "images/video-06-poster.jpg",
+      "w": 1920,
+      "h": 1080,
+      "location": "Coronado Ferry Landing, Coronado, CA"
+    },
+    {
+      "file": "images/photo-18.jpg",
+      "type": "photo",
+      "title": "On the path",
+      "description": "Aunt with two of the girls, the city glowing behind them.",
+      "chapter": "golden",
+      "time": "Jan 1, 4:36 PM",
+      "w": 2000,
+      "h": 1500,
+      "location": "Coronado Ferry Landing, Coronado, CA"
+    }
+  ]
+}
