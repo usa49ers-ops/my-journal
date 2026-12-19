@@ -1,0 +1,165 @@
+{
+  "name": "Life at Alpha Systems",
+  "description": "One of my early companies, 1991 to 1993: mentors, a great bunch of co-workers, the Mysore Paper Mills and banking projects, and an assignment in Indore. Lots of hard work and lots of fun.",
+  "story": "Alpha Systems was one of the earlier companies I worked for, from 1991 to 1993.\n\nI worked with my mentor Krishnamurthy sir, and with Viswanath sir and Krishnan sir. All three were the founders.\n\nMy co-workers were Jaya, Gundu Lata, Lata Mohan, Senthil, Srikanth, Suma and Vadi. My favourite co-worker was Kalyani. She was new to the company and easy to get along with.\n\nRadhika Madam was my boss on the Mysore Paper Mills project. Later I moved to the banking sector, where I mainly worked with Krishnamurthy sir.\n\nOn a project assignment I went to Indore, where I met Raghunandan Gosavi, Atul Patil and Nisha Khare. Nisha and Atul got married later that year.\n\nOverall, life at Alpha Systems was lots of hard work and lots of fun.",
+  "location": "India",
+  "date_start": "1991-01-01",
+  "date_end": "1993-12-31",
+  "type": "Work",
+  "categories": [
+    "Work",
+    "Friends",
+    "Throwback"
+  ],
+  "tags": [
+    "alpha systems",
+    "1990s",
+    "career",
+    "mentor",
+    "krishnamurthy",
+    "viswanath",
+    "krishnan",
+    "kalyani",
+    "radhika",
+    "mysore paper mills",
+    "banking",
+    "indore",
+    "atul patil",
+    "nisha khare",
+    "raghunandan gosavi",
+    "jaya",
+    "gundu lata",
+    "lata mohan",
+    "senthil",
+    "srikanth",
+    "suma",
+    "vadi",
+    "old photos"
+  ],
+  "cover": "images/photo-04.jpg",
+  "cover_focus": "50% 45%",
+  "hero": "images/photo-03.jpg",
+  "page": "index.html",
+  "closing": "Lots of hard work, and lots of fun.",
+  "chapters": [
+    {
+      "id": "work",
+      "title": "The computer room",
+      "time": "Hard work",
+      "text": "Beige monitors, clacky keyboards and racks of tape reels. This is where the projects got done."
+    },
+    {
+      "id": "fun",
+      "title": "Ice cream and team outings",
+      "time": "Lots of fun",
+      "text": "When the work was done, the whole gang went out together."
+    },
+    {
+      "id": "snaps",
+      "title": "More from the album",
+      "time": "Snapshots",
+      "text": "A few more prints from those years."
+    }
+  ],
+  "media": [
+    {
+      "file": "images/photo-01.jpg",
+      "type": "photo",
+      "title": "Something's funny",
+      "description": "The team crowded around a terminal, everyone laughing at whatever is on the screen.",
+      "chapter": "work",
+      "time": "1993",
+      "w": 1389,
+      "h": 2000,
+      "location": "India"
+    },
+    {
+      "file": "images/photo-02.jpg",
+      "type": "photo",
+      "title": "At the keyboard",
+      "description": "Typing away while two colleagues look over my shoulder, with more terminals behind.",
+      "chapter": "work",
+      "time": "1993",
+      "w": 2000,
+      "h": 1426,
+      "location": "India"
+    },
+    {
+      "file": "images/photo-03.jpg",
+      "type": "photo",
+      "title": "The machine room",
+      "description": "Five of us in the computer room, with racks of magnetic tape reels and a beige PC.",
+      "chapter": "work",
+      "time": "1993",
+      "w": 2000,
+      "h": 1440,
+      "location": "India"
+    },
+    {
+      "file": "images/photo-04.jpg",
+      "type": "photo",
+      "title": "Ice cream party",
+      "description": "The whole team at an ice cream parlour, sundaes all round under the \"Try N Buy Special\" sign.",
+      "chapter": "fun",
+      "time": "1993",
+      "w": 2000,
+      "h": 1416,
+      "location": "India"
+    },
+    {
+      "file": "images/photo-05.jpg",
+      "type": "photo",
+      "title": "Clowning around",
+      "description": "More of the gang at the parlour, a few hands thrown up for the camera.",
+      "chapter": "fun",
+      "time": "1993",
+      "w": 2000,
+      "h": 1433,
+      "location": "India"
+    },
+    {
+      "file": "images/photo-06.jpg",
+      "type": "photo",
+      "title": "The street gang",
+      "description": "Eight of us on the street, one perched on a scooter, a fruit stall at the edge.",
+      "chapter": "fun",
+      "time": "1993",
+      "w": 2000,
+      "h": 1433,
+      "location": "India"
+    },
+    {
+      "file": "images/photo-07.jpg",
+      "type": "photo",
+      "title": "With Viswanath sir in Chennai",
+      "description": "Me with Viswanath sir, one of the founders, outside a Konica photo shop in Chennai.",
+      "chapter": "snaps",
+      "time": "1993",
+      "w": 2000,
+      "h": 1410,
+      "location": "Chennai, India"
+    },
+    {
+      "file": "images/photo-08.jpg",
+      "type": "photo",
+      "title": "A party in Indore",
+      "description": "At a party in Indore with Raghunandan Gosavi and Nisha Khare, plates full.",
+      "chapter": "snaps",
+      "time": "1993",
+      "w": 2000,
+      "h": 1402,
+      "location": "Indore, India"
+    },
+    {
+      "file": "images/photo-09.jpg",
+      "type": "photo",
+      "title": "Kalyani",
+      "description": "Kalyani's passport photo, kept in my album. My favourite co-worker: new to the company and easy to get along with.",
+      "chapter": "snaps",
+      "time": "1993",
+      "w": 1302,
+      "h": 2000,
+      "location": "India"
+    }
+  ]
+}
