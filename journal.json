@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T11:20:36",
+  "generated": "2026-12-19T16:46:46",
   "profile": {
     "name": "Subhash",
     "title": "Subhash's Journal",
@@ -7,76 +7,76 @@
     "photo": "profile/subhash.jpg",
     "collage": [
       {
-        "file": "all-events/2026/2026-02-camping-with-inder-family-at-guajome/images/photo-02.jpg",
-        "title": "Getting the fire going",
-        "subtitle": "Camping with the Inder Family at Guajome Regional Park · Feb 2026",
+        "file": "all-events/2026/2026-11-yosemite-national-park/images/photo-08.jpg",
+        "title": "By the creek",
+        "subtitle": "Yosemite National Park · Nov 2026",
+        "w": 1600,
+        "h": 900,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-11-yosemite-national-park"
+      },
+      {
+        "file": "all-events/2026/2026-11-subhash-58th-birthday/images/photo-13.jpg",
+        "title": "Beanie selfie",
+        "subtitle": "Subhash's 58th Birthday · Nov 2026",
+        "w": 0,
+        "h": 0,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-11-subhash-58th-birthday"
+      },
+      {
+        "file": "all-events/2025/2025-12-isha-samyama-program/images/photo-11.jpg",
+        "title": "Chai break",
+        "subtitle": "Isha - Samyama Program · Dec 2025",
+        "w": 1600,
+        "h": 900,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2025-12-isha-samyama-program"
+      },
+      {
+        "file": "all-events/2020/2020-01-snowy-all-over/images/photo-19.jpg",
+        "title": "Sunbeam",
+        "subtitle": "Snowy All Over · Jan 2020",
+        "w": 1125,
+        "h": 2000,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2020-01-snowy-all-over"
+      },
+      {
+        "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-01.jpg",
+        "title": "Silk and smiles",
+        "subtitle": "Karthik and Christine Wedding · Jun 2017",
+        "w": 1328,
+        "h": 2000,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2017-06-karthik-and-christine-wedding"
+      },
+      {
+        "file": "all-events/2026/2026-01-nareshs-granddaughters-naming-ceremony/images/photo-04.jpg",
+        "title": "Laughing through it",
+        "subtitle": "Naresh's Granddaughter's Naming Ceremony · Jan 2026",
         "w": 900,
         "h": 1600,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2026-02-camping-with-inder-family-at-guajome"
-      },
-      {
-        "file": "all-events/2026/2026-05-nehas-high-school-graduation/images/photo-10.jpg",
-        "title": "Blessings",
-        "subtitle": "Neha's High School Graduation · May 2026",
-        "w": 1600,
-        "h": 1200,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-05-nehas-high-school-graduation"
-      },
-      {
-        "file": "all-events/2025/2025-12-new-year-2026/images/photo-13.jpg",
-        "title": "All together",
-        "subtitle": "New Year 2026 · Dec 2025",
-        "w": 1044,
-        "h": 1600,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2025-12-new-year-2026"
-      },
-      {
-        "file": "all-events/2024/2024-09-half-dome-hike-with-lawyers/images/photo-24.jpg",
-        "title": "The Visor",
-        "subtitle": "Half Dome Hike with Lawyers · Sep 2024",
-        "w": 1200,
-        "h": 1600,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2024-09-half-dome-hike-with-lawyers"
-      },
-      {
-        "file": "all-events/2026/2026-06-hike-with-the-intuit-data-team/images/photo-01.jpg",
-        "title": "Blue on blue",
-        "subtitle": "Hike with the Intuit Data Team · Jun 2026",
-        "w": 2800,
-        "h": 1575,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-06-hike-with-the-intuit-data-team"
-      },
-      {
-        "file": "all-events/2026/2026-11-diwali-dance-at-intuit/images/photo-03.jpg",
-        "title": "Sticks low",
-        "subtitle": "Diwali Dance at Intuit · Nov 2026",
-        "w": 2400,
-        "h": 1350,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-11-diwali-dance-at-intuit"
+        "event": "2026-01-nareshs-granddaughters-naming-ceremony"
       },
       {
         "file": "all-events/2026/2026-02-final-goodbye-to-our-snowy/images/photo-01.jpg",
@@ -91,16 +91,16 @@
         "event": "2026-02-final-goodbye-to-our-snowy"
       },
       {
-        "file": "all-events/2025/2025-11-787-deodar-housewarming/images/photo-25.jpg",
-        "title": "Thank you",
-        "subtitle": "787 Deodar Housewarming · Nov 2025",
-        "w": 841,
-        "h": 1800,
+        "file": "all-events/2020/2020-12-goa-with-friends/images/photo-17.jpg",
+        "title": "Breakfast is served",
+        "subtitle": "Goa with Friends · Dec 2020",
+        "w": 1500,
+        "h": 2000,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2025-11-787-deodar-housewarming"
+        "event": "2020-12-goa-with-friends"
       }
     ]
   },
@@ -178,6 +178,7 @@
     "arun",
     "atul patil",
     "aunt",
+    "azhar",
     "baby",
     "backyard",
     "balanced rock",
@@ -243,6 +244,7 @@
     "dhol",
     "dhyanalinga",
     "dinner",
+    "divya vikas",
     "diwali",
     "dj",
     "dog",
@@ -295,6 +297,7 @@
     "isha",
     "isha yoga center",
     "jaki",
+    "jani",
     "jaya",
     "jeep",
     "jigsaw",
@@ -350,6 +353,7 @@
     "naresh",
     "national park",
     "national parks",
+    "neelam rajesh",
     "neha",
     "neil",
     "nevada fall",
@@ -360,6 +364,7 @@
     "new year's eve",
     "night hike",
     "nisha khare",
+    "nitin",
     "nitin mallare",
     "oak trees",
     "ocean",
@@ -486,6 +491,7 @@
     "vadi",
     "valley loop",
     "velliangiri",
+    "venkat",
     "vernal fall",
     "victor",
     "vijay",
@@ -811,7 +817,10 @@
         "pizza",
         "uno",
         "selfies",
-        "family"
+        "family",
+        "jani",
+        "venkat",
+        "uncle"
       ],
       "cover": "all-events/2026/2026-11-subhash-58th-birthday/images/photo-01.jpg",
       "page": "all-events/2026/2026-11-subhash-58th-birthday/index.html",
@@ -841,13 +850,13 @@
           "file": "all-events/2026/2026-11-subhash-58th-birthday/images/photo-03.jpg",
           "type": "photo",
           "title": "Smiles over the fire",
-          "description": "Two big grins peeking over the glass of the fire-pit table."
+          "description": "Two big grins, one of them Venkat's, peeking over the glass of the fire-pit table."
         },
         {
           "file": "all-events/2026/2026-11-subhash-58th-birthday/videos/video-02.mp4",
           "type": "video",
           "title": "Flames and funny faces",
-          "description": "Flames dance across blue fire glass while the camera catches everyone having a great time.",
+          "description": "Flames dance across blue fire glass while the camera catches Venkat and everyone having a great time.",
           "poster": "all-events/2026/2026-11-subhash-58th-birthday/images/video-02-poster.jpg"
         },
         {
@@ -860,7 +869,7 @@
           "file": "all-events/2026/2026-11-subhash-58th-birthday/images/photo-05.jpg",
           "type": "photo",
           "title": "A warm smile at the table",
-          "description": "A big smile over the shoulder of a hungry kid in a red hoodie. The empty plates tell the story."
+          "description": "Jani's big smile over the shoulder of a hungry kid in a red hoodie. The empty plates tell the story."
         },
         {
           "file": "all-events/2026/2026-11-subhash-58th-birthday/images/photo-06.jpg",
@@ -896,13 +905,13 @@
           "file": "all-events/2026/2026-11-subhash-58th-birthday/images/photo-11.jpg",
           "type": "photo",
           "title": "Dinner under the string lights",
-          "description": "The whole group around the long fire table beneath a canopy of string lights and patio heaters."
+          "description": "The whole group, Venkat among them, around the long fire table beneath a canopy of string lights and patio heaters."
         },
         {
           "file": "all-events/2026/2026-11-subhash-58th-birthday/images/photo-12.jpg",
           "type": "photo",
           "title": "Fire, food and family",
-          "description": "Another view of the table, with everyone mid-conversation and the flames lighting up the patio wall."
+          "description": "Another view of the table, with Venkat and everyone mid-conversation and the flames lighting up the patio wall."
         },
         {
           "file": "all-events/2026/2026-11-subhash-58th-birthday/images/photo-13.jpg",
@@ -914,7 +923,7 @@
           "file": "all-events/2026/2026-11-subhash-58th-birthday/images/photo-14.jpg",
           "type": "photo",
           "title": "Everyone in the frame",
-          "description": "The grand finale: a squeezed-together group selfie under the patio heaters to end the night."
+          "description": "The grand finale: a squeezed-together group selfie, Jani, Venkat and Uncle included, under the patio heaters to end the night."
         }
       ]
     },
@@ -1425,7 +1434,7 @@
           "file": "all-events/2026/2026-11-yosemite-national-park/images/photo-28.jpg",
           "type": "photo",
           "title": "Almost back",
-          "description": "Three tired, happy hikers on the last stretch of trail.",
+          "description": "Three tired, happy hikers, Sohan among them, on the last stretch of trail.",
           "chapter": "jmt",
           "time": "Nov 3, 3:54 PM",
           "w": 900,
@@ -1920,7 +1929,8 @@
         "hammock",
         "oak trees",
         "san diego county",
-        "weekend getaway"
+        "weekend getaway",
+        "vijay balakrishna"
       ],
       "cover": "all-events/2026/2026-09-camping-with-vijay-and-prasadee/images/photo-04.jpg",
       "page": "all-events/2026/2026-09-camping-with-vijay-and-prasadee/index.html",
@@ -1951,7 +1961,7 @@
           "file": "all-events/2026/2026-09-camping-with-vijay-and-prasadee/images/photo-03.jpg",
           "type": "photo",
           "title": "Picnic table under the oaks",
-          "description": "A break at the picnic table in the shade, with the dry grass and distant hills stretching out behind.",
+          "description": "Vijay and Prasadee taking a break at the picnic table in the shade, with the dry grass and distant hills stretching out behind.",
           "chapter": "oaks",
           "time": "10:38 AM",
           "w": 1600,
@@ -1961,7 +1971,7 @@
           "file": "all-events/2026/2026-09-camping-with-vijay-and-prasadee/images/photo-04.jpg",
           "type": "photo",
           "title": "Out in the golden hills",
-          "description": "Daypacks on for a walk through the oak-dotted hills of Ramona under an overcast sky.",
+          "description": "Vijay and Prasadee, daypacks on, walking through the oak-dotted hills of Ramona under an overcast sky.",
           "chapter": "oaks",
           "time": "11:41 AM",
           "w": 1600,
@@ -2378,7 +2388,8 @@
         "sunny day",
         "mocha",
         "geisel library",
-        "graduation portraits"
+        "graduation portraits",
+        "victor"
       ],
       "cover": "all-events/2026/2026-06-vishnu-graduation/images/photo-03.jpg",
       "cover_focus": "50% 25%",
@@ -2442,7 +2453,7 @@
           "file": "all-events/2026/2026-06-vishnu-graduation/images/photo-06.jpg",
           "type": "photo",
           "title": "With the graduates",
-          "description": "Vishnu, far right, lined up with fellow graduates, flowers, roses and a teddy bear.",
+          "description": "Vishnu, far right, lined up with fellow graduates, Victor among them, with flowers, roses and a teddy bear.",
           "chapter": "walk",
           "time": "Jun 12, 12:27 PM",
           "w": 1800,
@@ -2482,7 +2493,7 @@
           "file": "all-events/2026/2026-06-vishnu-graduation/images/photo-10.jpg",
           "type": "photo",
           "title": "Caps on",
-          "description": "Vishnu and a fellow graduate, with a bouquet and a teddy bear.",
+          "description": "Vishnu and Victor, with a bouquet and a teddy bear.",
           "chapter": "walk",
           "time": "Jun 12, 12:29 PM",
           "w": 1200,
@@ -2985,7 +2996,9 @@
         "thai food",
         "pleasanton",
         "road trip",
-        "mocha"
+        "mocha",
+        "jani",
+        "venkat"
       ],
       "cover": "all-events/2026/2026-05-nehas-high-school-graduation/images/photo-06.jpg",
       "cover_focus": "50% 0%",
@@ -3007,7 +3020,7 @@
           "file": "all-events/2026/2026-05-nehas-high-school-graduation/videos/video-01.mp4",
           "type": "video",
           "title": "Family photo with the GRAD balloons",
-          "description": "Neha with her family at home before the ceremony, holding GRAD balloons.",
+          "description": "Neha with her family, Jani and Venkat among them, at home before the ceremony, holding GRAD balloons.",
           "poster": "all-events/2026/2026-05-nehas-high-school-graduation/images/video-01-poster.jpg",
           "chapter": "ready",
           "time": "May 29, 4:22 PM",
@@ -3048,7 +3061,7 @@
           "file": "all-events/2026/2026-05-nehas-high-school-graduation/images/photo-05.jpg",
           "type": "photo",
           "title": "Big hugs",
-          "description": "A happy hug for Neha, covered in leis, after the ceremony.",
+          "description": "A happy hug from Jani for Neha, covered in leis, after the ceremony.",
           "chapter": "ceremony",
           "time": "May 29, 6:56 PM",
           "w": 1600,
@@ -3058,7 +3071,7 @@
           "file": "all-events/2026/2026-05-nehas-high-school-graduation/images/photo-06.jpg",
           "type": "photo",
           "title": "Pitzer bound!",
-          "description": "Neha with family, holding her diploma and a Pitzer College sign.",
+          "description": "Neha with family, Jani and Venkat among them, holding her diploma and a Pitzer College sign.",
           "chapter": "ceremony",
           "time": "May 29, 7:00 PM",
           "w": 1600,
@@ -3088,7 +3101,7 @@
           "file": "all-events/2026/2026-05-nehas-high-school-graduation/images/photo-09.jpg",
           "type": "photo",
           "title": "Surrounded by love",
-          "description": "Neha with a group of family and friends after the ceremony.",
+          "description": "Neha with a group of family and friends, Jani among them, after the ceremony.",
           "chapter": "ceremony",
           "time": "May 29, 7:25 PM",
           "w": 1600,
@@ -3108,7 +3121,7 @@
           "file": "all-events/2026/2026-05-nehas-high-school-graduation/images/photo-11.jpg",
           "type": "photo",
           "title": "Dinner smiles",
-          "description": "Neha at the Thai dinner, between two smiling faces.",
+          "description": "Neha at the Thai dinner, between Jani and Venkat.",
           "chapter": "dinner",
           "time": "May 29, 8:06 PM",
           "w": 1600,
@@ -3118,7 +3131,7 @@
           "file": "all-events/2026/2026-05-nehas-high-school-graduation/images/photo-12.jpg",
           "type": "photo",
           "title": "Around the table",
-          "description": "Everyone gathered around the table with blue and white balloons.",
+          "description": "Everyone, Venkat included, gathered around the table with blue and white balloons.",
           "chapter": "dinner",
           "time": "May 29, 8:06 PM",
           "w": 1600,
@@ -4850,7 +4863,8 @@
         "san diego",
         "campfire",
         "pasta",
-        "morning walk"
+        "morning walk",
+        "uncle"
       ],
       "cover": "all-events/2026/2026-02-camping-with-inder-family-at-guajome/images/photo-07.jpg",
       "cover_focus": "50% 70%",
@@ -4924,7 +4938,7 @@
           "file": "all-events/2026/2026-02-camping-with-inder-family-at-guajome/images/photo-05.jpg",
           "type": "photo",
           "title": "Now that is a fire",
-          "description": "The flames leap up and light every face.",
+          "description": "The flames leap up and light every face, Uncle's included.",
           "chapter": "fire",
           "time": "Feb 7, 7:32 PM",
           "w": 1600,
@@ -5170,7 +5184,9 @@
         "dhol",
         "dance",
         "backyard",
-        "san diego"
+        "san diego",
+        "manish",
+        "divya vikas"
       ],
       "cover": "all-events/2026/2026-01-nareshs-granddaughters-naming-ceremony/images/photo-02.jpg",
       "cover_focus": "50% 45%",
@@ -5192,7 +5208,7 @@
           "file": "all-events/2026/2026-01-nareshs-granddaughters-naming-ceremony/images/photo-01.jpg",
           "type": "photo",
           "title": "A kiss for the little one",
-          "description": "The baby, in pink, gets a kiss while the party goes on around her.",
+          "description": "The baby, in pink, gets a kiss from Divya Vikas while the party goes on around her.",
           "chapter": "little",
           "time": "Jan 17, 6:12 PM",
           "w": 1600,
@@ -5276,7 +5292,7 @@
           "file": "all-events/2026/2026-01-nareshs-granddaughters-naming-ceremony/images/photo-06.jpg",
           "type": "photo",
           "title": "Under the string lights",
-          "description": "Friends dancing beneath the palms and the bulbs.",
+          "description": "Friends, Manish among them, dancing beneath the palms and the bulbs.",
           "chapter": "dance",
           "time": "Jan 17, 7:39 PM",
           "w": 900,
@@ -5286,7 +5302,7 @@
           "file": "all-events/2026/2026-01-nareshs-granddaughters-naming-ceremony/images/photo-07.jpg",
           "type": "photo",
           "title": "One big circle",
-          "description": "The circle closes in and the dancing gets bigger.",
+          "description": "The circle closes in, Manish in the mix, and the dancing gets bigger.",
           "chapter": "dance",
           "time": "Jan 17, 7:39 PM",
           "w": 900,
@@ -5377,7 +5393,8 @@
         "vishnu",
         "dad",
         "dj",
-        "party"
+        "party",
+        "shankar"
       ],
       "cover": "all-events/2025/2025-12-new-year-2026/images/photo-05.jpg",
       "cover_focus": "50% 25%",
@@ -5420,7 +5437,7 @@
           "file": "all-events/2025/2025-12-new-year-2026/images/photo-03.jpg",
           "type": "photo",
           "title": "Our table",
-          "description": "Friends around a high table as the lights turn everything orange.",
+          "description": "Friends around a high table, Raju and Shankar among them, as the lights turn everything orange.",
           "chapter": "arrive",
           "time": "Dec 31, 9:01 PM",
           "w": 1600,
@@ -5430,7 +5447,7 @@
           "file": "all-events/2025/2025-12-new-year-2026/videos/video-02.mp4",
           "type": "video",
           "title": "Cheers",
-          "description": "Friends around the table, smiling and waving at the camera.",
+          "description": "Friends around the table, Raju among them, smiling and waving at the camera.",
           "poster": "all-events/2025/2025-12-new-year-2026/images/video-02-poster.jpg",
           "chapter": "arrive",
           "time": "Dec 31, 9:02 PM",
@@ -5587,7 +5604,7 @@
           "file": "all-events/2025/2025-12-new-year-2026/images/photo-12.jpg",
           "type": "photo",
           "title": "Midnight at home",
-          "description": "Three of the family in front of gold streamers and a Happy New Year banner.",
+          "description": "Three of the family, Sohan among them, in front of gold streamers and a Happy New Year banner.",
           "chapter": "sandiego",
           "time": "Jan 1, 12:02 AM in San Diego",
           "w": 1200,
@@ -5598,7 +5615,7 @@
           "file": "all-events/2025/2025-12-new-year-2026/images/photo-13.jpg",
           "type": "photo",
           "title": "All together",
-          "description": "The family, with Dad, under the Happy New Year banner.",
+          "description": "The family, Sohan and Dad included, under the Happy New Year banner.",
           "chapter": "sandiego",
           "time": "Jan 1, 12:03 AM in San Diego",
           "w": 1044,
@@ -5677,7 +5694,11 @@
         "dhyanalinga",
         "velliangiri",
         "deepaka",
-        "ravi"
+        "ravi",
+        "raju",
+        "shankar",
+        "amar",
+        "azhar"
       ],
       "cover": "all-events/2025/2025-12-isha-samyama-program/images/photo-03.jpg",
       "page": "all-events/2025/2025-12-isha-samyama-program/index.html",
@@ -5698,7 +5719,7 @@
           "file": "all-events/2025/2025-12-isha-samyama-program/images/photo-02.jpg",
           "type": "photo",
           "title": "Together before it begins",
-          "description": "A last photo with a friend at the Adiyogi before the program and the silence begin.",
+          "description": "A last photo with Raju at the Adiyogi before the program and the silence begin.",
           "chapter": "arrival",
           "time": "Dec 15, 5:22 PM",
           "w": 900,
@@ -5708,7 +5729,7 @@
           "file": "all-events/2025/2025-12-isha-samyama-program/images/photo-03.jpg",
           "type": "photo",
           "title": "Selfie with the Adiyogi",
-          "description": "Three of us squeezed into one frame with the Adiyogi watching over.",
+          "description": "Three of us, Raju and Amar included, squeezed into one frame with the Adiyogi watching over.",
           "chapter": "arrival",
           "time": "Dec 15, 5:24 PM",
           "w": 1600,
@@ -5718,7 +5739,7 @@
           "file": "all-events/2025/2025-12-isha-samyama-program/images/photo-04.jpg",
           "type": "photo",
           "title": "Under the great face",
-          "description": "Three friends at the foot of the Adiyogi as the evening crowd gathers.",
+          "description": "Three friends, Raju and Amar among them, at the foot of the Adiyogi as the evening crowd gathers.",
           "chapter": "arrival",
           "time": "Dec 15, 5:25 PM",
           "w": 900,
@@ -5818,7 +5839,7 @@
           "file": "all-events/2025/2025-12-isha-samyama-program/images/photo-14.jpg",
           "type": "photo",
           "title": "Evening at the Adiyogi",
-          "description": "A night-time selfie with friends on the grounds in front of the Adiyogi.",
+          "description": "A night-time selfie with Shankar, Azhar and friends on the grounds in front of the Adiyogi.",
           "chapter": "farewell",
           "time": "Dec 24, 7:08 PM",
           "w": 1600,
@@ -6830,7 +6851,7 @@
           "file": "all-events/2020/2020-12-goa-with-friends/images/photo-03.jpg",
           "type": "photo",
           "title": "Morning walk",
-          "description": "One of the gang on the rippled sand, the hills of the bay behind.",
+          "description": "Amar on the rippled sand, the hills of the bay behind.",
           "chapter": "dawn",
           "time": "Dec 31, 6:41 AM",
           "w": 1500,
@@ -6841,7 +6862,7 @@
           "file": "all-events/2020/2020-12-goa-with-friends/images/photo-04.jpg",
           "type": "photo",
           "title": "Dawn selfie",
-          "description": "A selfie with a friend on Palolem as the sky lights up.",
+          "description": "A selfie with Amar on Palolem as the sky lights up.",
           "chapter": "dawn",
           "time": "Dec 31, 6:42 AM",
           "w": 2000,
@@ -6874,7 +6895,7 @@
           "file": "all-events/2020/2020-12-goa-with-friends/images/photo-07.jpg",
           "type": "photo",
           "title": "Talking by the water",
-          "description": "Four friends deep in conversation at the edge of the sea.",
+          "description": "Four friends, Raju among them, deep in conversation at the edge of the sea.",
           "chapter": "dawn",
           "time": "Dec 31, 7:32 AM",
           "w": 2000,
@@ -7052,7 +7073,7 @@
           "file": "all-events/2020/2020-12-goa-with-friends/images/photo-21.jpg",
           "type": "photo",
           "title": "Two pilots",
-          "description": "Checking the drone's view on the controllers.",
+          "description": "Amar checking the drone's view on the controllers.",
           "chapter": "day",
           "time": "Dec 31, 12:02 PM",
           "w": 2000,
@@ -7098,7 +7119,7 @@
           "file": "all-events/2020/2020-12-goa-with-friends/images/photo-23.jpg",
           "type": "photo",
           "title": "Beach strollers",
-          "description": "Two friends ambling across the hot sand.",
+          "description": "Raju and Nitin ambling across the hot sand.",
           "chapter": "day",
           "time": "Dec 31, 2:05 PM",
           "w": 2000,
@@ -7424,7 +7445,10 @@
         "shankar",
         "amar",
         "karnataka",
-        "india"
+        "india",
+        "raju",
+        "azhar",
+        "nitin"
       ],
       "cover": "all-events/2020/2020-12-kollur-and-kodachadri-hill/images/photo-17.jpg",
       "cover_focus": "50% 55%",
@@ -7480,7 +7504,7 @@
           "file": "all-events/2020/2020-12-kollur-and-kodachadri-hill/images/photo-05.jpg",
           "type": "photo",
           "title": "Masked up",
-          "description": "One of the gang outside the temple office, mask on.",
+          "description": "Shankar outside the temple office, mask on.",
           "chapter": "kollur",
           "time": "Dec 30, 7:03 AM",
           "w": 1500,
@@ -7545,8 +7569,8 @@
         {
           "file": "all-events/2020/2020-12-kollur-and-kodachadri-hill/images/photo-11.jpg",
           "type": "photo",
-          "title": "On top of the Ghats",
-          "description": "Two of the gang on the grassy slopes, the Western Ghats rolling away behind.",
+          "title": "Raju, twice",
+          "description": "A panorama trick: Raju on the grassy slopes twice over, the Western Ghats rolling away behind.",
           "chapter": "jeep",
           "time": "Dec 30, 9:59 AM",
           "w": 2000,
@@ -7591,7 +7615,7 @@
           "file": "all-events/2020/2020-12-kollur-and-kodachadri-hill/images/photo-14.jpg",
           "type": "photo",
           "title": "Almost there",
-          "description": "A selfie on the climb, caps and sunglasses on.",
+          "description": "A selfie on the climb with Shankar, caps and sunglasses on.",
           "chapter": "jeep",
           "time": "Dec 30, 10:41 AM",
           "w": 2000,
@@ -7659,7 +7683,7 @@
           "file": "all-events/2020/2020-12-kollur-and-kodachadri-hill/images/photo-18.jpg",
           "type": "photo",
           "title": "Summit selfie",
-          "description": "All smiles at the top, the shrine behind us.",
+          "description": "All smiles at the top with Shankar, Azhar and Nitin, the shrine behind us. Shankar made it, out of breath.",
           "chapter": "peetha",
           "time": "Dec 30, 12:00 PM",
           "w": 2000,
@@ -7759,7 +7783,7 @@
           "file": "all-events/2020/2020-12-kollur-and-kodachadri-hill/images/photo-26.jpg",
           "type": "photo",
           "title": "With the priest",
-          "description": "The team with the priest in saffron robes.",
+          "description": "The team with the priest in saffron robes, Raju, Amar and Azhar among them.",
           "chapter": "more",
           "time": "Dec 30, 1:16 PM",
           "w": 2000,
@@ -9156,7 +9180,8 @@
         "vishnu",
         "new year's day",
         "christmas holidays",
-        "family visit"
+        "family visit",
+        "jani"
       ],
       "cover": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-14.jpg",
       "cover_focus": "50% 45%",
@@ -9168,7 +9193,7 @@
           "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-01.jpg",
           "type": "photo",
           "title": "A bench by the bay",
-          "description": "Family on a bench in the sun, with the Coronado condos behind.",
+          "description": "Uncle, Aunt and family on a bench in the sun, with the Coronado condos behind.",
           "chapter": "grass",
           "time": "Jan 1, 2:27 PM",
           "w": 2000,
@@ -9179,7 +9204,7 @@
           "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-02.jpg",
           "type": "photo",
           "title": "The skyline across the water",
-          "description": "The same bench, and downtown San Diego across the bay.",
+          "description": "Uncle, Aunt and Jani on the same bench, with downtown San Diego across the bay.",
           "chapter": "grass",
           "time": "Jan 1, 2:27 PM",
           "w": 2000,
@@ -9245,7 +9270,7 @@
           "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-08.jpg",
           "type": "photo",
           "title": "Piggyback",
-          "description": "Smiles all around by the water.",
+          "description": "Smiles all around by the water, Jani's included.",
           "chapter": "bay",
           "time": "Jan 1, 3:22 PM",
           "w": 1500,
@@ -9325,7 +9350,7 @@
           "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-12.jpg",
           "type": "photo",
           "title": "Three by the bay",
-          "description": "Aunt in the middle, with downtown behind.",
+          "description": "Aunt in the middle with Jani, downtown behind.",
           "chapter": "golden",
           "time": "Jan 1, 4:13 PM",
           "w": 2000,
@@ -9336,7 +9361,7 @@
           "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-13.jpg",
           "type": "photo",
           "title": "Smiles in the sun",
-          "description": "The late light turns everything gold.",
+          "description": "Jani and Aunt as the late light turns everything gold.",
           "chapter": "golden",
           "time": "Jan 1, 4:13 PM",
           "w": 2000,
@@ -9347,7 +9372,7 @@
           "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/videos/video-04.mp4",
           "type": "video",
           "title": "Four by the bay",
-          "description": "Aunt and Uncle in the middle, posing for the camera.",
+          "description": "Aunt and Uncle in the middle, with Jani, posing for the camera.",
           "chapter": "golden",
           "time": "Jan 1, 4:14 PM",
           "poster": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/video-04-poster.jpg",
@@ -9382,7 +9407,7 @@
           "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-15.jpg",
           "type": "photo",
           "title": "By the bay with the ferry",
-          "description": "Four of the family, with a ferry crossing behind them.",
+          "description": "Four of the family, Jani among them, with a ferry crossing behind them.",
           "chapter": "golden",
           "time": "Jan 1, 4:19 PM",
           "w": 2000,
@@ -9427,7 +9452,7 @@
           "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-18.jpg",
           "type": "photo",
           "title": "On the path",
-          "description": "Aunt with two of the girls, the city glowing behind them.",
+          "description": "Aunt with Jani and another of the girls, the city glowing behind them.",
           "chapter": "golden",
           "time": "Jan 1, 4:36 PM",
           "w": 2000,
@@ -13098,7 +13123,10 @@
         "sparklers",
         "sarees",
         "silk",
-        "san diego"
+        "san diego",
+        "manish",
+        "neelam rajesh",
+        "divya vikas"
       ],
       "cover": "all-events/2017/2017-10-diwali-at-rajeshs-home/images/photo-11.jpg",
       "cover_focus": "50% 35%",
@@ -13120,7 +13148,7 @@
           "file": "all-events/2017/2017-10-diwali-at-rajeshs-home/images/photo-02.jpg",
           "type": "photo",
           "title": "Peacock blue, twice",
-          "description": "A couple in matching peacock blue: his silk kurta and her saree, under the tinsel.",
+          "description": "A couple in matching peacock blue under the tinsel: Neelam Rajesh in her saree, and a silk kurta to match.",
           "chapter": "colors",
           "time": "Oct 19, 7:48 PM",
           "w": 2000,
@@ -13160,7 +13188,7 @@
           "file": "all-events/2017/2017-10-diwali-at-rajeshs-home/images/photo-06.jpg",
           "type": "photo",
           "title": "Three smiles",
-          "description": "A friend in a peacock-blue saree joins them.",
+          "description": "Neelam Rajesh, in her peacock-blue saree, joins them.",
           "chapter": "colors",
           "time": "Oct 19, 8:47 PM",
           "w": 2000,
@@ -13170,7 +13198,7 @@
           "file": "all-events/2017/2017-10-diwali-at-rajeshs-home/images/photo-07.jpg",
           "type": "photo",
           "title": "First sparklers",
-          "description": "A couple by the stone wall, she in bright yellow, both holding sparklers.",
+          "description": "Manish by the stone wall with a friend in bright yellow, both holding sparklers.",
           "chapter": "sparklers",
           "time": "Oct 19, 9:08 PM",
           "w": 1325,
@@ -13210,7 +13238,7 @@
           "file": "all-events/2017/2017-10-diwali-at-rajeshs-home/images/photo-11.jpg",
           "type": "photo",
           "title": "All the sparklers together",
-          "description": "Eight friends in their brightest sarees touch sparklers together over a little potted plant.",
+          "description": "Eight friends in their brightest sarees, Neelam Rajesh and Divya Vikas among them, touch sparklers together over a little potted plant.",
           "chapter": "sparklers",
           "time": "Oct 19, 9:13 PM",
           "w": 2000,
@@ -13327,7 +13355,7 @@
           "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-27.jpg",
           "type": "photo",
           "title": "Dressed for the sangeet",
-          "description": "Anitha with family friends.",
+          "description": "Anitha with Aunt and Uncle.",
           "chapter": "sangeet",
           "time": "Jun 16, 9:28 PM",
           "w": 2000,
@@ -13406,7 +13434,7 @@
           "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-12.jpg",
           "type": "photo",
           "title": "Suits on",
-          "description": "The gentlemen by the gazebo, in suits this time.",
+          "description": "The gentlemen by the gazebo, Vijay Balakrishna and Prasadee among them, in suits this time.",
           "chapter": "sunset",
           "time": "Jun 17, 5:57 PM",
           "w": 2000,
@@ -13727,7 +13755,7 @@
           "file": "all-events/1991/1991-01-life-at-alpha-systems/images/photo-01.jpg",
           "type": "photo",
           "title": "Something's funny",
-          "description": "The team crowded around a terminal, everyone laughing at whatever is on the screen.",
+          "description": "The team crowded around a terminal, Lata Mohan among them, everyone laughing at whatever is on the screen.",
           "chapter": "work",
           "time": "1993",
           "w": 1389,
@@ -13738,7 +13766,7 @@
           "file": "all-events/1991/1991-01-life-at-alpha-systems/images/photo-02.jpg",
           "type": "photo",
           "title": "At the keyboard",
-          "description": "Typing away while two colleagues look over my shoulder, with more terminals behind.",
+          "description": "Typing away while Lata Mohan and another colleague look over my shoulder, with more terminals behind.",
           "chapter": "work",
           "time": "1993",
           "w": 2000,

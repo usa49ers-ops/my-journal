@@ -21,7 +21,10 @@
     "pizza",
     "uno",
     "selfies",
-    "family"
+    "family",
+    "jani",
+    "venkat",
+    "uncle"
   ],
   "cover": "images/photo-01.jpg",
   "page": "index.html",
@@ -49,13 +52,13 @@
       "file": "images/photo-03.jpg",
       "type": "photo",
       "title": "Smiles over the fire",
-      "description": "Two big grins peeking over the glass of the fire-pit table."
+      "description": "Two big grins, one of them Venkat's, peeking over the glass of the fire-pit table."
     },
     {
       "file": "videos/video-02.mp4",
       "type": "video",
       "title": "Flames and funny faces",
-      "description": "Flames dance across blue fire glass while the camera catches everyone having a great time.",
+      "description": "Flames dance across blue fire glass while the camera catches Venkat and everyone having a great time.",
       "poster": "images/video-02-poster.jpg"
     },
     {
@@ -68,7 +71,7 @@
       "file": "images/photo-05.jpg",
       "type": "photo",
       "title": "A warm smile at the table",
-      "description": "A big smile over the shoulder of a hungry kid in a red hoodie. The empty plates tell the story."
+      "description": "Jani's big smile over the shoulder of a hungry kid in a red hoodie. The empty plates tell the story."
     },
     {
       "file": "images/photo-06.jpg",
@@ -104,13 +107,13 @@
       "file": "images/photo-11.jpg",
       "type": "photo",
       "title": "Dinner under the string lights",
-      "description": "The whole group around the long fire table beneath a canopy of string lights and patio heaters."
+      "description": "The whole group, Venkat among them, around the long fire table beneath a canopy of string lights and patio heaters."
     },
     {
       "file": "images/photo-12.jpg",
       "type": "photo",
       "title": "Fire, food and family",
-      "description": "Another view of the table, with everyone mid-conversation and the flames lighting up the patio wall."
+      "description": "Another view of the table, with Venkat and everyone mid-conversation and the flames lighting up the patio wall."
     },
     {
       "file": "images/photo-13.jpg",
@@ -122,7 +125,7 @@
       "file": "images/photo-14.jpg",
       "type": "photo",
       "title": "Everyone in the frame",
-      "description": "The grand finale: a squeezed-together group selfie under the patio heaters to end the night."
+      "description": "The grand finale: a squeezed-together group selfie, Jani, Venkat and Uncle included, under the patio heaters to end the night."
     }
   ]
 }

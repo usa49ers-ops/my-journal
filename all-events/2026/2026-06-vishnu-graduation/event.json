@@ -24,7 +24,8 @@
     "sunny day",
     "mocha",
     "geisel library",
-    "graduation portraits"
+    "graduation portraits",
+    "victor"
   ],
   "cover": "images/photo-03.jpg",
   "cover_focus": "50% 25%",
@@ -114,7 +115,7 @@
       "file": "images/photo-06.jpg",
       "type": "photo",
       "title": "With the graduates",
-      "description": "Vishnu, far right, lined up with fellow graduates, flowers, roses and a teddy bear.",
+      "description": "Vishnu, far right, lined up with fellow graduates, Victor among them, with flowers, roses and a teddy bear.",
       "chapter": "walk",
       "time": "Jun 12, 12:27 PM",
       "w": 1800,
@@ -154,7 +155,7 @@
       "file": "images/photo-10.jpg",
       "type": "photo",
       "title": "Caps on",
-      "description": "Vishnu and a fellow graduate, with a bouquet and a teddy bear.",
+      "description": "Vishnu and Victor, with a bouquet and a teddy bear.",
       "chapter": "walk",
       "time": "Jun 12, 12:29 PM",
       "w": 1200,

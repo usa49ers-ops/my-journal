@@ -19,7 +19,8 @@
     "san diego",
     "campfire",
     "pasta",
-    "morning walk"
+    "morning walk",
+    "uncle"
   ],
   "cover": "images/photo-07.jpg",
   "cover_focus": "50% 70%",
@@ -113,7 +114,7 @@
       "file": "images/photo-05.jpg",
       "type": "photo",
       "title": "Now that is a fire",
-      "description": "The flames leap up and light every face.",
+      "description": "The flames leap up and light every face, Uncle's included.",
       "chapter": "fire",
       "time": "Feb 7, 7:32 PM",
       "w": 1600,

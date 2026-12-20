@@ -1,0 +1,87 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## What this is
+
+Subhash's Journal: a static, blog-style photo journal of life events. Pages are plain HTML and JS that open straight from disk (`file://`), with no server, bundler or npm. Python 3 is used only for the build script. There is no test suite or linter.
+
+## Commands
+
+```bash
+python3 build_journal.py             # rebuild journal.json + journal.js after ANY change to an event.json
+python3 build_journal.py --organize  # also move misplaced event folders to all-events/<yyyy>/<yyyy>-<mm>-<slug>/
+python3 build_journal.py --watch     # rebuild on change
+```
+
+Sync to the GitHub working copy (Step 2 of the standard workflow, below):
+
+```bash
+G="/Users/subhashgowda/Documents/GitHub/subhash journal"
+rsync -an --delete -i --exclude='.git/' --exclude='.DS_Store' ./ "$G/" | grep -c deleting   # dry run: expect 0
+rsync -a  --delete    --exclude='.git/' --exclude='.DS_Store' ./ "$G/"
+diff -rq -x .git -x .DS_Store ./ "$G/" && echo IN SYNC
+```
+
+Never commit or push in either folder unless asked.
+
+## Architecture
+
+- **Single source of truth: each event's `event.json`.** `build_journal.py` scans `all-events/`, creates missing `event.json` files, appends newly added media without overwriting what's written, and writes:
+  - `journal.json`
+  - `journal.js` (`window.JOURNAL = …`), which every page loads with a `<script>` tag. This is what makes `file://` work, since pages never `fetch`.
+  - The build prefixes media paths with the event folder (e.g. `all-events/2026/…/images/photo-01.jpg`). Code matching a media file must therefore use `endsWith("/" + file)`.
+  - Events are sorted newest first, with dates in `date_range.start` and `date_range.end`.
+- **Folder placement:** an event lives at `all-events/<yyyy>/<yyyy>-<mm>-<slug>/`, where year and month come from `date_start`. Inside are `event.json`, `images/`, `videos/` and, optionally, a designed `index.html`.
+- **Shared pages that read `window.JOURNAL`:**
+  - `index.html`: the master page, with cards, timeline, search and the random 3×3 jigsaw from `assets/jigsaw.js`.
+  - `slideshow.html`: a slideshow of random media from every event.
+  - `event.html?e=<id>`: a generic gallery for events without their own page.
+  - `assets/journal-common.js`: helpers for those three pages (`esc`, `url`, `formatRange`).
+- **Designed event pages** (`all-events/<yyyy>/<event>/index.html`) load `../../../journal.js` and `../../../assets/event-kit.js`.
+  - `EventKit.init()` finds the page's event from its folder name and returns `K`. `K` provides `e`, `chapters` (each with `.items`), `order`, `src()`, `esc()`, `ratio()`, `paras`, `prev`, `next`, `home` and `chipLinks()`.
+  - `EventKit.lightbox(K, {accent, font, titleFont, bg, radius})` opens any element with `data-k="<index in K.order>"`.
+  - `EventKit.reveal()` animates `.reveal` elements as they scroll into view.
+  - All captions and text come from `event.json`, so edit the JSON and rebuild rather than editing the HTML. Optional fields used by these pages: `hero`, `chapters [{id,title,time,text}]`, per-media `chapter`, `time`, `w`, `h`, `poster`, `location`, and `closing`.
+- **Master-page card options:** `cover` and `cover_focus` (a CSS object-position) control the card image. `"collage": false` on a photo keeps it out of the jigsaw and the slideshow.
+- **Profile:** `profile/profile.json` and `profile/subhash.jpg` hold the title, tagline, photo and the optional fixed jigsaw (`collage_source: "profile"`).
+
+## Adding an event (standard workflow)
+
+`NEW_EVENT_PROMPT.md` is the request template the user fills in, and it lists the default behaviours. Every new event has two steps, and each reply must end by reporting Success or Failure for both:
+
+1. **Create the event:**
+   - Media go in as `images/photo-NN.jpg` (long side 2000 px max, EXIF stripped) and `videos/video-NN.mp4`.
+   - **Every video over 25 MB is split into parts under 25 MB, and every part is kept.** Each part is its own `media` entry (`video-NN-1.mp4`, `video-NN-2.mp4`, …, titled "… (part 1 of 3)") with its own poster. Pages chain the parts using the regex `/-\d+-\d+\.mp4$/` so they play back to back.
+   - **Caption people from the face index:** run the matcher on the new event's photos and video posters (command below). Look at each match before naming anyone. Name "strong" matches (0.50 or higher) when the face really is that person. Treat "possible" matches (0.40–0.50) as guesses and list them at the end. Describe anyone unmatched.
+   - Leave out 1–3 s Live Photo clips.
+   - Write `event.json` and the designed `index.html`.
+   - Add a row to the style table in `README.md`.
+   - Run `python3 build_journal.py`.
+2. **Sync** to the GitHub folder (commands above).
+
+Conventions for designed pages:
+- **Every page has its own visual concept and its own Google Fonts pair, unused by any other page.** Check what's taken with `grep -oh "family=[A-Za-z+]*" all-events/*/*/index.html | sort -u`.
+- Explain the concept in an HTML comment at the top of the page, and describe it in the README style table.
+- Media use a two-per-row layout (`rowsOf`); a lone tall photo gets `.row.solo`. Only one video plays at a time.
+- Before reporting, check the page in headless Chrome at 1400 px and 390 px wide: no broken images, and `document.documentElement.scrollWidth` no wider than the viewport.
+- Set `cover_focus` so the master-page card shows faces.
+
+## People, names and privacy
+
+- **Naming:** name a person only after the user has said who they are; otherwise describe them. List any guesses (names, places, dates) at the end of the reply.
+- **Privacy:** never publish family photos as artifacts. Don't show the exact home location, and blur house numbers.
+- **Matching a new event against the face index:**
+
+  ```bash
+  O="/Users/subhashgowda/Documents/Claude/journal-face-index"; T="$O/tools"
+  run(){ /opt/anaconda3/bin/python -I -c "import sys,runpy;sys.path.insert(0,'$T/lib');sys.argv=['match_faces.py']+sys.argv[1:];runpy.run_path('$T/match_faces.py',run_name='__main__')" "$@"; }
+  run match "$O" "<event folder>"   # prints file, strong/possible, name, score, face box; also writes $O/last-match.json
+  run refs  "$O" "<journal root>"   # rebuild named-faces.npz after names in face-index.json change
+  ```
+
+  When the user names someone new, add them to `face-index.json` (or a new group) and rerun `refs`.
+- **Face index:** a face index of recurring people lives outside this repo, at `../journal-face-index/`, so it isn't synced:
+  - `face-index.json` maps face groups to names, with each photo appearance and face box.
+  - `tools/` holds the build and render scripts and the OpenCV YuNet and SFace models.
+  - Confirmed names from it are applied to captions in each `event.json`.

@@ -22,7 +22,6 @@ MEDIA
 - Use photos and videos from: <full path to zip, e.g. /Users/subhashgowda/Downloads/Photos-1-001 (3).zip>
   (more than one zip: list each path)
 - Selection: <use all good ones | pick a few good ones>
-- Videos over 25 MB: <split into parts and keep all parts | split and keep only the first part>
 - Who's who in the photos (if you know): <e.g. "the lady in the teal top is Anitha">
 
 PAGE DESIGN
@@ -44,6 +43,7 @@ STEPS (always run both)
 
 - **Dates and places:** reads the photo dates and GPS to order the day, build the chapters and check places.
 - **Video splitting:** splits any video over 25 MB into parts under 25 MB, played back to back on the page.
+- **Known faces:** checks every photo and video poster against the face index (`../journal-face-index/`) and names people it recognises in the captions. Weak matches are listed as guesses for you to confirm.
 - **Live Photos:** leaves out the short (2–3 s) Live Photo clips that only repeat a still photo, and says so.
 - **People:** names someone only when you have told it who they are. Strangers are described, not named.
 - **Unclear photos:** leaves out photos that don't fit the event (for example another day, or only a different pet) and says which ones.
@@ -76,7 +76,6 @@ Mocha the cutie dog is from Napa Valley. We drove from the Bay Area to San Diego
 MEDIA
 - Use photos and videos from: /Users/subhashgowda/Downloads/Photos-1-001 (2).zip
 - Selection: use all good ones
-- Videos over 25 MB: split into parts and keep all parts
 - Who's who: the lady in the teal top is Anitha; the lady at 12:56 PM is a stranger
 
 PAGE DESIGN
