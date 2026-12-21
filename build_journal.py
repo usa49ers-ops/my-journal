@@ -379,6 +379,9 @@ def build(verbose: bool = True) -> dict:
             # optional extras used by custom event pages
             **({"hero": base + ev["hero"]} if ev.get("hero") else {}),
             **({"chapters": ev["chapters"]} if ev.get("chapters") else {}),
+            # multi-page events: [{id, title, page, ...}]; chapters name their "section"
+            **({"sections": [{**s, **({"home": base + s["home"]} if s.get("home") else {})}
+                             for s in ev["sections"]]} if ev.get("sections") else {}),
             **({"closing": ev["closing"]} if ev.get("closing") else {}),
         })
 

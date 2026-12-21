@@ -22,7 +22,8 @@
     "backyard",
     "san diego",
     "manish",
-    "divya vikas"
+    "divya vikas",
+    "uncle"
   ],
   "cover": "images/photo-02.jpg",
   "cover_focus": "50% 45%",
@@ -143,7 +144,7 @@
       "file": "videos/video-03.mp4",
       "type": "video",
       "title": "Everyone joins in",
-      "description": "The dance floor fills up under the string lights.",
+      "description": "The dance floor fills up under the string lights, Manish among the dancers.",
       "poster": "images/video-03-poster.jpg",
       "chapter": "dance",
       "time": "Jan 17, 7:38 PM",
@@ -154,7 +155,7 @@
       "file": "images/photo-06.jpg",
       "type": "photo",
       "title": "Under the string lights",
-      "description": "Friends, Manish among them, dancing beneath the palms and the bulbs.",
+      "description": "Friends, Manish and Uncle among them, dancing beneath the palms and the bulbs.",
       "chapter": "dance",
       "time": "Jan 17, 7:39 PM",
       "w": 900,

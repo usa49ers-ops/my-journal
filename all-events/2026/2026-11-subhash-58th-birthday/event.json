@@ -24,7 +24,8 @@
     "family",
     "jani",
     "venkat",
-    "uncle"
+    "uncle",
+    "sohan"
   ],
   "cover": "images/photo-01.jpg",
   "page": "index.html",
@@ -77,7 +78,7 @@
       "file": "images/photo-06.jpg",
       "type": "photo",
       "title": "Game night by the fire",
-      "description": "Scorecards, pens and a deck of UNO cards on the table. Dessert was a little friendly competition."
+      "description": "Scorecards, pens and a deck of UNO cards on the table. Dessert was a little friendly competition, with Jani at the table."
     },
     {
       "file": "images/photo-07.jpg",
@@ -125,7 +126,7 @@
       "file": "images/photo-14.jpg",
       "type": "photo",
       "title": "Everyone in the frame",
-      "description": "The grand finale: a squeezed-together group selfie, Jani, Venkat and Uncle included, under the patio heaters to end the night."
+      "description": "The grand finale: a squeezed-together group selfie, Sohan, Jani, Venkat and Uncle included, under the patio heaters to end the night."
     }
   ]
 }

@@ -20,7 +20,8 @@
     "campfire",
     "pasta",
     "morning walk",
-    "uncle"
+    "uncle",
+    "jani"
   ],
   "cover": "images/photo-07.jpg",
   "cover_focus": "50% 70%",
@@ -134,7 +135,7 @@
       "file": "images/photo-07.jpg",
       "type": "photo",
       "title": "The whole camp",
-      "description": "The gang around the fire, with a warm drink for one.",
+      "description": "The gang around the fire, Jani among them, with a warm drink for one.",
       "chapter": "fire",
       "time": "Feb 7, 7:33 PM",
       "w": 1600,
