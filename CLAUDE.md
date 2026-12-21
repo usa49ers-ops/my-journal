@@ -38,7 +38,7 @@ Never commit or push in either folder unless asked.
   - `slideshow.html`: a slideshow of random media from every event.
   - `event.html?e=<id>`: a generic gallery for events without their own page.
   - `assets/journal-common.js`: helpers for those three pages (`esc`, `url`, `formatRange`).
-  - `assets/autoscroll.js`: the timeline's right-click "Scroll through" mode. **Every event page (each designed `index.html`, each extra section page, and `event.html`) must load it** with `<script src="../../../assets/autoscroll.js"></script>` before `</body>`. It does nothing unless the URL has `?autoscroll=<seconds>`.
+  - `assets/autoscroll.js`: the right-click "Scroll through" mode (timeline entries and feed titles). **Every event page (each designed `index.html`, each extra section page, and `event.html`) must load it** with `<script src="../../../assets/autoscroll.js"></script>` before `</body>`. It does nothing unless the URL has `?autoscroll=<seconds>`.
 - **Designed event pages** (`all-events/<yyyy>/<event>/index.html`) load `../../../journal.js` and `../../../assets/event-kit.js`.
   - `EventKit.init()` finds the page's event from its folder name and returns `K`. `K` provides `e`, `chapters` (each with `.items`), `order`, `src()`, `esc()`, `ratio()`, `paras`, `prev`, `next`, `home` and `chipLinks()`.
   - `EventKit.lightbox(K, {accent, font, titleFont, bg, radius})` opens any element with `data-k="<index in K.order>"`.

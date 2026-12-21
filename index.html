@@ -46,7 +46,7 @@
     </div>
     <div class="side-block timeline-block">
       <p class="side-label">Timeline</p>
-      <p class="side-hint">Right-click an event to scroll through it.</p>
+      <p class="side-hint">Right-click an event here, or any event title, to scroll through it.</p>
       <ul class="timeline" id="timeline"></ul>
     </div>
   </aside>
@@ -290,7 +290,7 @@
   render();
   if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
 
-  /* right-click a timeline event: "Scroll through" opens its page in a new tab with auto-scroll
+  /* right-click a timeline event or an event title: "Scroll through" opens its page in a new tab with auto-scroll
      (assets/autoscroll.js), one screen every N seconds, then on through the events in date order */
   const menu = document.createElement("div");
   menu.className = "ctx"; menu.hidden = true; menu.setAttribute("role", "menu");
@@ -303,9 +303,17 @@
     u.searchParams.set("autoscroll", secs); u.searchParams.set("dir", dir);
     return u.href;
   }
-  document.getElementById("timeline").addEventListener("contextmenu", (ev) => {
-    const a = ev.target.closest("a[data-id]"); if (!a) return;
-    const e = events.find(x => x.id === a.dataset.id); if (!e || !e.page) return;
+  // works on timeline entries and on the event titles in the feed
+  function eventAt(t) {
+    const a = t.closest("#timeline a[data-id]");
+    if (a) return { id: a.dataset.id, show: () => a.click() };
+    const h = t.closest(".post h2 a"), post = h && h.closest(".post");
+    if (post) return { id: post.id.slice(3), show: () => post.scrollIntoView({ behavior: "smooth", block: "start" }) };
+    return null;
+  }
+  document.addEventListener("contextmenu", (ev) => {
+    const hit = eventAt(ev.target); if (!hit) return;
+    const e = events.find(x => x.id === hit.id); if (!e || !e.page) return;
     ev.preventDefault();
     const secs = saved.secs || 4, dir = saved.dir || "newer";
     menu.innerHTML = `<p class="ctx-h">${esc(e.name)}<small>${esc(formatRange(e.date_range))}</small></p>
@@ -327,7 +335,7 @@
     menu.querySelector(".ctx-go").onclick = () => { const o = read(); window.open(scrollUrl(e, o.secs, o.dir), "_blank"); hideMenu(); };
     menu.querySelector(".ctx-s").onkeydown = (k) => { if (k.key === "Enter") menu.querySelector(".ctx-go").click(); };
     menu.querySelector(".ctx-open").onclick = () => { location.href = e.page; };
-    menu.querySelector(".ctx-show").onclick = () => { hideMenu(); a.click(); };
+    menu.querySelector(".ctx-show").onclick = () => { hideMenu(); hit.show(); };
   });
   document.addEventListener("mousedown", (ev) => { if (!menu.hidden && !menu.contains(ev.target)) hideMenu(); });
   document.addEventListener("keydown", (ev) => { if (ev.key === "Escape") hideMenu(); });
