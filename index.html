@@ -46,6 +46,7 @@
     </div>
     <div class="side-block timeline-block">
       <p class="side-label">Timeline</p>
+      <p class="side-hint">Right-click an event to scroll through it.</p>
       <ul class="timeline" id="timeline"></ul>
     </div>
   </aside>
@@ -288,6 +289,50 @@
 
   render();
   if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
+
+  /* right-click a timeline event: "Scroll through" opens its page in a new tab with auto-scroll
+     (assets/autoscroll.js), one screen every N seconds, then on through the events in date order */
+  const menu = document.createElement("div");
+  menu.className = "ctx"; menu.hidden = true; menu.setAttribute("role", "menu");
+  document.body.appendChild(menu);
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem("journal.autoscroll") || "{}"); } catch (e) {}
+  const hideMenu = () => { menu.hidden = true; };
+  function scrollUrl(e, secs, dir) {
+    const u = new URL(e.page, location.href);
+    u.searchParams.set("autoscroll", secs); u.searchParams.set("dir", dir);
+    return u.href;
+  }
+  document.getElementById("timeline").addEventListener("contextmenu", (ev) => {
+    const a = ev.target.closest("a[data-id]"); if (!a) return;
+    const e = events.find(x => x.id === a.dataset.id); if (!e || !e.page) return;
+    ev.preventDefault();
+    const secs = saved.secs || 4, dir = saved.dir || "newer";
+    menu.innerHTML = `<p class="ctx-h">${esc(e.name)}<small>${esc(formatRange(e.date_range))}</small></p>
+      <button class="ctx-go" role="menuitem">▶ Scroll through</button>
+      <label class="ctx-row"><span>Seconds per screen</span><input type="number" class="ctx-s" min="1" max="60" step="1" value="${secs}"></label>
+      <label class="ctx-row"><span>Then continue to</span><select class="ctx-d"><option value="newer"${dir === "newer" ? " selected" : ""}>newer events</option><option value="older"${dir === "older" ? " selected" : ""}>earlier events</option></select></label>
+      <hr><button role="menuitem" class="ctx-open">Open event</button>
+      <button role="menuitem" class="ctx-show">Show in the journal</button>`;
+    menu.hidden = false;
+    const r = menu.getBoundingClientRect();
+    menu.style.left = Math.max(8, Math.min(ev.clientX, innerWidth - r.width - 8)) + "px";
+    menu.style.top = Math.max(8, Math.min(ev.clientY, innerHeight - r.height - 8)) + "px";
+    menu.querySelector(".ctx-go").focus();
+    const read = () => {
+      const s = Math.max(1, Math.min(60, parseFloat(menu.querySelector(".ctx-s").value) || 4)), d = menu.querySelector(".ctx-d").value;
+      saved = { secs: s, dir: d }; try { localStorage.setItem("journal.autoscroll", JSON.stringify(saved)); } catch (x) {}
+      return saved;
+    };
+    menu.querySelector(".ctx-go").onclick = () => { const o = read(); window.open(scrollUrl(e, o.secs, o.dir), "_blank"); hideMenu(); };
+    menu.querySelector(".ctx-s").onkeydown = (k) => { if (k.key === "Enter") menu.querySelector(".ctx-go").click(); };
+    menu.querySelector(".ctx-open").onclick = () => { location.href = e.page; };
+    menu.querySelector(".ctx-show").onclick = () => { hideMenu(); a.click(); };
+  });
+  document.addEventListener("mousedown", (ev) => { if (!menu.hidden && !menu.contains(ev.target)) hideMenu(); });
+  document.addEventListener("keydown", (ev) => { if (ev.key === "Escape") hideMenu(); });
+  addEventListener("scroll", () => { if (!menu.hidden && !menu.contains(document.activeElement)) hideMenu(); }, { passive: true });
+  addEventListener("resize", hideMenu);
 })();
 </script>
 </body>

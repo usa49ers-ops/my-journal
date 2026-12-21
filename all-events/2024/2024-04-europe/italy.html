@@ -6,8 +6,10 @@
   Concept: a Dutch railway timetable. The trip is a train line with four parts:
   the hub (index.html) is a split-flap departure board in NS blue and yellow, one
   departure per part, each with its own page (hilversum, trip, amersfoort, italy).
-  On a part's page the cities are stops on a route line, each under a blue
-  station-name board, with photos two to a row.
+  A part's page opens on an overview: the story, then its stops as numbered
+  station cards. Each stop is its own sub-page (<part>.html#<stop id>) with a
+  sticky stop navigator (the line's stations, current one lit), photos two to a
+  row, and previous/next stop cards; the left and right arrow keys walk the line.
   Display type in Red Hat Display, story text in Literata.
   Shared code: europe.css + europe.js; all text from event.json.
 -->
@@ -23,5 +25,6 @@
 <script src="../../../journal.js"></script>
 <script src="../../../assets/event-kit.js"></script>
 <script src="europe.js"></script>
+<script src="../../../assets/autoscroll.js"></script>
 </body>
 </html>

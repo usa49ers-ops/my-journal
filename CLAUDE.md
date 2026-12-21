@@ -38,11 +38,12 @@ Never commit or push in either folder unless asked.
   - `slideshow.html`: a slideshow of random media from every event.
   - `event.html?e=<id>`: a generic gallery for events without their own page.
   - `assets/journal-common.js`: helpers for those three pages (`esc`, `url`, `formatRange`).
+  - `assets/autoscroll.js`: the timeline's right-click "Scroll through" mode. **Every event page (each designed `index.html`, each extra section page, and `event.html`) must load it** with `<script src="../../../assets/autoscroll.js"></script>` before `</body>`. It does nothing unless the URL has `?autoscroll=<seconds>`.
 - **Designed event pages** (`all-events/<yyyy>/<event>/index.html`) load `../../../journal.js` and `../../../assets/event-kit.js`.
   - `EventKit.init()` finds the page's event from its folder name and returns `K`. `K` provides `e`, `chapters` (each with `.items`), `order`, `src()`, `esc()`, `ratio()`, `paras`, `prev`, `next`, `home` and `chipLinks()`.
   - `EventKit.lightbox(K, {accent, font, titleFont, bg, radius})` opens any element with `data-k="<index in K.order>"`.
   - `EventKit.reveal()` animates `.reveal` elements as they scroll into view.
-  - All captions and text come from `event.json`, so edit the JSON and rebuild rather than editing the HTML. Optional fields used by these pages: `hero`, `chapters [{id,title,time,text}]`, per-media `chapter`, `time`, `w`, `h`, `poster`, `location`, and `closing`. A multi-page event (e.g. `2024/2024-04-europe`) adds `sections [{id,title,page,…}]`, and its chapters carry a `section`; each section has its own HTML page in the event folder.
+  - All captions and text come from `event.json`, so edit the JSON and rebuild rather than editing the HTML. Optional fields used by these pages: `hero`, `chapters [{id,title,time,text}]`, per-media `chapter`, `time`, `w`, `h`, `poster`, `location`, and `closing`. A multi-page event (e.g. `2024/2024-04-europe`) adds `sections [{id,title,page,…}]`, and its chapters carry a `section`; each section has its own HTML page in the event folder, and each chapter in it is a sub-page at `<page>.html#<chapter id>` (optional chapter `cover` sets its overview card photo).
 - **Master-page card options:** `cover` and `cover_focus` (a CSS object-position) control the card image. `"collage": false` on a photo keeps it out of the jigsaw and the slideshow.
 - **Profile:** `profile/profile.json` and `profile/subhash.jpg` hold the title, tagline, photo and the optional fixed jigsaw (`collage_source: "profile"`).
 

@@ -24,6 +24,8 @@ h1,h2,h3,.sig{font-family:"Red Hat Display",system-ui,sans-serif;margin:0;line-h
 .line a span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:var(--b);padding-right:10px;color:rgba(255,255,255,.8)}
 .line a.on i{background:var(--y);border-color:var(--y);box-shadow:0 0 0 4px rgba(255,201,23,.3)}
 .line a.on span{color:var(--y)}
+.strip .homeb{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--y);color:var(--b);transition:transform .2s,box-shadow .2s}
+.strip .homeb:hover,.strip .homeb:focus-visible{transform:scale(1.08);box-shadow:0 0 0 4px rgba(255,201,23,.35)}
 
 /* yellow header */
 .top{background:var(--y);color:var(--b);padding:64px 0 54px;position:relative;overflow:hidden}
@@ -67,12 +69,7 @@ h1,h2,h3,.sig{font-family:"Red Hat Display",system-ui,sans-serif;margin:0;line-h
 .story h3{font-weight:800;font-size:25px;color:var(--b);margin:44px 0 16px;padding-top:16px;border-top:4px solid var(--y);display:inline-block}
 
 /* city stops */
-.stops{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:0 0 50px}
-.stops a{font:700 14px/1 "Red Hat Display",sans-serif;text-decoration:none;color:var(--b);border:2px solid var(--b);border-radius:999px;padding:9px 16px}
-.stops a:hover{background:var(--b);color:#fff}
-.stop{position:relative;padding:0 0 30px 46px;scroll-margin-top:70px}
 .stop::before{content:"";position:absolute;left:12px;top:14px;bottom:0;width:6px;background:var(--b);border-radius:3px}
-.stop:last-of-type::before{bottom:60px}
 .stop::after{content:"";position:absolute;left:3px;top:10px;width:24px;height:24px;border-radius:50%;background:var(--y);border:5px solid var(--b)}
 .sig{display:inline-flex;align-items:center;gap:16px;background:var(--b);color:#fff;font-weight:700;font-size:clamp(28px,4vw,44px);padding:12px 22px 14px;border-radius:6px;border:3px solid #fff;outline:2px solid var(--b)}
 .sig small{font:700 14px/1 "Red Hat Display",sans-serif;color:var(--b);background:var(--y);padding:7px 10px;border-radius:4px;letter-spacing:.04em}
@@ -87,6 +84,61 @@ h1,h2,h3,.sig{font-family:"Red Hat Display",system-ui,sans-serif;margin:0;line-h
 .ph figcaption{font-size:15px;line-height:1.5;color:#3d4559;padding:12px 4px 0}
 .ph figcaption b{display:block;font:700 17px/1.25 "Red Hat Display",sans-serif;color:var(--b);margin-bottom:3px}
 .ph figcaption span{display:inline-block;margin-top:6px;font:700 12px/1 "Red Hat Display",sans-serif;letter-spacing:.06em;color:var(--mut);text-transform:uppercase}
+
+/* section overview: the stops as station cards */
+.map{margin:70px 0 0}
+.maph{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:4px solid var(--b);padding-bottom:12px;margin-bottom:28px}
+.maph span{font-weight:900;font-size:clamp(28px,4vw,40px);color:var(--b)}
+.maph small{font:700 13px/1 "Red Hat Display",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:26px}
+.card{display:flex;flex-direction:column;height:100%;background:#fff;border-radius:12px;overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:0 2px 0 var(--line),0 10px 24px rgba(27,35,51,.08);transition:transform .25s,box-shadow .25s}
+.card:hover,.card:focus-visible{transform:translateY(-4px);box-shadow:0 2px 0 var(--b),0 18px 34px rgba(0,48,130,.18)}
+.card .th{position:relative;display:block;aspect-ratio:4/3;background:#e9e3d6;overflow:hidden}
+.card .th img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .th img{transform:scale(1.04)}
+.card .th i{position:absolute;left:12px;top:12px;width:40px;height:40px;border-radius:8px;background:var(--b);color:#fff;border:2px solid #fff;display:grid;place-items:center;font:900 19px/1 "Red Hat Display",sans-serif;font-style:normal}
+.cb{display:flex;flex-direction:column;gap:6px;padding:16px 18px 20px}
+.cb b{font:800 20px/1.2 "Red Hat Display",sans-serif;color:var(--b)}
+.cb em{font:700 12px/1.3 "Red Hat Display",sans-serif;font-style:normal;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.cb .ct{font-size:15px;line-height:1.55;color:#3d4559;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+
+/* the sticky stop navigator */
+.subnav{position:sticky;top:54px;z-index:25;background:rgba(251,248,241,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.subnav .wrap{display:flex;align-items:center;gap:8px}
+.rail{flex:1;display:flex;overflow-x:auto;scroll-behavior:smooth;scrollbar-width:none;min-width:0}
+.rail::-webkit-scrollbar{display:none}
+.rail a{position:relative;flex:none;display:flex;flex-direction:column;align-items:center;gap:6px;width:112px;padding:10px 4px 9px;text-decoration:none;color:var(--mut);font:700 13px/1.2 "Red Hat Display",sans-serif;text-align:center}
+.rail a::before{content:"";position:absolute;left:0;right:0;top:24px;height:3px;background:var(--b);opacity:.25}
+.rail a:first-child::before{left:50%}.rail a:last-child::before{right:50%}
+.rail i{position:relative;width:30px;height:30px;border-radius:50%;background:#fff;border:3px solid var(--b);color:var(--b);display:grid;place-items:center;font:900 12px/1 "Red Hat Display",sans-serif;font-style:normal;transition:transform .2s}
+.rail span{display:block;max-width:104px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rail small{display:block;font-weight:600;font-size:11px;opacity:.75;margin-top:2px}
+.rail a:hover i{transform:scale(1.12)}
+.rail a:hover{color:var(--b)}
+.rail a.on{color:var(--b)}
+.rail a.on i{background:var(--y);border-color:var(--b);box-shadow:0 0 0 4px rgba(255,201,23,.45);transform:scale(1.12)}
+.subnav .arrow{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--b);color:#fff;text-decoration:none;font:700 22px/1 "Red Hat Display",sans-serif}
+.subnav .arrow[aria-disabled="true"]{opacity:.25;pointer-events:none}
+
+/* a stop's own page */
+.subnav+main>.home:first-child{margin-top:36px}
+.top.sm{padding:40px 0 38px}
+.top.sm h1{font-size:clamp(34px,5.4vw,68px);margin:14px 0 8px}
+.top.sm .sub{font-size:16px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.top .kick a{color:var(--b)}
+.top .kick a.spoor{color:#fff;text-decoration:none;width:38px;height:38px;font-size:19px}
+.stop.one{padding:40px 0 0}
+.stop.one::before,.stop.one::after{display:none}
+.pns{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:30px 0 0;padding-top:30px;border-top:4px solid var(--b)}
+.pn{display:flex;align-items:center;gap:16px;background:#fff;border-radius:12px;padding:12px;text-decoration:none;color:var(--ink);box-shadow:0 2px 0 var(--line),0 10px 24px rgba(27,35,51,.08);transition:transform .25s}
+.pn:hover,.pn:focus-visible{transform:translateY(-3px)}
+.pn.next{flex-direction:row-reverse;text-align:right;grid-column:2}
+.pn .th{flex:none;width:110px;aspect-ratio:4/3;border-radius:8px;overflow:hidden;background:#e9e3d6}
+.pn .th img{width:100%;height:100%;object-fit:cover}
+.pn .th.part{display:grid;place-items:center;background:var(--b);color:#fff;font:900 34px/1 "Red Hat Display",sans-serif}
+.pn small{display:block;font:700 12px/1.2 "Red Hat Display",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.pn b{display:block;font:800 18px/1.25 "Red Hat Display",sans-serif;color:var(--b);margin:4px 0 2px}
+.pn em{font:600 13px/1 "Red Hat Display",sans-serif;font-style:normal;color:var(--mut)}
 
 .soon{max-width:680px;margin:70px auto;text-align:center;background:#fff;border:2px dashed var(--line);border-radius:14px;padding:44px 28px}
 .soon h2{font-weight:800;font-size:28px;color:var(--b);margin-bottom:10px}
@@ -122,4 +174,11 @@ h1,h2,h3,.sig{font-family:"Red Hat Display",system-ui,sans-serif;margin:0;line-h
   .row .ph{flex:none!important;width:100%}
   .row.solo{max-width:none}
   .sig{font-size:26px;padding:10px 14px;gap:10px}
+  .cards{grid-template-columns:1fr;gap:20px}
+  .subnav .wrap{padding:0 6px;gap:4px}
+  .subnav .arrow{width:30px;height:30px;font-size:19px}
+  .rail a{width:86px}.rail span{max-width:80px}
+  .pns{grid-template-columns:1fr;gap:14px}
+  .pn.next{grid-column:auto}
+  .pn .th{width:84px}
 }

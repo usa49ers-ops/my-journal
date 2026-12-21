@@ -112,6 +112,21 @@ select.search { appearance: none; background-image: linear-gradient(45deg, trans
 .timeline a small { display: block; color: var(--muted); font-size: 12px; }
 .timeline a:hover { border-left-color: var(--accent); background: rgba(181, 86, 43, .05); }
 .timeline a.active { border-left-color: var(--accent); background: var(--accent-soft); }
+.side-hint { font-size: 12px; color: var(--muted); margin: -6px 0 10px; }
+
+/* right-click menu on timeline events */
+.ctx { position: fixed; z-index: 1000; width: 250px; background: var(--card, #fff); border-radius: 12px; box-shadow: 0 14px 40px rgba(42, 36, 32, .22), 0 0 0 1px rgba(42, 36, 32, .08); padding: 8px; font-size: 14px; }
+.ctx[hidden] { display: none; }
+.ctx-h { margin: 4px 8px 8px; font: 600 15px/1.25 var(--serif); }
+.ctx-h small { display: block; font: 12px/1.4 var(--sans); color: var(--muted); margin-top: 2px; }
+.ctx button { display: block; width: 100%; text-align: left; font: inherit; color: var(--ink); background: none; border: 0; border-radius: 8px; padding: 8px; cursor: pointer; }
+.ctx button:hover, .ctx button:focus-visible { background: var(--accent-soft); outline: none; }
+.ctx .ctx-go { background: var(--accent); color: #fff; font-weight: 600; margin-bottom: 6px; }
+.ctx .ctx-go:hover, .ctx .ctx-go:focus-visible { background: var(--accent); filter: brightness(1.08); }
+.ctx-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 4px 8px; color: var(--muted); font-size: 13px; }
+.ctx-row input, .ctx-row select { font: inherit; color: var(--ink); border: 1px solid rgba(42, 36, 32, .2); border-radius: 6px; padding: 4px 6px; background: #fff; }
+.ctx-row input { width: 56px; text-align: center; }
+.ctx hr { border: 0; border-top: 1px solid rgba(42, 36, 32, .1); margin: 6px 0; }
 
 /* ---------- posts ---------- */
 .feed-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 20px; color: var(--muted); font-size: 14px; }
