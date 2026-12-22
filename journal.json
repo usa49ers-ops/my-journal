@@ -1,11 +1,23 @@
 {
-  "generated": "2026-12-22T10:30:27",
+  "generated": "2026-12-22T14:36:59",
   "profile": {
     "name": "Subhash",
     "title": "Subhash's Journal",
     "tagline": "Places, people and moments worth remembering.",
     "photo": "profile/subhash.jpg",
     "collage": [
+      {
+        "file": "all-events/2026/2026-11-thanksgiving/images/photo-02.jpg",
+        "title": "Neil and Neha join in",
+        "subtitle": "Thanksgiving · Nov 2026",
+        "w": 934,
+        "h": 2000,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-11-thanksgiving"
+      },
       {
         "file": "all-events/2026/2026-06-hike-with-the-intuit-data-team/images/photo-02.jpg",
         "title": "Closer to the cliffs",
@@ -19,47 +31,23 @@
         "event": "2026-06-hike-with-the-intuit-data-team"
       },
       {
-        "file": "all-events/2017/2017-10-diwali-at-rajeshs-home/images/photo-08.jpg",
-        "title": "Sparks fly",
-        "subtitle": "Diwali at Rajesh's Home · Oct 2017",
-        "w": 1325,
-        "h": 2000,
+        "file": "all-events/2020/2020-02-being-a-mentor-for-tye/images/photo-02.jpg",
+        "title": "At the whiteboard",
+        "subtitle": "Being a Mentor for TYE (TiE Young Entrepreneurs) · Feb 2020",
+        "w": 1024,
+        "h": 498,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2017-10-diwali-at-rajeshs-home"
+        "event": "2020-02-being-a-mentor-for-tye"
       },
       {
-        "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-22.jpg",
-        "title": "Sky first",
-        "subtitle": "The Ultimate Jigsaw Showdown · May 2020",
-        "w": 2000,
-        "h": 1125,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2020-05-the-ultimate-jigsaw-showdown"
-      },
-      {
-        "file": "all-events/2026/2026-09-camping-with-vijay-and-prasadee/images/photo-04.jpg",
-        "title": "Out in the golden hills",
-        "subtitle": "Camping with Vijay and Prasadee · Sep 2026",
-        "w": 1600,
-        "h": 900,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-09-camping-with-vijay-and-prasadee"
-      },
-      {
-        "file": "all-events/2025/2025-11-787-deodar-housewarming/images/photo-30.jpg",
-        "title": "Snowy at the door",
+        "file": "all-events/2025/2025-11-787-deodar-housewarming/images/photo-27.jpg",
+        "title": "787 Deodar",
         "subtitle": "787 Deodar Housewarming · Nov 2025",
-        "w": 1012,
-        "h": 1800,
+        "w": 1280,
+        "h": 696,
         "focus": [
           0.5,
           0.4
@@ -67,40 +55,52 @@
         "event": "2025-11-787-deodar-housewarming"
       },
       {
-        "file": "all-events/2026/2026-05-mochas-entry-into-our-life/images/photo-10.jpg",
-        "title": "Taking a break",
-        "subtitle": "Mocha's Entry into Our Life · May 2026",
-        "w": 900,
-        "h": 1600,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-05-mochas-entry-into-our-life"
-      },
-      {
-        "file": "all-events/2025/2025-12-new-year-2026/images/photo-11.jpg",
-        "title": "Carnival",
-        "subtitle": "New Year 2026 · Dec 2025",
-        "w": 900,
-        "h": 1600,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2025-12-new-year-2026"
-      },
-      {
-        "file": "all-events/1991/1991-01-life-at-alpha-systems/images/photo-07.jpg",
-        "title": "With Viswanath sir in Chennai",
-        "subtitle": "Life at Alpha Systems · Jan 1991",
+        "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-24.jpg",
+        "title": "The boys",
+        "subtitle": "Karthik and Christine Wedding · Jun 2017",
         "w": 2000,
-        "h": 1410,
+        "h": 1500,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "1991-01-life-at-alpha-systems"
+        "event": "2017-06-karthik-and-christine-wedding"
+      },
+      {
+        "file": "all-events/2026/2026-11-subhash-58th-birthday/images/photo-01.jpg",
+        "title": "The sun meets the Pacific",
+        "subtitle": "Subhash's 58th Birthday · Nov 2026",
+        "w": 0,
+        "h": 0,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-11-subhash-58th-birthday"
+      },
+      {
+        "file": "all-events/2026/2026-05-nehas-high-school-graduation/images/photo-02.jpg",
+        "title": "The senior wall",
+        "subtitle": "Neha's High School Graduation · May 2026",
+        "w": 1600,
+        "h": 1200,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-05-nehas-high-school-graduation"
+      },
+      {
+        "file": "all-events/2020/2020-12-goa-with-friends/images/photo-31.jpg",
+        "title": "An amazing place",
+        "subtitle": "Goa with Friends · Dec 2020",
+        "w": 1500,
+        "h": 2000,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2020-12-goa-with-friends"
       }
     ]
   },
@@ -6917,8 +6917,8 @@
       "cover": "all-events/2024/2024-04-europe/images/photo-49.jpg",
       "cover_focus": "55% 42%",
       "page": "all-events/2024/2024-04-europe/index.html",
-      "photo_count": 1170,
-      "video_count": 114,
+      "photo_count": 1326,
+      "video_count": 128,
       "media": [
         {
           "file": "all-events/2024/2024-04-europe/images/photo-01.jpg",
@@ -21148,13 +21148,1897 @@
         {
           "file": "all-events/2024/2024-04-europe/images/photo-1170.jpg",
           "type": "photo",
-          "title": "Goodbye, Switzerland",
-          "description": "Subhash at Gelfingen station early the next morning, leaving Switzerland.",
+          "title": "Off at dawn",
+          "description": "Subhash at Gelfingen station early the next morning, off to Montreux for the GoldenPass Express.",
           "chapter": "lucerne2",
           "time": "May 26, 6:41 AM",
           "w": 1500,
           "h": 2000,
           "location": "Gelfingen, Lucerne, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1171.jpg",
+          "type": "photo",
+          "title": "Dawn at Gelfingen",
+          "description": "The empty platform at Gelfingen at first light, before the long day of trains.",
+          "chapter": "goldenpass1",
+          "time": "May 26, 6:39 AM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Gelfingen, Lucerne, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1172.jpg",
+          "type": "photo",
+          "title": "Changing in Lucerne",
+          "description": "The yellow departures poster at Lucerne: the 8:00 to Geneva Airport via Bern, our train towards Lausanne and Montreux.",
+          "chapter": "goldenpass1",
+          "time": "May 26, 7:50 AM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Lucerne station, Lucerne, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1173.jpg",
+          "type": "photo",
+          "title": "A seated writer",
+          "description": "A bronze of a man in an armchair in the gardens by the Montreux Palace, thought to be Vladimir Nabokov, who lived in the hotel.",
+          "chapter": "goldenpass1",
+          "time": "May 26, 12:03 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Lakeside gardens, Montreux, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1174.jpg",
+          "type": "photo",
+          "title": "Hugging Santana",
+          "description": "Anitha with the bronze of Carlos Santana by Marco Zeno, one of the jazz legends in the lakeside gardens.",
+          "chapter": "goldenpass1",
+          "time": "May 26, 12:04 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Lakeside gardens, Montreux, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1175.jpg",
+          "type": "photo",
+          "title": "With B.B. King",
+          "description": "Subhash with the bronze of B.B. King and his guitar, by Marco Zeno.",
+          "chapter": "goldenpass1",
+          "time": "May 26, 12:06 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Lakeside gardens, Montreux, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1176.jpg",
+          "type": "photo",
+          "title": "Ray Charles at the piano",
+          "description": "Subhash cheering on the bronze of Ray Charles at the keyboard.",
+          "chapter": "goldenpass1",
+          "time": "May 26, 12:06 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Lakeside gardens, Montreux, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1177.jpg",
+          "type": "photo",
+          "title": "The Queen of Soul",
+          "description": "The bronze of Aretha Franklin, arm raised mid-song, with the lake behind.",
+          "chapter": "goldenpass1",
+          "time": "May 26, 12:07 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Lakeside gardens, Montreux, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1178.jpg",
+          "type": "photo",
+          "title": "On the rocks",
+          "description": "Subhash on the rocks at the edge of Lake Geneva.",
+          "chapter": "goldenpass1",
+          "time": "May 26, 12:10 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Lake Geneva shore, Montreux, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1179.jpg",
+          "type": "photo",
+          "title": "Lake Geneva",
+          "description": "The lake and the mountains of the French side under a grey sky.",
+          "chapter": "goldenpass1",
+          "time": "May 26, 12:13 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Lake Geneva shore, Montreux, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1180.jpg",
+          "type": "photo",
+          "title": "Taking it easy",
+          "description": "Subhash stretched out on the lakeside rocks.",
+          "chapter": "goldenpass1",
+          "time": "May 26, 12:16 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Lake Geneva shore, Montreux, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1181.jpg",
+          "type": "photo",
+          "title": "Freddie Mercury",
+          "description": "The statue of Freddie Mercury on the lakefront, fist in the air.",
+          "chapter": "goldenpass1",
+          "time": "May 26, 12:23 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Place du Marché, Montreux, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1182.jpg",
+          "type": "photo",
+          "title": "With Freddie",
+          "description": "Subhash at the foot of the Freddie Mercury statue.",
+          "chapter": "goldenpass1",
+          "time": "May 26, 12:24 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Place du Marché, Montreux, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1183.jpg",
+          "type": "photo",
+          "title": "Anitha by the lake",
+          "description": "Anitha on the curved wooden bench at the water's edge.",
+          "chapter": "goldenpass1",
+          "time": "May 26, 12:28 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Lake Geneva shore, Montreux, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1184.jpg",
+          "type": "photo",
+          "title": "Together by the lake",
+          "description": "Anitha and Subhash on the lakeside bench, with the lake behind.",
+          "chapter": "goldenpass1",
+          "time": "May 26, 12:29 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Lake Geneva shore, Montreux, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1185.jpg",
+          "type": "photo",
+          "title": "Bench friends",
+          "description": "Anitha squeezing in beside a bronze of two friends on a bench.",
+          "chapter": "goldenpass1",
+          "time": "May 26, 12:40 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Lake Geneva shore, Montreux, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1186.jpg",
+          "type": "photo",
+          "title": "On the jetty",
+          "description": "Anitha on a little jetty, with a boat and the town on the hillside behind.",
+          "chapter": "goldenpass1",
+          "time": "May 26, 12:45 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Lake Geneva shore, Montreux, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1187.jpg",
+          "type": "photo",
+          "title": "Out on the water",
+          "description": "Subhash at the end of the jetty.",
+          "chapter": "goldenpass1",
+          "time": "May 26, 12:47 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Lake Geneva shore, Montreux, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1188.jpg",
+          "type": "photo",
+          "title": "Snow across the lake",
+          "description": "Subhash with snowy peaks across the lake.",
+          "chapter": "goldenpass1",
+          "time": "May 26, 12:48 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Lake Geneva shore, Montreux, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1189.jpg",
+          "type": "photo",
+          "title": "The Montreux waterfront",
+          "description": "Subhash with the hotels of Montreux climbing the hill behind.",
+          "chapter": "goldenpass1",
+          "time": "May 26, 12:48 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Lake Geneva shore, Montreux, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/videos/video-115.mp4",
+          "type": "video",
+          "title": "The accordion man",
+          "description": "A busker playing the accordion on the lakeside walk.",
+          "chapter": "goldenpass1",
+          "time": "May 26, 12:48 PM",
+          "w": 720,
+          "h": 1280,
+          "poster": "all-events/2024/2024-04-europe/images/video-115-poster.jpg",
+          "location": "Lake Geneva shore, Montreux, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1190.jpg",
+          "type": "photo",
+          "title": "In the frame",
+          "description": "Subhash beside a sculpture in a boat, framed against the lake.",
+          "chapter": "goldenpass1",
+          "time": "May 26, 1:04 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Territet, Montreux, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1191.jpg",
+          "type": "photo",
+          "title": "Riviera roses",
+          "description": "Orange roses along the lakeside walk.",
+          "chapter": "goldenpass1",
+          "time": "May 26, 1:08 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Lake Geneva shore, Montreux, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1192.jpg",
+          "type": "photo",
+          "title": "The Eden Palace",
+          "description": "The Belle Époque front of the Eden Palace au Lac.",
+          "chapter": "goldenpass1",
+          "time": "May 26, 1:17 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Lake Geneva shore, Montreux, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1193.jpg",
+          "type": "photo",
+          "title": "Fountains",
+          "description": "Fountains jumping out of the pavement at the market square.",
+          "chapter": "goldenpass1",
+          "time": "May 26, 1:44 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Place du Marché, Montreux, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1194.jpg",
+          "type": "photo",
+          "title": "Montreux to Interlaken",
+          "description": "A GoldenPass Express poster at Montreux station: a direct link in 3 h 15.",
+          "chapter": "goldenpass2",
+          "time": "May 26, 1:54 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Montreux station, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1195.jpg",
+          "type": "photo",
+          "title": "The line on the wall",
+          "description": "A painted map of the Golden Pass route over the platform, from Montreux to Lucerne.",
+          "chapter": "goldenpass2",
+          "time": "May 26, 2:11 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Montreux station, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1196.jpg",
+          "type": "photo",
+          "title": "A sleepy dog",
+          "description": "A sleepy dog gets a pat on the platform, beside a blue-and-cream Belle Époque coach.",
+          "chapter": "goldenpass2",
+          "time": "May 26, 2:11 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Montreux station, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1197.jpg",
+          "type": "photo",
+          "title": "Our train",
+          "description": "The GoldenPass Express waiting at Montreux, all big panoramic windows.",
+          "chapter": "goldenpass2",
+          "time": "May 26, 2:23 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Montreux station, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1198.jpg",
+          "type": "photo",
+          "title": "Climbing away",
+          "description": "Lake Geneva dropping away below as the train climbs out of Montreux.",
+          "chapter": "goldenpass2",
+          "time": "May 26, 2:43 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Above Montreux, on the GoldenPass line, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1199.jpg",
+          "type": "photo",
+          "title": "The lake from above",
+          "description": "Lake Geneva and the Alps from the train, high above Montreux.",
+          "chapter": "goldenpass2",
+          "time": "May 26, 2:43 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Above Montreux, on the GoldenPass line, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1200.jpg",
+          "type": "photo",
+          "title": "Over the rooftops",
+          "description": "Looking down over the rooftops of the Riviera to the lake.",
+          "chapter": "goldenpass2",
+          "time": "May 26, 2:44 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Above Montreux, on the GoldenPass line, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1201.jpg",
+          "type": "photo",
+          "title": "Cheers!",
+          "description": "Subhash holding up a bottle of wine at his seat on the train.",
+          "chapter": "goldenpass2",
+          "time": "May 26, 2:48 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Above Montreux, on the GoldenPass line, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1202.jpg",
+          "type": "photo",
+          "title": "Window seat",
+          "description": "Subhash at his window seat, sunglasses on.",
+          "chapter": "goldenpass2",
+          "time": "May 26, 2:59 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Above Montreux, on the GoldenPass line, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1203.jpg",
+          "type": "photo",
+          "title": "The last look at the lake",
+          "description": "The hills above the lake, the last look at Lake Geneva.",
+          "chapter": "goldenpass2",
+          "time": "May 26, 2:59 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Above Montreux, on the GoldenPass line, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1204.jpg",
+          "type": "photo",
+          "title": "Villages on the slope",
+          "description": "Villages and woods on the slopes above the lake.",
+          "chapter": "goldenpass2",
+          "time": "May 26, 2:59 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Above Montreux, on the GoldenPass line, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1205.jpg",
+          "type": "photo",
+          "title": "Into the mountains",
+          "description": "Green ridges and a rocky peak as the line turns into the mountains.",
+          "chapter": "goldenpass2",
+          "time": "May 26, 3:00 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Above Montreux, on the GoldenPass line, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1206.jpg",
+          "type": "photo",
+          "title": "Through the trees",
+          "description": "A glimpse of the valley through the trees.",
+          "chapter": "goldenpass2",
+          "time": "May 26, 3:00 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Above Montreux, on the GoldenPass line, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/videos/video-116.mp4",
+          "type": "video",
+          "title": "Up through the forest",
+          "description": "The train climbing through forest and pasture above Montreux.",
+          "chapter": "goldenpass2",
+          "time": "May 26, 3:10 PM",
+          "w": 720,
+          "h": 1280,
+          "poster": "all-events/2024/2024-04-europe/images/video-116-poster.jpg",
+          "location": "Near Les Avants, on the GoldenPass line, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1207.jpg",
+          "type": "photo",
+          "title": "High pastures",
+          "description": "A high green pasture and its chalet, past Les Avants.",
+          "chapter": "goldenpass2",
+          "time": "May 26, 3:12 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Near Les Avants, on the GoldenPass line, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1208.jpg",
+          "type": "photo",
+          "title": "A wooded hill",
+          "description": "A wooded hill under a sky full of clouds.",
+          "chapter": "goldenpass2",
+          "time": "May 26, 3:12 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Near Les Avants, on the GoldenPass line, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1209.jpg",
+          "type": "photo",
+          "title": "A green lake",
+          "description": "A milky green reservoir on the Sarine.",
+          "chapter": "goldenpass2",
+          "time": "May 26, 3:29 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Near Rossinière, Pays-d'Enhaut, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1210.jpg",
+          "type": "photo",
+          "title": "The valley floor",
+          "description": "Bright meadows on the valley floor.",
+          "chapter": "goldenpass2",
+          "time": "May 26, 3:30 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Near Rossinière, Pays-d'Enhaut, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1211.jpg",
+          "type": "photo",
+          "title": "A country lane",
+          "description": "A lane running across the meadows to the mountains.",
+          "chapter": "goldenpass2",
+          "time": "May 26, 3:30 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Near Rossinière, Pays-d'Enhaut, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1212.jpg",
+          "type": "photo",
+          "title": "Green, green, green",
+          "description": "Meadows and forest under a big sky.",
+          "chapter": "goldenpass2",
+          "time": "May 26, 3:34 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Near Rossinière, Pays-d'Enhaut, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/videos/video-117.mp4",
+          "type": "video",
+          "title": "Rolling meadows",
+          "description": "Meadows and chalets rolling past the window.",
+          "chapter": "goldenpass2",
+          "time": "May 26, 3:34 PM",
+          "w": 1280,
+          "h": 720,
+          "poster": "all-events/2024/2024-04-europe/images/video-117-poster.jpg",
+          "location": "Near Rossinière, Pays-d'Enhaut, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1213.jpg",
+          "type": "photo",
+          "title": "Château-d'Œx",
+          "description": "The wooden chalets of Château-d'Œx, the village of hot-air balloons.",
+          "chapter": "goldenpass2",
+          "time": "May 26, 3:39 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Château-d'Œx, Pays-d'Enhaut, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1214.jpg",
+          "type": "photo",
+          "title": "Jagged peaks",
+          "description": "Jagged limestone peaks above the Pays-d'Enhaut.",
+          "chapter": "goldenpass2",
+          "time": "May 26, 3:40 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Château-d'Œx, Pays-d'Enhaut, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/videos/video-118.mp4",
+          "type": "video",
+          "title": "The Pays-d'Enhaut",
+          "description": "Racing past meadows, with the jagged peaks above.",
+          "chapter": "goldenpass2",
+          "time": "May 26, 3:43 PM",
+          "w": 1280,
+          "h": 720,
+          "poster": "all-events/2024/2024-04-europe/images/video-118-poster.jpg",
+          "location": "Château-d'Œx, Pays-d'Enhaut, Vaud, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1215.jpg",
+          "type": "photo",
+          "title": "Down into the Simmental",
+          "description": "Villages, pastures and rocky peaks near Zweisimmen, where the train changes gauge.",
+          "chapter": "goldenpass3",
+          "time": "May 26, 4:25 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Near Zweisimmen, Simmental, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/videos/video-119.mp4",
+          "type": "video",
+          "title": "The Simmental",
+          "description": "Farms and steep green slopes in the Simmental, now on standard-gauge track.",
+          "chapter": "goldenpass3",
+          "time": "May 26, 5:01 PM",
+          "w": 1280,
+          "h": 720,
+          "poster": "all-events/2024/2024-04-europe/images/video-119-poster.jpg",
+          "location": "Lower Simmental, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/videos/video-120.mp4",
+          "type": "video",
+          "title": "Along Lake Thun",
+          "description": "The train running along the shore of Lake Thun.",
+          "chapter": "goldenpass3",
+          "time": "May 26, 5:30 PM",
+          "w": 1280,
+          "h": 720,
+          "poster": "all-events/2024/2024-04-europe/images/video-120-poster.jpg",
+          "location": "Lake Thun, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1216.jpg",
+          "type": "photo",
+          "title": "The Höhematte",
+          "description": "The great meadow in the middle of Interlaken, with the mountains behind.",
+          "chapter": "goldenpass3",
+          "time": "May 26, 7:54 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Höhematte, Interlaken, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1217.jpg",
+          "type": "photo",
+          "title": "Anitha on the meadow",
+          "description": "Anitha on the Höhematte in the evening.",
+          "chapter": "goldenpass3",
+          "time": "May 26, 7:59 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Höhematte, Interlaken, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1218.jpg",
+          "type": "photo",
+          "title": "Below the peaks",
+          "description": "Anitha on the Höhematte, with the snowy Jungfrau peeking out between the hills.",
+          "chapter": "goldenpass3",
+          "time": "May 26, 7:59 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Höhematte, Interlaken, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/videos/video-121.mp4",
+          "type": "video",
+          "title": "The Kursaal",
+          "description": "Walking up through the gardens to the Kursaal in Interlaken.",
+          "chapter": "goldenpass3",
+          "time": "May 26, 8:01 PM",
+          "w": 720,
+          "h": 1280,
+          "poster": "all-events/2024/2024-04-europe/images/video-121-poster.jpg",
+          "location": "Kursaal gardens, Interlaken, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1219.jpg",
+          "type": "photo",
+          "title": "Yash Chopra",
+          "description": "The statue of the Bollywood director Yash Chopra with his film camera, \"Ambassador of Interlaken\".",
+          "chapter": "goldenpass3",
+          "time": "May 26, 8:02 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Kursaal gardens, Interlaken, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1220.jpg",
+          "type": "photo",
+          "title": "At the Kursaal",
+          "description": "Subhash by the flower beds in front of the Kursaal.",
+          "chapter": "goldenpass3",
+          "time": "May 26, 8:03 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Kursaal gardens, Interlaken, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1221.jpg",
+          "type": "photo",
+          "title": "Höheweg",
+          "description": "The tree-lined Höheweg in the evening.",
+          "chapter": "goldenpass3",
+          "time": "May 26, 8:21 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Höheweg, Interlaken, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1222.jpg",
+          "type": "photo",
+          "title": "Grindelwald",
+          "description": "Off the train at Grindelwald station.",
+          "chapter": "interlaken1",
+          "time": "May 27, 11:14 AM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Grindelwald station, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1223.jpg",
+          "type": "photo",
+          "title": "The map of the valley",
+          "description": "A big panorama map of the Grindelwald valley and its trails.",
+          "chapter": "interlaken1",
+          "time": "May 27, 11:24 AM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1224.jpg",
+          "type": "photo",
+          "title": "Selfie with the snow",
+          "description": "Subhash and Anitha with the snowy peaks behind.",
+          "chapter": "interlaken1",
+          "time": "May 27, 11:25 AM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1225.jpg",
+          "type": "photo",
+          "title": "Anitha in Grindelwald",
+          "description": "Anitha at a wall above the valley.",
+          "chapter": "interlaken1",
+          "time": "May 27, 11:25 AM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1226.jpg",
+          "type": "photo",
+          "title": "Head of the valley",
+          "description": "Grey cloud over the great rock walls and snow at the head of the valley.",
+          "chapter": "interlaken1",
+          "time": "May 27, 11:34 AM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1227.jpg",
+          "type": "photo",
+          "title": "Together under the peaks",
+          "description": "Subhash and Anitha with chalets and mountains behind.",
+          "chapter": "interlaken1",
+          "time": "May 27, 11:35 AM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1228.jpg",
+          "type": "photo",
+          "title": "A rest on the wall",
+          "description": "Anitha sitting on a low wall in the village.",
+          "chapter": "interlaken1",
+          "time": "May 27, 11:37 AM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1229.jpg",
+          "type": "photo",
+          "title": "Cows on the pasture",
+          "description": "Cows grazing on a green pasture above the village.",
+          "chapter": "interlaken1",
+          "time": "May 27, 11:52 AM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Trail to the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/videos/video-122.mp4",
+          "type": "video",
+          "title": "Hello, cows",
+          "description": "Cows on the pasture by the path, one of them coming over to say hello.",
+          "chapter": "interlaken1",
+          "time": "May 27, 11:56 AM",
+          "w": 720,
+          "h": 1280,
+          "poster": "all-events/2024/2024-04-europe/images/video-122-poster.jpg",
+          "location": "Trail to the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1230.jpg",
+          "type": "photo",
+          "title": "A drink from the trough",
+          "description": "Anitha drinking cold water from a wooden village fountain.",
+          "chapter": "interlaken1",
+          "time": "May 27, 11:58 AM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Trail to the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1231.jpg",
+          "type": "photo",
+          "title": "15 minutes to go",
+          "description": "A trail sign for the Marmorbruch mountain inn: 15 minutes, walkers only.",
+          "chapter": "interlaken1",
+          "time": "May 27, 11:59 AM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Trail to the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1232.jpg",
+          "type": "photo",
+          "title": "Above Grindelwald",
+          "description": "Anitha climbing the path, with Grindelwald spread out below.",
+          "chapter": "interlaken1",
+          "time": "May 27, 12:01 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Trail to the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1233.jpg",
+          "type": "photo",
+          "title": "Poles out",
+          "description": "Anitha with her trekking poles on the path through the flowers.",
+          "chapter": "interlaken1",
+          "time": "May 27, 12:01 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Trail to the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1234.jpg",
+          "type": "photo",
+          "title": "The path",
+          "description": "The gravel path winding up past a big tree.",
+          "chapter": "interlaken1",
+          "time": "May 27, 12:04 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Trail to the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/videos/video-123.mp4",
+          "type": "video",
+          "title": "Through the forest",
+          "description": "The trail climbing through a green, ferny forest.",
+          "chapter": "interlaken1",
+          "time": "May 27, 12:13 PM",
+          "w": 720,
+          "h": 1280,
+          "poster": "all-events/2024/2024-04-europe/images/video-123-poster.jpg",
+          "location": "Trail to the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1235.jpg",
+          "type": "photo",
+          "title": "The old number plates",
+          "description": "Anitha at a wooden shelter covered in old number plates, by the Grindelwald sign.",
+          "chapter": "interlaken1",
+          "time": "May 27, 12:29 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Trail to the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1236.jpg",
+          "type": "photo",
+          "title": "Signposts",
+          "description": "Yellow hiking signposts and a barrel by the trail.",
+          "chapter": "interlaken1",
+          "time": "May 27, 12:31 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Trail to the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1237.jpg",
+          "type": "photo",
+          "title": "The whole valley",
+          "description": "The Grindelwald valley under the clouds.",
+          "chapter": "interlaken1",
+          "time": "May 27, 12:32 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Trail to the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1238.jpg",
+          "type": "photo",
+          "title": "Hikers",
+          "description": "Anitha and Subhash with their poles, the valley behind.",
+          "chapter": "interlaken1",
+          "time": "May 27, 12:33 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Trail to the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1239.jpg",
+          "type": "photo",
+          "title": "A rock tower",
+          "description": "A rock tower rising out of the forest.",
+          "chapter": "interlaken1",
+          "time": "May 27, 12:52 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Trail to the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1240.jpg",
+          "type": "photo",
+          "title": "Hat on",
+          "description": "Subhash in his hiking hat.",
+          "chapter": "interlaken1",
+          "time": "May 27, 12:52 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Trail to the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1241.jpg",
+          "type": "photo",
+          "title": "The rocky bit",
+          "description": "Anitha on a steep, rocky stretch of trail.",
+          "chapter": "interlaken1",
+          "time": "May 27, 12:54 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Trail to the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1242.jpg",
+          "type": "photo",
+          "title": "Phew!",
+          "description": "Anitha stopping to catch her breath.",
+          "chapter": "interlaken1",
+          "time": "May 27, 1:00 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Trail to the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1243.jpg",
+          "type": "photo",
+          "title": "The river far below",
+          "description": "The Black Lütschine winding through the valley far below.",
+          "chapter": "interlaken1",
+          "time": "May 27, 1:04 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Trail to the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1244.jpg",
+          "type": "photo",
+          "title": "The explorer",
+          "description": "Subhash posing with his poles in the woods.",
+          "chapter": "interlaken1",
+          "time": "May 27, 1:06 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Trail to the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/videos/video-124.mp4",
+          "type": "video",
+          "title": "The valley from above",
+          "description": "Looking down over the Grindelwald valley from the cliffs.",
+          "chapter": "interlaken1",
+          "time": "May 27, 1:27 PM",
+          "w": 720,
+          "h": 1280,
+          "poster": "all-events/2024/2024-04-europe/images/video-124-poster.jpg",
+          "location": "Trail to the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1245.jpg",
+          "type": "photo",
+          "title": "The valley opens up",
+          "description": "The valley and the snowy peaks opening up.",
+          "chapter": "interlaken1",
+          "time": "May 27, 1:30 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Trail to the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1246.jpg",
+          "type": "photo",
+          "title": "Steep path",
+          "description": "Anitha on the steep path above the valley.",
+          "chapter": "interlaken1",
+          "time": "May 27, 1:34 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Trail to the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1247.jpg",
+          "type": "photo",
+          "title": "At the railing",
+          "description": "Subhash at a railing high above Grindelwald.",
+          "chapter": "interlaken1",
+          "time": "May 27, 1:35 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Trail to the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/videos/video-125.mp4",
+          "type": "video",
+          "title": "Up to the huts",
+          "description": "Up past the meadows to the wooden huts, and Anitha arriving.",
+          "chapter": "interlaken2",
+          "time": "May 27, 1:46 PM",
+          "w": 720,
+          "h": 1280,
+          "poster": "all-events/2024/2024-04-europe/images/video-125-poster.jpg",
+          "location": "Buttercup meadow above the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1248.jpg",
+          "type": "photo",
+          "title": "In the buttercups",
+          "description": "Subhash and Anitha in a meadow of buttercups below the Wetterhorn.",
+          "chapter": "interlaken2",
+          "time": "May 27, 1:49 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Buttercup meadow above the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1249.jpg",
+          "type": "photo",
+          "title": "On the rock",
+          "description": "Anitha sitting on a boulder in the buttercups.",
+          "chapter": "interlaken2",
+          "time": "May 27, 1:50 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Buttercup meadow above the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1250.jpg",
+          "type": "photo",
+          "title": "Below the Wetterhorn",
+          "description": "The two of them, tiny in the meadow, under the great peak.",
+          "chapter": "interlaken2",
+          "time": "May 27, 1:52 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Buttercup meadow above the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1251.jpg",
+          "type": "photo",
+          "title": "Arms wide open",
+          "description": "Arms flung wide in the buttercups, Shah Rukh Khan style, straight out of a Yash Chopra song.",
+          "chapter": "interlaken2",
+          "time": "May 27, 1:52 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Buttercup meadow above the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1252.jpg",
+          "type": "photo",
+          "title": "Through the meadow",
+          "description": "Walking back through the buttercups.",
+          "chapter": "interlaken2",
+          "time": "May 27, 1:53 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Buttercup meadow above the Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1253.jpg",
+          "type": "photo",
+          "title": "A duel with a knight",
+          "description": "Subhash crossing poles with a suit of armour at the inn.",
+          "chapter": "interlaken2",
+          "time": "May 27, 1:55 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Berggasthaus Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1254.jpg",
+          "type": "photo",
+          "title": "Limestone wall",
+          "description": "Grey limestone cliffs rising above the inn.",
+          "chapter": "interlaken2",
+          "time": "May 27, 2:06 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Berggasthaus Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1255.jpg",
+          "type": "photo",
+          "title": "Hammock time",
+          "description": "Anitha in a hammock by the inn.",
+          "chapter": "interlaken2",
+          "time": "May 27, 2:08 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Berggasthaus Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1256.jpg",
+          "type": "photo",
+          "title": "On the terrace",
+          "description": "Subhash and Anitha on the terrace, with the valley behind.",
+          "chapter": "interlaken2",
+          "time": "May 27, 2:12 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Berggasthaus Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/videos/video-126.mp4",
+          "type": "video",
+          "title": "From the terrace",
+          "description": "The view from the terrace of the inn.",
+          "chapter": "interlaken2",
+          "time": "May 27, 2:19 PM",
+          "w": 1280,
+          "h": 720,
+          "poster": "all-events/2024/2024-04-europe/images/video-126-poster.jpg",
+          "location": "Berggasthaus Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1257.jpg",
+          "type": "photo",
+          "title": "Under the awning",
+          "description": "Subhash under the terrace awning.",
+          "chapter": "interlaken2",
+          "time": "May 27, 2:19 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Berggasthaus Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1258.jpg",
+          "type": "photo",
+          "title": "Lunch with a view",
+          "description": "At a table on the terrace, with the whole valley below.",
+          "chapter": "interlaken2",
+          "time": "May 27, 2:21 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Berggasthaus Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1259.jpg",
+          "type": "photo",
+          "title": "Something sweet",
+          "description": "Anitha with a dessert on the terrace.",
+          "chapter": "interlaken2",
+          "time": "May 27, 2:29 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Berggasthaus Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1260.jpg",
+          "type": "photo",
+          "title": "Anitha on the terrace",
+          "description": "Anitha relaxing at the table.",
+          "chapter": "interlaken2",
+          "time": "May 27, 2:29 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Berggasthaus Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1261.jpg",
+          "type": "photo",
+          "title": "The terrace dog",
+          "description": "A big tricolour Swiss mountain dog lounging on the terrace.",
+          "chapter": "interlaken2",
+          "time": "May 27, 2:42 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Berggasthaus Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/videos/video-127.mp4",
+          "type": "video",
+          "title": "A helicopter over the valley",
+          "description": "A little red helicopter flying over the valley.",
+          "chapter": "interlaken2",
+          "time": "May 27, 2:45 PM",
+          "w": 720,
+          "h": 1280,
+          "poster": "all-events/2024/2024-04-europe/images/video-127-poster.jpg",
+          "location": "Berggasthaus Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1262.jpg",
+          "type": "photo",
+          "title": "Berggasthaus Marmorbruch",
+          "description": "The wooden inn and its terrace, on the site of the old marble quarry.",
+          "chapter": "interlaken2",
+          "time": "May 27, 2:54 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Berggasthaus Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1263.jpg",
+          "type": "photo",
+          "title": "Flowers and poles",
+          "description": "Anitha in the meadow further along the trail.",
+          "chapter": "interlaken2",
+          "time": "May 27, 2:57 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Below the cliffs, Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1264.jpg",
+          "type": "photo",
+          "title": "Below the cliffs",
+          "description": "Subhash on the slope under the cliffs.",
+          "chapter": "interlaken2",
+          "time": "May 27, 3:00 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Below the cliffs, Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1265.jpg",
+          "type": "photo",
+          "title": "Valley view",
+          "description": "Subhash with the snowy peaks across the valley.",
+          "chapter": "interlaken2",
+          "time": "May 27, 3:01 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Below the cliffs, Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1266.jpg",
+          "type": "photo",
+          "title": "Anitha and the peaks",
+          "description": "Anitha with the peaks behind.",
+          "chapter": "interlaken2",
+          "time": "May 27, 3:02 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Below the cliffs, Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1267.jpg",
+          "type": "photo",
+          "title": "Avalanche snow",
+          "description": "Anitha on the dirty snow of an old avalanche, still lying in late May.",
+          "chapter": "interlaken2",
+          "time": "May 27, 3:07 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Below the cliffs, Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/videos/video-128.mp4",
+          "type": "video",
+          "title": "Across the avalanche snow",
+          "description": "Anitha crossing the old avalanche snow.",
+          "chapter": "interlaken2",
+          "time": "May 27, 3:08 PM",
+          "w": 720,
+          "h": 1280,
+          "poster": "all-events/2024/2024-04-europe/images/video-128-poster.jpg",
+          "location": "Below the cliffs, Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1268.jpg",
+          "type": "photo",
+          "title": "A rest in the grass",
+          "description": "Subhash sitting in the grass.",
+          "chapter": "interlaken2",
+          "time": "May 27, 3:11 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Below the cliffs, Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1269.jpg",
+          "type": "photo",
+          "title": "By the snow",
+          "description": "Subhash beside the avalanche snow, under the cliffs.",
+          "chapter": "interlaken2",
+          "time": "May 27, 3:12 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Below the cliffs, Marmorbruch, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1270.jpg",
+          "type": "photo",
+          "title": "Clouds on the peaks",
+          "description": "Cloud on the snowy peaks across the valley.",
+          "chapter": "interlaken3",
+          "time": "May 27, 3:21 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Trail down to Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1271.jpg",
+          "type": "photo",
+          "title": "Heading down",
+          "description": "Anitha heading down the gravel path.",
+          "chapter": "interlaken3",
+          "time": "May 27, 3:25 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Trail down to Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1272.jpg",
+          "type": "photo",
+          "title": "A little waterfall",
+          "description": "A stream tumbling down a rocky gully.",
+          "chapter": "interlaken3",
+          "time": "May 27, 3:28 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Trail down to Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1273.jpg",
+          "type": "photo",
+          "title": "Goats",
+          "description": "Black-and-white and brown-headed goats resting on a mound.",
+          "chapter": "interlaken3",
+          "time": "May 27, 3:34 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Trail down to Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1274.jpg",
+          "type": "photo",
+          "title": "More goats",
+          "description": "Goats grazing beside a chalet.",
+          "chapter": "interlaken3",
+          "time": "May 27, 3:35 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Trail down to Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1275.jpg",
+          "type": "photo",
+          "title": "Wildflowers",
+          "description": "A meadow full of white and purple wildflowers.",
+          "chapter": "interlaken3",
+          "time": "May 27, 3:37 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Trail down to Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1276.jpg",
+          "type": "photo",
+          "title": "In the flowers",
+          "description": "Anitha sitting on the lane through the flower meadows, under the mountain.",
+          "chapter": "interlaken3",
+          "time": "May 27, 3:38 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Trail down to Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1277.jpg",
+          "type": "photo",
+          "title": "A flower in her hair",
+          "description": "Anitha with a yellow flower tucked behind her ear, like a heroine in a song.",
+          "chapter": "interlaken3",
+          "time": "May 27, 3:43 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Trail down to Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1278.jpg",
+          "type": "photo",
+          "title": "A bench in the woods",
+          "description": "Subhash resting on a bench in the woods.",
+          "chapter": "interlaken3",
+          "time": "May 27, 3:46 PM",
+          "w": 2000,
+          "h": 1500,
+          "location": "Trail down to Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1279.jpg",
+          "type": "photo",
+          "title": "Over the Lütschine",
+          "description": "Anitha on a bridge over the rushing grey Black Lütschine.",
+          "chapter": "interlaken3",
+          "time": "May 27, 3:55 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Black Lütschine, Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1280.jpg",
+          "type": "photo",
+          "title": "Along the road",
+          "description": "Anitha by the road back into the village.",
+          "chapter": "interlaken3",
+          "time": "May 27, 3:58 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Trail down to Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1281.jpg",
+          "type": "photo",
+          "title": "Green Grindelwald",
+          "description": "Meadows and a hut below the cliffs.",
+          "chapter": "interlaken3",
+          "time": "May 27, 4:03 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Trail down to Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1282.jpg",
+          "type": "photo",
+          "title": "Sheep and hotels",
+          "description": "Sheep grazing in front of a big hotel in Grindelwald.",
+          "chapter": "interlaken3",
+          "time": "May 27, 4:07 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Grindelwald, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1283.jpg",
+          "type": "photo",
+          "title": "A chalet by the road",
+          "description": "An old wooden chalet with a Swiss flag, on the way back down the valley.",
+          "chapter": "interlaken3",
+          "time": "May 27, 4:57 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Lütschental, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1284.jpg",
+          "type": "photo",
+          "title": "Back in Interlaken",
+          "description": "Interlaken Ost station on a wet evening.",
+          "chapter": "interlaken3",
+          "time": "May 27, 6:13 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Interlaken Ost station, Interlaken, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1285.jpg",
+          "type": "photo",
+          "title": "Rain jacket on",
+          "description": "Anitha at Interlaken Ost in her rain jacket.",
+          "chapter": "interlaken3",
+          "time": "May 27, 6:13 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Interlaken Ost station, Interlaken, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1286.jpg",
+          "type": "photo",
+          "title": "With Yash Chopra",
+          "description": "Anitha and Subhash with the statue of Yash Chopra, the king of romance, in the Kursaal gardens.",
+          "chapter": "interlaken3",
+          "time": "May 27, 6:31 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Kursaal gardens, Interlaken, Bern, Switzerland"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1287.jpg",
+          "type": "photo",
+          "title": "The Musée Grévin",
+          "description": "Anitha at the red doors of the Musée Grévin, the wax museum on the boulevard Montmartre.",
+          "chapter": "paris1",
+          "time": "May 29, 3:34 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Boulevard Montmartre, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1288.jpg",
+          "type": "photo",
+          "title": "By the red door",
+          "description": "Anitha posing by the museum's red door.",
+          "chapter": "paris1",
+          "time": "May 29, 3:34 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Boulevard Montmartre, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1289.jpg",
+          "type": "photo",
+          "title": "A bookshop in the passage",
+          "description": "Books piled to the ceiling in a shop in the covered passage.",
+          "chapter": "paris1",
+          "time": "May 29, 3:41 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Passage Jouffroy, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1290.jpg",
+          "type": "photo",
+          "title": "Old books and prints",
+          "description": "Leather-bound books and art books stacked in the passage bookshop.",
+          "chapter": "paris1",
+          "time": "May 29, 3:41 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Passage Jouffroy, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1291.jpg",
+          "type": "photo",
+          "title": "A Paris corner",
+          "description": "A Haussmann building on a street corner in the 9th arrondissement.",
+          "chapter": "paris1",
+          "time": "May 29, 3:43 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Rue du Faubourg-Montmartre, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1292.jpg",
+          "type": "photo",
+          "title": "A café on the corner",
+          "description": "A café with a striped awning on a wet corner of the rue du Faubourg-Montmartre.",
+          "chapter": "paris1",
+          "time": "May 29, 3:43 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Rue du Faubourg-Montmartre, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1293.jpg",
+          "type": "photo",
+          "title": "Under the glass roof",
+          "description": "Walking through a covered passage under its glass roof.",
+          "chapter": "paris1",
+          "time": "May 29, 3:53 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Passage Verdeau, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1294.jpg",
+          "type": "photo",
+          "title": "Passage Verdeau",
+          "description": "Shops and café tables in the Passage Verdeau, with Subhash walking ahead.",
+          "chapter": "paris1",
+          "time": "May 29, 3:53 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Passage Verdeau, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1295.jpg",
+          "type": "photo",
+          "title": "The Seine",
+          "description": "The Seine and its bridges under a grey sky.",
+          "chapter": "paris2",
+          "time": "May 31, 1:49 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Banks of the Seine, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1296.jpg",
+          "type": "photo",
+          "title": "Anitha by the Seine",
+          "description": "Anitha looking out over the river from the quay.",
+          "chapter": "paris2",
+          "time": "May 31, 1:50 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Banks of the Seine, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1297.jpg",
+          "type": "photo",
+          "title": "A tour boat",
+          "description": "A packed tour boat cruising down the Seine.",
+          "chapter": "paris2",
+          "time": "May 31, 1:54 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Banks of the Seine, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1298.jpg",
+          "type": "photo",
+          "title": "Notre-Dame under repair",
+          "description": "Notre-Dame across the water, with cranes still over the roof after the 2019 fire.",
+          "chapter": "paris2",
+          "time": "May 31, 1:54 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Banks of the Seine, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1299.jpg",
+          "type": "photo",
+          "title": "The Latin Quarter",
+          "description": "A wide street in the Latin Quarter.",
+          "chapter": "paris2",
+          "time": "May 31, 2:00 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Latin Quarter, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1300.jpg",
+          "type": "photo",
+          "title": "A corner café",
+          "description": "A corner café on the rue des Écoles, its terrace ready for the afternoon.",
+          "chapter": "paris2",
+          "time": "May 31, 2:05 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Latin Quarter, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1301.jpg",
+          "type": "photo",
+          "title": "Café time",
+          "description": "Anitha at a table inside the café.",
+          "chapter": "paris2",
+          "time": "May 31, 2:05 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Latin Quarter, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1302.jpg",
+          "type": "photo",
+          "title": "Deux cafés",
+          "description": "Two cappuccinos on a marble table.",
+          "chapter": "paris2",
+          "time": "May 31, 2:09 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Latin Quarter, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1303.jpg",
+          "type": "photo",
+          "title": "A sip of coffee",
+          "description": "Subhash with his coffee on the café terrace.",
+          "chapter": "paris2",
+          "time": "May 31, 2:16 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Latin Quarter, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1304.jpg",
+          "type": "photo",
+          "title": "Roses and balconies",
+          "description": "Pink roses in front of a Haussmann building with iron balconies.",
+          "chapter": "paris2",
+          "time": "May 31, 2:39 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Latin Quarter, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1305.jpg",
+          "type": "photo",
+          "title": "The new spire",
+          "description": "Notre-Dame's new spire and flying buttresses, seen across the river from the Left Bank.",
+          "chapter": "paris2",
+          "time": "May 31, 2:45 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Left Bank, opposite Notre-Dame, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1306.jpg",
+          "type": "photo",
+          "title": "The towers",
+          "description": "The west front and towers of Notre-Dame, behind the building-site fences.",
+          "chapter": "paris2",
+          "time": "May 31, 2:51 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Île de la Cité, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1307.jpg",
+          "type": "photo",
+          "title": "Anitha at Notre-Dame",
+          "description": "Anitha on the square in front of Notre-Dame.",
+          "chapter": "paris2",
+          "time": "May 31, 2:54 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Parvis Notre-Dame, Île de la Cité, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1308.jpg",
+          "type": "photo",
+          "title": "Subhash at Notre-Dame",
+          "description": "Subhash on the square in front of the cathedral.",
+          "chapter": "paris2",
+          "time": "May 31, 2:54 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Parvis Notre-Dame, Île de la Cité, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1309.jpg",
+          "type": "photo",
+          "title": "Roses by the river",
+          "description": "A pot of pink roses outside a café on the Île de la Cité.",
+          "chapter": "paris2",
+          "time": "May 31, 3:03 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Île de la Cité, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1310.jpg",
+          "type": "photo",
+          "title": "After the rain",
+          "description": "A wet Paris street after the rain.",
+          "chapter": "paris2",
+          "time": "May 31, 3:12 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1311.jpg",
+          "type": "photo",
+          "title": "The Champs-Élysées",
+          "description": "Walking up the Champs-Élysées under the plane trees.",
+          "chapter": "paris3",
+          "time": "May 31, 4:37 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Champs-Élysées, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1312.jpg",
+          "type": "photo",
+          "title": "With Messi",
+          "description": "Subhash with a figure of Lionel Messi in Argentina's No. 10 shirt in a shop on the Champs-Élysées.",
+          "chapter": "paris3",
+          "time": "May 31, 4:40 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Champs-Élysées, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1313.jpg",
+          "type": "photo",
+          "title": "Anitha and Messi",
+          "description": "Anitha copying the pose.",
+          "chapter": "paris3",
+          "time": "May 31, 4:40 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Champs-Élysées, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1314.jpg",
+          "type": "photo",
+          "title": "The Arc ahead",
+          "description": "The Arc de Triomphe at the top of the avenue.",
+          "chapter": "paris3",
+          "time": "May 31, 4:48 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Champs-Élysées, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1315.jpg",
+          "type": "photo",
+          "title": "The Arc de Triomphe",
+          "description": "The Arc de Triomphe on a grey afternoon.",
+          "chapter": "paris3",
+          "time": "May 31, 4:50 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Arc de Triomphe, Place Charles-de-Gaulle, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1316.jpg",
+          "type": "photo",
+          "title": "Anitha at the Arc",
+          "description": "Anitha in her blue dress in front of the Arc.",
+          "chapter": "paris3",
+          "time": "May 31, 4:50 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Arc de Triomphe, Place Charles-de-Gaulle, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1317.jpg",
+          "type": "photo",
+          "title": "Across the roundabout",
+          "description": "The Arc across the busy cobbled roundabout of the Étoile.",
+          "chapter": "paris3",
+          "time": "May 31, 4:52 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Arc de Triomphe, Place Charles-de-Gaulle, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1318.jpg",
+          "type": "photo",
+          "title": "Selfie at the Arc",
+          "description": "Anitha and Subhash with the Arc behind.",
+          "chapter": "paris3",
+          "time": "May 31, 4:53 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Arc de Triomphe, Place Charles-de-Gaulle, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1319.jpg",
+          "type": "photo",
+          "title": "The Étoile",
+          "description": "Looking out across the Place Charles-de-Gaulle from under the Arc.",
+          "chapter": "paris3",
+          "time": "May 31, 4:56 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Arc de Triomphe, Place Charles-de-Gaulle, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1320.jpg",
+          "type": "photo",
+          "title": "The great arch",
+          "description": "The Arc de Triomphe from below, about 50 m high.",
+          "chapter": "paris3",
+          "time": "May 31, 4:56 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Arc de Triomphe, Place Charles-de-Gaulle, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1321.jpg",
+          "type": "photo",
+          "title": "The eternal flame",
+          "description": "The flame of the Tomb of the Unknown Soldier, under the Arc.",
+          "chapter": "paris3",
+          "time": "May 31, 4:59 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Arc de Triomphe, Place Charles-de-Gaulle, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1322.jpg",
+          "type": "photo",
+          "title": "Flowers for the Unknown Soldier",
+          "description": "Wreaths and flowers laid at the Tomb of the Unknown Soldier.",
+          "chapter": "paris3",
+          "time": "May 31, 5:00 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Arc de Triomphe, Place Charles-de-Gaulle, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1323.jpg",
+          "type": "photo",
+          "title": "Under the arch",
+          "description": "Visitors under the arch, its walls carved with battles.",
+          "chapter": "paris3",
+          "time": "May 31, 5:02 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Arc de Triomphe, Place Charles-de-Gaulle, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1324.jpg",
+          "type": "photo",
+          "title": "The coffered vault",
+          "description": "The coffered vault, and walls carved with the names of generals and battles.",
+          "chapter": "paris3",
+          "time": "May 31, 5:03 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Arc de Triomphe, Place Charles-de-Gaulle, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1325.jpg",
+          "type": "photo",
+          "title": "Looking through",
+          "description": "Looking up through the arch.",
+          "chapter": "paris3",
+          "time": "May 31, 5:03 PM",
+          "w": 1500,
+          "h": 2000,
+          "location": "Arc de Triomphe, Place Charles-de-Gaulle, Paris, France"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1326.jpg",
+          "type": "photo",
+          "title": "La Marseillaise",
+          "description": "François Rude's sculpture of the volunteers of 1792 marching off, with winged Liberty above them, known as La Marseillaise.",
+          "chapter": "paris3",
+          "time": "May 31, 5:23 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Arc de Triomphe, Place Charles-de-Gaulle, Paris, France"
         }
       ],
       "hero": "all-events/2024/2024-04-europe/images/photo-60.jpg",
@@ -23878,7 +25762,7 @@
           "time": "May 25–26",
           "cover": "images/photo-1160.jpg",
           "theme": "swissknife",
-          "text": "Into the old town: the twin spires of the Hofkirche, the dying lion carved in the rock, a red-and-white Swiss cow outside a shop full of pocket knives, the Chapel Bridge and its Water Tower, the covered Spreuer Bridge over the rushing Reuss, and swans on the lake in the evening. Then back to Gelfingen for one last night, and an early train out of Switzerland the next morning.",
+          "text": "Into the old town: the twin spires of the Hofkirche, the dying lion carved in the rock, a red-and-white Swiss cow outside a shop full of pocket knives, the Chapel Bridge and its Water Tower, the covered Spreuer Bridge over the rushing Reuss, and swans on the lake in the evening. Then back to Gelfingen for one last night, and an early train the next morning to Montreux and the GoldenPass Express.",
           "stickers": [
             {
               "i": "lion",
@@ -23970,6 +25854,845 @@
             ],
             "note": "The Rotsee, Lucerne's rowing lake, is so sheltered from the wind that rowers call it the \"lake of the gods\"."
           }
+        },
+        {
+          "id": "goldenpass1",
+          "section": "trip",
+          "title": "GoldenPass Express I: Montreux, Jazz Legends and Freddie",
+          "time": "May 26, morning",
+          "cover": "images/photo-1184.jpg",
+          "theme": "swissalps",
+          "text": "The day of a lifetime train ride began at dawn on the platform at Gelfingen, with a change in Lucerne and a ride across Switzerland to Montreux on Lake Geneva. Before the GoldenPass Express, a morning on the Swiss Riviera: bronze jazz legends in the lakeside gardens, Freddie Mercury with his fist in the air, an accordion on the promenade, jetties, roses and palm trees under a grey sky.",
+          "stickers": [
+            {
+              "i": "sax",
+              "t": "Montreux Jazz",
+              "s": "since 1967"
+            },
+            {
+              "i": "mic",
+              "t": "Freddie Mercury",
+              "s": "on the lakefront"
+            },
+            {
+              "i": "wave",
+              "t": "Lake Geneva",
+              "s": "Lac Léman"
+            },
+            {
+              "i": "grapes",
+              "t": "Lavaux",
+              "s": "vineyard terraces"
+            }
+          ],
+          "about": {
+            "tag": "The Swiss Riviera",
+            "known_for": "Montreux, on the north-east shore of Lake Geneva, with a mild climate and palm trees on the promenade, the Montreux Jazz Festival, the Freddie Mercury statue and the Château de Chillon just along the shore.",
+            "facts": [
+              "The Montreux Jazz Festival was founded by Claude Nobs in 1967 and is one of the biggest music festivals in the world. The bronze busts of Santana, B.B. King, Ray Charles and Aretha Franklin in the gardens are by the sculptor Marco Zeno.",
+              "Deep Purple's \"Smoke on the Water\" is about a real fire: the Montreux Casino burned down during a Frank Zappa concert in December 1971, and the smoke drifted over the lake.",
+              "Queen bought Mountain Studios in Montreux and recorded several albums there. The statue of Freddie Mercury by Irena Sedlecká was unveiled on the lakefront in 1996.",
+              "The novelist Vladimir Nabokov lived in the Montreux Palace hotel from 1961 until his death in 1977."
+            ],
+            "try": "Filets de perche, Lake Geneva perch fillets in butter with chips, and a glass of Chasselas from the Lavaux terraces.",
+            "web": {
+              "img": "web/goldenpass1.png",
+              "label": "Coat of arms of Montreux",
+              "license": "Public domain",
+              "credit": "Public domain",
+              "source": "https://commons.wikimedia.org/wiki/File:CHE_Montreux_COA.svg",
+              "wiki": "https://en.wikipedia.org/wiki/Montreux"
+            }
+          },
+          "history": {
+            "heading": "Montreux through the ages",
+            "events": [
+              {
+                "y": "1150",
+                "t": "The Château de Chillon, on a rock in the lake just south of Montreux, is first mentioned in records."
+              },
+              {
+                "y": "1816",
+                "t": "Lord Byron visits Chillon and writes \"The Prisoner of Chillon\", and the Riviera becomes famous."
+              },
+              {
+                "y": "1906",
+                "t": "The Montreux Palace opens, at the height of the Belle Époque hotel boom."
+              },
+              {
+                "y": "1967",
+                "t": "Claude Nobs holds the first Montreux Jazz Festival."
+              },
+              {
+                "y": "1971",
+                "t": "The casino burns down during a Frank Zappa concert, and Deep Purple write \"Smoke on the Water\"."
+              },
+              {
+                "y": "1996",
+                "t": "The statue of Freddie Mercury is unveiled on the lakefront."
+              }
+            ],
+            "note": "Montreux is so sheltered that palm trees grow along the lake: the locals call it the Swiss Riviera."
+          }
+        },
+        {
+          "id": "goldenpass2",
+          "section": "trip",
+          "title": "GoldenPass Express II: Over the Hills to the Pays-d'Enhaut",
+          "time": "May 26, afternoon",
+          "cover": "images/photo-1199.jpg",
+          "theme": "swissalps",
+          "text": "A lifetime memorable train ride. The GoldenPass Express pulled out of Montreux and climbed straight up the hillside, with Lake Geneva falling away below the big windows. A bottle of wine, window seats, then the lake was gone and it was all forest, high pastures, a milky green lake, jagged peaks and the wooden chalets of Château-d'Œx.",
+          "stickers": [
+            {
+              "i": "train",
+              "t": "GoldenPass Express",
+              "s": "Montreux to Interlaken"
+            },
+            {
+              "i": "gauge",
+              "t": "Gauge change",
+              "s": "at Zweisimmen"
+            },
+            {
+              "i": "balloon",
+              "t": "Château-d'Œx",
+              "s": "balloon village"
+            },
+            {
+              "i": "cheese",
+              "t": "L'Etivaz",
+              "s": "cheese made over a fire"
+            }
+          ],
+          "songbook": {
+            "heading": "The GoldenPass, station by station",
+            "songs": [
+              {
+                "title": "Montreux",
+                "year": "Lake Geneva",
+                "note": "The start, on the shore of Lake Geneva among palm trees and vineyards."
+              },
+              {
+                "title": "Les Avants",
+                "year": "the climb",
+                "note": "The line climbs steeply above the lake in tight curves, with the best views back over the water."
+              },
+              {
+                "title": "Montbovon",
+                "year": "Gruyère side",
+                "note": "Over the hills and down to the young Sarine river on the edge of the Gruyère country."
+              },
+              {
+                "title": "Château-d'Œx",
+                "year": "Pays-d'Enhaut",
+                "note": "Wooden chalets, paper cutting and hot-air balloons in the Pays-d'Enhaut."
+              },
+              {
+                "title": "Gstaad",
+                "year": "Saanenland",
+                "note": "Into the German-speaking Saanenland and the famous mountain resort."
+              },
+              {
+                "title": "Zweisimmen",
+                "year": "gauge change",
+                "note": "The bogies slide from metre gauge to standard gauge, and the same train carries on."
+              },
+              {
+                "title": "Spiez",
+                "year": "Lake Thun",
+                "note": "Down the Simmental to Lake Thun and its castle."
+              },
+              {
+                "title": "Interlaken",
+                "year": "the end",
+                "note": "Along the lake to Interlaken, between Lake Thun and Lake Brienz."
+              }
+            ]
+          },
+          "about": {
+            "tag": "The GoldenPass line",
+            "known_for": "The GoldenPass line from Montreux on Lake Geneva over the hills to the Pays-d'Enhaut and Gstaad, down the Simmental and along Lake Thun to Interlaken: lakes, pastures, chalets and mountains through the panoramic windows.",
+            "facts": [
+              "The GoldenPass Express started running in December 2022. It is the first train to go straight from Montreux to Interlaken. Its bogies change from metre gauge to standard gauge at Zweisimmen, so nobody has to change trains.",
+              "The Montreux Oberland Bernois railway opened in stages from 1901 and reached Zweisimmen in 1905. It was electric from the start.",
+              "Château-d'Œx holds an international hot-air balloon festival every January. In 1999 Bertrand Piccard and Brian Jones took off from there and made the first non-stop balloon flight around the world.",
+              "The Pays-d'Enhaut is known for its paper cutting (découpage): lacy black-and-white scenes of cows going up to the alpine pastures."
+            ],
+            "try": "L'Etivaz, a mountain cheese made in summer over a wood fire in the chalets of the Pays-d'Enhaut, or Gruyère double cream with meringues.",
+            "web": {
+              "img": "web/goldenpass2.jpg",
+              "label": "Château-d'Œx in the Pays-d'Enhaut",
+              "license": "Public domain",
+              "credit": "Simone1986 at Italian Wikipedia",
+              "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_d%27Oex_(veduta_generale).JPG",
+              "wiki": "https://en.wikipedia.org/wiki/Ch%C3%A2teau-d%27%C5%92x"
+            }
+          },
+          "history": {
+            "heading": "The GoldenPass through the years",
+            "events": [
+              {
+                "y": "1901",
+                "t": "The first stretch of the Montreux Oberland Bernois railway opens, from Montreux to Les Avants."
+              },
+              {
+                "y": "1904",
+                "t": "The line reaches Château-d'Œx."
+              },
+              {
+                "y": "1905",
+                "t": "The line reaches Zweisimmen in the Simmental."
+              },
+              {
+                "y": "1931",
+                "t": "The luxurious Golden Mountain Pullman Express runs for a single season before the Great Depression ends it."
+              },
+              {
+                "y": "1979",
+                "t": "Château-d'Œx holds its first hot-air balloon week."
+              },
+              {
+                "y": "1999",
+                "t": "A balloon from Château-d'Œx flies non-stop around the world."
+              },
+              {
+                "y": "2022",
+                "t": "The GoldenPass Express links Montreux and Interlaken without a change of train."
+              }
+            ],
+            "note": "A through train from Lake Geneva to Lake Thun was talked about for about a hundred years. The difference in track gauge stood in the way until the gauge-changing bogies arrived."
+          }
+        },
+        {
+          "id": "goldenpass3",
+          "section": "trip",
+          "title": "GoldenPass Express III: The Simmental, Lake Thun and Interlaken",
+          "time": "May 26, evening",
+          "cover": "images/photo-1218.jpg",
+          "theme": "swissalps",
+          "text": "At Zweisimmen the train quietly changed gauge, then ran down the green Simmental and along the shore of Lake Thun to Interlaken. An evening on the Höhematte with the mountains glowing behind, Yash Chopra standing with his camera (the director behind many films shot in these mountains, including DDLJ), the Kursaal gardens and a walk down the Höheweg.",
+          "stickers": [
+            {
+              "i": "mountain",
+              "t": "Jungfrau",
+              "s": "4,158 m"
+            },
+            {
+              "i": "cow",
+              "t": "Simmental cattle",
+              "s": "bred all over the world"
+            },
+            {
+              "i": "film",
+              "t": "Yash Chopra",
+              "s": "Ambassador of Interlaken"
+            },
+            {
+              "i": "edelweiss",
+              "t": "Höhematte",
+              "s": "the meadow in town"
+            }
+          ],
+          "about": {
+            "tag": "Between the lakes",
+            "known_for": "Interlaken, on the flat land between Lake Thun and Lake Brienz, the gateway to the Jungfrau, the Eiger and the Mönch, with the great Höhematte meadow right in the middle of town.",
+            "facts": [
+              "The name comes from the Latin inter lacus, \"between the lakes\".",
+              "The Höhematte, a meadow of about 14 hectares in the town centre, has been kept free of buildings since the 1860s so that everyone can see the Jungfrau.",
+              "Interlaken named Yash Chopra its ambassador in 2011 because so many of his films were shot in the Bernese Oberland, and many visitors from India came after them. His statue stands by the Kursaal.",
+              "The Simmental gave its name to Simmental cattle, one of the oldest and most widespread cattle breeds in the world."
+            ],
+            "try": "Meringues with thick double cream (nearby Meiringen likes to claim the meringue was invented there), or Älplermagronen, alpine macaroni with potatoes, cheese and applesauce.",
+            "web": {
+              "img": "web/goldenpass3.png",
+              "label": "Coat of arms of Interlaken",
+              "license": "Public domain",
+              "credit": "Public domain",
+              "source": "https://commons.wikimedia.org/wiki/File:CHE_Interlaken_COA.svg",
+              "wiki": "https://en.wikipedia.org/wiki/Interlaken"
+            }
+          },
+          "history": {
+            "heading": "Interlaken through the ages",
+            "events": [
+              {
+                "y": "1133",
+                "t": "Augustinian canons found a monastery between the lakes, the beginning of Interlaken."
+              },
+              {
+                "y": "1859",
+                "t": "The Kursaal opens for the summer visitors."
+              },
+              {
+                "y": "1860s",
+                "t": "The Höhematte is protected from building."
+              },
+              {
+                "y": "1912",
+                "t": "The Jungfrau Railway reaches the Jungfraujoch, the highest railway station in Europe."
+              },
+              {
+                "y": "2011",
+                "t": "Yash Chopra is named Ambassador of Interlaken."
+              },
+              {
+                "y": "2022",
+                "t": "The GoldenPass Express arrives straight from Montreux."
+              }
+            ],
+            "note": "Interlaken has two stations, Interlaken West and Interlaken Ost: the GoldenPass Express runs through to Ost."
+          }
+        },
+        {
+          "id": "interlaken1",
+          "section": "trip",
+          "title": "Interlaken: Up the Valley to Grindelwald, under the Eiger",
+          "time": "May 27, morning",
+          "cover": "images/photo-1227.jpg",
+          "theme": "yashchopra",
+          "text": "From Interlaken, a train up the valley to Grindelwald, the village under the Eiger: the same mountains that Yash Chopra filled with chiffon and love songs. Then a hike out of the village towards the old marble quarry: cows on the pastures, a drink from a wooden fountain, a forest trail and steep paths, with the whole green valley opening up below.",
+          "stickers": [
+            {
+              "i": "train",
+              "t": "Up the valley",
+              "s": "Interlaken to Grindelwald"
+            },
+            {
+              "i": "mountain",
+              "t": "The Eiger",
+              "s": "3,967 m"
+            },
+            {
+              "i": "cow",
+              "t": "Alpine cows",
+              "s": "on the way up"
+            },
+            {
+              "i": "heart",
+              "t": "Grindelwald",
+              "s": "a valley for romance"
+            }
+          ],
+          "about": {
+            "tag": "The glacier village",
+            "known_for": "Grindelwald, at about 1,000 m under the Eiger, the Wetterhorn and the Mettenberg: one of the oldest mountain resorts in the Alps, with glaciers, gorges and trails up every slope.",
+            "facts": [
+              "The north face of the Eiger, right above the village, was first climbed in 1938 by Anderl Heckmair, Ludwig Vörg, Heinrich Harrer and Fritz Kasparek.",
+              "Alfred Wills climbed the Wetterhorn from Grindelwald in 1854. His climb is often said to have started the golden age of alpinism.",
+              "The mountains around Grindelwald are part of the Swiss Alps Jungfrau-Aletsch UNESCO World Heritage Site, listed in 2001.",
+              "The Eiger Express gondola, opened in 2020, carries visitors from Grindelwald towards the Jungfraujoch in about 15 minutes."
+            ],
+            "try": "Bernese Rösti, crisp grated potatoes, with bacon, mountain cheese and a fried egg on top.",
+            "web": {
+              "img": "web/interlaken1.png",
+              "label": "Coat of arms of Grindelwald",
+              "license": "Public domain",
+              "credit": "Public domain",
+              "source": "https://commons.wikimedia.org/wiki/File:CHE_Grindelwald_COA.svg",
+              "wiki": "https://en.wikipedia.org/wiki/Grindelwald"
+            }
+          },
+          "history": {
+            "heading": "Grindelwald through the ages",
+            "events": [
+              {
+                "y": "1146",
+                "t": "Grindelwald appears in a written record for the first time."
+              },
+              {
+                "y": "1854",
+                "t": "Alfred Wills climbs the Wetterhorn and Grindelwald becomes a climbers' village."
+              },
+              {
+                "y": "1890",
+                "t": "The Bernese Oberland railway reaches Grindelwald from Interlaken."
+              },
+              {
+                "y": "1938",
+                "t": "The Eiger north face is climbed for the first time."
+              },
+              {
+                "y": "2001",
+                "t": "The Jungfrau-Aletsch region becomes a UNESCO World Heritage Site."
+              },
+              {
+                "y": "2020",
+                "t": "The Eiger Express gondola opens."
+              }
+            ],
+            "note": "Grindelwald's glaciers once reached almost into the village. Today they have pulled back high up the valley."
+          }
+        },
+        {
+          "id": "interlaken2",
+          "section": "trip",
+          "title": "Interlaken: Buttercups and the Old Marble Quarry",
+          "time": "May 27, midday",
+          "cover": "images/photo-1251.jpg",
+          "theme": "yashchopra",
+          "text": "The meadow above the Marmorbruch was pure Yash Chopra: a hillside of yellow buttercups under a snowy peak, so of course the arms went wide. Then lunch at the mountain inn on the site of the old marble quarry: a knight to duel, a hammock, a big Swiss mountain dog on the terrace and the whole valley below, and further along, the dirty snow of an old avalanche still lying in late May.",
+          "stickers": [
+            {
+              "i": "edelweiss",
+              "t": "Buttercup meadow",
+              "s": "below the peaks"
+            },
+            {
+              "i": "cube",
+              "t": "Marmorbruch",
+              "s": "the old marble quarry"
+            },
+            {
+              "i": "dog",
+              "t": "Mountain dog",
+              "s": "star of the terrace"
+            },
+            {
+              "i": "bell",
+              "t": "Cowbells",
+              "s": "all the way up"
+            }
+          ],
+          "songbook": {
+            "heading": "Yash Chopra in Switzerland",
+            "songs": [
+              {
+                "title": "Silsila",
+                "year": "1981",
+                "note": "Its famous song in the tulip fields was shot at the Keukenhof in the Netherlands, the same gardens we walked through in April."
+              },
+              {
+                "title": "Chandni",
+                "year": "1989",
+                "note": "Sridevi and Rishi Kapoor singing in the Swiss Alps: the film that started Bollywood's love affair with Switzerland."
+              },
+              {
+                "title": "Darr",
+                "year": "1993",
+                "note": "Shah Rukh Khan's breakout as the obsessive lover, with songs shot in the Swiss mountains."
+              },
+              {
+                "title": "Dilwale Dulhania Le Jayenge",
+                "year": "1995",
+                "note": "Directed by his son Aditya Chopra and produced by Yash Raj Films: Raj and Simran fall in love on a trip through Switzerland. It has played at Mumbai's Maratha Mandir cinema for decades."
+              },
+              {
+                "title": "Jab Tak Hai Jaan",
+                "year": "2012",
+                "note": "His last film as director, released just after he died in October 2012."
+              }
+            ]
+          },
+          "about": {
+            "tag": "The marble quarry",
+            "known_for": "The Marmorbruch, \"marble quarry\", a mountain inn at about 1,120 m on the hiking trail east of Grindelwald, on the site where Grindelwald marble was once cut, with buttercup meadows and cliffs above it.",
+            "facts": [
+              "\"Grindelwald marble\" was cut here until the early 20th century and used for columns, door frames and furniture tops.",
+              "Quarrying began at the edge of the glacier. In the mid-1800s the glacier advanced and ran right over the quarry.",
+              "Snow from avalanches piles up deep in the gullies under the cliffs, and in a cool spring it can lie there until summer.",
+              "The big tricolour Swiss mountain dogs, like the Bernese Mountain Dog, were bred as farm dogs in these valleys to guard and to pull milk carts."
+            ],
+            "try": "A Berner Platte, the Bernese feast of smoked meats and sausages on sauerkraut and beans, after a long walk.",
+            "web": {
+              "img": "web/interlaken2.jpg",
+              "label": "The Wetterhorn above Grindelwald",
+              "license": "Public domain",
+              "credit": "Xperience",
+              "source": "https://commons.wikimedia.org/wiki/File:Wetterhorn_and_B%C3%A4rglistock.jpg",
+              "wiki": "https://en.wikipedia.org/wiki/Wetterhorn"
+            }
+          },
+          "history": {
+            "heading": "The marble quarry",
+            "events": [
+              {
+                "y": "First",
+                "t": "Stone is cut at the edge of the Lower Grindelwald Glacier."
+              },
+              {
+                "y": "Mid-1800s",
+                "t": "The glacier advances and runs over the quarry."
+              },
+              {
+                "y": "Later",
+                "t": "The ice pulls back and the marble is worked again."
+              },
+              {
+                "y": "Early 1900s",
+                "t": "Cutting stops. The blocks went into columns, door frames and tabletops."
+              },
+              {
+                "y": "Today",
+                "t": "A mountain inn and its terrace stand on the old quarry site."
+              }
+            ],
+            "note": "Geologists say Grindelwald marble is not true marble but a breccia: broken rock cemented back together."
+          }
+        },
+        {
+          "id": "interlaken3",
+          "section": "trip",
+          "title": "Interlaken: Wildflowers, the Lütschine and Yash Chopra",
+          "time": "May 27, afternoon and evening",
+          "cover": "images/photo-1286.jpg",
+          "theme": "yashchopra",
+          "text": "Down through the wildflower meadows, past goats and a little waterfall, with a yellow flower in Anitha's hair like a heroine in a song, then over the rushing Black Lütschine and back to the village. A train down the valley to a wet evening in Interlaken, and one last scene: the two of us with Yash Chopra, the king of romance, in the Kursaal gardens.",
+          "stickers": [
+            {
+              "i": "clapper",
+              "t": "Lights, camera",
+              "s": "Yash Raj Films"
+            },
+            {
+              "i": "mandolin",
+              "t": "DDLJ",
+              "s": "1995"
+            },
+            {
+              "i": "heart",
+              "t": "King of Romance",
+              "s": "Ambassador of Interlaken"
+            },
+            {
+              "i": "film",
+              "t": "Chandni",
+              "s": "1989"
+            }
+          ],
+          "about": {
+            "tag": "Yash Chopra's Switzerland",
+            "known_for": "Yash Chopra (1932–2012), the Indian director and producer known as the king of romance, who made the Swiss Alps the dream setting of Hindi film songs, and whose statue now stands in Interlaken.",
+            "facts": [
+              "Interlaken named Yash Chopra its first Ambassador of Interlaken in 2011, for bringing so many visitors from India to the Bernese Oberland.",
+              "His bronze statue, about 350 kg, was unveiled in the Kursaal gardens on 4 May 2016. It is a copy of the original at Yash Raj Films in Mumbai, given by his family.",
+              "Jungfrau Railways named a train after him. The only other person with a Jungfrau train named after him is Adolf Guyer-Zeller, who built the railway.",
+              "The Victoria-Jungfrau hotel in Interlaken has a suite named after him."
+            ],
+            "try": "Berner Haselnusslebkuchen, the Bernese hazelnut gingerbread, with a hot chocolate on a rainy evening.",
+            "web": {
+              "img": "web/interlaken3.jpg",
+              "label": "Yash Chopra",
+              "license": "CC BY 3.0",
+              "credit": "Bollywood Hungama",
+              "source": "https://commons.wikimedia.org/wiki/File:Yash_Chopra_2012.jpg",
+              "wiki": "https://en.wikipedia.org/wiki/Yash_Chopra"
+            }
+          },
+          "history": {
+            "heading": "Yash Chopra and Switzerland",
+            "events": [
+              {
+                "y": "1932",
+                "t": "Yash Chopra is born in Lahore."
+              },
+              {
+                "y": "1959",
+                "t": "He directs his first film, Dhool Ka Phool."
+              },
+              {
+                "y": "1970",
+                "t": "He founds Yash Raj Films."
+              },
+              {
+                "y": "1989",
+                "t": "Chandni takes Hindi film songs to the Swiss Alps."
+              },
+              {
+                "y": "1995",
+                "t": "Dilwale Dulhania Le Jayenge, produced by Yash Raj Films, sends Raj and Simran across Switzerland."
+              },
+              {
+                "y": "2011",
+                "t": "He is named Ambassador of Interlaken."
+              },
+              {
+                "y": "2012",
+                "t": "He dies in Mumbai in October."
+              },
+              {
+                "y": "2016",
+                "t": "His statue is unveiled in the Kursaal gardens."
+              }
+            ],
+            "note": "The arms-wide pose in the buttercups is Shah Rukh Khan's signature move, made famous in Yash Raj romances."
+          }
+        },
+        {
+          "id": "paris1",
+          "section": "trip",
+          "title": "On Our Way to Paris: The Grands Boulevards and the Covered Passages",
+          "time": "May 29, afternoon",
+          "cover": "images/photo-1287.jpg",
+          "theme": "parisromance",
+          "text": "On to Paris, the city of love. Our first wander took us along the Grands Boulevards to the red doors of the Musée Grévin, then into the covered passages of the 9th: glass roofs, old bookshops piled to the ceiling, stamp dealers and café tables, with the rain shining on the streets outside.",
+          "stickers": [
+            {
+              "i": "masks",
+              "t": "Musée Grévin",
+              "s": "wax figures since 1882"
+            },
+            {
+              "i": "book",
+              "t": "Passage bookshops",
+              "s": "under glass roofs"
+            },
+            {
+              "i": "film",
+              "t": "Lumière brothers",
+              "s": "the first film show, 1895"
+            },
+            {
+              "i": "croissant",
+              "t": "Croissant",
+              "s": "breakfast in Paris"
+            }
+          ],
+          "about": {
+            "tag": "The Grands Boulevards",
+            "known_for": "The Grands Boulevards, the wide tree-lined avenues of the Right Bank, with theatres, department stores, the Musée Grévin and the 19th-century covered passages hidden behind their façades.",
+            "facts": [
+              "The Musée Grévin, the Paris wax museum, opened in 1882. It was founded by the journalist Arthur Meyer with the caricaturist Alfred Grévin, who gave it his name.",
+              "The Passage Jouffroy (1847) was the first passage in Paris built entirely of iron and glass, and the first to be heated through the floor.",
+              "In the 19th century Paris had around 150 covered passages, the shopping malls of their day. Only about twenty survive.",
+              "\"Boulevard\" comes from the word for a rampart: the Grands Boulevards follow the line of the old city walls that Louis XIV pulled down."
+            ],
+            "try": "A Paris-Brest, a ring of choux pastry filled with praline cream, created in 1910 for the Paris–Brest–Paris bicycle race, shaped like a wheel.",
+            "web": {
+              "img": "web/paris1.jpg",
+              "label": "Passage Jouffroy",
+              "license": "CC BY 3.0",
+              "credit": "Mbzt",
+              "source": "https://commons.wikimedia.org/wiki/File:P1020618_Paris_IX_Passage_Jouffroy_rwk.JPG",
+              "wiki": "https://en.wikipedia.org/wiki/Passage_Jouffroy"
+            }
+          },
+          "history": {
+            "heading": "The Grands Boulevards",
+            "events": [
+              {
+                "y": "1670s",
+                "t": "Louis XIV pulls down the old walls and plants tree-lined boulevards in their place."
+              },
+              {
+                "y": "1847",
+                "t": "The Passage Jouffroy and the Passage Verdeau open."
+              },
+              {
+                "y": "1853–70",
+                "t": "Baron Haussmann rebuilds Paris with wide avenues and cream stone buildings."
+              },
+              {
+                "y": "1882",
+                "t": "The Musée Grévin opens on the boulevard Montmartre."
+              },
+              {
+                "y": "1895",
+                "t": "The Lumière brothers hold the first public film screening at the Grand Café on the boulevard des Capucines."
+              }
+            ],
+            "note": "Walking under the glass roofs of the passages, Parisians could go shopping in the 1800s without ever getting their feet muddy."
+          }
+        },
+        {
+          "id": "paris2",
+          "section": "trip",
+          "title": "Paris: The Seine, the Latin Quarter and Notre-Dame",
+          "time": "May 31, midday",
+          "cover": "images/photo-1307.jpg",
+          "theme": "parisromance",
+          "text": "A romantic Paris day: along the Seine with the tour boats, coffee on a café terrace in the Latin Quarter, roses against iron balconies, and Notre-Dame, still behind fences after the 2019 fire but with its new spire already rising above the roofs.",
+          "stickers": [
+            {
+              "i": "church",
+              "t": "Notre-Dame",
+              "s": "begun 1163"
+            },
+            {
+              "i": "coffee",
+              "t": "Café crème",
+              "s": "on a terrace"
+            },
+            {
+              "i": "rose",
+              "t": "Paris roses",
+              "s": "on every corner"
+            },
+            {
+              "i": "wave",
+              "t": "The Seine",
+              "s": "Fluctuat nec mergitur"
+            }
+          ],
+          "about": {
+            "tag": "The heart of Paris",
+            "known_for": "The Île de la Cité, where Paris began, with Notre-Dame cathedral, and across the river the Latin Quarter of the Sorbonne, bookshops, cafés and narrow old streets.",
+            "facts": [
+              "Notre-Dame was begun in 1163 and mostly finished by about 1345. Napoleon was crowned emperor inside it in 1804.",
+              "A fire on 15 April 2019 destroyed the roof and the spire. The new spire was unveiled early in 2024, and the cathedral reopened in December 2024, a few months after our visit.",
+              "A small bronze star on the square in front of Notre-Dame, Point Zéro, is the point from which road distances from Paris are measured.",
+              "The Latin Quarter is named after the Latin spoken by the students of the Sorbonne, founded in 1257.",
+              "The motto of Paris is \"Fluctuat nec mergitur\", \"tossed by the waves but never sunk\", from the old guild of Seine boatmen whose ship is on the city's coat of arms."
+            ],
+            "try": "A café crème and a croissant on a café terrace, or a crêpe with butter and sugar from a street stall in the Latin Quarter.",
+            "web": {
+              "img": "web/paris2.png",
+              "label": "Coat of arms of Paris",
+              "license": "CC BY-SA 3.0",
+              "credit": "Bluebear2",
+              "source": "https://commons.wikimedia.org/wiki/File:Grandes_Armes_de_Paris.svg",
+              "wiki": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris"
+            }
+          },
+          "history": {
+            "heading": "Notre-Dame through the ages",
+            "events": [
+              {
+                "y": "1163",
+                "t": "Work begins on the cathedral."
+              },
+              {
+                "y": "1257",
+                "t": "The Sorbonne is founded across the river."
+              },
+              {
+                "y": "c. 1345",
+                "t": "The cathedral is essentially complete."
+              },
+              {
+                "y": "1804",
+                "t": "Napoleon is crowned emperor in Notre-Dame."
+              },
+              {
+                "y": "1831",
+                "t": "Victor Hugo publishes The Hunchback of Notre-Dame, and the neglected cathedral is saved."
+              },
+              {
+                "y": "2019",
+                "t": "Fire destroys the roof and the spire."
+              },
+              {
+                "y": "2024",
+                "t": "The new spire goes up, and in December the cathedral reopens."
+              }
+            ],
+            "note": "We saw Notre-Dame in its last months behind the fences: the cranes in our photos were finishing the work."
+          }
+        },
+        {
+          "id": "paris3",
+          "section": "trip",
+          "title": "Paris: The Champs-Élysées and the Arc de Triomphe",
+          "time": "May 31, afternoon",
+          "cover": "images/photo-1318.jpg",
+          "theme": "parisromance",
+          "text": "Up the Champs-Élysées under the plane trees, a stop to pose with a Messi figure, and on to the Arc de Triomphe: the cobbled roundabout of the Étoile, the eternal flame and the flowers on the Tomb of the Unknown Soldier, the coffered vault carved with the names of generals, and Rude's La Marseillaise.",
+          "stickers": [
+            {
+              "i": "arc",
+              "t": "Arc de Triomphe",
+              "s": "1806–1836"
+            },
+            {
+              "i": "lattice",
+              "t": "Eiffel Tower",
+              "s": "the Iron Lady"
+            },
+            {
+              "i": "lock",
+              "t": "Love locks",
+              "s": "the city of love"
+            },
+            {
+              "i": "note",
+              "t": "La Vie en rose",
+              "s": "Édith Piaf"
+            }
+          ],
+          "songbook": {
+            "heading": "Songs of Paris",
+            "songs": [
+              {
+                "title": "J'ai deux amours",
+                "year": "1930",
+                "note": "Josephine Baker: \"I have two loves, my country and Paris.\""
+              },
+              {
+                "title": "La Vie en rose",
+                "year": "1947",
+                "note": "Édith Piaf's song of love seen through rose-tinted eyes, the sound of Paris for the whole world."
+              },
+              {
+                "title": "Sous le ciel de Paris",
+                "year": "1951",
+                "note": "\"Under the sky of Paris, a song flies away\": written for the film of the same name."
+              },
+              {
+                "title": "Non, je ne regrette rien",
+                "year": "1960",
+                "note": "Piaf again: no regrets, sung with everything she had."
+              },
+              {
+                "title": "Les Champs-Élysées",
+                "year": "1969",
+                "note": "Joe Dassin's sunny song about the very avenue we walked up: \"in the sun, in the rain, at noon or at midnight\"."
+              }
+            ]
+          },
+          "about": {
+            "tag": "The Étoile",
+            "known_for": "The Arc de Triomphe at the top of the Champs-Élysées, in the middle of the Place Charles-de-Gaulle (the Étoile, \"star\"), with the Tomb of the Unknown Soldier beneath it.",
+            "facts": [
+              "Napoleon ordered the Arc in 1806, after his victory at Austerlitz. It took 30 years and was finished in 1836, long after his fall.",
+              "The Unknown Soldier of the First World War was buried under the Arc in 1921. Since 1923 the flame has been rekindled there every evening.",
+              "Twelve avenues meet at the Étoile, which makes the roundabout famous for its traffic.",
+              "In 1919 the pilot Charles Godefroy flew a biplane right through the arch.",
+              "The Champs-Élysées is about 1.9 km long, and the Tour de France has finished on it since 1975."
+            ],
+            "try": "Macarons from a pâtisserie on the Champs-Élysées: rose, raspberry or pistachio.",
+            "web": {
+              "img": "web/paris3.jpg",
+              "label": "The Arc de Triomphe",
+              "license": "CC BY-SA 4.0",
+              "credit": "ZeusUpsistos",
+              "source": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg",
+              "wiki": "https://en.wikipedia.org/wiki/Arc_de_Triomphe"
+            }
+          },
+          "history": {
+            "heading": "The Arc de Triomphe",
+            "events": [
+              {
+                "y": "1806",
+                "t": "Napoleon orders a triumphal arch for his armies."
+              },
+              {
+                "y": "1836",
+                "t": "The Arc is inaugurated under King Louis-Philippe."
+              },
+              {
+                "y": "1840",
+                "t": "Napoleon's ashes pass under it on their return from St Helena."
+              },
+              {
+                "y": "1919",
+                "t": "The victory parade at the end of the First World War passes through."
+              },
+              {
+                "y": "1921",
+                "t": "The Unknown Soldier is laid to rest beneath it."
+              },
+              {
+                "y": "1923",
+                "t": "The eternal flame is lit for the first time."
+              },
+              {
+                "y": "1944",
+                "t": "General de Gaulle walks down the Champs-Élysées at the Liberation of Paris."
+              }
+            ],
+            "note": "From the top of the Arc the twelve avenues spread out like the points of a star: that is why the square is called the Étoile."
+          }
         }
       ],
       "sections": [
@@ -24010,7 +26733,7 @@
           "subtitle": "Trips out from the Netherlands, one place at a time",
           "when": "From May 2024",
           "page": "trip.html",
-          "lede": "First, England and Wales: family in Warrington, a day in North Wales, an old classmate in Shrewsbury and three Beatles days in Liverpool. Then Berlin, the sandstone rocks of Saxon Switzerland, baroque Dresden, golden Prague, imperial Vienna, Budapest on the Danube, Salzburg and the hills of The Sound of Music, and last, Switzerland: friends and rainbows in Zurich, Gelfingen in the Seetal, a hike to the Stäubifall, and a wonderful day in Lucerne.",
+          "lede": "First, England and Wales: family in Warrington, a day in North Wales, an old classmate in Shrewsbury and three Beatles days in Liverpool. Then Berlin, the sandstone rocks of Saxon Switzerland, baroque Dresden, golden Prague, imperial Vienna, Budapest on the Danube, Salzburg and the hills of The Sound of Music, and last, Switzerland: friends and rainbows in Zurich, Gelfingen in the Seetal, a hike to the Stäubifall, a wonderful day in Lucerne, and the GoldenPass Express from Montreux over the Alps to Interlaken, and a day hiking in Grindelwald under the Eiger, in Yash Chopra country. And then, on our way to Paris: the passages, the Seine, Notre-Dame and the Arc de Triomphe.",
           "story": ""
         },
         {

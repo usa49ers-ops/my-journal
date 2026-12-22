@@ -733,3 +733,201 @@ body.scrap[data-theme=swissknife]{--red:#d0161e;--y:#c9ced4;--ink:#1f2329;--mut:
 .scrap[data-theme=swissknife] .sk small{font-family:Barlow,sans-serif}
 @media (max-width:700px){.scrap[data-theme=swissknife] .top{padding:70px 0 100px;background-size:520px 62px,56px 56px,auto,auto,auto,auto;background-position:center bottom,right 16px top 24px,0 0,0 0,0 0,0 0}
   .scrap[data-theme=swissknife] .top h1{padding:12px 16px 14px;max-width:none}}
+/* ---- GoldenPass Express (data-theme "swissalps") ----
+   "Swiss Alps travel poster", for a lifetime train ride from Lake Geneva to Interlaken: the header is an
+   old-style railway poster, a deep blue alpine sky over layered snowy peaks, green pastures and a gold rail
+   line that runs along the bottom with a little panoramic train on it, all inline SVG drawn for the page
+   (no railway logo). A round sun badge sits top right. Big Shoulders Display for headings and Source Sans 3
+   for text; photos are white postcards with a thin gold rule; the "station by station" board
+   (chapter.songbook, drawn by jukebox()) is a dark blue departure board with gold lettering. */
+body.scrap[data-theme=swissalps]{--red:#1f4e8c;--y:#d9a521;--ink:#18263a;--mut:#536176;--line:#cfd9e4;font-family:"Source Sans 3","Helvetica Neue",Arial,sans-serif;font-size:18px;
+  background:linear-gradient(180deg,#f3f7fb 0,#eef4ea 70%,#e4eedc)}
+.scrap[data-theme=swissalps] h1,.scrap[data-theme=swissalps] h2,.scrap[data-theme=swissalps] h3{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:800;letter-spacing:.01em}
+.scrap[data-theme=swissalps] .top{-webkit-mask:none;mask:none;color:#fff;padding:86px 0 190px;
+  background:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='200' viewBox='0 0 1200 200' preserveAspectRatio='none'><path d='M0 120L90 60l60 34 90-78 70 52 60-30 110 86 80-56 70 28 90-74 80 60 70-30 100 70 90-44 90 40v162H0z' fill='%23b4cbe2'/><path d='M240 16L212 40l10-5 9 6 10-7 10 6 10-5 11 5zM720 22L691 46l10-5 10 6 10-7 10 6 11-5 10 5zM370 38L342 52l9-3 9 4 9-4 9 3 10 0zM870 52L842 64l9-2 9 3 9-3 12 2z' fill='%23fff'/><path d='M0 150l120-50 80 30 120-64 100 58 90-28 120 60 110-46 90 30 120-62 110 52 140-26v156H0z' fill='%2386a9c8'/><path d='M0 166c140-34 260-10 380-28s240-30 380-6 300 0 440-26v94H0z' fill='%235f9b4c'/><path d='M0 182c200-22 380-6 600-18s400-4 600-20v56H0z' fill='%23477f38'/><path d='M0 188h1200' stroke='%23d9a521' stroke-width='5'/><path d='M0 194h1200' stroke='%238a6a12' stroke-width='2' stroke-dasharray='6 10'/><g transform='translate(760 160)'><rect width='190' height='26' rx='12' fill='%231b2a44'/><rect x='14' y='5' width='160' height='11' rx='4' fill='%23bcd7ee'/><path d='M0 20h190' stroke='%23d9a521' stroke-width='3'/><circle cx='30' cy='28' r='4' fill='%23222'/><circle cx='160' cy='28' r='4' fill='%23222'/></g></svg>") center bottom/100% 200px no-repeat,
+    url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'><circle cx='60' cy='60' r='52' fill='%23f2c23a' stroke='%23fff' stroke-width='5'/><g stroke='%23fff' stroke-width='4' stroke-linecap='round'><path d='M60 22v10M60 88v10M22 60h10M88 60h10M33 33l7 7M80 80l7 7M87 33l-7 7M40 80l-7 7'/></g><circle cx='60' cy='60' r='18' fill='%23fff'/></svg>") right 6% top 54px/92px 92px no-repeat,
+    linear-gradient(180deg,#123a6e 0,#2f6aa8 45%,#8fbbe0 80%,#dce8f3)}
+.scrap[data-theme=swissalps] .top::after{display:none}
+.scrap[data-theme=swissalps] .top h1{color:#fff;rotate:0deg;font-size:clamp(34px,5.4vw,66px);line-height:1.02;text-transform:uppercase;padding:0;margin-top:30px;max-width:calc(100% - 130px);background:none;box-shadow:none;text-shadow:0 3px 0 #0d2b52,0 8px 20px rgba(0,0,0,.35)}
+.scrap[data-theme=swissalps] .top h1::before{display:none}
+.scrap[data-theme=swissalps] .top .kick,.scrap[data-theme=swissalps] .top .kick a{color:#fff}
+.scrap[data-theme=swissalps] .top .sub{color:#f2c23a;font-family:"Source Sans 3",sans-serif;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.scrap[data-theme=swissalps] .top .lede{color:#fff;font:italic 500 20px/1.55 "Source Sans 3",sans-serif;background:rgba(10,35,70,.35);padding:12px 18px;border-left:4px solid #f2c23a}
+.scrap[data-theme=swissalps] .spoor,.scrap[data-theme=swissalps] .top .kick a.spoor{background:#f2c23a;color:#123a6e}
+.scrap[data-theme=swissalps] .subnav{background:rgba(243,247,251,.97);border-bottom:3px solid #d9a521}
+.scrap[data-theme=swissalps] .rail a{font-family:"Source Sans 3",sans-serif}
+.scrap[data-theme=swissalps] .rail a.on i{background:#1f4e8c;border-color:#1f4e8c;box-shadow:0 0 0 4px rgba(217,165,33,.45)}
+.scrap[data-theme=swissalps] .rail a.on{color:#1f4e8c}
+.scrap[data-theme=swissalps] .guide{background:linear-gradient(180deg,#fff,#f1f6fb);border-radius:4px;border:1px solid #c8d6e5;border-top:6px solid #1f4e8c}
+.scrap[data-theme=swissalps] .guide .gi,.scrap[data-theme=swissalps] .guide .try b{background:#1f4e8c}
+.scrap[data-theme=swissalps] .guide small{color:#8a6a12}
+.scrap[data-theme=swissalps] .guide .gh b{font:600 22px/1.35 "Source Sans 3",sans-serif}
+.scrap[data-theme=swissalps] .guide .facts li{background:#fff;border:1px solid #dbe4ee;border-left:4px solid #5f9b4c;border-radius:2px}
+.scrap[data-theme=swissalps] .guide .facts li::before{content:"\25B2";color:#86a9c8}
+.scrap[data-theme=swissalps] .guide .src,.scrap[data-theme=swissalps] .guide .emb figcaption{font-family:"Source Sans 3",sans-serif}
+.scrap[data-theme=swissalps] .ph .fr{border:10px solid #fff;border-radius:2px;box-shadow:0 0 0 1px #d9a521,0 10px 22px rgba(18,58,110,.18);background:#fff}
+.scrap[data-theme=swissalps] .ph .fr::before,.scrap[data-theme=swissalps] .row:nth-child(n) .ph .fr::before{display:none}
+.scrap[data-theme=swissalps] .ph figcaption{font-family:"Source Sans 3",sans-serif}
+.scrap[data-theme=swissalps] .ph figcaption b{font:800 22px/1.1 "Big Shoulders Display",sans-serif;color:#1f4e8c;text-transform:uppercase;letter-spacing:.02em}
+.scrap[data-theme=swissalps] .ph figcaption span{font-family:"Source Sans 3",sans-serif;font-size:13px;color:#536176}
+.scrap[data-theme=swissalps] .pn{border-color:rgba(31,78,140,.35);font-family:"Source Sans 3",sans-serif;border-radius:4px}
+.scrap[data-theme=swissalps] .pn b{font:800 20px/1.15 "Big Shoulders Display",sans-serif}
+.scrap[data-theme=swissalps] .pn .th.part{background:#1f4e8c}
+.scrap[data-theme=swissalps] .chron{background:#fff;border:2px solid #1f4e8c;border-radius:4px;box-shadow:inset 0 0 0 5px #fff,inset 0 0 0 6px #d9a521,0 12px 28px rgba(18,58,110,.12)}
+.scrap[data-theme=swissalps] .ch-h{font-family:"Big Shoulders Display",sans-serif;color:#1f4e8c;text-transform:uppercase}
+.scrap[data-theme=swissalps] .ch-crown{color:#5f9b4c}
+.scrap[data-theme=swissalps] .ch-crown::before{content:"\25B2\25B2\25B2"}
+.scrap[data-theme=swissalps] .ch-list li{border-color:#dbe4ee;border-radius:3px}
+.scrap[data-theme=swissalps] .ch-list b{font:800 26px/1 "Big Shoulders Display",sans-serif;color:#8a6a12;border-bottom-color:rgba(217,165,33,.6)}
+.scrap[data-theme=swissalps] .ch-list span,.scrap[data-theme=swissalps] .ch-note{font-family:"Source Sans 3",sans-serif}
+.scrap[data-theme=swissalps] .jukebox{background:#13284a;color:#f2c23a;border:none;border-radius:8px;box-shadow:inset 0 0 0 3px #2b4673,0 14px 30px rgba(18,40,74,.35);rotate:0deg}
+.scrap[data-theme=swissalps] .jk-h{color:#f2c23a;font-family:"Big Shoulders Display",sans-serif;text-transform:uppercase;letter-spacing:.06em}
+.scrap[data-theme=swissalps] .jk-disc{background:#f2c23a;border:none;animation:none;width:38px;height:38px;border-radius:50%;font:800 22px/38px "Big Shoulders Display",sans-serif;color:#13284a;text-align:center}
+.scrap[data-theme=swissalps] .jk-disc::before{content:"\25B2"}
+.scrap[data-theme=swissalps] .tracks li{border:1px solid #2b4673;border-radius:4px;background:#1a335c}
+.scrap[data-theme=swissalps] .tracks .no{color:#f2c23a;font-family:"Big Shoulders Display",sans-serif;font-size:20px}
+.scrap[data-theme=swissalps] .tracks b{font:800 21px/1.2 "Big Shoulders Display",sans-serif;color:#fff;text-transform:uppercase;letter-spacing:.03em}
+.scrap[data-theme=swissalps] .tracks em{color:#f2c23a;font-family:"Source Sans 3",sans-serif;font-style:normal;font-weight:700}
+.scrap[data-theme=swissalps] .tracks p{color:#d6e2f0;font-family:"Source Sans 3",sans-serif}
+.scrap[data-theme=swissalps] .sk-h{font-family:"Big Shoulders Display",sans-serif;text-transform:uppercase}
+.scrap[data-theme=swissalps] .sk li{--c:#1f4e8c;--f:#fff}
+.scrap[data-theme=swissalps] .sk li:nth-child(4n+2){--c:#f2c23a;--f:#13284a}
+.scrap[data-theme=swissalps] .sk li:nth-child(4n+3){--c:#5f9b4c;--f:#fff}
+.scrap[data-theme=swissalps] .sk li:nth-child(4n+4){--c:#fff;--f:#13284a}
+.scrap[data-theme=swissalps] .sk b{font:800 16px/1.05 "Big Shoulders Display",sans-serif;text-transform:uppercase}
+.scrap[data-theme=swissalps] .sk small{font-family:"Source Sans 3",sans-serif}
+@media (max-width:700px){.scrap[data-theme=swissalps] .top{padding:70px 0 130px;background-size:100% 120px,56px 56px,auto;background-position:center bottom,right 16px top 22px,0 0}
+  .scrap[data-theme=swissalps] .top h1{max-width:calc(100% - 70px)}}
+/* ---- Interlaken and Grindelwald (data-theme "yashchopra") ----
+   "A Yash Chopra romance in the Alps", for the valley where his films were shot. Film stills are copyrighted, so
+   the page evokes them instead of copying them: the header is a 90s Hindi-film poster, a sunset sky from rose to
+   saffron, a pink chiffon scarf blowing across it, a snowy peak and a buttercup meadow (like the one in our
+   photos), all inline SVG drawn for the page, with a round "film reel and heart" badge. The title is in
+   Abril Fatface with a gold shine, Kaushan Script for the little flourishes and Lato for text. Photos are frames of
+   film with sprocket holes, the "Yash Chopra in Switzerland" board (chapter.songbook, drawn by jukebox()) is a
+   cinema marquee with bulbs, and the stickers are hearts, a clapperboard, a mandolin and a mountain dog. */
+body.scrap[data-theme=yashchopra]{--red:#c2185b;--y:#f6b733;--ink:#3a1530;--mut:#7a5068;--line:#f0d3df;font-family:Lato,"Helvetica Neue",Arial,sans-serif;font-size:18px;
+  background:radial-gradient(circle at 10% 0,rgba(255,214,226,.7),transparent 40%),radial-gradient(circle at 90% 30%,rgba(255,236,190,.6),transparent 40%),linear-gradient(180deg,#fff7f9,#fff3e6)}
+.scrap[data-theme=yashchopra] h1,.scrap[data-theme=yashchopra] h2,.scrap[data-theme=yashchopra] h3{font-family:"Abril Fatface",Georgia,serif;font-weight:400}
+.scrap[data-theme=yashchopra] .top{-webkit-mask:none;mask:none;color:#fff;padding:86px 0 190px;
+  background:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='210' viewBox='0 0 1200 210' preserveAspectRatio='none'><path d='M560 210L760 30l60 46 40-30 200 164z' fill='%23f7e4ee'/><path d='M760 30l-38 34 16-4 12 12 10-14 14 8 16-4z' fill='%23fff'/><path d='M0 150c120-30 260-6 380-26s240-34 360-10 300 4 460-24v120H0z' fill='%2379b04a'/><path d='M0 176c200-24 400-8 600-18s400-6 600-22v74H0z' fill='%235d9a36'/><g fill='%23ffd21f'><circle cx='40' cy='170' r='4'/><circle cx='90' cy='186' r='5'/><circle cx='150' cy='166' r='3.5'/><circle cx='210' cy='192' r='5'/><circle cx='280' cy='176' r='4'/><circle cx='340' cy='196' r='5'/><circle cx='410' cy='170' r='3.5'/><circle cx='470' cy='188' r='5'/><circle cx='540' cy='174' r='4'/><circle cx='610' cy='196' r='5'/><circle cx='680' cy='168' r='3.5'/><circle cx='740' cy='186' r='5'/><circle cx='810' cy='174' r='4'/><circle cx='880' cy='196' r='5'/><circle cx='950' cy='170' r='3.5'/><circle cx='1020' cy='188' r='5'/><circle cx='1090' cy='174' r='4'/><circle cx='1160' cy='194' r='5'/><circle cx='120' cy='200' r='4'/><circle cx='380' cy='202' r='4'/><circle cx='650' cy='204' r='4'/><circle cx='920' cy='204' r='4'/><circle cx='1130' cy='204' r='4'/></g></svg>") center bottom/100% 210px no-repeat,
+    url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='300' viewBox='0 0 1200 300' preserveAspectRatio='none'><path d='M-20 120C140 40 260 200 420 130S700 40 860 110s240 60 360-10v60c-120 70-220 40-360-20S560 120 420 190 120 120-20 190z' fill='%23ff7aa8' fill-opacity='.38'/><path d='M-20 150C160 90 280 220 440 160S720 90 880 150s220 40 340-20v26c-120 60-220 30-340-14S580 156 440 196 140 140-20 186z' fill='%23fff' fill-opacity='.22'/></svg>") center 40%/100% 300px no-repeat,
+    url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'><circle cx='60' cy='60' r='52' fill='%233a1530' stroke='%23f6b733' stroke-width='5'/><g fill='%23f6b733'><circle cx='60' cy='28' r='9'/><circle cx='60' cy='92' r='9'/><circle cx='28' cy='60' r='9'/><circle cx='92' cy='60' r='9'/></g><path d='M60 74c-14-9-20-15-20-22a9 9 0 0 1 20-4 9 9 0 0 1 20 4c0 7-6 13-20 22z' fill='%23ff4f8b'/></svg>") right 6% top 54px/92px 92px no-repeat,
+    linear-gradient(180deg,#5b1f4f 0,#b8336a 38%,#f0766b 66%,#ffc46b 88%,#ffe2a8)}
+.scrap[data-theme=yashchopra] .top::after{display:none}
+.scrap[data-theme=yashchopra] .top h1{rotate:0deg;font-size:clamp(34px,5.2vw,64px);line-height:1.06;padding:0;margin-top:30px;max-width:calc(100% - 130px);background:linear-gradient(180deg,#fff8d6 0,#ffd86b 45%,#f6a91e 55%,#fff1b8);-webkit-background-clip:text;background-clip:text;color:transparent;box-shadow:none;filter:drop-shadow(0 3px 0 #5b1f4f) drop-shadow(0 8px 16px rgba(60,10,40,.45))}
+.scrap[data-theme=yashchopra] .top h1::before{display:none}
+.scrap[data-theme=yashchopra] .top .kick,.scrap[data-theme=yashchopra] .top .kick a{color:#fff}
+.scrap[data-theme=yashchopra] .top .sub{color:#ffe7a6;font:400 24px/1.3 "Kaushan Script",cursive;letter-spacing:.02em}
+.scrap[data-theme=yashchopra] .top .lede{color:#fff;font:italic 400 20px/1.6 Lato,sans-serif;background:rgba(70,15,50,.32);padding:12px 18px;border-radius:18px;border:1px solid rgba(255,220,150,.5)}
+.scrap[data-theme=yashchopra] .spoor,.scrap[data-theme=yashchopra] .top .kick a.spoor{background:#f6b733;color:#5b1f4f}
+.scrap[data-theme=yashchopra] .subnav{background:rgba(255,247,249,.97);border-bottom:3px solid #c2185b}
+.scrap[data-theme=yashchopra] .rail a{font-family:Lato,sans-serif}
+.scrap[data-theme=yashchopra] .rail a.on i{background:#c2185b;border-color:#c2185b;box-shadow:0 0 0 4px rgba(246,183,51,.5)}
+.scrap[data-theme=yashchopra] .rail a.on{color:#c2185b}
+.scrap[data-theme=yashchopra] .guide{background:linear-gradient(180deg,#fff,#fff4f8);border-radius:18px;border:1px solid #f0c3d5;box-shadow:0 10px 26px rgba(194,24,91,.12)}
+.scrap[data-theme=yashchopra] .guide .gi,.scrap[data-theme=yashchopra] .guide .try b{background:#c2185b}
+.scrap[data-theme=yashchopra] .guide small{color:#c2185b;font-family:"Kaushan Script",cursive;font-size:16px;letter-spacing:0;text-transform:none}
+.scrap[data-theme=yashchopra] .guide .gh b{font:700 22px/1.35 Lato,sans-serif}
+.scrap[data-theme=yashchopra] .guide .facts li{background:#fff;border:1px solid #f3d6e2;border-radius:14px}
+.scrap[data-theme=yashchopra] .guide .facts li::before{content:"\2665";color:#ff4f8b}
+.scrap[data-theme=yashchopra] .guide .src,.scrap[data-theme=yashchopra] .guide .emb figcaption{font-family:Lato,sans-serif}
+.scrap[data-theme=yashchopra] .ph .fr{border:none;border-radius:4px;padding:16px 8px;background:radial-gradient(circle,#fff7f0 0 3px,transparent 3.5px) 0 2px/14px 12px repeat-x,radial-gradient(circle,#fff7f0 0 3px,transparent 3.5px) 0 calc(100% - 2px)/14px 12px repeat-x,#2a1022;box-shadow:0 12px 24px rgba(58,21,48,.25)}
+.scrap[data-theme=yashchopra] .ph .fr::before,.scrap[data-theme=yashchopra] .row:nth-child(n) .ph .fr::before{display:none}
+.scrap[data-theme=yashchopra] .ph figcaption{font-family:Lato,sans-serif}
+.scrap[data-theme=yashchopra] .ph figcaption b{font:400 21px/1.15 "Abril Fatface",serif;color:#a3124f}
+.scrap[data-theme=yashchopra] .ph figcaption span{font-family:Lato,sans-serif;font-size:13px;color:#7a5068}
+.scrap[data-theme=yashchopra] .pn{border-color:rgba(194,24,91,.35);font-family:Lato,sans-serif;border-radius:14px}
+.scrap[data-theme=yashchopra] .pn b{font:400 18px/1.2 "Abril Fatface",serif}
+.scrap[data-theme=yashchopra] .pn .th.part{background:#c2185b}
+.scrap[data-theme=yashchopra] .chron{background:#fff;border:2px solid #f6b733;border-radius:20px;box-shadow:inset 0 0 0 5px #fff,inset 0 0 0 6px #f3c1d4,0 12px 28px rgba(194,24,91,.12)}
+.scrap[data-theme=yashchopra] .ch-h{font-family:"Abril Fatface",serif;color:#a3124f}
+.scrap[data-theme=yashchopra] .ch-crown{color:#ff4f8b}
+.scrap[data-theme=yashchopra] .ch-crown::before{content:"\2665 \2665 \2665"}
+.scrap[data-theme=yashchopra] .ch-list li{border-color:#f3d6e2;border-radius:14px}
+.scrap[data-theme=yashchopra] .ch-list b{font:400 26px/1 "Abril Fatface",serif;color:#c2185b;border-bottom-color:rgba(246,183,51,.6)}
+.scrap[data-theme=yashchopra] .ch-list span,.scrap[data-theme=yashchopra] .ch-note{font-family:Lato,sans-serif}
+.scrap[data-theme=yashchopra] .jukebox{color:#ffe7a6;border:none;border-radius:16px;rotate:0deg;padding-top:42px;padding-bottom:42px;
+  background:radial-gradient(circle,#ffe58a 0 4px,rgba(255,200,80,.35) 5px,transparent 7px) 8px 10px/24px 24px repeat-x,radial-gradient(circle,#ffe58a 0 4px,rgba(255,200,80,.35) 5px,transparent 7px) 8px calc(100% - 10px)/24px 24px repeat-x,linear-gradient(180deg,#4a1440,#2a0c26);box-shadow:inset 0 0 0 4px #f6b733,0 14px 30px rgba(58,21,48,.35)}
+.scrap[data-theme=yashchopra] .jk-h{color:#ffd86b;font-family:"Abril Fatface",serif;letter-spacing:.02em}
+.scrap[data-theme=yashchopra] .jk-disc{background:#c2185b;border:3px solid #f6b733;animation:none;width:40px;height:40px;border-radius:50%;font:400 22px/34px Lato,sans-serif;color:#fff;text-align:center}
+.scrap[data-theme=yashchopra] .jk-disc::before{content:"\2665"}
+.scrap[data-theme=yashchopra] .tracks li{border:1px solid rgba(246,183,51,.5);border-radius:12px;background:rgba(255,255,255,.06)}
+.scrap[data-theme=yashchopra] .tracks .no{color:#f6b733;font-family:"Abril Fatface",serif;font-size:20px}
+.scrap[data-theme=yashchopra] .tracks b{font:400 22px/1.2 "Abril Fatface",serif;color:#fff}
+.scrap[data-theme=yashchopra] .tracks em{color:#ff9cc0;font-family:"Kaushan Script",cursive;font-style:normal;font-size:17px}
+.scrap[data-theme=yashchopra] .tracks p{color:#f6dce8;font-family:Lato,sans-serif}
+.scrap[data-theme=yashchopra] .sk-h{font-family:"Abril Fatface",serif}
+.scrap[data-theme=yashchopra] .sk li{--c:#c2185b;--f:#fff}
+.scrap[data-theme=yashchopra] .sk li:nth-child(4n+2){--c:#f6b733;--f:#3a1530}
+.scrap[data-theme=yashchopra] .sk li:nth-child(4n+3){--c:#3a1530;--f:#ffd86b}
+.scrap[data-theme=yashchopra] .sk li:nth-child(4n+4){--c:#ffd6e4;--f:#a3124f}
+.scrap[data-theme=yashchopra] .sk b{font:400 15px/1.1 "Abril Fatface",serif}
+.scrap[data-theme=yashchopra] .sk small{font-family:Lato,sans-serif}
+@media (max-width:700px){.scrap[data-theme=yashchopra] .top{padding:70px 0 130px;background-size:100% 120px,100% 200px,56px 56px,auto;background-position:center bottom,center 40%,right 16px top 22px,0 0}
+  .scrap[data-theme=yashchopra] .top h1{max-width:calc(100% - 70px)}}
+/* ---- Paris (data-theme "parisromance") ----
+   "Paris romance": the header is a Paris evening, a lavender-to-blush dusk over zinc rooftops with chimney
+   pots, the Eiffel Tower and the Arc de Triomphe in silhouette, a string of café lights and a striped café awning
+   along the bottom, all inline SVG drawn for the page, with a round love-lock badge. Italiana for headings,
+   Parisienne for flourishes, Libre Baskerville for text; photos are postcards with a red-white-and-blue airmail
+   border, and the "Songs of Paris" board (chapter.songbook, drawn by jukebox()) is a café menu chalkboard. */
+body.scrap[data-theme=parisromance]{--red:#b03a5b;--y:#e8c6cf;--ink:#2b2340;--mut:#6b6080;--line:#e8dbe4;font-family:"Libre Baskerville",Georgia,serif;font-size:17px;
+  background:radial-gradient(circle at 15% 5%,rgba(232,198,214,.55),transparent 45%),linear-gradient(180deg,#fbf6f7,#f6f1ec)}
+.scrap[data-theme=parisromance] h1,.scrap[data-theme=parisromance] h2,.scrap[data-theme=parisromance] h3{font-family:Italiana,Georgia,serif;font-weight:400;letter-spacing:.02em}
+.scrap[data-theme=parisromance] .top{-webkit-mask:none;mask:none;color:#fff;padding:86px 0 200px;
+  background:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='220' viewBox='0 0 1200 220' preserveAspectRatio='xMidYMax slice'><path d='M0 220V150l40-14h60l20 14v-24h12v24l40-12 18 0v-24h10v24h60v-22l50-18h70l40 18v-30h12v30l40 10v-16h10v16h80l40-16h60l30 16v-28h12v28h40l40-12h70v-20h12v20l60 14h40v-24h12v24l60 10h60v-26h12v26l40 10v74z' fill='%23463963'/><g fill='%23ffd98a'><rect x='70' y='170' width='8' height='12'/><rect x='110' y='176' width='8' height='12'/><rect x='240' y='168' width='8' height='12'/><rect x='420' y='160' width='8' height='12'/><rect x='470' y='176' width='8' height='12'/><rect x='620' y='166' width='8' height='12'/><rect x='700' y='176' width='8' height='12'/><rect x='840' y='164' width='8' height='12'/><rect x='1080' y='170' width='8' height='12'/><rect x='1140' y='178' width='8' height='12'/></g><g fill='%232a2140'><path d='M930 220L962 60h4l4-30h4l4 30h4l32 160h-22c-6-40-12-52-20-52s-14 12-20 52z'/><path d='M954 110h44M948 140h56' stroke='%232a2140' stroke-width='6'/><path d='M966 30l4-26 4 26z'/><path d='M180 220v-90h120v90h-34v-40a26 26 0 0 0-52 0v40z'/><path d='M172 122h136v12H172z'/></g><path d='M0 196h1200v24H0z' fill='%23fff'/><g fill='%23b03a5b'><path d='M0 196h40v24H0zM80 196h40v24H80zM160 196h40v24h-40zM240 196h40v24h-40zM320 196h40v24h-40zM400 196h40v24h-40zM480 196h40v24h-40zM560 196h40v24h-40zM640 196h40v24h-40zM720 196h40v24h-40zM800 196h40v24h-40zM880 196h40v24h-40zM960 196h40v24h-40zM1040 196h40v24h-40zM1120 196h40v24h-40z'/></g></svg>") center bottom/auto 220px repeat-x,
+    url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='80' viewBox='0 0 1200 80' preserveAspectRatio='none'><path d='M0 10Q150 60 300 14T600 14T900 14T1200 10' fill='none' stroke='%23f3e6ff' stroke-opacity='.6' stroke-width='1.5'/><g fill='%23ffe6a3'><circle cx='75' cy='33' r='5'/><circle cx='150' cy='40' r='5'/><circle cx='225' cy='30' r='5'/><circle cx='375' cy='30' r='5'/><circle cx='450' cy='40' r='5'/><circle cx='525' cy='30' r='5'/><circle cx='675' cy='30' r='5'/><circle cx='750' cy='40' r='5'/><circle cx='825' cy='30' r='5'/><circle cx='975' cy='30' r='5'/><circle cx='1050' cy='40' r='5'/><circle cx='1125' cy='30' r='5'/></g></svg>") center 8px/100% 80px no-repeat,
+    url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'><circle cx='60' cy='60' r='52' fill='%23fff3f6' stroke='%23b03a5b' stroke-width='5'/><path d='M44 52v-8a16 16 0 0 1 32 0v8' fill='none' stroke='%23c9a24a' stroke-width='6'/><path d='M60 94c-18-11-26-19-26-29a12 12 0 0 1 26-6 12 12 0 0 1 26 6c0 10-8 18-26 29z' fill='%23b03a5b'/><circle cx='60' cy='70' r='4' fill='%23fff3f6'/></svg>") right 6% top 60px/92px 92px no-repeat,
+    linear-gradient(180deg,#2e2550 0,#5a4a86 35%,#b47aa6 68%,#f0b9b4 88%,#f8d9c6)}
+.scrap[data-theme=parisromance] .top::after{display:none}
+.scrap[data-theme=parisromance] .top h1{color:#fff;rotate:0deg;font-size:clamp(34px,5.2vw,64px);line-height:1.08;padding:0;margin-top:34px;max-width:calc(100% - 130px);background:none;box-shadow:none;text-shadow:0 2px 14px rgba(30,15,50,.5)}
+.scrap[data-theme=parisromance] .top h1::before{display:none}
+.scrap[data-theme=parisromance] .top .kick,.scrap[data-theme=parisromance] .top .kick a{color:#fff}
+.scrap[data-theme=parisromance] .top .sub{color:#ffe0ea;font:400 30px/1.2 Parisienne,cursive;text-transform:none;letter-spacing:0}
+.scrap[data-theme=parisromance] .top .lede{color:#fff;font:italic 400 18px/1.7 "Libre Baskerville",serif;background:rgba(40,25,70,.35);padding:14px 20px;border-radius:2px;border-left:3px solid #f0b9b4}
+.scrap[data-theme=parisromance] .spoor,.scrap[data-theme=parisromance] .top .kick a.spoor{background:#fff3f6;color:#b03a5b}
+.scrap[data-theme=parisromance] .subnav{background:rgba(251,246,247,.97);border-bottom:3px solid #b03a5b}
+.scrap[data-theme=parisromance] .rail a{font-family:"Libre Baskerville",serif}
+.scrap[data-theme=parisromance] .rail a.on i{background:#b03a5b;border-color:#b03a5b;box-shadow:0 0 0 4px rgba(240,185,180,.6)}
+.scrap[data-theme=parisromance] .rail a.on{color:#b03a5b}
+.scrap[data-theme=parisromance] .guide{background:#fff;border-radius:2px;border:1px solid #e8dbe4;box-shadow:0 10px 26px rgba(43,35,64,.08)}
+.scrap[data-theme=parisromance] .guide .gi,.scrap[data-theme=parisromance] .guide .try b{background:#2b2340}
+.scrap[data-theme=parisromance] .guide small{color:#b03a5b;font:400 20px/1 Parisienne,cursive;letter-spacing:0;text-transform:none}
+.scrap[data-theme=parisromance] .guide .gh b{font:400 19px/1.5 "Libre Baskerville",serif}
+.scrap[data-theme=parisromance] .guide .facts li{background:#fbf6f7;border:none;border-top:2px solid #e8c6cf;border-radius:0}
+.scrap[data-theme=parisromance] .guide .facts li::before{content:"\2766";color:#b03a5b}
+.scrap[data-theme=parisromance] .guide .src,.scrap[data-theme=parisromance] .guide .emb figcaption{font-family:"Libre Baskerville",serif}
+.scrap[data-theme=parisromance] .ph .fr{border:9px solid transparent;border-radius:2px;background:linear-gradient(#fff,#fff) padding-box,repeating-linear-gradient(135deg,#c8102e 0 12px,#fff 12px 20px,#1d3f8f 20px 32px,#fff 32px 40px) border-box;box-shadow:0 10px 22px rgba(43,35,64,.16)}
+.scrap[data-theme=parisromance] .ph .fr::before,.scrap[data-theme=parisromance] .row:nth-child(n) .ph .fr::before{display:none}
+.scrap[data-theme=parisromance] .ph figcaption{font-family:"Libre Baskerville",serif}
+.scrap[data-theme=parisromance] .ph figcaption b{font:400 26px/1.1 Parisienne,cursive;color:#b03a5b}
+.scrap[data-theme=parisromance] .ph figcaption span{font-family:"Libre Baskerville",serif;font-size:12px;color:#6b6080}
+.scrap[data-theme=parisromance] .pn{border-color:rgba(176,58,91,.3);font-family:"Libre Baskerville",serif;border-radius:2px}
+.scrap[data-theme=parisromance] .pn b{font:400 20px/1.2 Italiana,serif}
+.scrap[data-theme=parisromance] .pn .th.part{background:#b03a5b}
+.scrap[data-theme=parisromance] .chron{background:#fff;border:1px solid #2b2340;border-radius:2px;box-shadow:inset 0 0 0 6px #fff,inset 0 0 0 7px #e8c6cf,0 12px 28px rgba(43,35,64,.1)}
+.scrap[data-theme=parisromance] .ch-h{font-family:Italiana,serif;color:#2b2340}
+.scrap[data-theme=parisromance] .ch-crown{color:#b03a5b}
+.scrap[data-theme=parisromance] .ch-crown::before{content:"\2766 \2665 \2766"}
+.scrap[data-theme=parisromance] .ch-list li{border-color:#efe3ea;border-radius:0}
+.scrap[data-theme=parisromance] .ch-list b{font:400 28px/1 Italiana,serif;color:#b03a5b;border-bottom-color:rgba(176,58,91,.4)}
+.scrap[data-theme=parisromance] .ch-list span,.scrap[data-theme=parisromance] .ch-note{font-family:"Libre Baskerville",serif}
+.scrap[data-theme=parisromance] .jukebox{background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.06),transparent 50%),#2a2d2b;color:#f4efe6;border:12px solid #7a5434;border-radius:6px;box-shadow:inset 0 0 30px rgba(0,0,0,.5),0 14px 30px rgba(43,35,64,.3);rotate:0deg}
+.scrap[data-theme=parisromance] .jk-h{color:#fff;font:400 34px/1.1 Parisienne,cursive}
+.scrap[data-theme=parisromance] .jk-disc{background:none;border:2px solid #f0b9b4;animation:none;width:38px;height:38px;border-radius:50%;font:400 22px/34px "Libre Baskerville",serif;color:#f0b9b4;text-align:center}
+.scrap[data-theme=parisromance] .jk-disc::before{content:"\266B"}
+.scrap[data-theme=parisromance] .tracks li{border:none;border-bottom:1px dashed rgba(244,239,230,.35);border-radius:0;background:none}
+.scrap[data-theme=parisromance] .tracks .no{color:#f0b9b4;font-family:Italiana,serif;font-size:22px}
+.scrap[data-theme=parisromance] .tracks b{font:400 22px/1.2 Italiana,serif;color:#fff}
+.scrap[data-theme=parisromance] .tracks em{color:#f0b9b4;font:400 20px/1 Parisienne,cursive;font-style:normal}
+.scrap[data-theme=parisromance] .tracks p{color:#e7e1d6;font-family:"Libre Baskerville",serif;font-size:14px}
+.scrap[data-theme=parisromance] .sk-h{font-family:Italiana,serif}
+.scrap[data-theme=parisromance] .sk li{--c:#b03a5b;--f:#fff}
+.scrap[data-theme=parisromance] .sk li:nth-child(4n+2){--c:#2b2340;--f:#ffe0ea}
+.scrap[data-theme=parisromance] .sk li:nth-child(4n+3){--c:#ffe0ea;--f:#b03a5b}
+.scrap[data-theme=parisromance] .sk li:nth-child(4n+4){--c:#fff;--f:#2b2340}
+.scrap[data-theme=parisromance] .sk b{font:400 16px/1.1 Italiana,serif;font-weight:700}
+.scrap[data-theme=parisromance] .sk small{font-family:"Libre Baskerville",serif}
+@media (max-width:700px){.scrap[data-theme=parisromance] .top{padding:70px 0 150px;background-size:auto 150px,100% 60px,56px 56px,auto;background-position:center bottom,center 6px,right 16px top 22px,0 0}
+  .scrap[data-theme=parisromance] .top h1{max-width:calc(100% - 70px)}}

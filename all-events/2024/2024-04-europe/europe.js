@@ -84,6 +84,18 @@
   /* Souvenir stickers (chapter.stickers [{i: icon, t: label, s: small print}]): die-cut round stickers with
      line icons drawn for this page (no brand logos) */
   const STICKICON = {
+    arc: '<path d="M3 21V6h18v15h-6v-6a3 3 0 0 0-6 0v6z"/><path d="M2 6h20M4 3h16v3H4zM6 10h2M16 10h2"/>',
+    croissant: '<path d="M3 15c2-6 6-9 9-9s7 3 9 9c-2 1-4 1-5-1-1 2-3 3-4 3s-3-1-4-3c-1 2-3 2-5 1z"/><path d="M8 10l2 4M16 10l-2 4M12 6v8"/>',
+    lock: '<path d="M8 11V8a4 4 0 0 1 8 0v3"/><path d="M12 21c-5-3-7-6-7-8.5a3.5 3.5 0 0 1 7-1.5 3.5 3.5 0 0 1 7 1.5c0 2.5-2 5.5-7 8.5z"/>',
+    heart: '<path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/>',
+    clapper: '<path d="M3 10h18v10H3z"/><path d="M3 10l1-5 16 0-1 5M7 5l-1 5M12 5l-1 5M17 5l-1 5"/>',
+    mandolin: '<path d="M10 14a5 5 0 1 0 0 7 5 5 0 0 0 0-7z"/><path d="M11 15l8-8M17 5l2-2 2 2-2 2M8.5 17.5h.01M13 10l1 1"/>',
+    dog: '<path d="M5 9c0-3 2-5 5-5h2c3 0 5 2 5 5v4a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5z"/><path d="M5 9L3 14M17 9l2 5M9 10h.01M13 10h.01M10 14h2M11 14v1.5"/>',
+    mountain: '<path d="M2 20l7-12 4 6 3-4 6 10z"/><path d="M7.5 10.5l1.5 1 1.5-1M15 12l1 .8 1-.8"/>',
+    sax: '<path d="M14 3h4M16 3v9c0 4-2 8-6 8s-5-3-5-5 1-3 2-3 2 1 2 2"/><path d="M16 7h2M16 10h2M5 12c1-1 3-1 4 0"/>',
+    mic: '<rect x="9" y="2" width="6" height="11" rx="3"/><path d="M6 10a6 6 0 0 0 12 0M12 16v5M8 21h8"/>',
+    balloon: '<path d="M12 2a7 7 0 0 0-7 7c0 4 4 7 6 9h2c2-2 6-5 6-9a7 7 0 0 0-7-7z"/><path d="M12 2c-2 2-3 5-3 7s1 6 2 9M12 2c2 2 3 5 3 7s-1 6-2 9M10 18h4l-.5 3h-3z"/>',
+    gauge: '<circle cx="6" cy="16" r="3"/><circle cx="18" cy="16" r="3"/><path d="M6 16h12M2 21h20M4 21l2-5M20 21l-2-5M9 8h6M12 5v6M9 8l-2 2M15 8l2 2"/>',
     violin: '<path d="M14 3l7 7M18.5 4.5l1-1M15 10l-6 6"/><path d="M14.5 9.5c-1.5-1.5-4-1.2-5 .3-.7 1-.4 2-1.4 2.6-1.3.7-3.4.2-4.4 1.8-1.3 2 0 5.2 2.1 6.4 2.2 1.3 5 .3 5.6-1.7.4-1.2-.2-2.6.6-3.5.8-.8 2-.3 2.9-1.2 1.3-1.3 1.2-3.3-.4-4.7z"/>',
     fountain: '<path d="M12 4v10M12 6c-3 0-5 2-6 5M12 6c3 0 5 2 6 5M12 9c-1.5 0-2.5 1-3 2.5M12 9c1.5 0 2.5 1 3 2.5M4 17h16M6 17v3h12v-3"/>',
     coffee: '<path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 10h2a2 2 0 0 1 0 4h-2M8 3c0 1.5 1 1.5 1 3M12 3c0 1.5 1 1.5 1 3M3 21h14"/>',
@@ -160,7 +172,7 @@
     const homeM = sec.home && K.order.find(m => src(m.file) === src(sec.home));
     const id = decodeURIComponent(location.hash.slice(1));
     const cur = st.find(c => c.id === id), i = st.indexOf(cur);
-    document.body.dataset.theme = (cur && cur.theme) || ""; // e.g. "beatles" (Liverpool), "berlin", "forest" (Saxon Switzerland), "dresden", "prague", "vienna", "budapest", "soundofmusic", "swisscheese" (Switzerland), "swissknife" (Lucerne)
+    document.body.dataset.theme = (cur && cur.theme) || ""; // e.g. "beatles" (Liverpool), "berlin", "forest" (Saxon Switzerland), "dresden", "prague", "vienna", "budapest", "soundofmusic", "swisscheese" (Switzerland), "swissknife" (Lucerne), "swissalps" (GoldenPass Express), "yashchopra" (Interlaken), "parisromance" (Paris)
     const itemsOf = c => c.items.filter(m => m !== homeM);
     const short = c => c.title.split(":")[0];
     const thumb = c => { const m = (c.cover && K.order.find(x => x.file === c.cover || x.file.endsWith("/" + c.cover))) || itemsOf(c).find(x => x.type === "photo") || itemsOf(c)[0];
