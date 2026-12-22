@@ -39,6 +39,7 @@ Never commit or push in either folder unless asked.
   - `event.html?e=<id>`: a generic gallery for events without their own page.
   - `assets/journal-common.js`: helpers for those three pages (`esc`, `url`, `formatRange`).
   - `assets/autoscroll.js`: the right-click "Scroll through" mode (timeline entries and feed titles). **Every event page (each designed `index.html`, each extra section page, and `event.html`) must load it** with `<script src="../../../assets/autoscroll.js"></script>` before `</body>`. It does nothing unless the URL has `?autoscroll=<seconds>`.
+  - `assets/home-button.js`: the round house button fixed at the top right of every event page, linking to `index.html#ev-<id>`. **Every event page must load it too**, with `<script src="../../../assets/home-button.js"></script>` right after the autoscroll tag. It skips pages that draw their own `.homeb` (Europe) and hides while a lightbox is open. A page whose fixed header has text at the top right needs room for it (see the `.bar{padding-right:68px}` rule on the Mt. Wilson and Maya Rao pages).
 - **Designed event pages** (`all-events/<yyyy>/<event>/index.html`) load `../../../journal.js` and `../../../assets/event-kit.js`.
   - `EventKit.init()` finds the page's event from its folder name and returns `K`. `K` provides `e`, `chapters` (each with `.items`), `order`, `src()`, `esc()`, `ratio()`, `paras`, `prev`, `next`, `home` and `chipLinks()`.
   - `EventKit.lightbox(K, {accent, font, titleFont, bg, radius})` opens any element with `data-k="<index in K.order>"`.
@@ -67,6 +68,12 @@ Conventions for designed pages:
 - Media use a two-per-row layout (`rowsOf`); a lone tall photo gets `.row.solo`. Only one video plays at a time.
 - Before reporting, check the page in headless Chrome at 1400 px and 390 px wide: no broken images, and `document.documentElement.scrollWidth` no wider than the viewport.
 - Set `cover_focus` so the master-page card shows faces.
+- **Location and occasion extras (standing rule):** every designed page adds, for each place or occasion, a short guide: what it's known for, 2–4 fun facts or bits of history, and a local speciality. Pair it with one picture from the web: a city coat of arms, flag, landmark photo or occasion emblem.
+  - Take pictures only from Wikimedia Commons (or another source with a free license). Check the license (public domain or CC) and show the credit, license and a link to the source on the page.
+  - Avoid trademarked commercial logos and copyrighted art.
+  - Save web pictures in the event's `web/` folder, never in `images/`, so the build doesn't add them as event media.
+  - Keep the facts accurate and list anything uncertain as a guess in the reply.
+  - Example: chapter `about {tag, known_for, facts[], try, web{img,label,license,source,wiki}}` in `2024/2024-04-europe`, shown as the "Station guide" panel.
 
 ## People, names and privacy
 

@@ -48,6 +48,7 @@ STEPS (always run both)
 - **People:** names someone only when you have told it who they are. Strangers are described, not named.
 - **Unclear photos:** leaves out photos that don't fit the event (for example another day, or only a different pet) and says which ones.
 - **Tall cover photos:** sets `cover_focus` so the main-page card shows faces, not the middle of the photo.
+- **Location and occasion extras:** adds fun facts, a little history and local specialities for each place or occasion, plus a freely licensed picture from the web (a city coat of arms, flag, landmark or emblem from Wikimedia Commons) with its credit and a "Read more" link.
 - **Checking the page:** takes screenshots at desktop and phone width and fixes layout problems before reporting.
 
 ## Follow-up prompts that work well

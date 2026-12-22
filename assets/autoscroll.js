@@ -3,6 +3,8 @@
    (set by "Scroll through" in the timeline's right-click menu on index.html). Optional &dir=newer|older.
    It scrolls the page at one screen every N seconds. At the bottom it moves on to the next stop of a
    multi-page event (event.json "sections"), then to the next event in date order, keeping the settings.
+   After the last event it starts again from the other end of the journal, so it loops.
+   Videos never play while it scrolls (autoplay included); pause the scrolling to watch one.
    A small control panel lets the reader pause, change the speed, skip, change direction or stop.
    Keys: Space pause · + / − speed · N next · Esc stop. */
 (function () {
@@ -13,6 +15,15 @@
   const ROOT = me.slice(0, me.lastIndexOf("assets/autoscroll.js"));
   const STEPS = [1, 2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 30];
   const KEY = "journal.autoscroll";
+  let running = true; // false while the reader has paused or stopped the scrolling
+
+  // no video plays during the scroll: catch every play (autoplay too) and pause it again
+  const hush = v => { if (running && v && v.tagName === "VIDEO" && !v.paused) v.pause(); };
+  document.addEventListener("play", e => hush(e.target), true);
+  document.addEventListener("playing", e => hush(e.target), true);
+  const hushAll = () => document.querySelectorAll("video").forEach(v => { if (running) { v.autoplay = false; hush(v); } });
+  hushAll(); document.addEventListener("DOMContentLoaded", hushAll);
+  new MutationObserver(hushAll).observe(document.documentElement, { childList: true, subtree: true });
 
   // pages without journal.js get it loaded here, so we know which event comes next
   if (window.JOURNAL) whenLoaded(start);
@@ -55,13 +66,18 @@
 
     function nextTarget() {
       if (ev && idx + 1 < stops.length) return { url: stops[idx + 1], label: "Next stop", name: document.title.split(" · ")[0] };
-      const i = ev ? chron.indexOf(ev) : -1, n = i < 0 ? null : chron[dir === "newer" ? i + 1 : i - 1];
-      return n ? { url: n.page, label: dir === "newer" ? "Next event" : "Earlier event", name: n.name, ev: n } : null;
+      const i = ev ? chron.indexOf(ev) : -1;
+      let n = i < 0 ? null : chron[dir === "newer" ? i + 1 : i - 1], label = dir === "newer" ? "Next event" : "Earlier event";
+      if (!n && chron.length) { // the end of the journal: loop back to the start
+        n = dir === "newer" ? chron[0] : chron[chron.length - 1];
+        label = "From the start again";
+      }
+      return n && n.page ? { url: n.page, label, name: n.name, ev: n } : null;
     }
     function go() {
       if (leaving) return;
       const t = nextTarget();
-      if (!t) { paused = true; render(); toast(dir === "newer" ? "That was the newest event in the journal." : "That was the earliest event in the journal."); return; }
+      if (!t) { setPaused(true); toast("Nothing else to scroll through."); return; }
       leaving = true;
       const u = new URL(t.url, ROOT);
       u.searchParams.set("autoscroll", String(secs)); u.searchParams.set("dir", dir);
@@ -85,7 +101,6 @@
       const dt = last ? Math.min(now - last, 100) : 0; last = now;
       if (paused || leaving || now < waitUntil || document.hidden) { pos = scrollY; return; }
       if (document.querySelector(".ek-lb.open, .lb.open, [role=dialog][open]")) { pos = scrollY; return; }
-      if ([...document.querySelectorAll("video")].some(v => !v.paused && !v.ended)) { pos = scrollY; return; } // let a playing video finish
       if (Math.abs(scrollY - pos) > 3) pos = scrollY; // the reader scrolled by hand: carry on from there
       const max = document.documentElement.scrollHeight - innerHeight;
       if (pos >= max - 1) {
@@ -140,7 +155,8 @@
     }
     function setSecs(v) { secs = clamp(v); try { localStorage.setItem(KEY, JSON.stringify({ secs, dir })); } catch (e) {} pos = scrollY; render(); }
     function setDir(v) { dir = v; try { localStorage.setItem(KEY, JSON.stringify({ secs, dir })); } catch (e) {} render(); }
-    $(".pp").onclick = () => { paused = !paused; pos = scrollY; render(); };
+    function setPaused(v) { paused = v; running = !v && host.isConnected; pos = scrollY; if (running) hushAll(); render(); }
+    $(".pp").onclick = () => setPaused(!paused);
     $(".sl").onclick = () => setSecs(STEPS.find(s => s > secs) || 60);
     $(".fa").onclick = () => setSecs([...STEPS].reverse().find(s => s < secs) || 1);
     $(".sp").onchange = e => setSecs(parseFloat(e.target.value));
@@ -149,7 +165,7 @@
     $(".x").onclick = stop;
     $(".mn").onclick = () => { const m = $(".p").classList.toggle("min"); $(".mn").textContent = m ? "+" : "–"; $(".mn").setAttribute("aria-label", m ? "Show controls" : "Minimise controls"); };
     function stop() {
-      paused = true; host.remove();
+      host.remove(); setPaused(true);
       const u = new URL(location.href); u.searchParams.delete("autoscroll"); u.searchParams.delete("dir");
       history.replaceState(null, "", u.href);
     }

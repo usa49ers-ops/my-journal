@@ -53,11 +53,53 @@
   if (!sec) { document.getElementById("app").innerHTML = html; wire(); }
 
   /* section pages: an overview, and one sub-page per stop at #<stop id> */
+  /* "Station guide": what the place is known for, a little history and a local speciality (chapter.about),
+     with an emblem from Wikimedia Commons (about.web) and a link to read more */
+  function guide(c) {
+    const a = c.about; if (!a) return "";
+    const w = a.web || {}, place = c.title.split(":")[0];
+    return `<section class="guide reveal" aria-label="About ${esc(place)}">
+      <div class="gh"><span class="gi" aria-hidden="true">i</span><div><small>Station guide · ${esc(place)}</small><b>${esc(a.known_for)}</b></div>
+        ${w.img ? `<figure class="emb${/\.jpe?g$/i.test(w.img) ? " photo" : ""}"><img src="${esc(w.img)}" alt="${esc(w.label || "")}" loading="lazy"><figcaption>${esc(w.label || "")}</figcaption></figure>` : ""}</div>
+      <ul class="facts">${(a.facts || []).map(f => `<li>${esc(f)}</li>`).join("")}</ul>
+      ${a.try ? `<p class="try"><b>Local speciality</b><span>${esc(a.try)}</span></p>` : ""}
+      ${w.img || w.wiki ? `<p class="src">${w.img ? `Image: <a href="${esc(w.source)}" target="_blank" rel="noopener">${esc(w.label)}</a>${w.credit ? " by " + esc(w.credit) : ""}, Wikimedia Commons${w.license ? " (" + esc(w.license) + ")" : ""}. ` : ""}${w.wiki ? `<a href="${esc(w.wiki)}" target="_blank" rel="noopener">Read more on Wikipedia →</a>` : ""}</p>` : ""}
+    </section>`;
+  }
+  const PASSICON = {
+    train: '<svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="13" rx="3"/><path d="M5 10h14M9 20l-2 2M15 20l2 2M8 16l-1 4h10l-1-4"/><circle cx="9" cy="13" r=".8"/><circle cx="15" cy="13" r=".8"/></svg>',
+    museum: '<svg viewBox="0 0 24 24"><path d="M3 9l9-5 9 5M5 9v9M9.5 9v9M14.5 9v9M19 9v9M3 21h18M4 18h16"/></svg>'
+  };
+  /* A stop's music (chapter.beatles): a tracklist of songs with notes, and optionally a crate of
+     records drawn in CSS (sleeve colour + vinyl disc that slides out and spins on hover or focus) */
+  /* A remembrance panel (chapter.memorial): figures about the people who suffered and died there */
+  function memorial(c) {
+    const m = c.memorial; if (!m) return "";
+    return `<section class="memorial reveal" aria-label="${esc(m.heading)}">
+      <h2 class="mm-h"><span class="mm-flame" aria-hidden="true"></span>${esc(m.heading)}</h2>
+      <ul class="mm-figs">${(m.figures || []).map(f => `<li><b>${esc(f.n)}</b><span>${esc(f.t)}</span></li>`).join("")}</ul>
+      ${m.note ? `<p class="mm-note">${esc(m.note)}</p>` : ""}
+    </section>`;
+  }
+  function jukebox(c) {
+    const b = c.beatles; if (!b) return "";
+    const side = /^Side ([AB])/.exec(b.heading || ""), no = n => side ? side[1] + (n + 1) : String(n + 1);
+    return `<section class="jukebox reveal" aria-label="${esc(b.heading)}">
+      <h2 class="jk-h"><span class="jk-disc" aria-hidden="true"></span>${esc(b.heading)}</h2>
+      <ol class="tracks">${(b.songs || []).map((s, n) => `<li><span class="no">${no(n)}</span><div><b>${esc(s.title)}</b> <em>${esc(String(s.year))}</em>${s.note ? `<p>${esc(s.note)}</p>` : ""}</div></li>`).join("")}</ol>
+      ${(b.records || []).length ? `<h3 class="jk-sub">Records in the crate</h3><ul class="crate">${b.records.map(r => `<li class="rec" tabindex="0" style="--sl:${esc(r.sleeve)};--lb:${esc(r.label)}" aria-label="${esc(r.title)}, ${r.year}">
+          <span class="pk"><span class="disc" aria-hidden="true"><span class="lbl">${esc(String(r.year))}</span></span>
+          <span class="sleeve"><b>${esc(r.title)}</b><small>The Beatles · ${r.year}</small></span></span>
+          <span class="rn">${esc(r.note || "")}</span></li>`).join("")}</ul>
+        <p class="jk-note">Record sleeves drawn for this page, not the original album covers.</p>` : ""}
+    </section>`;
+  }
   function sectionView() {
     const st = stopsOf(sec), next = S[S.indexOf(sec) + 1];
     const homeM = sec.home && K.order.find(m => src(m.file) === src(sec.home));
     const id = decodeURIComponent(location.hash.slice(1));
     const cur = st.find(c => c.id === id), i = st.indexOf(cur);
+    document.body.dataset.theme = (cur && cur.theme) || ""; // e.g. "beatles" for the Liverpool stops
     const itemsOf = c => c.items.filter(m => m !== homeM);
     const short = c => c.title.split(":")[0];
     const thumb = c => { const m = (c.cover && K.order.find(x => x.file === c.cover || x.file.endsWith("/" + c.cover))) || itemsOf(c).find(x => x.type === "photo") || itemsOf(c)[0];
@@ -82,7 +124,7 @@
       body = `<header class="top sm"><div class="wrap"><div class="kick"><a class="spoor" href="#" aria-label="${esc(sec.title)} overview">${sec.no}</a><a href="#">${esc(sec.title)}</a><span>·</span><span>Stop ${i + 1} of ${st.length}</span></div>
         <h1>${esc(cur.title)}</h1><p class="sub">${esc([cur.time, count(cur)].filter(Boolean).join(" · "))}</p>${cur.text ? `<p class="lede">${esc(cur.text)}</p>` : ""}</div></header>
       ${subnav}
-      <main class="wrap"><section class="stop one">${rowsOf(itemsOf(cur))}</section>
+      <main class="wrap">${guide(cur)}${memorial(cur)}${jukebox(cur)}<section class="stop one">${rowsOf(itemsOf(cur))}</section>
         <nav class="pns" aria-label="Previous and next stop">${pn(pv, "prev")}${pn(nx, "next")}</nav></main>`;
     } else {
       body = `<header class="top"><div class="wrap"><div class="kick"><span class="spoor">${sec.no}</span><span>Part ${sec.no} of ${S.length}${sec.when ? " · " + esc(sec.when) : ""}</span></div>
@@ -90,11 +132,13 @@
       ${subnav}
       <main class="wrap">
         ${homeM ? `<section class="home reveal"><div data-k="${k(homeM)}" tabindex="0" role="button" aria-label="Open photo: ${esc(homeM.title)}"><img src="${src(homeM.file)}" width="${homeM.w}" height="${homeM.h}" alt="${esc(homeM.description)}"></div>
-          <div><p class="tk">Address for the month · upstairs</p><h2>${esc(sec.home_title || homeM.title)}</h2><p>${esc(sec.home_text || homeM.description)}</p></div></section>` : ""}
+          <div><p class="tk">Address for the month · upstairs</p><h2>${esc(sec.home_title || homeM.title)}</h2>${sec.home_address ? `<p class="addr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>${esc(sec.home_address)}</p>` : ""}<p>${esc(sec.home_text || homeM.description)}</p></div></section>` : ""}
+        ${(sec.passes || []).length ? `<section class="passes reveal" aria-label="Passes we travelled with"><h2 class="maph"><span>Passes in our pocket</span><small>tap in · tap out</small></h2>
+          <div class="tix">${sec.passes.map(p => `<article class="tix1"><span class="ti" aria-hidden="true">${PASSICON[p.icon] || ""}</span><div><small>${esc(p.sub || "")}</small><h3>${esc(p.name)}</h3><p>${esc(p.text)}</p>${p.fact ? `<p class="tf">${esc(p.fact)}</p>` : ""}</div></article>`).join("")}</div></section>` : ""}
         ${sec.story ? `<article class="story">${story(sec.story)}</article>` : ""}
         ${st.length ? `<section class="map"><h2 class="maph"><span>Stops on this line</span><small>${st.length} stops · pick one to open it</small></h2>
           <ol class="cards">${st.map((c, n) => `<li class="reveal"><a class="card" href="#${esc(c.id)}"><span class="th">${thumb(c)}<i>${n + 1}</i></span>
-            <span class="cb"><b>${esc(c.title)}</b><em>${esc([c.time, count(c)].filter(Boolean).join(" · "))}</em>${c.text ? `<span class="ct">${esc(c.text)}</span>` : ""}</span></a></li>`).join("")}</ol></section>`
+            <span class="cb">${c.about && c.about.tag ? `<span class="tagx">${esc(c.about.tag)}</span>` : ""}<b>${esc(c.title)}</b><em>${esc([c.time, count(c)].filter(Boolean).join(" · "))}</em>${c.text ? `<span class="ct">${esc(c.text)}</span>` : ""}</span></a></li>`).join("")}</ol></section>`
         : `<section class="soon"><h2>This part is still to come</h2><p>Photos, videos and the story for ${esc(sec.title)} will be added here, one city at a time.</p></section>`}
       </main>`;
     }

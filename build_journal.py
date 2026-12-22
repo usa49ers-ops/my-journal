@@ -94,10 +94,12 @@ def media_kind(path: Path) -> str | None:
 
 
 def scan_media(folder: Path) -> list[Path]:
-    """All photos/videos in the folder (recursively), excluding video posters."""
+    """All photos/videos in the folder (recursively), excluding video posters and the web/ folder
+    (pictures from the web, such as coats of arms, used by the page but not part of the event's media)."""
     files = sorted(
         p for p in folder.rglob("*")
         if p.is_file() and not any(part.startswith(".") for part in p.relative_to(folder).parts)
+        and p.relative_to(folder).parts[0] != "web"
         and media_kind(p)
     )
     # A "<name>-poster.jpg" (or "<name>.poster.jpg") next to a video is its poster, not a photo.

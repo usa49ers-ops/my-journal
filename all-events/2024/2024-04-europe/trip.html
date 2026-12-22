@@ -12,19 +12,32 @@
   row, and previous/next stop cards; the left and right arrow keys walk the line.
   Display type in Red Hat Display, story text in Literata.
   Shared code: europe.css + europe.js; all text from event.json.
+
+  This part, Exploring Europe, is dressed as a travel scrapbook (scrap.css, body.scrap): kraft-paper
+  header with a torn edge and a typed label taped on, polaroid photos held with washi tape and tilted a
+  little, handwritten captions in Patrick Hand, typewritten labels in Special Elite, the station guide as
+  a lined index card with a stamp, and previous/next stops as ticket stubs.
+  The Liverpool stops (chapter "theme": "beatles") turn the header into a black LP and add a jukebox:
+  a Beatles tracklist with notes and, at the Cavern stop, a crate of records drawn in CSS (chapter.beatles).
+  The Berlin stops (theme "berlin" / "berlin-memorial") turn sombre: concrete-grey pages, a header like
+  memorial stelae, photos drained of colour, and at Sachsenhausen and the remembrance stop a candle-lit
+  panel of figures about the prisoners and victims (chapter.memorial).
 -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Europe</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;600;700;800;900&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Special+Elite&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="europe.css">
+<link rel="stylesheet" href="scrap.css">
 </head>
-<body data-section="trip">
+<body data-section="trip" class="scrap">
 <div id="app"></div>
 <script src="../../../journal.js"></script>
 <script src="../../../assets/event-kit.js"></script>
 <script src="europe.js"></script>
 <script src="../../../assets/autoscroll.js"></script>
+<script src="../../../assets/home-button.js"></script>
 </body>
 </html>

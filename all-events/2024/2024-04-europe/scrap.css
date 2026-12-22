@@ -1,0 +1,225 @@
+/* "Exploring Europe" (trip.html) as a travel scrapbook.
+   Loaded after europe.css only by trip.html (body.scrap), so the other Europe parts keep the NS
+   timetable look. Kraft-paper pages, polaroid photos held on with washi tape and tilted a little,
+   handwritten captions (Patrick Hand), typewritten labels (Special Elite), the station guide as a
+   lined index card with a stamp, and previous/next stops as ticket stubs. */
+body.scrap{
+  --b:#4a3426;--b2:#3a2a1f;--y:#f2c14e;--ink:#3b2f25;--paper:#efe4cc;--mut:#7b6a58;--line:#d8c8a8;
+  --red:#c2452d;--teal:#5f9ea0;--pink:#e7a1a8;
+  background:
+    radial-gradient(rgba(74,52,38,.13) 1px,transparent 1.4px) 0 0/22px 22px,
+    linear-gradient(180deg,#f1e7d0,#ebdfc4);
+  color:var(--ink);font:20px/1.6 "Patrick Hand","Comic Sans MS",cursive}
+.scrap h1,.scrap h2,.scrap h3{font-family:"Special Elite","Courier New",monospace;font-weight:400;letter-spacing:0}
+.scrap a{color:var(--red)}
+
+/* top strip: a leather journal band */
+.scrap .strip{background:repeating-linear-gradient(90deg,transparent 0 6px,rgba(255,255,255,.03) 6px 7px),#3b2a20;font-family:"Special Elite",monospace;font-weight:400}
+.scrap .line a i{background:#3b2a20}
+.scrap .line a span{background:#3b2a20}
+.scrap .strip .homeb{background:var(--y);color:#3b2a20}
+
+/* header: kraft paper with a torn bottom edge and a typed label taped on */
+.scrap .top{background:repeating-linear-gradient(17deg,rgba(255,255,255,.07) 0 2px,transparent 2px 9px),radial-gradient(rgba(90,60,30,.12) 1px,transparent 1.5px) 0 0/7px 7px,#c9a877;color:var(--ink);padding:56px 0 70px;
+  -webkit-mask:linear-gradient(#000 0 0) top/100% calc(100% - 14px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/24px 14px repeat-x;
+          mask:linear-gradient(#000 0 0) top/100% calc(100% - 14px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/24px 14px repeat-x}
+.scrap .top::after{display:none}
+.scrap .kick{font-family:"Special Elite",monospace;font-weight:400;letter-spacing:.12em}
+.scrap .spoor,.scrap .top .kick a.spoor{background:var(--red);color:#fff;border-radius:50%;font-family:"Special Elite",monospace;font-weight:400;box-shadow:0 2px 0 rgba(0,0,0,.15)}
+.scrap .top .kick a{color:var(--ink)}
+.scrap .top h1{display:inline-block;background:#fffdf6;padding:10px 26px 12px;rotate:-1.2deg;box-shadow:0 6px 16px rgba(59,47,37,.18);position:relative;font-size:clamp(36px,6.4vw,80px);line-height:1.05;margin:22px 0 16px}
+.scrap .top h1::before{content:"";position:absolute;left:50%;top:-14px;width:120px;height:28px;translate:-50% 0;rotate:2deg;background:rgba(242,193,78,.75);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.scrap .top.sm h1{font-size:clamp(28px,4.6vw,56px)}
+.scrap .top .sub{font:400 clamp(20px,2.4vw,26px)/1.3 "Patrick Hand",cursive}
+.scrap .top.sm .sub{font:400 15px/1.3 "Special Elite",monospace;letter-spacing:.06em}
+.scrap .top .lede{font-style:normal;font-size:21px;max-width:720px}
+
+/* the stop navigator: a strip of stickers */
+.scrap .subnav{background:rgba(239,228,204,.95);border-bottom:2px dashed var(--line)}
+.scrap .rail a{font-family:"Patrick Hand",cursive;font-weight:400;font-size:15px;color:var(--mut)}
+.scrap .rail a::before{background:none;border-top:2px dashed var(--b);height:0;opacity:.35}
+.scrap .rail i{border:2px solid var(--b);background:#fffdf6;font-family:"Special Elite",monospace;font-weight:400}
+.scrap .rail a.on i{background:var(--red);color:#fff;border-color:var(--red);box-shadow:0 0 0 4px rgba(194,69,45,.2)}
+.scrap .rail a.on{color:var(--red)}
+.scrap .subnav .arrow{background:var(--b);font-family:"Special Elite",monospace}
+
+/* story on lined paper */
+.scrap .story{background:repeating-linear-gradient(transparent 0 31px,rgba(95,158,160,.25) 31px 32px),#fffdf6;padding:30px 36px 20px 64px;border-radius:4px;box-shadow:0 8px 22px rgba(59,47,37,.12);position:relative;line-height:32px}
+.scrap .story::before{content:"";position:absolute;left:44px;top:0;bottom:0;width:2px;background:rgba(194,69,45,.35)}
+.scrap .story>p:first-of-type::first-letter{font:400 64px/.8 "Special Elite",monospace;color:var(--red)}
+.scrap .story h3{border-top:none;background:var(--y);padding:2px 10px;rotate:-1deg;font-size:22px}
+
+/* "Stops on this line": polaroid cards */
+.scrap .maph{border-bottom:2px dashed var(--b)}
+.scrap .maph span{font-weight:400}
+.scrap .maph small{font-family:"Special Elite",monospace;font-weight:400}
+.scrap .cards{gap:38px 30px;padding-top:10px}
+.scrap .card{background:#fffdf6;border-radius:2px;padding:12px 12px 4px;overflow:visible;box-shadow:0 8px 20px rgba(59,47,37,.16);position:relative;transition:rotate .25s,transform .25s}
+.scrap .cards li:nth-child(odd) .card{rotate:-1.6deg}
+.scrap .cards li:nth-child(even) .card{rotate:1.3deg}
+.scrap .cards li:nth-child(3n) .card{rotate:-.6deg}
+.scrap .card:hover,.scrap .card:focus-visible{rotate:0deg;transform:translateY(-4px)}
+.scrap .card::before{content:"";position:absolute;z-index:2;left:50%;top:-12px;width:96px;height:24px;translate:-50% 0;rotate:-3deg;background:rgba(95,158,160,.55)}
+.scrap .cards li:nth-child(even) .card::before{background:rgba(231,161,168,.65);rotate:4deg}
+.scrap .card .th{border-radius:0;aspect-ratio:1/1}
+.scrap .card .th i{border-radius:50%;background:var(--red);font-family:"Special Elite",monospace;font-weight:400}
+.scrap .cb{padding:12px 4px 14px}
+.scrap .cb b{font:400 21px/1.2 "Special Elite",monospace;color:var(--ink)}
+.scrap .cb em{font:400 15px/1.3 "Patrick Hand",cursive;letter-spacing:.02em;text-transform:none;color:var(--mut)}
+.scrap .cb .ct{font-size:17px;line-height:1.45;color:var(--ink)}
+.scrap .card .tagx{background:none;border:1.5px solid var(--red);color:var(--red);font-family:"Special Elite",monospace;font-weight:400;rotate:-2deg;border-radius:4px}
+
+/* station guide: a lined index card with a stamp and a paper clip */
+.scrap .guide{background:repeating-linear-gradient(transparent 0 29px,rgba(95,158,160,.22) 29px 30px),#fffdf6;color:var(--ink);border-radius:3px;box-shadow:0 10px 26px rgba(59,47,37,.16);rotate:-.4deg;position:relative;padding-top:30px}
+.scrap .guide::before{content:"";position:absolute;left:34px;top:-16px;width:22px;height:56px;border:3px solid #8d8d8d;border-radius:12px;border-bottom-color:transparent;rotate:8deg}
+.scrap .guide .gi{background:var(--red);color:#fff;border-radius:50%;font-family:"Special Elite",monospace;font-style:normal}
+.scrap .guide small{font-family:"Special Elite",monospace;font-weight:400;color:var(--red);letter-spacing:.12em}
+.scrap .guide .gh b{font:400 24px/1.3 "Patrick Hand",cursive}
+.scrap .guide .emb img{background:#fff;border:6px solid #fff;outline:2px dashed rgba(74,52,38,.4);outline-offset:-1px;rotate:4deg;box-shadow:0 3px 8px rgba(0,0,0,.15)}
+.scrap .guide .emb figcaption{color:var(--mut);font-family:"Patrick Hand",cursive;font-size:13px}
+.scrap .guide .facts li{background:rgba(242,193,78,.18);border-left:none;border-radius:2px;font-size:18px;line-height:1.45;position:relative;padding:12px 14px 12px 34px}
+.scrap .guide .facts li::before{content:"★";position:absolute;left:12px;top:11px;color:var(--red);font-size:15px}
+.scrap .guide .try{font-size:19px}
+.scrap .guide .try b{background:var(--red);color:#fff;font-family:"Special Elite",monospace;font-weight:400;letter-spacing:.08em}
+.scrap .guide .src{color:var(--mut);font-family:"Patrick Hand",cursive;font-size:14px}
+.scrap .guide .src a{color:var(--red)}
+
+/* photos: polaroids with washi tape, gently tilted */
+.scrap .row{gap:34px;margin-bottom:46px}
+.scrap .ph .fr{position:relative;background:#fffdf6;padding:10px 10px 12px;border-radius:2px;box-shadow:0 8px 20px rgba(59,47,37,.18)}
+.scrap .ph img,.scrap .ph video{border-radius:0}
+.scrap .row .ph:nth-child(1){rotate:-1.1deg}
+.scrap .row .ph:nth-child(2){rotate:1.2deg}
+.scrap .row:nth-child(even) .ph:nth-child(1){rotate:.9deg}
+.scrap .row:nth-child(even) .ph:nth-child(2){rotate:-1.3deg}
+.scrap .row:nth-child(3n) .ph:nth-child(1){rotate:-.4deg}
+.scrap .ph .fr::before{content:"";position:absolute;z-index:2;left:50%;top:-13px;width:104px;height:26px;translate:-50% 0;rotate:-2.5deg;background:rgba(242,193,78,.7);box-shadow:0 1px 2px rgba(0,0,0,.06);pointer-events:none}
+.scrap .row:nth-child(3n+2) .ph .fr::before{background:rgba(95,158,160,.55);rotate:3deg}
+.scrap .row:nth-child(3n) .ph .fr::before{background:rgba(231,161,168,.65);rotate:-4deg}
+.scrap .ph figcaption{font-size:18px;line-height:1.4;color:var(--ink);padding:12px 6px 0}
+.scrap .ph figcaption b{font:400 21px/1.25 "Special Elite",monospace;color:var(--ink)}
+.scrap .ph figcaption span{font:400 13px/1 "Special Elite",monospace;color:var(--red);letter-spacing:.04em}
+
+/* previous / next: ticket stubs */
+.scrap .pns{border-top:2px dashed var(--b)}
+.scrap .pn{background:#fffdf6;border-radius:4px;border:2px dashed rgba(74,52,38,.35);box-shadow:0 6px 16px rgba(59,47,37,.12)}
+.scrap .pn .th{border-radius:2px}
+.scrap .pn .th.part{background:var(--red);font-family:"Special Elite",monospace;font-weight:400}
+.scrap .pn small{font-family:"Special Elite",monospace;font-weight:400}
+.scrap .pn b{font:400 19px/1.25 "Special Elite",monospace;color:var(--ink)}
+.scrap .pn em{font:400 15px/1 "Patrick Hand",cursive;color:var(--mut)}
+
+/* the end of the page: the back cover */
+.scrap .end{background:#3b2a20}
+.scrap .end .next{background:var(--y);color:#3b2a20;font:400 20px/1.2 "Special Elite",monospace;rotate:-1deg}
+.scrap .end nav{font-family:"Patrick Hand",cursive;font-weight:400;font-size:18px}
+.scrap .soon{background:#fffdf6;border-color:var(--b)}
+
+@media (max-width:700px){
+  body.scrap{font-size:18px}
+  .scrap .top h1{padding:8px 16px 10px}
+  .scrap .story{padding:22px 18px 14px 34px}
+  .scrap .story::before{left:22px}
+  .scrap .row .ph,.scrap .row:nth-child(n) .ph:nth-child(n){rotate:0deg}
+  .scrap .ph .fr::before{width:80px;height:22px}
+}
+
+/* ---- Liverpool stops: a Beatles theme (body[data-theme=beatles], set by europe.js from chapter.theme) ---- */
+/* header: a black LP whose label carries the stop's title */
+.scrap[data-theme=beatles] .top{background:
+    radial-gradient(circle at calc(100% - 150px) 50%,#c2452d 0 54px,#1a1a1a 55px 58px,transparent 59px),
+    repeating-radial-gradient(circle at calc(100% - 150px) 50%,#151515 0 2px,#262626 2px 4px),
+    #151515;color:#f4efe4}
+.scrap[data-theme=beatles] .top::after{display:block;content:"";position:absolute;right:146px;top:calc(50% - 4px);width:8px;height:8px;border-radius:50%;background:#efe4cc;border:none;bottom:auto}
+.scrap[data-theme=beatles] .top .kick,.scrap[data-theme=beatles] .top .kick a{color:#f2c14e}
+.scrap[data-theme=beatles] .top h1{color:#151515}
+.scrap[data-theme=beatles] .top .sub,.scrap[data-theme=beatles] .top .lede{color:#f4efe4;max-width:min(720px,calc(100% - 300px))}
+.scrap[data-theme=beatles] .ph .fr::before{background:rgba(242,193,78,.75)}
+.scrap[data-theme=beatles] .row:nth-child(3n+2) .ph .fr::before{background:rgba(214,69,139,.5)}
+.scrap[data-theme=beatles] .row:nth-child(3n) .ph .fr::before{background:rgba(63,124,192,.5)}
+
+/* the jukebox: tracklist on a record-shop card, and a crate of records */
+.jukebox{background:#151515;color:#f4efe4;border-radius:6px;padding:26px 28px 24px;margin:0 0 40px;box-shadow:0 12px 30px rgba(0,0,0,.25);rotate:.3deg;position:relative}
+.jk-h{display:flex;align-items:center;gap:14px;font-size:clamp(22px,3vw,30px);color:#f2c14e;margin:0 0 18px}
+.jk-disc{flex:none;width:44px;height:44px;border-radius:50%;background:radial-gradient(circle,#efe4cc 0 3px,#c2452d 4px 12px,#111 13px),repeating-radial-gradient(circle,#111 0 2px,#2a2a2a 2px 3px);animation:jkspin 4s linear infinite}
+@keyframes jkspin{to{rotate:360deg}}
+.tracks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:4px 28px}
+.tracks li{display:flex;gap:14px;align-items:baseline;padding:10px 0;border-bottom:1px dashed rgba(244,239,228,.2)}
+.tracks .no{flex:none;width:34px;font:400 15px/1 "Special Elite",monospace;color:#f2c14e}
+.tracks b{font:400 20px/1.25 "Special Elite",monospace;color:#fff}
+.tracks em{font:400 15px "Patrick Hand",cursive;color:#f2c14e;font-style:normal}
+.tracks p{margin:4px 0 0;font-size:17px;line-height:1.4;color:rgba(244,239,228,.8)}
+.jk-sub{font-size:20px;color:#f2c14e;margin:28px 0 16px}
+.crate{list-style:none;margin:0;padding:22px 20px 18px;border-radius:6px;background:repeating-linear-gradient(90deg,rgba(0,0,0,.08) 0 2px,transparent 2px 46px),linear-gradient(#8a5a33,#6f4626);box-shadow:inset 0 0 0 6px #5a3820;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:26px 22px}
+.rec{outline:none;cursor:default}
+.rec .pk{position:relative;display:block;margin-right:44px}
+.rec .sleeve{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:flex-end;aspect-ratio:1;background:var(--sl);border-radius:3px;padding:12px;box-shadow:0 6px 16px rgba(0,0,0,.45),inset 0 0 0 1px rgba(255,255,255,.08);
+  background-image:linear-gradient(135deg,rgba(255,255,255,.14),transparent 45%,rgba(0,0,0,.18))}
+.rec .sleeve b{font:400 17px/1.2 "Special Elite",monospace;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.45)}
+.rec .sleeve small{font:400 13px "Patrick Hand",cursive;color:rgba(255,255,255,.85);margin-top:4px}
+.rec[style*="#f7f5ef"] .sleeve b,.rec[style*="#f7f5ef"] .sleeve small{color:#3b2f25;text-shadow:none}
+.rec .disc{position:absolute;z-index:1;top:4%;right:-40px;width:92%;aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle,#efe4cc 0 2.5%,var(--lb) 3% 30%,#0d0d0d 31%),repeating-radial-gradient(circle,#111 0 2px,#262626 2px 3px);
+  box-shadow:0 4px 10px rgba(0,0,0,.5);display:grid;place-items:center;transition:right .5s ease,translate .5s ease}
+.rec .disc .lbl{font:400 11px "Special Elite",monospace;color:#151515;translate:0 18px}
+.rec:hover .disc,.rec:focus-visible .disc{translate:22% 0;animation:jkspin 1.8s linear infinite}
+.rec:focus-visible .sleeve{outline:3px solid #f2c14e;outline-offset:3px}
+.rec .rn{display:block;margin-top:10px;font-size:16px;line-height:1.35;color:#fff6e6}
+.jk-note{margin:18px 0 0;font:400 13px "Patrick Hand",cursive;color:rgba(244,239,228,.55)}
+@media (max-width:700px){
+  .scrap[data-theme=beatles] .top{background:repeating-radial-gradient(circle at calc(100% + 40px) 30%,#151515 0 2px,#262626 2px 4px),#151515}
+  .scrap[data-theme=beatles] .top::after{display:none}
+  .scrap[data-theme=beatles] .top .sub,.scrap[data-theme=beatles] .top .lede{max-width:none}
+  .jukebox{padding:20px 16px;rotate:0deg}
+  .tracks{grid-template-columns:1fr}
+  .crate{grid-template-columns:1fr 1fr;gap:20px 14px}
+  .rec .pk{margin-right:18px}
+  .rec .disc{right:-14px}
+}
+@media (prefers-reduced-motion:reduce){.jk-disc,.rec:hover .disc,.rec:focus-visible .disc{animation:none}}
+
+/* ---- Berlin stops: a sombre mood (data-theme "berlin" / "berlin-memorial") ----
+   Concrete-grey pages, a header like the stelae of a memorial, faded tape, and photos drained of
+   colour (they come back, softly, on hover; the lightbox shows them as taken). The camp and
+   remembrance stops ("berlin-memorial") go fully grey and add a candle-lit remembrance panel. */
+body.scrap[data-theme^=berlin]{--red:#8a8f98;--y:#b9b4aa;--ink:#2b2d31;--mut:#6a6e76;--line:#c9c9c6;
+  background:radial-gradient(rgba(40,42,46,.10) 1px,transparent 1.4px) 0 0/22px 22px,linear-gradient(180deg,#dcdcd8,#cfcfcb)}
+.scrap[data-theme^=berlin] .top{background:
+    repeating-linear-gradient(90deg,#4a4d52 0 64px,#3c3f44 64px 70px,#55585d 70px 72px,transparent 72px 76px),#3c3f44;color:#e9e8e4}
+.scrap[data-theme^=berlin] .top::after{display:none}
+.scrap[data-theme^=berlin] .top h1{background:#eceae6;color:#2b2d31;rotate:0deg;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.scrap[data-theme^=berlin] .top h1::before{background:rgba(185,180,170,.6)}
+.scrap[data-theme^=berlin] .top .kick,.scrap[data-theme^=berlin] .top .kick a{color:#d8d6d0}
+.scrap[data-theme^=berlin] .top .sub,.scrap[data-theme^=berlin] .top .lede{color:#e9e8e4}
+.scrap[data-theme^=berlin] .spoor,.scrap[data-theme^=berlin] .top .kick a.spoor{background:#6a6e76}
+.scrap[data-theme^=berlin] .subnav{background:rgba(220,220,216,.95)}
+.scrap[data-theme^=berlin] .rail a.on i{background:#4a4d52;border-color:#4a4d52;box-shadow:0 0 0 4px rgba(74,77,82,.2)}
+.scrap[data-theme^=berlin] .rail a.on{color:#2b2d31}
+.scrap[data-theme^=berlin] .guide .gi,.scrap[data-theme^=berlin] .guide .try b{background:#4a4d52}
+.scrap[data-theme^=berlin] .guide small{color:#4a4d52}
+.scrap[data-theme^=berlin] .guide .facts li{background:rgba(74,77,82,.08)}
+.scrap[data-theme^=berlin] .guide .facts li::before{content:"•";color:#4a4d52;font-size:20px;top:7px}
+.scrap[data-theme^=berlin] .ph .fr::before,
+.scrap[data-theme^=berlin] .row:nth-child(n) .ph .fr::before{background:rgba(150,150,146,.55)}
+.scrap[data-theme^=berlin] .row .ph:nth-child(n){rotate:0deg}
+.scrap[data-theme^=berlin] .ph img,.scrap[data-theme^=berlin] .ph video{filter:grayscale(.75) contrast(1.05) brightness(.95);transition:filter .6s}
+.scrap[data-theme^=berlin] .ph:hover img,.scrap[data-theme^=berlin] .ph:hover video{filter:grayscale(.15)}
+.scrap[data-theme=berlin-memorial] .ph img,.scrap[data-theme=berlin-memorial] .ph video{filter:grayscale(1) contrast(1.08) brightness(.9)}
+.scrap[data-theme=berlin-memorial] .ph:hover img,.scrap[data-theme=berlin-memorial] .ph:hover video{filter:grayscale(.4) brightness(.95)}
+.scrap[data-theme^=berlin] .ph figcaption span{color:#6a6e76}
+.scrap[data-theme^=berlin] .pn .th.part{background:#4a4d52}
+.scrap[data-theme^=berlin] .pn .th img{filter:grayscale(.8)}
+
+/* remembrance panel */
+.memorial{background:#26282c;color:#e9e8e4;border-radius:4px;padding:28px 30px 22px;margin:0 0 42px;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.mm-h{display:flex;align-items:center;gap:14px;font-size:clamp(21px,2.8vw,28px);color:#f1efe9;margin:0 0 20px}
+.mm-flame{flex:none;position:relative;width:16px;height:34px;border-radius:2px;background:#e9e3d4;margin-top:14px}
+.mm-flame::before{content:"";position:absolute;left:50%;top:-18px;width:12px;height:18px;translate:-50% 0;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:radial-gradient(circle at 50% 70%,#fff6c8,#f2b84b 55%,rgba(242,140,40,.0) 72%);animation:mmflick 2.4s ease-in-out infinite}
+@keyframes mmflick{0%,100%{scale:1 1;opacity:1}40%{scale:.92 1.08;opacity:.85}70%{scale:1.05 .95}}
+.mm-figs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2px}
+.mm-figs li{padding:16px 18px;border-left:2px solid rgba(233,232,228,.18)}
+.mm-figs b{display:block;font:400 clamp(28px,3.4vw,38px)/1.05 "Special Elite",monospace;color:#fff;margin-bottom:8px}
+.mm-figs span{font-size:17px;line-height:1.4;color:rgba(233,232,228,.82)}
+.mm-note{margin:18px 0 0;font:400 14px/1.4 "Patrick Hand",cursive;color:rgba(233,232,228,.6)}
+@media (max-width:700px){.memorial{padding:20px 16px}.mm-figs{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.mm-flame::before{animation:none}}
