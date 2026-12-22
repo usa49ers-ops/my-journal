@@ -260,6 +260,7 @@
 
     // keep filters in the URL so a filtered view can be bookmarked
     const p = new URLSearchParams();
+    ["autoscroll", "dir"].forEach(k => { const v = new URLSearchParams(location.search).get(k); if (v) p.set(k, v); }); // keep scroll-through mode
     if (state.q) p.set("q", state.q);
     if (state.type) p.set("type", state.type);
     if (state.cats.size) p.set("cat", [...state.cats].join(","));
@@ -343,5 +344,6 @@
   addEventListener("resize", hideMenu);
 })();
 </script>
+<script src="assets/autoscroll.js"></script>
 </body>
 </html>

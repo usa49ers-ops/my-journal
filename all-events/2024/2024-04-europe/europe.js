@@ -100,6 +100,21 @@
     swan: '<path d="M8 18c-3 0-5-2-5-4h9c2 0 4-2 4-5V7a2 2 0 0 0-4 0"/><path d="M12 7l-2-1M3 14c3 0 5 4 10 4s7-3 8-6c-2 1-4 1-5 0"/><path d="M2 21c2-1 4-1 6 0s4 1 6 0 4-1 6 0"/>',
     edelweiss: '<circle cx="12" cy="12" r="2"/><path d="M12 10c-1-3-1-6 0-8 1 2 1 5 0 8M14 12c3-1 6-1 8 0-2 1-5 1-8 0M12 14c1 3 1 6 0 8-1-2-1-5 0-8M10 12c-3 1-6 1-8 0 2-1 5-1 8 0M13.5 10.5c1.5-2.5 3.5-4.5 5.5-5-.5 2-2.5 4-5.5 5M13.5 13.5c2.5 1.5 4.5 3.5 5 5.5-2-.5-4-2.5-5-5.5M10.5 13.5c-1.5 2.5-3.5 4.5-5.5 5 .5-2 2.5-4 5.5-5M10.5 10.5c-2.5-1.5-4.5-3.5-5-5.5 2 .5 4 2.5 5 5.5"/>',
     gazebo: '<path d="M3 9l9-6 9 6M4 9h16M6 9v10M18 9v10M10 9v10M14 9v10M3 19h18M6 14h12"/>',
+    cheese: '<path d="M2 17l14-11 6 5v7H2z"/><path d="M2 17h20"/><circle cx="7" cy="20" r="1"/><circle cx="12" cy="13.5" r="1.4"/><circle cx="17" cy="15" r="1"/><circle cx="16" cy="10" r="1"/>',
+    swisscross: '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M10 7h4v3h3v4h-3v3h-4v-3H7v-4h3z"/>',
+    chocolate: '<rect x="5" y="2" width="14" height="20" rx="1.5"/><path d="M5 8h14M5 14h14M12 2v12M5 14l6 8"/>',
+    cow: '<path d="M7 8c-2 0-4-1-5-3 2 0 4 0 5 1M17 8c2 0 4-1 5-3-2 0-4 0-5 1"/><path d="M7 7h10l-1 9a4 4 0 0 1-8 0z"/><path d="M9 11h.01M15 11h.01M10 17h4"/>',
+    bell: '<path d="M6 17V10a6 6 0 0 1 12 0v7z"/><path d="M4 17h16M9 4h6M12 17v2.5"/><circle cx="12" cy="21" r="1.2"/>',
+    grapes: '<path d="M12 6V3M12 4c2-2 4-2 5-1"/><circle cx="9" cy="9" r="2"/><circle cx="15" cy="9" r="2"/><circle cx="12" cy="11" r="2"/><circle cx="9" cy="14" r="2"/><circle cx="15" cy="14" r="2"/><circle cx="12" cy="17" r="2"/><circle cx="12" cy="7" r="2"/>',
+    rainbow: '<path d="M2 18a10 10 0 0 1 20 0M5.5 18a6.5 6.5 0 0 1 13 0M9 18a3 3 0 0 1 6 0"/>',
+    film: '<rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M7 5v14M17 5v14M3 9h4M3 15h4M17 9h4M17 15h4M10 9.5v5l4-2.5z"/>',
+    sheep: '<path d="M6 11a3 3 0 0 1 4-3 3 3 0 0 1 5 0 3 3 0 0 1 3 4 3 3 0 0 1-2 5H8a3 3 0 0 1-2-6z"/><path d="M6 11c-2 0-3 1-3 2.5S4 16 5.5 15M9 17v3M15 17v3"/>',
+    crossbow: '<path d="M4 8c4-4 12-4 16 0M4 8l8 4 8-4M12 4v17M10 18l2 3 2-3"/>',
+    apple: '<path d="M12 8c-2-2-7-1-7 4 0 4 3 8 5 8 1 0 1.5-.5 2-.5s1 .5 2 .5c2 0 5-4 5-8 0-5-5-6-7-4z"/><path d="M12 8c0-2 1-4 3-5"/>',
+    knife: '<rect x="3" y="12" width="17" height="6" rx="3"/><path d="M6 12L19 5.5c1 .5 1.2 1.8.3 2.5L10 12M10.2 15h3.6M12 13.2v3.6"/>',
+    flag: '<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>',
+    lion: '<path d="M8 10a4 4 0 1 1 8 0v3a4 4 0 0 1-8 0z"/><path d="M8 9C6 8 5 9 4 11c2 0 3 1 4 2M16 9c2-1 3 0 4 2-2 0-3 1-4 2M10 11h.01M14 11h.01M11 14h2M12 14v1.5"/><path d="M6 6c1-2 3-3 6-3s5 1 6 3"/>',
+    rowing: '<path d="M2 16c3 2 17 2 20 0M6 15l2-6M12 15V8M18 15l-2-6M3 8l18 9"/>',
     parliament: '<path d="M2 20h20M3 20v-6h18v6M12 3v3M9 14v-4a3 3 0 0 1 6 0v4M5 14v-3l1-2 1 2v3M17 14v-3l1-2 1 2v3M7 17h1M11 17h2M16 17h1"/>',
     pepper: '<path d="M12 6c-4 0-6 3-6 7 0 4 3 8 5 8s1-3 3-6 3-5 3-6c0-2-2-3-5-3z"/><path d="M12 6c0-2 1-3 3-3"/>',
     bath: '<path d="M3 12h18v3a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5z"/><path d="M8 3c-1 1.5 1 2.5 0 4M12 3c-1 1.5 1 2.5 0 4M16 3c-1 1.5 1 2.5 0 4M6 20l-1 2M18 20l1 2"/>',
@@ -145,7 +160,7 @@
     const homeM = sec.home && K.order.find(m => src(m.file) === src(sec.home));
     const id = decodeURIComponent(location.hash.slice(1));
     const cur = st.find(c => c.id === id), i = st.indexOf(cur);
-    document.body.dataset.theme = (cur && cur.theme) || ""; // e.g. "beatles" (Liverpool), "berlin", "forest" (Saxon Switzerland), "dresden", "prague", "vienna", "budapest", "soundofmusic"
+    document.body.dataset.theme = (cur && cur.theme) || ""; // e.g. "beatles" (Liverpool), "berlin", "forest" (Saxon Switzerland), "dresden", "prague", "vienna", "budapest", "soundofmusic", "swisscheese" (Switzerland), "swissknife" (Lucerne)
     const itemsOf = c => c.items.filter(m => m !== homeM);
     const short = c => c.title.split(":")[0];
     const thumb = c => { const m = (c.cover && K.order.find(x => x.file === c.cover || x.file.endsWith("/" + c.cover))) || itemsOf(c).find(x => x.type === "photo") || itemsOf(c)[0];

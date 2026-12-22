@@ -1,9 +1,11 @@
 /* Scroll-through mode for event pages.
    Every event page loads this file, but it does nothing unless the URL has ?autoscroll=<seconds per screen>
    (set by "Scroll through" in the timeline's right-click menu on index.html). Optional &dir=newer|older.
-   It scrolls the page at one screen every N seconds. At the bottom it moves on to the next stop of a
-   multi-page event (event.json "sections"), then to the next event in date order, keeping the settings.
-   After the last event it starts again from the other end of the journal, so it loops.
+   It scrolls the page at one screen every N seconds. At the bottom it moves on to the next child page of a
+   multi-page event (event.json "sections": each section's overview page, then each of its stops),
+   then to the next event in date order, keeping the settings.
+   After the last page of the whole journal it goes back to the top of the master page (index.html, which
+   loads this file too) and carries on from there with the first event, so it loops forever.
    Videos never play while it scrolls (autoplay included); pause the scrolling to watch one.
    A small control panel lets the reader pause, change the speed, skip, change direction or stop.
    Keys: Space pause · + / − speed · N next · Esc stop. */
@@ -42,7 +44,11 @@
     const chron = [...J.events].sort((a, b) => date(a).localeCompare(date(b)) || ((a.date_range || {}).end || "").localeCompare((b.date_range || {}).end || "") || a.id.localeCompare(b.id));
     const stopsOf = e => {
       const list = [e.page];
-      (e.sections || []).forEach(s => (e.chapters || []).filter(c => c.section === s.id).forEach(c => list.push(e.folder + s.page + "#" + c.id)));
+      (e.sections || []).forEach(s => {
+        if (!s.page) return;
+        list.push(e.folder + s.page); // the section's overview page
+        (e.chapters || []).filter(c => c.section === s.id).forEach(c => list.push(e.folder + s.page + "#" + c.id));
+      });
       return list;
     };
     const key = u => { // path (+ ?e= for the generic page) + hash, decoded
@@ -63,15 +69,18 @@
       ev = null; stops = [location.href]; idx = 0;
     }
     locate();
+    const HOME = "index.html";
+    const atHome = () => !ev && pathOf(hereKey()) === pathOf(key(HOME));
 
     function nextTarget() {
+      if (atHome()) { // the master page: on to the first event in the chosen direction
+        const n = dir === "newer" ? chron[0] : chron[chron.length - 1];
+        return n && n.page ? { url: n.page, label: "First event", name: n.name, ev: n } : null;
+      }
       if (ev && idx + 1 < stops.length) return { url: stops[idx + 1], label: "Next stop", name: document.title.split(" · ")[0] };
       const i = ev ? chron.indexOf(ev) : -1;
       let n = i < 0 ? null : chron[dir === "newer" ? i + 1 : i - 1], label = dir === "newer" ? "Next event" : "Earlier event";
-      if (!n && chron.length) { // the end of the journal: loop back to the start
-        n = dir === "newer" ? chron[0] : chron[chron.length - 1];
-        label = "From the start again";
-      }
+      if (!n) return { url: HOME, label: "From the start again", name: "Subhash's Journal", home: true }; // end of the journal: back to the master page
       return n && n.page ? { url: n.page, label, name: n.name, ev: n } : null;
     }
     function go() {
@@ -81,7 +90,7 @@
       leaving = true;
       const u = new URL(t.url, ROOT);
       u.searchParams.set("autoscroll", String(secs)); u.searchParams.set("dir", dir);
-      toast(`${t.label}: ${t.ev ? t.ev.name : nameOfStop(t.url)}`);
+      toast(`${t.label}: ${t.ev || t.home ? t.name : nameOfStop(t.url)}`);
       setTimeout(() => {
         const sameDoc = u.pathname === location.pathname && u.search === location.search;
         location.href = u.href;
@@ -89,9 +98,11 @@
       }, 1200);
     }
     function nameOfStop(u) {
-      const id = (u.split("#")[1] || "");
+      const [path, id = ""] = u.split("#");
       const c = ev && (ev.chapters || []).find(x => x.id === id);
-      return c ? c.title : "";
+      if (c) return c.title;
+      const s = ev && (ev.sections || []).find(x => path.endsWith("/" + x.page));
+      return s ? s.title + " overview" : "";
     }
     addEventListener("hashchange", () => { locate(); window.scrollTo({ top: 0, behavior: "instant" }); pos = 0; atEnd = 0; waitUntil = performance.now() + 1500; render(); });
 
@@ -151,7 +162,7 @@
       $(".pp").setAttribute("aria-label", paused ? "Play" : "Pause");
       if (sh.activeElement !== $(".sp")) $(".sp").value = secs;
       $(".dr").value = dir;
-      const n = nextTarget(); $(".nx").title = n ? `Skip to ${n.ev ? n.ev.name : "the next stop"} (N)` : "Nothing after this";
+      const n = nextTarget(); $(".nx").title = n ? `Skip to ${n.ev || n.home ? n.name : "the next page"} (N)` : "Nothing after this";
     }
     function setSecs(v) { secs = clamp(v); try { localStorage.setItem(KEY, JSON.stringify({ secs, dir })); } catch (e) {} pos = scrollY; render(); }
     function setDir(v) { dir = v; try { localStorage.setItem(KEY, JSON.stringify({ secs, dir })); } catch (e) {} render(); }
@@ -186,7 +197,7 @@
       else if (e.key === "Escape") stop();
     });
     render();
-    toast(`Scrolling through${ev ? ": " + ev.name : ""} · ${secs} s per screen`);
+    toast(`Scrolling through${ev ? ": " + ev.name : atHome() ? ": the journal" : ""} · ${secs} s per screen`);
   }
   function clamp(v) { return Math.max(1, Math.min(60, Math.round((+v || 4) * 2) / 2)); }
 })();

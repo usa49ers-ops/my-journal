@@ -587,3 +587,149 @@ body.scrap[data-theme=soundofmusic]{--red:#c41e3a;--y:#f2d14b;--ink:#20321f;--mu
 .scrap[data-theme=soundofmusic] .sk small{font-family:"Crimson Pro",serif}
 @media (max-width:700px){.scrap[data-theme=soundofmusic] .top{padding-bottom:150px;background-size:520px 82px,520px 110px,100% 44px,auto,auto;background-position:left bottom,left bottom 44px,left 26px,0 0,0 0}
   .scrap[data-theme=soundofmusic] .top h1{padding:10px 14px 12px}}
+
+/* ---- Switzerland: the train over the Alps, Zurich and Schloss Heidegg (data-theme "swisscheese") ----
+   "Swiss cheese": the header is a slab of Emmentaler, butter-yellow with round holes (eyes) and an orange
+   rind along the bottom edge, under a Swiss-red band of white crosses. The title sits on a white card with
+   a red border and red-and-white tape. Sniglet (round and soft, like the cheese) for headings, Cabin for
+   text, faint cheese holes in the page background, a Swiss cheese board (chapter.songbook, drawn by
+   jukebox()) on a wooden board with cheese-yellow cards, and stickers in cheese yellow, Swiss red, white
+   and Alpine green. */
+body.scrap[data-theme=swisscheese]{--red:#d52b1e;--y:#ffcf3f;--ink:#3b2a10;--mut:#6f5a35;--line:#f0dc9c;font-family:Cabin,"Trebuchet MS",sans-serif;font-size:18px;
+  background:radial-gradient(circle at 30px 40px,rgba(226,170,40,.13) 0 9px,transparent 10px) 0 0/120px 110px,radial-gradient(circle at 90px 85px,rgba(226,170,40,.11) 0 5px,transparent 6px) 0 0/120px 110px,linear-gradient(180deg,#fffaea,#fff3d1)}
+.scrap[data-theme=swisscheese] h1,.scrap[data-theme=swisscheese] h2,.scrap[data-theme=swisscheese] h3{font-family:Sniglet,"Trebuchet MS",sans-serif;font-weight:800}
+.scrap[data-theme=swisscheese] .top{-webkit-mask:none;mask:none;color:#3b2a10;padding:92px 0 96px;
+  background:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='40' viewBox='0 0 600 40'><path fill='%23e8931c' d='M0 40V18c50 8 100-8 150 0s100 10 150 0 100-10 150 0 100 8 150 0v22z'/><path fill='%23c9740f' d='M0 40V30c60 6 120-6 180 0s120 6 180 0 120-6 240 0v10z'/></svg>") left bottom/600px 40px repeat-x,
+    radial-gradient(circle at 8% 70%,#f2b423 0 26px,rgba(176,116,8,.35) 27px 29px,transparent 30px),
+    radial-gradient(circle at 19% 38%,#f2b423 0 13px,rgba(176,116,8,.35) 14px 15px,transparent 16px),
+    radial-gradient(circle at 33% 82%,#f2b423 0 18px,rgba(176,116,8,.35) 19px 21px,transparent 22px),
+    radial-gradient(circle at 52% 30%,#f2b423 0 9px,rgba(176,116,8,.35) 10px 11px,transparent 12px),
+    radial-gradient(circle at 66% 76%,#f2b423 0 30px,rgba(176,116,8,.35) 31px 33px,transparent 34px),
+    radial-gradient(circle at 80% 44%,#f2b423 0 16px,rgba(176,116,8,.35) 17px 19px,transparent 20px),
+    radial-gradient(circle at 93% 72%,#f2b423 0 11px,rgba(176,116,8,.35) 12px 13px,transparent 14px),
+    radial-gradient(circle at 92% 26%,#f2b423 0 22px,rgba(176,116,8,.35) 23px 25px,transparent 26px),
+    linear-gradient(180deg,#ffe27a,#ffd047 55%,#fbc23a)}
+.scrap[data-theme=swisscheese] .top::after{display:block;content:"\271A \271A \271A \271A \271A \271A \271A \271A \271A \271A \271A \271A \271A \271A \271A \271A \271A \271A \271A \271A \271A \271A \271A \271A";position:absolute;left:0;right:0;top:0;bottom:auto;width:auto;height:42px;border:none;border-radius:0;
+  background:#d52b1e;font:400 20px/42px Cabin,sans-serif;letter-spacing:1.1em;color:#fff;white-space:nowrap;overflow:hidden;text-align:center;pointer-events:none;box-shadow:0 3px 0 rgba(120,20,10,.25)}
+.scrap[data-theme=swisscheese] .top h1{background:#fffdf6;color:#c3241a;rotate:-1deg;border:4px solid #d52b1e;border-radius:18px;font-size:clamp(32px,5vw,60px);line-height:1.1;padding:14px 26px 16px;margin-top:34px;box-shadow:0 10px 0 rgba(176,116,8,.35),0 18px 30px rgba(80,50,0,.2)}
+.scrap[data-theme=swisscheese] .top h1::before{background:repeating-linear-gradient(90deg,#d52b1e 0 12px,#fff 12px 15px);opacity:.92}
+.scrap[data-theme=swisscheese] .top .kick,.scrap[data-theme=swisscheese] .top .kick a{color:#3b2a10}
+.scrap[data-theme=swisscheese] .top .sub{color:#3b2a10;font-family:Cabin,sans-serif;font-weight:700;letter-spacing:.1em}
+.scrap[data-theme=swisscheese] .top .lede{color:#3b2a10;font:italic 500 20px/1.55 Cabin,sans-serif;background:rgba(255,253,246,.78);padding:12px 18px;border-radius:16px;border:2px dashed rgba(201,116,15,.5)}
+.scrap[data-theme=swisscheese] .spoor,.scrap[data-theme=swisscheese] .top .kick a.spoor{background:#d52b1e;color:#fff}
+.scrap[data-theme=swisscheese] .subnav{background:rgba(255,250,234,.96);border-bottom:3px solid #d52b1e}
+.scrap[data-theme=swisscheese] .rail a{font-family:Cabin,sans-serif}
+.scrap[data-theme=swisscheese] .rail a.on i{background:#d52b1e;border-color:#d52b1e;box-shadow:0 0 0 4px rgba(255,207,63,.6)}
+.scrap[data-theme=swisscheese] .rail a.on{color:#c3241a}
+.scrap[data-theme=swisscheese] .guide{background:radial-gradient(circle at 96% 88%,rgba(242,180,35,.18) 0 34px,transparent 35px),radial-gradient(circle at 88% 12%,rgba(242,180,35,.14) 0 16px,transparent 17px),#fffdf6;border-radius:18px}
+.scrap[data-theme=swisscheese] .guide .gi,.scrap[data-theme=swisscheese] .guide .try b{background:#d52b1e}
+.scrap[data-theme=swisscheese] .guide small{color:#c3241a}
+.scrap[data-theme=swisscheese] .guide .gh b{font:700 22px/1.35 Cabin,sans-serif}
+.scrap[data-theme=swisscheese] .guide .facts li{background:rgba(255,207,63,.22);border-radius:12px}
+.scrap[data-theme=swisscheese] .guide .facts li::before{content:"\271A";color:#d52b1e}
+.scrap[data-theme=swisscheese] .guide .src,.scrap[data-theme=swisscheese] .guide .emb figcaption{font-family:Cabin,sans-serif}
+.scrap[data-theme=swisscheese] .ph .fr{border-radius:10px}
+.scrap[data-theme=swisscheese] .ph .fr::before,.scrap[data-theme=swisscheese] .row:nth-child(n) .ph .fr::before{background:repeating-linear-gradient(90deg,#d52b1e 0 12px,#fff 12px 15px);opacity:.9}
+.scrap[data-theme=swisscheese] .ph figcaption{font-family:Cabin,sans-serif}
+.scrap[data-theme=swisscheese] .ph figcaption b{font:800 22px/1.15 Sniglet,sans-serif;color:#c3241a}
+.scrap[data-theme=swisscheese] .ph figcaption span{font-family:Cabin,sans-serif;font-size:13px;color:#a86a0c}
+.scrap[data-theme=swisscheese] .pn{border-color:rgba(213,43,30,.4);font-family:Cabin,sans-serif;border-radius:16px}
+.scrap[data-theme=swisscheese] .pn b{font:800 19px/1.2 Sniglet,sans-serif}
+.scrap[data-theme=swisscheese] .pn .th.part{background:#d52b1e}
+.scrap[data-theme=swisscheese] .chron{background:#fffdf6;border:3px solid #d52b1e;border-radius:20px;box-shadow:0 8px 0 rgba(242,180,35,.6),0 16px 30px rgba(80,50,0,.12)}
+.scrap[data-theme=swisscheese] .ch-h{font-family:Sniglet,sans-serif;color:#c3241a}
+.scrap[data-theme=swisscheese] .ch-crown{color:#d52b1e}
+.scrap[data-theme=swisscheese] .ch-crown::before{content:"\271A"}
+.scrap[data-theme=swisscheese] .ch-list li{border-color:#f0dc9c;border-radius:14px;box-shadow:inset 0 0 0 4px #fff,inset 0 0 0 5px rgba(242,180,35,.6)}
+.scrap[data-theme=swisscheese] .ch-list b{font:800 26px/1 Sniglet,sans-serif;color:#d52b1e;border-bottom-color:rgba(242,180,35,.7)}
+.scrap[data-theme=swisscheese] .ch-list span,.scrap[data-theme=swisscheese] .ch-note{font-family:Cabin,sans-serif}
+.scrap[data-theme=swisscheese] .jukebox{background:repeating-linear-gradient(92deg,rgba(90,50,15,.08) 0 3px,transparent 3px 11px),linear-gradient(180deg,#c99a63,#b5834c);color:#3b2a10;border:none;border-radius:22px;box-shadow:inset 0 0 0 3px rgba(90,50,15,.25),0 14px 30px rgba(80,50,0,.2);rotate:-.3deg}
+.scrap[data-theme=swisscheese] .jk-h{color:#fffdf6;font-family:Sniglet,sans-serif;text-shadow:0 2px 0 rgba(90,50,15,.4)}
+.scrap[data-theme=swisscheese] .jk-disc{background:#d52b1e;animation:none;width:38px;height:38px;border-radius:8px;font:700 26px/38px Cabin,sans-serif;color:#fff;text-align:center}
+.scrap[data-theme=swisscheese] .jk-disc::before{content:"\271A"}
+.scrap[data-theme=swisscheese] .tracks li{border:none;border-radius:4px 40px 4px 4px;background:radial-gradient(circle at 85% 70%,#f2b423 0 7px,transparent 8px),radial-gradient(circle at 70% 25%,#f2b423 0 4px,transparent 5px),linear-gradient(180deg,#ffe27a,#ffd047)}
+.scrap[data-theme=swisscheese] .tracks .no{color:#c3241a;font-family:Sniglet,sans-serif;font-size:20px}
+.scrap[data-theme=swisscheese] .tracks b{font:800 20px/1.25 Sniglet,sans-serif;color:#3b2a10}
+.scrap[data-theme=swisscheese] .tracks em{color:#c3241a;font-family:Cabin,sans-serif;font-style:normal;font-weight:700}
+.scrap[data-theme=swisscheese] .tracks p{color:#4a3714;font-family:Cabin,sans-serif}
+.scrap[data-theme=swisscheese] .sk-h{font-family:Sniglet,sans-serif}
+.scrap[data-theme=swisscheese] .sk li{--c:#ffcf3f;--f:#3b2a10}
+.scrap[data-theme=swisscheese] .sk li:nth-child(4n+2){--c:#d52b1e;--f:#fff}
+.scrap[data-theme=swisscheese] .sk li:nth-child(4n+3){--c:#fffdf6;--f:#3b2a10}
+.scrap[data-theme=swisscheese] .sk li:nth-child(4n+4){--c:#3f8a3a;--f:#fff}
+.scrap[data-theme=swisscheese] .sk b{font:800 16px/1.1 Sniglet,sans-serif}
+.scrap[data-theme=swisscheese] .sk small{font-family:Cabin,sans-serif}
+@media (max-width:700px){.scrap[data-theme=swisscheese] .top{padding:76px 0 70px}
+  .scrap[data-theme=swisscheese] .top::after{height:34px;font-size:16px;line-height:34px}
+  .scrap[data-theme=swisscheese] .top h1{padding:10px 14px 12px}}
+
+/* ---- Lucerne (data-theme "swissknife") ----
+   "Swiss pocket knife", because there was one in every shop window: the header is the glossy red handle,
+   with a shine along the top, two steel rivets, a plain white Swiss cross (no maker's shield or brand) and
+   steel tools (blade, saw, scissors, corkscrew, can opener) fanning out along the bottom edge, all inline SVG
+   drawn for the page. The title is engraved on a brushed-steel plate, photos sit in steel frames held by
+   steel clips, Russo One for headings and Barlow for text, the page is brushed aluminium, and the "Opening
+   the Swiss Army knife" board (chapter.songbook, drawn by jukebox()) lays steel tool cards on a red handle. */
+body.scrap[data-theme=swissknife]{--red:#d0161e;--y:#c9ced4;--ink:#1f2329;--mut:#5a626c;--line:#cdd3d9;font-family:Barlow,"Helvetica Neue",Arial,sans-serif;font-size:18px;
+  background:repeating-linear-gradient(90deg,rgba(255,255,255,.35) 0 1px,transparent 1px 3px),linear-gradient(180deg,#eef1f4,#dde2e7)}
+.scrap[data-theme=swissknife] h1,.scrap[data-theme=swissknife] h2,.scrap[data-theme=swissknife] h3{font-family:"Russo One",Arial,sans-serif;font-weight:400}
+.scrap[data-theme=swissknife] .top{-webkit-mask:none;mask:none;color:#fff;padding:86px 0 128px;
+  background:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='720' height='86' viewBox='0 0 720 86'><defs><linearGradient id='s' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='%23f4f6f8'/><stop offset='.5' stop-color='%23b9c0c7'/><stop offset='1' stop-color='%23858d96'/></linearGradient></defs><g fill='url(%23s)' stroke='%235f666e' stroke-width='1.2'><path d='M20 86V60c40-30 100-44 150-40-30 14-70 34-100 66z'/><path d='M200 86V40h90v46zM204 40l6-8 6 8 6-8 6 8 6-8 6 8 6-8 6 8 6-8 6 8 6-8 6 8 6-8 6 8z'/><path d='M330 86c0-20 10-40 30-50l8 6c-16 10-22 26-22 44zM380 86c0-22-6-40-22-50l6-7c20 12 30 32 30 57z'/><circle cx='362' cy='36' r='5'/><path d='M450 86V50c0-10 14-10 14 0v4c0 6 10 6 10 0v-6c0-10 14-10 14 0v38z'/><path d='M540 86V46h16l14 12h-14v28z'/><path d='M620 86V30h10v10h10v8h-10v38z'/></g></svg>") center bottom/720px 86px no-repeat,
+    url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'><rect x='8' y='8' width='104' height='104' rx='22' fill='%23d0161e' stroke='%23fff' stroke-width='6'/><rect x='50' y='24' width='20' height='72' fill='%23fff'/><rect x='24' y='50' width='72' height='20' fill='%23fff'/></svg>") right 6% top 62px/96px 96px no-repeat,
+    radial-gradient(circle at 3.5% 50%,#eef1f4 0 7px,#8a929b 8px 10px,transparent 11px),radial-gradient(circle at 96.5% 50%,#eef1f4 0 7px,#8a929b 8px 10px,transparent 11px),
+    linear-gradient(180deg,rgba(255,255,255,.32) 0,rgba(255,255,255,.08) 16%,transparent 17%),
+    linear-gradient(180deg,#ec3a30,#cf171f 50%,#a90f17)}
+.scrap[data-theme=swissknife] .top::after{display:block;content:"";position:absolute;left:0;right:0;top:0;bottom:auto;width:auto;height:14px;border:none;border-radius:0;
+  background:linear-gradient(180deg,#f7f9fa,#aeb5bd 60%,#7d858e);box-shadow:0 2px 3px rgba(0,0,0,.3);pointer-events:none}
+.scrap[data-theme=swissknife] .top h1{color:#2a2f36;rotate:0deg;font-size:clamp(30px,4.6vw,56px);line-height:1.12;padding:18px 30px 20px;margin-top:34px;max-width:calc(100% - 130px);border-radius:12px;border:1px solid #7d858e;text-shadow:0 1px 0 rgba(255,255,255,.8);
+  background:radial-gradient(circle at 14px 14px,#6d757e 0 3px,transparent 4px),radial-gradient(circle at calc(100% - 14px) 14px,#6d757e 0 3px,transparent 4px),radial-gradient(circle at 14px calc(100% - 14px),#6d757e 0 3px,transparent 4px),radial-gradient(circle at calc(100% - 14px) calc(100% - 14px),#6d757e 0 3px,transparent 4px),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.45) 0 1px,transparent 1px 3px),linear-gradient(180deg,#f5f7f9,#c4cad1);box-shadow:0 10px 24px rgba(60,0,0,.35)}
+.scrap[data-theme=swissknife] .top h1::before{display:none}
+.scrap[data-theme=swissknife] .top .kick,.scrap[data-theme=swissknife] .top .kick a{color:#fff}
+.scrap[data-theme=swissknife] .top .sub{color:#fff;font-family:Barlow,sans-serif;font-weight:700;letter-spacing:.12em}
+.scrap[data-theme=swissknife] .top .lede{color:#fff;font:italic 500 20px/1.55 Barlow,sans-serif;background:rgba(80,0,5,.25);padding:12px 18px;border-radius:10px;border:1px solid rgba(255,255,255,.3)}
+.scrap[data-theme=swissknife] .spoor,.scrap[data-theme=swissknife] .top .kick a.spoor{background:#fff;color:#d0161e}
+.scrap[data-theme=swissknife] .subnav{background:rgba(238,241,244,.97);border-bottom:3px solid #d0161e}
+.scrap[data-theme=swissknife] .rail a{font-family:Barlow,sans-serif}
+.scrap[data-theme=swissknife] .rail a.on i{background:#d0161e;border-color:#d0161e;box-shadow:0 0 0 4px rgba(150,158,166,.5)}
+.scrap[data-theme=swissknife] .rail a.on{color:#b3121a}
+.scrap[data-theme=swissknife] .guide{background:repeating-linear-gradient(90deg,rgba(255,255,255,.5) 0 1px,transparent 1px 3px),linear-gradient(180deg,#fbfcfd,#e9edf0);border-radius:12px;border:1px solid #b9c0c7}
+.scrap[data-theme=swissknife] .guide .gi,.scrap[data-theme=swissknife] .guide .try b{background:#d0161e}
+.scrap[data-theme=swissknife] .guide small{color:#b3121a}
+.scrap[data-theme=swissknife] .guide .gh b{font:600 22px/1.35 Barlow,sans-serif}
+.scrap[data-theme=swissknife] .guide .facts li{background:#fff;border:1px solid #d3d8dd;border-radius:8px}
+.scrap[data-theme=swissknife] .guide .facts li::before{content:"\271A";color:#7d858e}
+.scrap[data-theme=swissknife] .guide .src,.scrap[data-theme=swissknife] .guide .emb figcaption{font-family:Barlow,sans-serif}
+.scrap[data-theme=swissknife] .ph .fr{border:6px solid transparent;border-radius:6px;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(135deg,#f4f6f8,#8a929b 50%,#e3e7eb) border-box}
+.scrap[data-theme=swissknife] .ph .fr::before,.scrap[data-theme=swissknife] .row:nth-child(n) .ph .fr::before{background:linear-gradient(180deg,#f7f9fa,#aeb5bd 55%,#7d858e);border-radius:4px;box-shadow:0 2px 3px rgba(0,0,0,.3);opacity:1}
+.scrap[data-theme=swissknife] .ph figcaption{font-family:Barlow,sans-serif}
+.scrap[data-theme=swissknife] .ph figcaption b{font:400 20px/1.15 "Russo One",sans-serif;color:#b3121a}
+.scrap[data-theme=swissknife] .ph figcaption span{font-family:Barlow,sans-serif;font-size:13px;color:#5a626c}
+.scrap[data-theme=swissknife] .pn{border-color:rgba(125,133,142,.6);font-family:Barlow,sans-serif;border-radius:10px}
+.scrap[data-theme=swissknife] .pn b{font:400 18px/1.2 "Russo One",sans-serif}
+.scrap[data-theme=swissknife] .pn .th.part{background:#d0161e}
+.scrap[data-theme=swissknife] .chron{background:#fbfcfd;border:2px solid #8a929b;border-radius:14px;box-shadow:inset 0 0 0 5px #fbfcfd,inset 0 0 0 6px #d0161e,0 12px 28px rgba(0,0,0,.12)}
+.scrap[data-theme=swissknife] .ch-h{font-family:"Russo One",sans-serif;color:#b3121a}
+.scrap[data-theme=swissknife] .ch-crown{color:#7d858e}
+.scrap[data-theme=swissknife] .ch-crown::before{content:"\271A"}
+.scrap[data-theme=swissknife] .ch-list li{border-color:#cdd3d9;border-radius:10px;box-shadow:inset 0 0 0 4px #fff,inset 0 0 0 5px rgba(138,146,155,.5)}
+.scrap[data-theme=swissknife] .ch-list b{font:400 24px/1 "Russo One",sans-serif;color:#d0161e;border-bottom-color:rgba(138,146,155,.6)}
+.scrap[data-theme=swissknife] .ch-list span,.scrap[data-theme=swissknife] .ch-note{font-family:Barlow,sans-serif}
+.scrap[data-theme=swissknife] .jukebox{background:linear-gradient(180deg,rgba(255,255,255,.25) 0,rgba(255,255,255,.05) 10%,transparent 11%),linear-gradient(180deg,#ec3a30,#cf171f 50%,#a90f17);color:#fff;border:none;border-radius:40px;box-shadow:inset 0 0 0 4px rgba(255,255,255,.15),0 14px 30px rgba(80,0,5,.3);rotate:0deg}
+.scrap[data-theme=swissknife] .jk-h{color:#fff;font-family:"Russo One",sans-serif}
+.scrap[data-theme=swissknife] .jk-disc{background:#d0161e;border:2px solid #fff;animation:none;width:38px;height:38px;border-radius:9px;font:700 26px/36px Barlow,sans-serif;color:#fff;text-align:center}
+.scrap[data-theme=swissknife] .jk-disc::before{content:"\271A"}
+.scrap[data-theme=swissknife] .tracks li{border:1px solid #7d858e;border-radius:6px 30px 30px 6px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.45) 0 1px,transparent 1px 3px),linear-gradient(180deg,#f5f7f9,#c4cad1)}
+.scrap[data-theme=swissknife] .tracks .no{color:#d0161e;font-family:"Russo One",sans-serif;font-size:18px}
+.scrap[data-theme=swissknife] .tracks b{font:400 19px/1.25 "Russo One",sans-serif;color:#1f2329}
+.scrap[data-theme=swissknife] .tracks em{color:#b3121a;font-family:Barlow,sans-serif;font-style:normal;font-weight:700}
+.scrap[data-theme=swissknife] .tracks p{color:#2f353c;font-family:Barlow,sans-serif}
+.scrap[data-theme=swissknife] .sk-h{font-family:"Russo One",sans-serif}
+.scrap[data-theme=swissknife] .sk li{--c:#d0161e;--f:#fff}
+.scrap[data-theme=swissknife] .sk li:nth-child(4n+2){--c:#c4cad1;--f:#1f2329}
+.scrap[data-theme=swissknife] .sk li:nth-child(4n+3){--c:#fff;--f:#1f2329}
+.scrap[data-theme=swissknife] .sk li:nth-child(4n+4){--c:#2a2f36;--f:#fff}
+.scrap[data-theme=swissknife] .sk b{font:400 15px/1.1 "Russo One",sans-serif}
+.scrap[data-theme=swissknife] .sk small{font-family:Barlow,sans-serif}
+@media (max-width:700px){.scrap[data-theme=swissknife] .top{padding:70px 0 100px;background-size:520px 62px,56px 56px,auto,auto,auto,auto;background-position:center bottom,right 16px top 24px,0 0,0 0,0 0,0 0}
+  .scrap[data-theme=swissknife] .top h1{padding:12px 16px 14px;max-width:none}}
