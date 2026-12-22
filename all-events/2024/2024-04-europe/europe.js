@@ -81,8 +81,54 @@
       ${m.note ? `<p class="mm-note">${esc(m.note)}</p>` : ""}
     </section>`;
   }
+  /* Souvenir stickers (chapter.stickers [{i: icon, t: label, s: small print}]): die-cut round stickers with
+     line icons drawn for this page (no brand logos) */
+  const STICKICON = {
+    violin: '<path d="M14 3l7 7M18.5 4.5l1-1M15 10l-6 6"/><path d="M14.5 9.5c-1.5-1.5-4-1.2-5 .3-.7 1-.4 2-1.4 2.6-1.3.7-3.4.2-4.4 1.8-1.3 2 0 5.2 2.1 6.4 2.2 1.3 5 .3 5.6-1.7.4-1.2-.2-2.6.6-3.5.8-.8 2-.3 2.9-1.2 1.3-1.3 1.2-3.3-.4-4.7z"/>',
+    fountain: '<path d="M12 4v10M12 6c-3 0-5 2-6 5M12 6c3 0 5 2 6 5M12 9c-1.5 0-2.5 1-3 2.5M12 9c1.5 0 2.5 1 3 2.5M4 17h16M6 17v3h12v-3"/>',
+    coffee: '<path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 10h2a2 2 0 0 1 0 4h-2M8 3c0 1.5 1 1.5 1 3M12 3c0 1.5 1 1.5 1 3M3 21h14"/>',
+    wheel: '<circle cx="12" cy="10" r="7"/><circle cx="12" cy="10" r="1.2"/><path d="M12 3v14M5 10h14M7 5l10 10M17 5L7 15M9 21l3-11 3 11M7 21h10"/>',
+    masks: '<path d="M3 4h9v5a4.5 4.5 0 0 1-9 0z"/><path d="M5.5 7h1M8.5 7h1M5.5 10.5c1 1 3 1 4 0"/><path d="M12 9h9v5a4.5 4.5 0 0 1-9 0z"/><path d="M14.5 12h1M17.5 12h1M14.5 16.5c1-1 3-1 4 0"/>',
+    note: '<path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/>',
+    spire: '<path d="M12 2l2 7v12h-4V9zM10 13h4M6 21h12M7 21v-6h3M17 21v-6h-3"/>',
+    cake: '<path d="M4 11h16v9H4zM4 15h16M6 11V9h12v2M12 4v5M12 4c-1 1-1 2 0 2s1-1 0-2"/>',
+    palace: '<path d="M3 21h18M4 21V11h16v10M2 11l10-6 10 6M8 21v-5h3v5M13 16h3v5M12 5V2"/>',
+    crown: '<path d="M3 8l4 4 5-7 5 7 4-4-2 11H5z"/><path d="M5 19h14"/>',
+    rose: '<path d="M12 13c-3 0-5-2-5-5 2 0 3 1 3 1s0-3 2-5c2 2 2 5 2 5s1-1 3-1c0 3-2 5-5 5zM12 13v8M12 17c-2 0-3-1-4-2M12 18c2 0 3-1 4-2"/>',
+    wave: '<path d="M2 9c2-2 4-2 6 0s4 2 6 0 4-2 6 0M2 14c2-2 4-2 6 0s4 2 6 0 4-2 6 0M2 19c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/>',
+    church: '<path d="M12 2v4M10 4h4M8 10l4-4 4 4v11H8zM3 21h18M5 21v-7l3-2M19 21v-7l-3-2M11 21v-4h2v4"/>',
+    swan: '<path d="M8 18c-3 0-5-2-5-4h9c2 0 4-2 4-5V7a2 2 0 0 0-4 0"/><path d="M12 7l-2-1M3 14c3 0 5 4 10 4s7-3 8-6c-2 1-4 1-5 0"/><path d="M2 21c2-1 4-1 6 0s4 1 6 0 4-1 6 0"/>',
+    edelweiss: '<circle cx="12" cy="12" r="2"/><path d="M12 10c-1-3-1-6 0-8 1 2 1 5 0 8M14 12c3-1 6-1 8 0-2 1-5 1-8 0M12 14c1 3 1 6 0 8-1-2-1-5 0-8M10 12c-3 1-6 1-8 0 2-1 5-1 8 0M13.5 10.5c1.5-2.5 3.5-4.5 5.5-5-.5 2-2.5 4-5.5 5M13.5 13.5c2.5 1.5 4.5 3.5 5 5.5-2-.5-4-2.5-5-5.5M10.5 13.5c-1.5 2.5-3.5 4.5-5.5 5 .5-2 2.5-4 5.5-5M10.5 10.5c-2.5-1.5-4.5-3.5-5-5.5 2 .5 4 2.5 5 5.5"/>',
+    gazebo: '<path d="M3 9l9-6 9 6M4 9h16M6 9v10M18 9v10M10 9v10M14 9v10M3 19h18M6 14h12"/>',
+    parliament: '<path d="M2 20h20M3 20v-6h18v6M12 3v3M9 14v-4a3 3 0 0 1 6 0v4M5 14v-3l1-2 1 2v3M17 14v-3l1-2 1 2v3M7 17h1M11 17h2M16 17h1"/>',
+    pepper: '<path d="M12 6c-4 0-6 3-6 7 0 4 3 8 5 8s1-3 3-6 3-5 3-6c0-2-2-3-5-3z"/><path d="M12 6c0-2 1-3 3-3"/>',
+    bath: '<path d="M3 12h18v3a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5z"/><path d="M8 3c-1 1.5 1 2.5 0 4M12 3c-1 1.5 1 2.5 0 4M16 3c-1 1.5 1 2.5 0 4M6 20l-1 2M18 20l1 2"/>',
+    cube: '<path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10M7.5 4.5l9 5M16.5 4.5l-9 5M3 12l9 5 9-5"/>',
+    clock: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12l3-4M12 12V6M12 3v1.5M21 12h-1.5M12 21v-1.5M3 12h1.5"/>',
+    tram: '<rect x="5" y="6" width="14" height="12" rx="2"/><path d="M5 12h14M9 3h6M12 3v3M8 21l1-3M16 21l-1-3"/><circle cx="9" cy="15" r=".8"/><circle cx="15" cy="15" r=".8"/>',
+    book: '<path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1z"/><path d="M12 6v14"/>',
+    bridge: '<path d="M2 10h20M2 10v8M22 10v8M2 18c2-5 6-5 7 0M9 18c1-5 5-5 6 0M15 18c1-5 5-5 7 0M5 10V6l1-2 1 2v4M17 10V6l1-2 1 2v4"/>',
+    beer: '<path d="M6 7h10v12a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"/><path d="M16 10h2a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-2M6 7c0-2 1.5-3 3-3 1 0 1.5.5 2 1 .5-.5 1-1 2-1 1.5 0 3 1 3 3M9 11v7M13 11v7"/>',
+    lattice: '<path d="M12 2L7 22M12 2l5 20M8.5 15h7M10 9h4M7.5 19l9-4M16.5 19l-9-4M10.5 5h3"/>',
+    train: '<rect x="5" y="3" width="14" height="13" rx="3"/><path d="M5 10h14M9 20l-2 2M15 20l2 2M8 16l-1 4h10l-1-4"/><circle cx="9" cy="13" r=".8"/><circle cx="15" cy="13" r=".8"/>'
+  };
+  function stickers(c) {
+    const L = c.stickers; if (!L || !L.length) return "";
+    const rot = [-6, 4, -2, 7, -4, 3];
+    return `<section class="stickers reveal" aria-label="Souvenir stickers"><h2 class="sk-h">Souvenir stickers</h2>
+      <ul class="sk">${L.map((x, n) => `<li style="--r:${rot[n % rot.length]}deg">${STICKICON[x.i] ? `<svg viewBox="0 0 24 24" aria-hidden="true">${STICKICON[x.i]}</svg>` : ""}<b>${esc(x.t)}</b>${x.s ? `<small>${esc(x.s)}</small>` : ""}</li>`).join("")}</ul></section>`;
+  }
+  /* A city's history as a frieze of porcelain tiles (chapter.history): year + event, and a closing note */
+  function chronicle(c) {
+    const h = c.history; if (!h) return "";
+    return `<section class="chron reveal" aria-label="${esc(h.heading)}">
+      <h2 class="ch-h"><span class="ch-crown" aria-hidden="true"></span>${esc(h.heading)}</h2>
+      <ol class="ch-list">${(h.events || []).map(e => `<li><b>${esc(e.y)}</b><span>${esc(e.t)}</span></li>`).join("")}</ol>
+      ${h.note ? `<p class="ch-note">${esc(h.note)}</p>` : ""}
+    </section>`;
+  }
   function jukebox(c) {
-    const b = c.beatles; if (!b) return "";
+    const b = c.beatles || c.songbook; if (!b) return ""; // songbook: the Sound of Music stop
     const side = /^Side ([AB])/.exec(b.heading || ""), no = n => side ? side[1] + (n + 1) : String(n + 1);
     return `<section class="jukebox reveal" aria-label="${esc(b.heading)}">
       <h2 class="jk-h"><span class="jk-disc" aria-hidden="true"></span>${esc(b.heading)}</h2>
@@ -99,7 +145,7 @@
     const homeM = sec.home && K.order.find(m => src(m.file) === src(sec.home));
     const id = decodeURIComponent(location.hash.slice(1));
     const cur = st.find(c => c.id === id), i = st.indexOf(cur);
-    document.body.dataset.theme = (cur && cur.theme) || ""; // e.g. "beatles" for the Liverpool stops
+    document.body.dataset.theme = (cur && cur.theme) || ""; // e.g. "beatles" (Liverpool), "berlin", "forest" (Saxon Switzerland), "dresden", "prague", "vienna", "budapest", "soundofmusic"
     const itemsOf = c => c.items.filter(m => m !== homeM);
     const short = c => c.title.split(":")[0];
     const thumb = c => { const m = (c.cover && K.order.find(x => x.file === c.cover || x.file.endsWith("/" + c.cover))) || itemsOf(c).find(x => x.type === "photo") || itemsOf(c)[0];
@@ -124,7 +170,7 @@
       body = `<header class="top sm"><div class="wrap"><div class="kick"><a class="spoor" href="#" aria-label="${esc(sec.title)} overview">${sec.no}</a><a href="#">${esc(sec.title)}</a><span>·</span><span>Stop ${i + 1} of ${st.length}</span></div>
         <h1>${esc(cur.title)}</h1><p class="sub">${esc([cur.time, count(cur)].filter(Boolean).join(" · "))}</p>${cur.text ? `<p class="lede">${esc(cur.text)}</p>` : ""}</div></header>
       ${subnav}
-      <main class="wrap">${guide(cur)}${memorial(cur)}${jukebox(cur)}<section class="stop one">${rowsOf(itemsOf(cur))}</section>
+      <main class="wrap">${guide(cur)}${stickers(cur)}${chronicle(cur)}${memorial(cur)}${jukebox(cur)}<section class="stop one">${rowsOf(itemsOf(cur))}</section>
         <nav class="pns" aria-label="Previous and next stop">${pn(pv, "prev")}${pn(nx, "next")}</nav></main>`;
     } else {
       body = `<header class="top"><div class="wrap"><div class="kick"><span class="spoor">${sec.no}</span><span>Part ${sec.no} of ${S.length}${sec.when ? " · " + esc(sec.when) : ""}</span></div>
