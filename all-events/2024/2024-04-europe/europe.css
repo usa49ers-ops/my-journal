@@ -119,6 +119,18 @@ h1,h2,h3,.sig{font-family:"Red Hat Display",system-ui,sans-serif;margin:0;line-h
 .rail a.on i{background:var(--y);border-color:var(--b);box-shadow:0 0 0 4px rgba(255,201,23,.45);transform:scale(1.12)}
 .subnav .arrow{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--b);color:#fff;text-decoration:none;font:700 22px/1 "Red Hat Display",sans-serif}
 .subnav .arrow[aria-disabled="true"]{opacity:.25;pointer-events:none}
+/* the slider under the stop line (colour taken from the theme's arrow by europe.js) */
+.subnav .rs{--rsc:var(--b);display:flex;align-items:center;gap:10px;padding-top:0;padding-bottom:8px;margin-top:-4px}
+.subnav .rs[hidden]{display:none}
+.subnav .rs span{flex:none;font:700 15px/1 "Red Hat Display",sans-serif;color:var(--rsc);opacity:.55;width:36px;text-align:center}
+.railslide{--tw:60px;--p:0%;flex:1;min-width:0;height:18px;margin:0;background:transparent;-webkit-appearance:none;appearance:none;cursor:pointer}
+.railslide::-webkit-slider-runnable-track{height:6px;border-radius:6px;background:color-mix(in srgb,var(--rsc) 16%,transparent)}
+.railslide::-moz-range-track{height:6px;border-radius:6px;background:color-mix(in srgb,var(--rsc) 18%,transparent)}
+.railslide::-webkit-slider-thumb{-webkit-appearance:none;width:var(--tw);height:14px;margin-top:-4px;border-radius:8px;background:var(--rsc);border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.25);transition:transform .15s}
+.railslide::-moz-range-thumb{width:var(--tw);height:10px;border-radius:8px;background:var(--rsc);border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.25)}
+.railslide:hover::-webkit-slider-thumb,.railslide:active::-webkit-slider-thumb{transform:scaleY(1.2)}
+.railslide:focus-visible{outline:2px solid var(--rsc);outline-offset:3px;border-radius:6px}
+.rail{cursor:grab}.rail.drag{cursor:grabbing;user-select:none}.rail.drag a{pointer-events:none}
 
 /* a stop's own page */
 .subnav+main>.home:first-child{margin-top:36px}
@@ -177,6 +189,7 @@ h1,h2,h3,.sig{font-family:"Red Hat Display",system-ui,sans-serif;margin:0;line-h
   .cards{grid-template-columns:1fr;gap:20px}
   .subnav .wrap{padding:0 6px;gap:4px}
   .subnav .arrow{width:30px;height:30px;font-size:19px}
+  .subnav .rs{padding:0 6px 7px;gap:4px}.subnav .rs span{width:30px}
   .rail a{width:86px}.rail span{max-width:80px}
   .pns{grid-template-columns:1fr;gap:14px}
   .pn.next{grid-column:auto}

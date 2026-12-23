@@ -12,15 +12,23 @@
   row, and previous/next stop cards; the left and right arrow keys walk the line.
   Display type in Red Hat Display, story text in Literata.
   Shared code: europe.css + europe.js; all text from event.json.
+  "Vishnu in Netherlands and Italy" (this page): Vishnu walking with Mom and Dad. body.scrap.walk loads scrap.css and
+  then walk.css: a sunny walking trail with the three of them hand in hand on the header (an SVG drawn for this page),
+  the title on a wooden signpost, trail-card photos with footprint badges, the station guide as a trail map,
+  chapter.news as "The Daily Walk" newspaper clipping, and chapter.prints as a corkboard of public-domain Daumier
+  museum cartoons. data-theme "venicenight" turns the header into Venice at midnight. Fonts: Grandstander,
+  Albert Sans and Gaegu.
 -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Europe</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;600;700;800;900&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;600;700;800;900&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Grandstander:wght@400;600;800&family=Albert+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Gaegu:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="europe.css">
+<link rel="stylesheet" href="scrap.css">
+<link rel="stylesheet" href="walk.css">
 </head>
-<body data-section="italy">
+<body data-section="italy" class="scrap walk">
 <div id="app"></div>
 <script src="../../../journal.js"></script>
 <script src="../../../assets/event-kit.js"></script>

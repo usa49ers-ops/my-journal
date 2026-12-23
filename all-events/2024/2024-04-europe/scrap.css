@@ -1,5 +1,5 @@
 /* "Exploring Europe" (trip.html) as a travel scrapbook.
-   Loaded after europe.css only by trip.html (body.scrap), so the other Europe parts keep the NS
+   Loaded after europe.css by trip.html (body.scrap), and by amersfoort.html under museum.css, so the other Europe parts keep the NS
    timetable look. Kraft-paper pages, polaroid photos held on with washi tape and tilted a little,
    handwritten captions (Patrick Hand), typewritten labels (Special Elite), the station guide as a
    lined index card with a stamp, and previous/next stops as ticket stubs. */
@@ -931,3 +931,73 @@ body.scrap[data-theme=parisromance]{--red:#b03a5b;--y:#e8c6cf;--ink:#2b2340;--mu
 .scrap[data-theme=parisromance] .sk small{font-family:"Libre Baskerville",serif}
 @media (max-width:700px){.scrap[data-theme=parisromance] .top{padding:70px 0 150px;background-size:auto 150px,100% 60px,56px 56px,auto;background-position:center bottom,center 6px,right 16px top 22px,0 0}
   .scrap[data-theme=parisromance] .top h1{max-width:calc(100% - 70px)}}
+/* ---- Paris, city of love (data-theme "parislove") ----
+   "Paris, je t'aime": the header is a Paris night, deep midnight blue with the Eiffel Tower lit gold and
+   sparkling (twinkling stars and a gentle sparkle animation that stops for reduced motion), red and pink hearts
+   floating up, and a love-letter envelope badge sealed with a red heart, all inline SVG drawn for the page.
+   Prata for headings, Great Vibes for flourishes, Cardo for text; photos are love-letter cards with a red heart
+   seal at the top, and the "Paris in love" board (chapter.songbook, drawn by jukebox()) is a red velvet
+   jewellery box with gold lettering. */
+body.scrap[data-theme=parislove]{--red:#c41e3a;--y:#d8b25a;--ink:#2a1420;--mut:#6e4d5c;--line:#f0d6de;font-family:Cardo,Georgia,serif;font-size:18px;
+  background:radial-gradient(circle at 85% 8%,rgba(255,200,215,.5),transparent 40%),linear-gradient(180deg,#fff6f7,#fbf1ee)}
+.scrap[data-theme=parislove] h1,.scrap[data-theme=parislove] h2,.scrap[data-theme=parislove] h3{font-family:Prata,Georgia,serif;font-weight:400}
+@keyframes plSpark{0%,100%{opacity:.35}50%{opacity:1}}
+.scrap[data-theme=parislove] .top{-webkit-mask:none;mask:none;color:#fff;padding:86px 0 200px;
+  background:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='230' viewBox='0 0 1200 230' preserveAspectRatio='xMidYMax slice'><defs><linearGradient id='t' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='%23ffe9a8'/><stop offset='1' stop-color='%23e0a530'/></linearGradient></defs><path d='M0 230v-40c120-14 260-6 400-14s300-4 420-12 260 2 380-6v72z' fill='%231a1030'/><g fill='url(%23t)'><path d='M900 230l34-150h6l3-40h4l2-36h2l2 36h4l3 40h6l34 150h-26c-6-44-14-60-23-60s-17 16-23 60z'/><rect x='926' y='120' width='48' height='6'/><rect x='917' y='168' width='66' height='7'/></g><g fill='%23fff'><circle cx='915' cy='150' r='2'/><circle cx='984' cy='140' r='2'/><circle cx='950' cy='100' r='1.6'/><circle cx='940' cy='190' r='2'/><circle cx='962' cy='70' r='1.6'/><circle cx='995' cy='200' r='2'/><circle cx='908' cy='205' r='1.6'/></g><g fill='%23ff4d6d' fill-opacity='.85'><path d='M120 120c-8-6-12-10-12-14a6 6 0 0 1 12-2 6 6 0 0 1 12 2c0 4-4 8-12 14z'/><path d='M330 70c-6-4-9-7-9-10a4.5 4.5 0 0 1 9-1.5 4.5 4.5 0 0 1 9 1.5c0 3-3 6-9 10z'/><path d='M560 140c-9-6-14-11-14-16a7 7 0 0 1 14-2 7 7 0 0 1 14 2c0 5-5 10-14 16z'/><path d='M760 60c-6-4-9-7-9-10a4.5 4.5 0 0 1 9-1.5 4.5 4.5 0 0 1 9 1.5c0 3-3 6-9 10z'/><path d='M1110 110c-8-6-12-10-12-14a6 6 0 0 1 12-2 6 6 0 0 1 12 2c0 4-4 8-12 14z'/></g><g fill='%23ffb3c6' fill-opacity='.8'><path d='M220 170c-5-4-8-6-8-9a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 3-3 5-8 9z'/><path d='M470 40c-5-4-8-6-8-9a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 3-3 5-8 9z'/><path d='M680 170c-5-4-8-6-8-9a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 3-3 5-8 9z'/><path d='M1060 40c-5-4-8-6-8-9a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 3-3 5-8 9z'/></g></svg>") center bottom/auto 230px repeat-x,
+    url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='160' viewBox='0 0 300 160'><g fill='%23fff'><circle cx='20' cy='30' r='1.2'/><circle cx='80' cy='12' r='1'/><circle cx='140' cy='44' r='1.4'/><circle cx='200' cy='20' r='1'/><circle cx='260' cy='56' r='1.2'/><circle cx='50' cy='90' r='1'/><circle cx='180' cy='110' r='1.2'/><circle cx='280' cy='130' r='1'/><circle cx='110' cy='140' r='1'/></g></svg>") 0 0/300px 160px repeat,
+    url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'><rect x='14' y='30' width='92' height='62' rx='6' fill='%23fff5f0' stroke='%23d8b25a' stroke-width='3'/><path d='M14 34l46 32 46-32' fill='none' stroke='%23d8b25a' stroke-width='3'/><path d='M60 84c-13-8-19-14-19-21a9 9 0 0 1 19-4 9 9 0 0 1 19 4c0 7-6 13-19 21z' fill='%23c41e3a'/></svg>") right 6% top 56px/96px 96px no-repeat,
+    linear-gradient(180deg,#0d0a24 0,#24164a 45%,#5a2457 80%,#8c3358)}
+.scrap[data-theme=parislove] .top::before{content:"";position:absolute;inset:0;pointer-events:none;background:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='120' viewBox='0 0 220 120'><g fill='%23fff7d1'><circle cx='30' cy='20' r='1.8'/><circle cx='120' cy='60' r='1.5'/><circle cx='190' cy='30' r='1.8'/><circle cx='70' cy='100' r='1.4'/></g></svg>") 0 0/220px 120px repeat;animation:plSpark 2.4s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.scrap[data-theme=parislove] .top::before{animation:none}}
+.scrap[data-theme=parislove] .top::after{display:none}
+.scrap[data-theme=parislove] .top h1{color:#fff;rotate:0deg;font-size:clamp(32px,5vw,60px);line-height:1.12;padding:0;margin-top:34px;max-width:calc(100% - 130px);background:none;box-shadow:none;text-shadow:0 0 18px rgba(255,120,160,.45),0 3px 12px rgba(0,0,0,.5)}
+.scrap[data-theme=parislove] .top h1::before{display:none}
+.scrap[data-theme=parislove] .top .kick,.scrap[data-theme=parislove] .top .kick a{color:#fff}
+.scrap[data-theme=parislove] .top .sub{color:#ffd1dc;font:400 32px/1.2 "Great Vibes",cursive;text-transform:none;letter-spacing:0}
+.scrap[data-theme=parislove] .top .lede{color:#fff;font:italic 400 20px/1.6 Cardo,serif;background:rgba(20,8,40,.45);padding:14px 20px;border-radius:14px;border:1px solid rgba(216,178,90,.5)}
+.scrap[data-theme=parislove] .spoor,.scrap[data-theme=parislove] .top .kick a.spoor{background:#c41e3a;color:#fff}
+.scrap[data-theme=parislove] .subnav{background:rgba(255,246,247,.97);border-bottom:3px solid #c41e3a}
+.scrap[data-theme=parislove] .rail a{font-family:Cardo,serif}
+.scrap[data-theme=parislove] .rail a.on i{background:#c41e3a;border-color:#c41e3a;box-shadow:0 0 0 4px rgba(216,178,90,.5)}
+.scrap[data-theme=parislove] .rail a.on{color:#c41e3a}
+.scrap[data-theme=parislove] .guide{background:#fffaf8;border-radius:10px;border:1px solid #efd4da;box-shadow:0 10px 26px rgba(196,30,58,.08)}
+.scrap[data-theme=parislove] .guide .gi,.scrap[data-theme=parislove] .guide .try b{background:#c41e3a}
+.scrap[data-theme=parislove] .guide small{color:#c41e3a;font:400 22px/1 "Great Vibes",cursive;letter-spacing:0;text-transform:none}
+.scrap[data-theme=parislove] .guide .gh b{font:400 21px/1.45 Cardo,serif}
+.scrap[data-theme=parislove] .guide .facts li{background:#fff;border:1px solid #f3dde3;border-radius:10px}
+.scrap[data-theme=parislove] .guide .facts li::before{content:"\2764";color:#c41e3a}
+.scrap[data-theme=parislove] .guide .src,.scrap[data-theme=parislove] .guide .emb figcaption{font-family:Cardo,serif}
+.scrap[data-theme=parislove] .ph .fr{border:10px solid #fffaf3;border-radius:4px;background:#fffaf3;box-shadow:0 0 0 1px #ead9c4,0 12px 24px rgba(42,20,32,.16)}
+.scrap[data-theme=parislove] .ph .fr::before,.scrap[data-theme=parislove] .row:nth-child(n) .ph .fr::before{width:30px;height:30px;left:50%;top:-14px;translate:-50% 0;rotate:0deg;border-radius:50%;opacity:1;box-shadow:0 2px 4px rgba(0,0,0,.3);
+  background:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 18c-5-3-7-5.5-7-8a3.5 3.5 0 0 1 7-1.5 3.5 3.5 0 0 1 7 1.5c0 2.5-2 5-7 8z' fill='%23ffd1dc'/></svg>") center/18px no-repeat,radial-gradient(circle,#d4233f,#9e1530)}
+.scrap[data-theme=parislove] .ph figcaption{font-family:Cardo,serif}
+.scrap[data-theme=parislove] .ph figcaption b{font:400 21px/1.15 Prata,serif;color:#a3182f}
+.scrap[data-theme=parislove] .ph figcaption span{font-family:Cardo,serif;font-size:13px;color:#6e4d5c}
+.scrap[data-theme=parislove] .pn{border-color:rgba(196,30,58,.3);font-family:Cardo,serif;border-radius:10px}
+.scrap[data-theme=parislove] .pn b{font:400 18px/1.2 Prata,serif}
+.scrap[data-theme=parislove] .pn .th.part{background:#c41e3a}
+.scrap[data-theme=parislove] .chron{background:#fffaf8;border:2px solid #d8b25a;border-radius:16px;box-shadow:inset 0 0 0 5px #fffaf8,inset 0 0 0 6px #f0c4cf,0 12px 28px rgba(196,30,58,.1)}
+.scrap[data-theme=parislove] .ch-h{font-family:Prata,serif;color:#a3182f}
+.scrap[data-theme=parislove] .ch-crown{color:#c41e3a}
+.scrap[data-theme=parislove] .ch-crown::before{content:"\2764 \2764 \2764"}
+.scrap[data-theme=parislove] .ch-list li{border-color:#f3dde3;border-radius:12px}
+.scrap[data-theme=parislove] .ch-list b{font:400 24px/1 Prata,serif;color:#c41e3a;border-bottom-color:rgba(216,178,90,.6)}
+.scrap[data-theme=parislove] .ch-list span,.scrap[data-theme=parislove] .ch-note{font-family:Cardo,serif}
+.scrap[data-theme=parislove] .jukebox{background:radial-gradient(circle at 30% 0,rgba(255,255,255,.12),transparent 50%),repeating-linear-gradient(45deg,rgba(255,255,255,.03) 0 2px,transparent 2px 5px),linear-gradient(180deg,#8e1028,#5c0a1b);color:#ffe7b0;border:none;border-radius:18px;box-shadow:inset 0 0 0 3px #d8b25a,inset 0 0 0 7px #5c0a1b,inset 0 0 0 8px #d8b25a,0 16px 32px rgba(92,10,27,.35);rotate:0deg}
+.scrap[data-theme=parislove] .jk-h{color:#ffe7b0;font:400 38px/1.1 "Great Vibes",cursive}
+.scrap[data-theme=parislove] .jk-disc{background:#d8b25a;border:none;animation:none;width:38px;height:38px;border-radius:50%;font:400 20px/38px Cardo,serif;color:#8e1028;text-align:center}
+.scrap[data-theme=parislove] .jk-disc::before{content:"\2764"}
+.scrap[data-theme=parislove] .tracks li{border:1px solid rgba(216,178,90,.45);border-radius:12px;background:rgba(0,0,0,.12)}
+.scrap[data-theme=parislove] .tracks .no{color:#d8b25a;font-family:Prata,serif;font-size:20px}
+.scrap[data-theme=parislove] .tracks b{font:400 20px/1.2 Prata,serif;color:#fff}
+.scrap[data-theme=parislove] .tracks em{color:#ffc2cf;font:italic 400 16px/1 Cardo,serif}
+.scrap[data-theme=parislove] .tracks p{color:#f7dfe4;font-family:Cardo,serif}
+.scrap[data-theme=parislove] .sk-h{font-family:Prata,serif}
+.scrap[data-theme=parislove] .sk li{--c:#c41e3a;--f:#fff}
+.scrap[data-theme=parislove] .sk li:nth-child(4n+2){--c:#1d1240;--f:#ffd98a}
+.scrap[data-theme=parislove] .sk li:nth-child(4n+3){--c:#ffd1dc;--f:#a3182f}
+.scrap[data-theme=parislove] .sk li:nth-child(4n+4){--c:#d8b25a;--f:#2a1420}
+.scrap[data-theme=parislove] .sk b{font:400 15px/1.1 Prata,serif}
+.scrap[data-theme=parislove] .sk small{font-family:Cardo,serif}
+@media (max-width:700px){.scrap[data-theme=parislove] .top{padding:70px 0 150px;background-size:auto 150px,300px 160px,60px 60px,auto;background-position:center bottom,0 0,right 16px top 22px,0 0}
+  .scrap[data-theme=parislove] .top h1{max-width:calc(100% - 70px)}}

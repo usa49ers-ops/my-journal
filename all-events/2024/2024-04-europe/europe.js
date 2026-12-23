@@ -81,9 +81,42 @@
       ${m.note ? `<p class="mm-note">${esc(m.note)}</p>` : ""}
     </section>`;
   }
+  /* A gallery of free-licence prints from the web (chapter.prints {heading, note, items [{img,label,credit,license,source,text}]}),
+     saved in web/, each with its credit, licence and a link to the source */
+  function prints(c) {
+    const g = c.prints; if (!g) return "";
+    return `<section class="prints reveal" aria-label="${esc(g.heading)}">
+      <h2 class="pr-h">${esc(g.heading)}</h2>
+      <ul class="pr-list">${(g.items || []).map(x => `<li><figure><img src="${esc(x.img)}" alt="${esc(x.label)}" loading="lazy"><figcaption><b>${esc(x.label)}</b>${x.text ? `<span>${esc(x.text)}</span>` : ""}<small>${esc(x.credit)} · ${esc(x.license)} · <a href="${esc(x.source)}" target="_blank" rel="noopener">source</a></small></figcaption></figure></li>`).join("")}</ul>
+      ${g.note ? `<p class="pr-note">${esc(g.note)}</p>` : ""}
+    </section>`;
+  }
+  /* "The Daily Walk" (chapter.news {heading, date, items[{place, head, text, source, url}]}): a newspaper clipping of what
+     was in the news that day, each item linked to its source */
+  function news(c) {
+    const n = c.news; if (!n) return "";
+    return `<section class="news reveal" aria-label="${esc(n.heading)}">
+      <h2 class="nw-h"><span>${esc(n.heading)}</span><small>${esc(n.date || "")}</small></h2>
+      <div class="nw-list">${(n.items || []).map(x => `<article><small>${esc(x.place || "")}</small><h3>${esc(x.head)}</h3><p>${esc(x.text)}</p>${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source || "source")} ↗</a>` : ""}</article>`).join("")}</div>
+    </section>`;
+  }
   /* Souvenir stickers (chapter.stickers [{i: icon, t: label, s: small print}]): die-cut round stickers with
      line icons drawn for this page (no brand logos) */
   const STICKICON = {
+    cannon: '<circle cx="7" cy="17" r="4"/><circle cx="7" cy="17" r="1"/><path d="M9 14l11-6 1.5 3-11 6M3 21h8"/>',
+    horse: '<path d="M6 21v-6c0-3 2-5 5-6l1-4 2 2c2 0 4 2 5 4l1 3-2 1-2-2-2 2v6M10 21v-5M16 9h.01M14 5l-1-2"/>',
+    sabre: '<path d="M4 20c6-4 11-10 15-17M3 21l3-3M6 18l-2-2M5 15l4 4"/>',
+    cross: '<path d="M12 3v18M7 8h10M9 21h6"/>',
+    eagle: '<path d="M12 6c-1-2-3-3-5-2 1 1 1 2 0 3-2 0-4 1-5 3 2 0 4 0 5 1-1 2-1 4 0 6l3-2 2 4 2-4 3 2c1-2 1-4 0-6 1-1 3-1 5-1-1-2-3-3-5-3-1-1-1-2 0-3-2-1-4 0-5 2z"/>',
+    sunflower: '<circle cx="12" cy="9" r="2.6"/><path d="M12 3.5v1.6M12 12.9v1.6M6.5 9h1.6M15.9 9h1.6M8.1 5.1l1.1 1.1M14.8 11.8l1.1 1.1M8.1 12.9l1.1-1.1M14.8 6.2l1.1-1.1M12 14.5V22M12 19c-2 0-3.5-1-4-2.5 2 0 3.5.8 4 2.5zM12 17.5c1.6 0 3-.8 3.6-2.2-1.8 0-3.1.7-3.6 2.2z"/>',
+    windmill: '<path d="M10 22l1-10h2l1 10zM12 11l-6-6M12 11l6-6M12 11l-6 6M12 11l6 6M9 22h6"/><circle cx="12" cy="11" r="1"/>',
+    bike: '<circle cx="6" cy="16" r="4"/><circle cx="18" cy="16" r="4"/><path d="M6 16l4-8h5l3 8M10 8l2 8h-6M14 5h2.5M9 6h3"/>',
+    tulip: '<path d="M12 13c-3 0-5-2-5-6l2.5 2L12 5l2.5 4L17 7c0 4-2 6-5 6zM12 13v9M12 19c-2.5 0-4-1.5-4.5-3.5 2.5 0 4 1.3 4.5 3.5zM12 18c2 0 3.5-1.2 4-3-2 0-3.5 1-4 3z"/>',
+    frame: '<rect x="3" y="4" width="18" height="16" rx="1"/><rect x="6" y="7" width="12" height="10"/><path d="M6 15l4-4 3 3 2-2 3 3"/><circle cx="15" cy="9.5" r="1"/>',
+    star: '<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6-4.5-4.1 6-.7z"/>',
+    grid: '<rect x="3" y="3" width="18" height="18"/><path d="M3 10h18M10 3v18M10 15h11M16 10v11"/>',
+    palette: '<path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5 1-1.5 2-1.5h2a4 4 0 0 0 4-4c0-4.5-4-8-9-8z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10" cy="7" r="1.2"/><circle cx="15" cy="7" r="1.2"/>',
+    sparkle: '<path d="M12 2l2 7 7 3-7 3-2 7-2-7-7-3 7-3z"/><path d="M19 2v4M17 4h4M5 18v4M3 20h4"/>',
     arc: '<path d="M3 21V6h18v15h-6v-6a3 3 0 0 0-6 0v6z"/><path d="M2 6h20M4 3h16v3H4zM6 10h2M16 10h2"/>',
     croissant: '<path d="M3 15c2-6 6-9 9-9s7 3 9 9c-2 1-4 1-5-1-1 2-3 3-4 3s-3-1-4-3c-1 2-3 2-5 1z"/><path d="M8 10l2 4M16 10l-2 4M12 6v8"/>',
     lock: '<path d="M8 11V8a4 4 0 0 1 8 0v3"/><path d="M12 21c-5-3-7-6-7-8.5a3.5 3.5 0 0 1 7-1.5 3.5 3.5 0 0 1 7 1.5c0 2.5-2 5.5-7 8.5z"/>',
@@ -137,6 +170,16 @@
     bridge: '<path d="M2 10h20M2 10v8M22 10v8M2 18c2-5 6-5 7 0M9 18c1-5 5-5 6 0M15 18c1-5 5-5 7 0M5 10V6l1-2 1 2v4M17 10V6l1-2 1 2v4"/>',
     beer: '<path d="M6 7h10v12a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"/><path d="M16 10h2a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-2M6 7c0-2 1.5-3 3-3 1 0 1.5.5 2 1 .5-.5 1-1 2-1 1.5 0 3 1 3 3M9 11v7M13 11v7"/>',
     lattice: '<path d="M12 2L7 22M12 2l5 20M8.5 15h7M10 9h4M7.5 19l9-4M16.5 19l-9-4M10.5 5h3"/>',
+    anchor: '<circle cx="12" cy="5" r="2.5"/><path d="M12 7.5V21M7 11h10M4 14c0 4 4 7 8 7s8-3 8-7M4 14l-1.5 2M4 14l2 1.5M20 14l1.5 2M20 14l-2 1.5"/>',
+    umbrella: '<path d="M2 12a10 10 0 0 1 20 0z"/><path d="M12 12v7a2 2 0 0 0 4 0M12 2v1"/>',
+    clog: '<path d="M3 15c0-3 2-4 5-4h3l2-4c1-2 3-2 4-1 2 1 4 3 4 6v3c0 2-1 3-3 3H7c-2 0-4-1-4-3z"/><path d="M11 11c0 2 2 3 4 3"/>',
+    family: '<circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="12" cy="4.5" r="2"/><path d="M4 21v-6l-1-1 1-4h4l1 4-1 1v6M16 21v-5h-2l2-6h4l2 6h-2v5M10 21v-7l-1-1 1-4h4l1 4-1 1v7"/>',
+    pin: '<path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/>',
+    steps: '<path d="M7 3c2 0 3 2 3 5s-1 5-3 5-3-2-3-5 1-5 3-5zM5 15h4v2a2 2 0 0 1-4 0zM17 8c2 0 3 2 3 5s-1 5-3 5-3-2-3-5 1-5 3-5zM15 20h4v.5a2 2 0 0 1-4 0z"/>',
+    film: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14M17 5v14M3 9h4M3 13h4M3 17h4M17 9h4M17 13h4M17 17h4"/>',
+    gondola: '<path d="M2 15c4 3 14 3 20-2-3 1-6 1-8 1H6c-2 0-3 0-4 1zM20 13l1-4M5 14l2-5M12 14V8M9 6l3 2 3-2"/>',
+    moon: '<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>',
+    gelato: '<path d="M8 11l4 11 4-11M7 11a5 5 0 0 1 10 0z"/><path d="M9 7a3 3 0 0 1 6 0"/>',
     train: '<rect x="5" y="3" width="14" height="13" rx="3"/><path d="M5 10h14M9 20l-2 2M15 20l2 2M8 16l-1 4h10l-1-4"/><circle cx="9" cy="13" r=".8"/><circle cx="15" cy="13" r=".8"/>'
   };
   function stickers(c) {
@@ -172,7 +215,7 @@
     const homeM = sec.home && K.order.find(m => src(m.file) === src(sec.home));
     const id = decodeURIComponent(location.hash.slice(1));
     const cur = st.find(c => c.id === id), i = st.indexOf(cur);
-    document.body.dataset.theme = (cur && cur.theme) || ""; // e.g. "beatles" (Liverpool), "berlin", "forest" (Saxon Switzerland), "dresden", "prague", "vienna", "budapest", "soundofmusic", "swisscheese" (Switzerland), "swissknife" (Lucerne), "swissalps" (GoldenPass Express), "yashchopra" (Interlaken), "parisromance" (Paris)
+    document.body.dataset.theme = (cur && cur.theme) || ""; // e.g. "beatles" (Liverpool), "berlin", "forest" (Saxon Switzerland), "dresden", "prague", "vienna", "budapest", "soundofmusic", "swisscheese" (Switzerland), "swissknife" (Lucerne), "swissalps" (GoldenPass Express), "yashchopra" (Interlaken), "parisromance" (Paris), "parislove" (Paris, city of love); amersfoort.html: "sunflowers" (Amersfoort), "goldenage" (Amsterdam, Rijksmuseum), "starrynight" (Van Gogh Museum), "destijl" (Mondriaan House), "waterloo" (Waterloo battlefield), "windmill" (Zaanse Schans); italy.html: "familywalk" (Vishnu with Mom and Dad), "venicenight" (Venice at night)
     const itemsOf = c => c.items.filter(m => m !== homeM);
     const short = c => c.title.split(":")[0];
     const thumb = c => { const m = (c.cover && K.order.find(x => x.file === c.cover || x.file.endsWith("/" + c.cover))) || itemsOf(c).find(x => x.type === "photo") || itemsOf(c)[0];
@@ -186,7 +229,7 @@
       <div class="rail"><a href="#" class="ov${cur ? "" : " on"}" ${cur ? "" : 'aria-current="page"'}><i>⌂</i><span>Overview<small>${st.length} stops</small></span></a>
       ${st.map((c, n) => `<a href="#${esc(c.id)}" class="${c === cur ? "on" : ""}" ${c === cur ? 'aria-current="page"' : ""} title="${esc(c.title)}"><i>${n + 1}</i><span>${esc(short(c))}<small>${esc(c.time || "")}</small></span></a>`).join("")}</div>
       <a class="arrow" href="#${esc((cur ? st[i + 1] : st[0])?.id || "")}" aria-label="Next stop" ${cur && i === st.length - 1 ? 'aria-disabled="true"' : ""}>›</a>
-    </div></nav>` : "";
+    </div><div class="wrap rs"><span aria-hidden="true">‹</span><input type="range" class="railslide" min="0" max="1000" value="0" step="1" aria-label="Slide along the stops"><span aria-hidden="true">›</span></div></nav>` : "";
 
     let body;
     if (cur) {
@@ -197,7 +240,7 @@
       body = `<header class="top sm"><div class="wrap"><div class="kick"><a class="spoor" href="#" aria-label="${esc(sec.title)} overview">${sec.no}</a><a href="#">${esc(sec.title)}</a><span>·</span><span>Stop ${i + 1} of ${st.length}</span></div>
         <h1>${esc(cur.title)}</h1><p class="sub">${esc([cur.time, count(cur)].filter(Boolean).join(" · "))}</p>${cur.text ? `<p class="lede">${esc(cur.text)}</p>` : ""}</div></header>
       ${subnav}
-      <main class="wrap">${guide(cur)}${stickers(cur)}${chronicle(cur)}${memorial(cur)}${jukebox(cur)}<section class="stop one">${rowsOf(itemsOf(cur))}</section>
+      <main class="wrap">${guide(cur)}${stickers(cur)}${chronicle(cur)}${memorial(cur)}${news(cur)}${prints(cur)}${jukebox(cur)}<section class="stop one">${rowsOf(itemsOf(cur))}</section>
         <nav class="pns" aria-label="Previous and next stop">${pn(pv, "prev")}${pn(nx, "next")}</nav></main>`;
     } else {
       body = `<header class="top"><div class="wrap"><div class="kick"><span class="spoor">${sec.no}</span><span>Part ${sec.no} of ${S.length}${sec.when ? " · " + esc(sec.when) : ""}</span></div>
@@ -220,7 +263,29 @@
     const rail = document.querySelector(".rail"), on = rail && rail.querySelector(".on");
     const center = () => { if (!on) return; const r = rail.getBoundingClientRect(), o = on.getBoundingClientRect();
       rail.scrollTo({ left: rail.scrollLeft + o.left - r.left - (r.width - o.width) / 2, behavior: "instant" }); };
-    center(); requestAnimationFrame(center); document.fonts && document.fonts.ready.then(center); recenter = center;
+    /* the slider under the line: drag it, drag the line itself, or roll the wheel to slide left and right */
+    const sl = document.querySelector(".railslide"), rs = sl && sl.parentNode;
+    const sync = () => { if (!sl) return; const max = rail.scrollWidth - rail.clientWidth;
+      rs.hidden = max < 4; sl.value = max > 0 ? Math.round(rail.scrollLeft / max * 1000) : 0;
+      sl.style.setProperty("--tw", Math.max(44, Math.round(sl.clientWidth * rail.clientWidth / rail.scrollWidth)) + "px");
+      sl.style.setProperty("--p", sl.value / 10 + "%"); };
+    if (sl) {
+      const ar = document.querySelector(".subnav .arrow"); if (ar) rs.style.setProperty("--rsc", getComputedStyle(ar).backgroundColor);
+      sl.addEventListener("input", () => { rail.style.scrollBehavior = "auto"; rail.scrollLeft = sl.value / 1000 * (rail.scrollWidth - rail.clientWidth); rail.style.scrollBehavior = ""; sl.style.setProperty("--p", sl.value / 10 + "%"); });
+      sl.addEventListener("keydown", ev => ev.stopPropagation());
+      rail.addEventListener("scroll", sync, { passive: true });
+      rail.addEventListener("wheel", ev => { if (Math.abs(ev.deltaY) > Math.abs(ev.deltaX) && rail.scrollWidth > rail.clientWidth) { ev.preventDefault(); rail.style.scrollBehavior = "auto"; rail.scrollLeft += ev.deltaY; rail.style.scrollBehavior = ""; } }, { passive: false });
+      let dx = null, sx = 0, moved = false;
+      rail.addEventListener("pointerdown", ev => { if (ev.pointerType !== "mouse" || ev.button) return; dx = ev.clientX; sx = rail.scrollLeft; moved = false; });
+      addEventListener("pointermove", ev => { if (dx === null) return; const d = ev.clientX - dx; if (Math.abs(d) > 5) { moved = true; rail.classList.add("drag"); }
+        if (moved) { rail.style.scrollBehavior = "auto"; rail.scrollLeft = sx - d; } });
+      addEventListener("pointerup", () => { dx = null; rail.style.scrollBehavior = ""; setTimeout(() => rail.classList.remove("drag"), 0); });
+      rail.addEventListener("click", ev => { if (moved) { ev.preventDefault(); moved = false; } }, true);
+      rail.addEventListener("dragstart", ev => ev.preventDefault());
+    }
+    const center0 = center;
+    const centerSync = () => { center0(); sync(); };
+    centerSync(); requestAnimationFrame(centerSync); document.fonts && document.fonts.ready.then(centerSync); recenter = centerSync;
     wire();
     return { st, cur, i };
   }

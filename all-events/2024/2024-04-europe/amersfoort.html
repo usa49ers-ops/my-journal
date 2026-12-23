@@ -12,15 +12,31 @@
   row, and previous/next stop cards; the left and right arrow keys walk the line.
   Display type in Red Hat Display, story text in Literata.
   Shared code: europe.css + europe.js; all text from event.json.
+  "Life in Amersfoort" (this page) is a museum visit: body.scrap.museum loads scrap.css and then museum.css.
+  Each stop hangs like a gallery room, with photos in gilt frames on a mat under a brass picture light,
+  captions as wall labels, the station guide as a text panel and previous/next stops as admission tickets.
+  The look follows the painters through chapter.theme: "sunflowers" (Amersfoort and the overview: Van Gogh's
+  chrome yellow and cobalt, a vase of sunflowers; DM Serif Display + Vollkorn + Reenie Beanie), "goldenage"
+  (Amsterdam and the Rijksmuseum: Rembrandt's chiaroscuro over canal-house gables; IM Fell DW Pica + Sorts
+  Mill Goudy), "starrynight" (the Van Gogh Museum: a swirling night sky, haloed stars, a crescent moon and a
+  cypress; Della Respira + Gentium Book Plus + Nanum Pen Script) and "destijl" (the Mondriaan House: black
+  grid lines and red, yellow and blue blocks; Bebas Neue + Public Sans). The Waterloo stops ("waterloo") show the
+  battlefield: a smoke-darkened sky, cavalry charging in silhouette with horses rearing and falling, the Lion's
+  Mound and a line of grave crosses for the fallen, plus a "fallen of 18 June 1815" panel (chapter.memorial) and
+  a gallery of public-domain paintings (chapter.prints; "windmill" (the Zaanse Schans): a Dutch sky over the Zaan with green Zaan houses, a line of mills and a smock mill whose sails turn, Bree Serif + Kumbh Sans + Coming Soon); Gilda Display + Old Standard TT + Stardos Stencil.
+  All header art is drawn for the page.
 -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Europe</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;600;700;800;900&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Special+Elite&family=DM+Serif+Display&family=Vollkorn:ital,wght@0,400;0,600;1,400&family=Reenie+Beanie&family=IM+Fell+DW+Pica&family=Sorts+Mill+Goudy:ital@0;1&family=Della+Respira&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&family=Nanum+Pen+Script&family=Bebas+Neue&family=Public+Sans:ital,wght@0,400;0,600;1,400&family=Gilda+Display&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Stardos+Stencil:wght@400;700&family=Bree+Serif&family=Kumbh+Sans:wght@400;600;700&family=Coming+Soon&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="europe.css">
+<link rel="stylesheet" href="scrap.css">
+<link rel="stylesheet" href="museum.css">
 </head>
-<body data-section="amersfoort">
+<body data-section="amersfoort" class="scrap museum">
 <div id="app"></div>
 <script src="../../../journal.js"></script>
 <script src="../../../assets/event-kit.js"></script>

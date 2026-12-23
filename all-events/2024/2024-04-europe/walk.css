@@ -1,0 +1,199 @@
+/* "Vishnu in Netherlands and Italy" (italy.html, body.scrap.walk): Vishnu walking with Mom and Dad.
+   Loaded after europe.css and scrap.css. A sunny walking trail: a sky-blue header over green hills and a sandy path,
+   with mom, dad and son walking hand in hand (an inline SVG drawn for this page) and a trail of footprints behind them.
+   The title hangs on a wooden signpost; photos are trail cards with a footprint badge; the station guide is a trail map;
+   chapter.news is "The Daily Walk", a newspaper clipping of that day's headlines; chapter.prints is a corkboard of
+   public-domain museum cartoons. data-theme "venicenight" turns the header into Venice at midnight: moon, stars,
+   a canal and the family crossing an arched bridge. Fonts: Grandstander (display), Albert Sans (text), Gaegu (handwriting). */
+body.walk{--ink:#1f2a44;--mut:#5b6680;--line:#d7e5d0;--red:#f0604d;--y:#f6c445;--b:#1f2a44;--b2:#183022;
+  --leaf:#2f855a;--sky:#4aa3df;--sand:#f3d9a4;--coral:#f0604d;--wood:#9c6b3f;
+  background:radial-gradient(rgba(47,133,90,.10) 1.2px,transparent 1.6px) 0 0/26px 26px,linear-gradient(180deg,#fbfdf6,#f3f8ec);
+  color:var(--ink);font:18px/1.65 "Albert Sans",system-ui,sans-serif}
+.walk h1,.walk h2,.walk h3{font-family:Grandstander,"Albert Sans",sans-serif;font-weight:800;letter-spacing:0}
+.walk a{color:#c2412f}
+
+/* strip */
+.walk .strip{background:#183022;font-family:"Albert Sans",sans-serif;font-weight:600}
+.walk .line a i,.walk .line a span{background:#183022}
+.walk .strip .homeb{background:var(--y);color:#183022}
+
+/* header: sky, sun, clouds, hills, a sandy path, footprints and the walking family */
+.walk .top{--sx:calc(100% - 120px);--sy:70px;-webkit-mask:none;mask:none;color:var(--ink);padding:62px 0 250px;position:relative;overflow:hidden;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1400 200' preserveAspectRatio='none'%3E%3Cpath d='M0 90 C200 40 380 70 560 95 S900 60 1080 80 1300 70 1400 60 V200 H0Z' fill='%2389c97a'/%3E%3Cpath d='M0 130 C240 95 470 120 700 135 S1100 105 1400 120 V200 H0Z' fill='%235aa95a'/%3E%3Cpath d='M-20 200 C300 170 520 150 760 152 S1200 168 1420 150 V200Z' fill='%23f3d9a4'/%3E%3Cpath d='M-20 200 C300 176 520 160 760 162 S1200 178 1420 162' fill='none' stroke='%23e2c07f' stroke-width='3' stroke-dasharray='14 12'/%3E%3C/svg%3E") bottom/100% 200px no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='150' viewBox='0 0 520 150'%3E%3Cg fill='%23fff' opacity='.9'%3E%3Cellipse cx='90' cy='60' rx='48' ry='16'/%3E%3Cellipse cx='120' cy='48' rx='30' ry='18'/%3E%3Cellipse cx='380' cy='100' rx='40' ry='13'/%3E%3Cellipse cx='402' cy='90' rx='24' ry='14'/%3E%3C/g%3E%3C/svg%3E") 0 20px/520px 150px repeat-x,
+    radial-gradient(circle at var(--sx) var(--sy),#fff3b0 0 34px,rgba(255,236,150,.55) 35px 54px,transparent 56px),
+    linear-gradient(180deg,#8fd0f2 0%,#c9ecfb 55%,#eaf8ff 100%)}
+.walk .top::after{display:block;content:"";position:absolute;right:max(24px,calc(50% - 560px));bottom:16px;left:auto;top:auto;width:360px;height:192px;border:0;border-radius:0;pointer-events:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 160'%3E%3Cg stroke-linecap='round' stroke-linejoin='round'%3E%3Cellipse cx='150' cy='152' rx='130' ry='6' fill='%23000' opacity='.12'/%3E%3Cg stroke='%231f2a44' stroke-width='9' fill='none'%3E%3Cpath d='M66 100 56 148M74 100 86 148'/%3E%3Cpath d='M140 110 134 148M150 110 158 148'/%3E%3Cpath d='M214 98 203 148M226 98 238 148'/%3E%3C/g%3E%3Cg stroke-width='7' fill='none'%3E%3Cpath d='M64 58 54 92' stroke='%232b6cb0'/%3E%3Cpath d='M76 58 108 90' stroke='%232b6cb0'/%3E%3Cpath d='M138 58 112 90' stroke='%23e8577a'/%3E%3Cpath d='M152 58 182 88' stroke='%23e8577a'/%3E%3Cpath d='M212 52 184 87' stroke='%232f855a'/%3E%3Cpath d='M228 52 240 88' stroke='%232f855a'/%3E%3C/g%3E%3Cg fill='%23b07a4f'%3E%3Ccircle cx='110' cy='91' r='5'/%3E%3Ccircle cx='183' cy='88' r='5'/%3E%3Ccircle cx='54' cy='93' r='4.5'/%3E%3Ccircle cx='241' cy='89' r='4.5'/%3E%3C/g%3E%3Cpath d='M58 54h24l2 48H56z' fill='%232b6cb0'/%3E%3Ccircle cx='70' cy='41' r='9.5' fill='%23b07a4f'/%3E%3Cpath d='M60 38c0-8 20-9 21 0h6' fill='none' stroke='%23f6f1e3' stroke-width='5'/%3E%3Cpath d='M137 54h16l10 58h-36z' fill='%23e8577a'/%3E%3Ccircle cx='145' cy='43' r='9.5' fill='%23b07a4f'/%3E%3Cpath d='M136 42c-2-12 16-15 19-4-6-3-11-1-12 4 0 6-2 14-8 18 2-6 2-12 1-18z' fill='%23221a18'/%3E%3Cpath d='M207 45h26l1 55h-28z' fill='%232f855a'/%3E%3Cpath d='M204 50h-6l-2 30h8z' fill='%231f2a44' opacity='.8'/%3E%3Ccircle cx='220' cy='33' r='10' fill='%23b07a4f'/%3E%3Cpath d='M209 31a11 11 0 0 1 22 0z' fill='%23e07a3a'/%3E%3Ccircle cx='220' cy='19' r='3.5' fill='%23e07a3a'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat;
+  animation:wkBob 1.1s ease-in-out infinite alternate}
+.walk .top::before{content:"";position:absolute;bottom:22px;right:calc(max(24px,calc(50% - 560px)) + 350px);width:min(520px,40vw);height:26px;pointer-events:none;opacity:.55;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='26' viewBox='0 0 64 26'%3E%3Cg fill='%238a6a3c'%3E%3Cellipse cx='12' cy='8' rx='4' ry='6' transform='rotate(80 12 8)'/%3E%3Ccircle cx='5' cy='6' r='1.6'/%3E%3Cellipse cx='42' cy='18' rx='4' ry='6' transform='rotate(80 42 18)'/%3E%3Ccircle cx='35' cy='16' r='1.6'/%3E%3C/g%3E%3C/svg%3E") left/64px 26px repeat-x}
+@keyframes wkBob{from{translate:0 0}to{translate:0 -3px}}
+@media (prefers-reduced-motion:reduce){.walk .top::after{animation:none}}
+.walk .kick{font:600 13px/1 "Albert Sans",sans-serif;letter-spacing:.14em}
+.walk .top .kick,.walk .top .kick a{color:var(--ink)}
+.walk .spoor,.walk .top .kick a.spoor{background:var(--coral);color:#fff;border-radius:50%;font-family:Grandstander,sans-serif;font-weight:800}
+/* the title on a wooden signpost pointing the way */
+.walk .top h1{display:inline-block;position:relative;rotate:-1deg;margin:22px 0 16px;padding:12px 58px 14px 24px;max-width:calc(100% - 20px);
+  background:repeating-linear-gradient(178deg,rgba(255,255,255,.06) 0 3px,transparent 3px 11px),linear-gradient(180deg,#b07c4b,#8a5a31);
+  color:#fff8e7;font-size:clamp(34px,5.6vw,72px);line-height:1.08;text-shadow:0 2px 0 rgba(60,30,10,.35);box-shadow:0 8px 18px rgba(31,42,68,.18);
+  clip-path:polygon(0 0,calc(100% - 34px) 0,100% 50%,calc(100% - 34px) 100%,0 100%)}
+.walk .top h1::before{display:none}
+.walk .top.sm h1{font-size:clamp(28px,4.4vw,54px)}
+.walk .top .sub{font:400 clamp(24px,2.8vw,32px)/1.2 Gaegu,cursive;color:#1f4f7a}
+.walk .top.sm .sub{font:700 14px/1.3 "Albert Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#1f4f7a}
+.walk .top .lede{font:400 19px/1.6 "Albert Sans",sans-serif;font-style:normal;max-width:700px;background:rgba(255,255,255,.72);border-radius:16px;padding:14px 20px;box-shadow:0 6px 16px rgba(31,42,68,.08)}
+
+/* stop navigator */
+.walk .subnav{background:rgba(251,253,246,.96);border-bottom:3px dotted #9cc98c}
+.walk .rail a{font:600 13px/1.2 "Albert Sans",sans-serif;color:var(--mut)}
+.walk .rail a::before{border-top:3px dotted var(--leaf);opacity:.5}
+.walk .rail i{border:2px solid var(--leaf);background:#fff;font-family:Grandstander,sans-serif;font-weight:800;color:var(--leaf)}
+.walk .rail a.on i{background:var(--coral);color:#fff;border-color:var(--coral);box-shadow:0 0 0 4px rgba(240,96,77,.2)}
+.walk .rail a.on{color:#c2412f}
+.walk .subnav .arrow{background:var(--leaf);font-family:Grandstander,sans-serif}
+
+/* story */
+.walk .story{background:#fff;border-radius:18px;padding:30px 36px 18px;line-height:1.7;box-shadow:0 10px 26px rgba(31,42,68,.08);border-top:8px solid var(--y)}
+.walk .story::before{display:none}
+.walk .story>p:first-of-type::first-letter{font:800 66px/.8 Grandstander,sans-serif;color:var(--coral)}
+
+/* overview cards */
+.walk .maph{border-bottom:3px dotted var(--leaf)}
+.walk .maph span{color:var(--ink)}
+.walk .maph small{font:400 18px/1 Gaegu,cursive;letter-spacing:0;text-transform:none;color:var(--mut)}
+.walk .card,.walk .cards li:nth-child(n) .card{rotate:0deg;background:#fff;border-radius:18px;padding:10px 10px 4px;box-shadow:0 10px 24px rgba(31,42,68,.10)}
+.walk .card::before{display:none}
+.walk .card .th{border-radius:12px;aspect-ratio:4/3}
+.walk .card .th i{border-radius:50%;background:var(--coral);font-family:Grandstander,sans-serif;font-weight:800}
+.walk .cb b{font:800 20px/1.2 Grandstander,sans-serif;color:var(--ink)}
+.walk .cb em{font:400 17px/1.2 Gaegu,cursive;color:var(--mut)}
+.walk .cb .ct{font:400 15px/1.5 "Albert Sans",sans-serif;color:#3a4560}
+.walk .card .tagx{background:#e7f4e1;border:0;color:var(--leaf);font:700 11px/1 "Albert Sans",sans-serif;letter-spacing:.1em;rotate:0deg;border-radius:99px}
+
+/* station guide as a trail map */
+.walk .guide{rotate:0deg;color:var(--ink);border-radius:18px;padding:26px 26px 18px;border:3px dashed #8cc47c;box-shadow:0 10px 26px rgba(47,133,90,.10);
+  background:linear-gradient(rgba(47,133,90,.07) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,rgba(47,133,90,.07) 1px,transparent 1px) 0 0/28px 28px,#fbfff6}
+.walk .guide::before{display:none}
+.walk .guide .gi{background:var(--leaf);color:#fff;border-radius:50%;font:800 22px/1 Grandstander,sans-serif}
+.walk .guide small{font:400 22px/1 Gaegu,cursive;color:#c2412f;letter-spacing:0;text-transform:none}
+.walk .guide .gh b{font:600 19px/1.45 "Albert Sans",sans-serif}
+.walk .guide .emb img{border:5px solid #fff;outline:0;rotate:3deg;border-radius:10px;box-shadow:0 4px 10px rgba(0,0,0,.15)}
+.walk .guide .emb figcaption{color:var(--mut);font:400 14px/1.2 Gaegu,cursive}
+.walk .guide .facts li{background:#fff;border:1px solid #dcebd3;border-radius:12px;font-size:16px;line-height:1.5;padding:12px 14px 12px 40px}
+.walk .guide .facts li::before{content:"";left:12px;top:13px;width:20px;height:20px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg fill='%23f0604d'%3E%3Cellipse cx='8' cy='9' rx='3' ry='5'/%3E%3Cellipse cx='16' cy='15' rx='3' ry='5'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat}
+.walk .guide .try{font-size:16px}
+.walk .guide .try b{background:var(--coral);font:700 12px/1 "Albert Sans",sans-serif;letter-spacing:.1em}
+.walk .guide .src{color:var(--mut);font:400 15px/1.4 Gaegu,cursive}
+.walk .guide .src a{color:#c2412f}
+
+/* souvenir stickers */
+.walk .sk-h{font:800 22px/1.2 Grandstander,sans-serif}
+.walk .sk li{--c:#f0604d;--f:#fff;border:4px solid #fff;box-shadow:0 6px 14px rgba(31,42,68,.18)}
+.walk .sk li:nth-child(4n+2){--c:#f6c445;--f:#1f2a44}
+.walk .sk li:nth-child(4n+3){--c:#2f855a;--f:#fff}
+.walk .sk li:nth-child(4n+4){--c:#4aa3df;--f:#fff}
+.walk .sk b{font:800 16px/1.15 Grandstander,sans-serif}
+.walk .sk small{font:400 15px/1.1 Gaegu,cursive}
+
+/* history: milestones along the path */
+.walk .chron{background:#fff;border:0;border-radius:18px;box-shadow:0 10px 26px rgba(31,42,68,.08);border-top:8px solid var(--leaf)}
+.walk .ch-h{font:800 clamp(22px,2.8vw,30px)/1.2 Grandstander,sans-serif;color:var(--ink)}
+.walk .ch-crown{color:var(--coral)}
+.walk .ch-crown::before{content:"\2691"}
+.walk .ch-list li{border:0;box-shadow:none;background:#f6faf2;border-left:6px solid var(--y);border-radius:0 12px 12px 0}
+.walk .ch-list b{font:800 24px/1 Grandstander,sans-serif;color:var(--coral);border-bottom:2px dotted rgba(47,133,90,.4)}
+.walk .ch-list span{font:400 16px/1.5 "Albert Sans",sans-serif;color:var(--ink)}
+.walk .ch-note{font:400 18px/1.4 Gaegu,cursive;color:var(--mut)}
+
+/* "The Daily Walk": a newspaper clipping (chapter.news) */
+.news{position:relative;margin:0 0 46px;padding:22px 26px 20px;background:#f7f2e6;color:#24211c;rotate:-.5deg;box-shadow:0 10px 24px rgba(31,42,68,.12);
+  -webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/18px 9px repeat-x,linear-gradient(#000 0 0) top/100% calc(100% - 9px) no-repeat;
+          mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/18px 9px repeat-x,linear-gradient(#000 0 0) top/100% calc(100% - 9px) no-repeat}
+.nw-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-top:4px double #24211c;border-bottom:4px double #24211c;padding:8px 0 6px;margin:0 0 16px}
+.nw-h span{font:800 clamp(24px,3.4vw,38px)/1 Grandstander,sans-serif;letter-spacing:.02em;text-transform:uppercase}
+.nw-h small{font:700 12px/1 "Albert Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#6b6252}
+.nw-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px 28px}
+.nw-list article+article{border-left:1px solid rgba(36,33,28,.25);padding-left:24px}
+.nw-list small{font:700 11px/1 "Albert Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#a33a2a}
+.nw-list h3{font:800 23px/1.15 "Albert Sans",sans-serif;margin:6px 0 8px}
+.nw-list p{margin:0 0 8px;font:400 16px/1.55 "Albert Sans",sans-serif;text-align:justify;hyphens:auto}
+.nw-list a{font:600 13px/1 "Albert Sans",sans-serif;color:#a33a2a}
+
+/* corkboard of cartoons (chapter.prints) */
+.walk .prints{margin:0 0 46px;padding:22px 24px 20px;border-radius:14px;border:10px solid #b58a5a;box-shadow:inset 0 2px 8px rgba(0,0,0,.25),0 10px 24px rgba(31,42,68,.12);
+  background:radial-gradient(rgba(90,55,20,.25) 1px,transparent 1.6px) 0 0/9px 9px,radial-gradient(rgba(255,255,255,.12) 1px,transparent 1.6px) 4px 4px/11px 11px,#d2a874}
+.walk .pr-h{font:800 clamp(22px,2.8vw,30px)/1.2 Grandstander,sans-serif;color:#3a2410;margin:0 0 18px}
+.walk .pr-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:30px}
+.walk .pr-list li{position:relative;background:#fff;padding:10px 10px 12px;box-shadow:0 6px 14px rgba(0,0,0,.25);rotate:-1.5deg}
+.walk .pr-list li:nth-child(even){rotate:1.6deg}
+.walk .pr-list li::before{content:"";position:absolute;left:50%;top:-8px;width:16px;height:16px;border-radius:50%;translate:-50% 0;background:radial-gradient(circle at 35% 35%,#ff9a8a,#d63a26 60%,#8f1f12);box-shadow:0 2px 3px rgba(0,0,0,.35)}
+.walk .pr-list figure{margin:0}
+.walk .pr-list img{display:block;width:100%;height:210px;object-fit:contain;background:#f4efe4}
+.walk .pr-list figcaption{padding:10px 2px 0;font:400 14px/1.45 "Albert Sans",sans-serif;color:#2a2622}
+.walk .pr-list figcaption b{display:block;font:800 17px/1.2 Grandstander,sans-serif;margin-bottom:4px}
+.walk .pr-list figcaption span{display:block;margin:0 0 6px}
+.walk .pr-list figcaption small{display:block;font-size:12px;color:#6b6252}
+.walk .pr-note{font:400 16px/1.3 Gaegu,cursive;color:#3a2410;margin:16px 0 0}
+
+/* photos: trail cards with a footprint badge */
+.walk .row .ph:nth-child(n),.walk .row:nth-child(n) .ph:nth-child(n){rotate:0deg}
+.walk .ph .fr{background:#fff;border-radius:16px;padding:10px 10px 12px;border-top:6px solid var(--coral);box-shadow:0 10px 24px rgba(31,42,68,.10)}
+.walk .row:nth-child(3n+2) .ph .fr{border-top-color:var(--leaf)}
+.walk .row:nth-child(3n) .ph .fr{border-top-color:var(--sky)}
+.walk .ph img,.walk .ph video{border-radius:10px}
+.walk .ph .fr::before,.walk .row:nth-child(n) .ph .fr::before{content:"";left:auto;right:14px;top:-19px;width:32px;height:32px;translate:0 0;rotate:0deg;border-radius:50%;opacity:1;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg fill='%23fff'%3E%3Cellipse cx='9' cy='9' rx='2.6' ry='4.2'/%3E%3Cellipse cx='15' cy='15' rx='2.6' ry='4.2'/%3E%3C/g%3E%3C/svg%3E") center/20px no-repeat,var(--coral);box-shadow:0 3px 6px rgba(0,0,0,.15)}
+.walk .row:nth-child(3n+2) .ph .fr::before{background-color:var(--leaf)}
+.walk .row:nth-child(3n) .ph .fr::before{background-color:var(--sky)}
+.walk .ph figcaption{font:400 16px/1.5 "Albert Sans",sans-serif;color:#3a4560;padding:12px 6px 0}
+.walk .ph figcaption b{font:800 20px/1.2 Grandstander,sans-serif;color:var(--ink)}
+.walk .ph figcaption span{font:400 16px/1.2 Gaegu,cursive;letter-spacing:0;text-transform:none;color:var(--leaf)}
+
+/* previous / next and the footer */
+.walk .pns{border-top:3px dotted var(--leaf)}
+.walk .pn{background:#fff;border:0;border-radius:18px;box-shadow:0 8px 20px rgba(31,42,68,.10)}
+.walk .pn .th{border-radius:12px}
+.walk .pn .th.part{background:var(--coral);font-family:Grandstander,sans-serif;font-weight:800}
+.walk .pn small{font:700 11px/1.2 "Albert Sans",sans-serif;letter-spacing:.1em}
+.walk .pn b{font:800 18px/1.25 Grandstander,sans-serif;color:var(--ink)}
+.walk .pn em{font:400 16px/1 Gaegu,cursive;color:var(--mut)}
+.walk .end{background:#183022}
+.walk .end .next{background:var(--y);color:#183022;font:800 20px/1.2 Grandstander,sans-serif;rotate:0deg;border-radius:99px}
+.walk .end nav{font:600 15px/1.3 "Albert Sans",sans-serif}
+.walk .soon{background:#fff;border-color:var(--leaf)}
+
+/* ---- Venice at night (data-theme "venicenight") ---- */
+.walk[data-theme=venicenight] .top{color:#fff;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1400 200' preserveAspectRatio='none'%3E%3Cpath d='M0 70h60v-30h30v30h40v-50l14-14 14 14v50h50v-24h46v24h70v-36h20v-10h20v46h60v-28h50v28h90v-40h24v40h80v-22h60v22h70v-44l16-18 16 18v44h60v-30h50v30h90v-26h40v26h66V200H0Z' fill='%23101a33'/%3E%3Crect y='120' width='1400' height='80' fill='%23132a4f'/%3E%3Cg stroke='%23f6c445' stroke-width='3' opacity='.55'%3E%3Cpath d='M80 140h40M300 160h60M520 145h30M760 170h50M980 150h40M1200 165h60'/%3E%3C/g%3E%3Cg fill='%23f6c445' opacity='.85'%3E%3Crect x='70' y='50' width='6' height='9'/%3E%3Crect x='190' y='56' width='6' height='9'/%3E%3Crect x='330' y='44' width='6' height='9'/%3E%3Crect x='610' y='50' width='6' height='9'/%3E%3Crect x='880' y='56' width='6' height='9'/%3E%3Crect x='1110' y='48' width='6' height='9'/%3E%3C/g%3E%3C/svg%3E") bottom/100% 200px no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='140' viewBox='0 0 260 140'%3E%3Cg fill='%23fff8d0'%3E%3Ccircle cx='20' cy='20' r='1.4'/%3E%3Ccircle cx='110' cy='60' r='1.1'/%3E%3Ccircle cx='200' cy='26' r='1.5'/%3E%3Ccircle cx='160' cy='110' r='1'/%3E%3Ccircle cx='60' cy='96' r='1.2'/%3E%3C/g%3E%3C/svg%3E") 0 0/260px 140px repeat,
+    radial-gradient(circle at var(--sx) var(--sy),#fffbe6 0 30px,rgba(255,244,200,.28) 32px,rgba(255,244,200,.08) 52px,transparent 76px),
+    linear-gradient(180deg,#0a1430 0%,#1b2d57 70%,#25406f 100%)}
+.walk[data-theme=venicenight] .top::before{display:block;bottom:12px;right:calc(max(24px,calc(50% - 560px)) - 40px);width:380px;height:90px;opacity:1;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 380 90'%3E%3Cpath d='M0 90V70C60 10 320 10 380 70v20h-40C300 40 80 40 40 90Z' fill='%230d1730' stroke='%23f6c445' stroke-width='2'/%3E%3Cpath d='M20 60C90 8 290 8 360 60' fill='none' stroke='%23f6c445' stroke-width='2' stroke-dasharray='2 10'/%3E%3C/svg%3E") center/contain no-repeat}
+.walk[data-theme=venicenight] .top::after{bottom:60px;width:250px;height:134px;filter:drop-shadow(0 0 6px rgba(246,196,69,.35))}
+.walk[data-theme=venicenight] .top .kick,.walk[data-theme=venicenight] .top .kick a{color:#ffe9a8}
+.walk[data-theme=venicenight] .top h1{background:linear-gradient(180deg,#f6d77a,#d9a93c);color:#1b2240;text-shadow:none}
+.walk[data-theme=venicenight] .top .sub{color:#ffe9a8}
+.walk[data-theme=venicenight] .top .lede{background:rgba(10,20,48,.6);color:#fff;border:1px solid rgba(246,196,69,.45)}
+.walk[data-theme=venicenight] .ph .fr{border-top-color:#1b2d57}
+.walk[data-theme=venicenight] .ph .fr::before,.walk[data-theme=venicenight] .row:nth-child(n) .ph .fr::before{background-color:#1b2d57}
+
+@media (max-width:700px){
+  body.walk{font-size:17px}
+  .walk .top{--sx:calc(100% - 30px);--sy:30px;padding:44px 0 196px}
+  .walk .top::after{width:230px;height:122px;right:12px;bottom:12px}
+  .walk .top::before{width:40vw;right:234px;bottom:16px}
+  .walk .top h1{padding:10px 44px 12px 16px;rotate:0deg}
+  .walk .story{padding:22px 18px 12px}
+  .walk .ph .fr::before{width:28px;height:28px;top:-16px}
+  .news{padding:18px 16px 16px;rotate:0deg}
+  .nw-list article+article{border-left:0;padding-left:0;border-top:1px solid rgba(36,33,28,.25);padding-top:14px}
+  .walk .prints{padding:18px 14px;border-width:7px}
+  .walk .pr-list{grid-template-columns:1fr 1fr;gap:18px}
+  .walk .pr-list img{height:140px}
+  .walk[data-theme=venicenight] .top::before{width:270px;height:64px;right:0}
+  .walk[data-theme=venicenight] .top::after{bottom:50px;width:170px;height:90px;right:46px}
+}
