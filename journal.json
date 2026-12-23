@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T20:50:36",
+  "generated": "2026-12-22T22:44:58",
   "profile": {
     "name": "Subhash",
     "title": "Subhash's Journal",
@@ -7,32 +7,20 @@
     "photo": "profile/subhash.jpg",
     "collage": [
       {
-        "file": "all-events/2020/2020-12-goa-with-friends/images/photo-36.jpg",
-        "title": "Hello, 2021",
-        "subtitle": "Goa with Friends · Dec 2020",
+        "file": "all-events/2020/2020-12-kollur-and-kodachadri-hill/images/photo-17.jpg",
+        "title": "We made it",
+        "subtitle": "Kollur and Kodachadri Hill · Dec 2020",
         "w": 2000,
         "h": 1500,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2020-12-goa-with-friends"
+        "event": "2020-12-kollur-and-kodachadri-hill"
       },
       {
-        "file": "all-events/2025/2025-12-new-year-2026/images/photo-08.jpg",
-        "title": "Front row",
-        "subtitle": "New Year 2026 · Dec 2025",
-        "w": 1600,
-        "h": 900,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2025-12-new-year-2026"
-      },
-      {
-        "file": "all-events/2026/2026-01-thaipusam-in-the-bay-area/images/photo-03.jpg",
-        "title": "Lord Murugan",
+        "file": "all-events/2026/2026-01-thaipusam-in-the-bay-area/images/photo-06.jpg",
+        "title": "9.2 miles done",
         "subtitle": "Thaipusam in the Bay Area · Jan 2026",
         "w": 900,
         "h": 1600,
@@ -43,23 +31,59 @@
         "event": "2026-01-thaipusam-in-the-bay-area"
       },
       {
-        "file": "all-events/2026/2026-06-hike-with-the-intuit-data-team/images/photo-02.jpg",
-        "title": "Closer to the cliffs",
-        "subtitle": "Hike with the Intuit Data Team · Jun 2026",
+        "file": "all-events/1991/1991-01-life-at-alpha-systems/images/photo-07.jpg",
+        "title": "With Viswanath sir in Chennai",
+        "subtitle": "Life at Alpha Systems · Jan 1991",
         "w": 2000,
-        "h": 1125,
+        "h": 1410,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2026-06-hike-with-the-intuit-data-team"
+        "event": "1991-01-life-at-alpha-systems"
       },
       {
-        "file": "all-events/2020/2020-02-being-a-mentor-for-tye/images/photo-07.jpg",
-        "title": "Gathering outside",
+        "file": "all-events/2026/2026-08-maya-rao-wedding/images/photo-03.jpg",
+        "title": "Waiting for the bride",
+        "subtitle": "Maya Rao's Wedding · Aug 2026",
+        "w": 1600,
+        "h": 900,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-08-maya-rao-wedding"
+      },
+      {
+        "file": "all-events/2025/2025-11-787-deodar-housewarming/images/photo-01.jpg",
+        "title": "Ready to go in",
+        "subtitle": "787 Deodar Housewarming · Nov 2025",
+        "w": 841,
+        "h": 1800,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2025-11-787-deodar-housewarming"
+      },
+      {
+        "file": "all-events/2026/2026-10-lcpo-offsite/images/photo-03.jpg",
+        "title": "New friends",
+        "subtitle": "LCPO Offsite · Oct 2026",
+        "w": 1600,
+        "h": 900,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-10-lcpo-offsite"
+      },
+      {
+        "file": "all-events/2020/2020-02-being-a-mentor-for-tye/images/photo-12.jpg",
+        "title": "Finals, outdoors",
         "subtitle": "Being a Mentor for TYE (TiE Young Entrepreneurs) · Feb 2020",
-        "w": 2000,
-        "h": 1500,
+        "w": 1500,
+        "h": 2000,
         "focus": [
           0.5,
           0.4
@@ -67,40 +91,16 @@
         "event": "2020-02-being-a-mentor-for-tye"
       },
       {
-        "file": "all-events/2025/2025-12-isha-samyama-program/images/photo-02.jpg",
-        "title": "Together before it begins",
-        "subtitle": "Isha - Samyama Program · Dec 2025",
+        "file": "all-events/2026/2026-02-camping-with-inder-family-at-guajome/images/photo-02.jpg",
+        "title": "Getting the fire going",
+        "subtitle": "Camping with the Inder Family at Guajome Regional Park · Feb 2026",
         "w": 900,
         "h": 1600,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2025-12-isha-samyama-program"
-      },
-      {
-        "file": "all-events/2017/2017-10-diwali-at-rajeshs-home/images/photo-07.jpg",
-        "title": "First sparklers",
-        "subtitle": "Diwali at Rajesh's Home · Oct 2017",
-        "w": 1325,
-        "h": 2000,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2017-10-diwali-at-rajeshs-home"
-      },
-      {
-        "file": "all-events/2026/2026-12-santa-monica-visit/images/photo-01.jpg",
-        "title": "Sunshine and palm trees",
-        "subtitle": "Santa Monica Visit · Dec 2026",
-        "w": 1600,
-        "h": 1600,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-12-santa-monica-visit"
+        "event": "2026-02-camping-with-inder-family-at-guajome"
       }
     ]
   },
@@ -6917,7 +6917,7 @@
       "cover": "all-events/2024/2024-04-europe/images/photo-49.jpg",
       "cover_focus": "55% 42%",
       "page": "all-events/2024/2024-04-europe/index.html",
-      "photo_count": 1970,
+      "photo_count": 1971,
       "video_count": 157,
       "media": [
         {
@@ -30053,6 +30053,17 @@
           "w": 1125,
           "h": 2000,
           "location": "Amersfoort, the Netherlands"
+        },
+        {
+          "file": "all-events/2024/2024-04-europe/images/photo-1971.jpg",
+          "type": "photo",
+          "title": "A rest outside Chaplin",
+          "description": "A break on the long red bench outside the Chaplin snack bar on Lieve Vrouwekerkhof: one tired walker stretched out with a head in a lap, both backpacks lined up at the end.",
+          "chapter": "vis5",
+          "time": "Jun 17, 11:18 AM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Lieve Vrouwekerkhof, Amersfoort, the Netherlands"
         },
         {
           "file": "all-events/2024/2024-04-europe/images/photo-1845.jpg",
