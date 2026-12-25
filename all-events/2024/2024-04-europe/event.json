@@ -134,8 +134,8 @@
       "subtitle": "Walking with Mom and Dad",
       "when": "From June 14, 2024",
       "page": "italy.html",
-      "lede": "Vishnu flew in to join us: museums and canals in Amsterdam, a Saturday in Gouda and Rotterdam, a morning in Amersfoort, then off to Italy, the three of us walking side by side.",
-      "story": "On June 14 Vishnu landed at Schiphol, and the family was complete again. We didn't waste a day. From the airport we went straight to Museumplein: the Moco Museum's garden, the Rijksmuseum and the Stedelijk, then a tram to Amsterdam Centraal.\n\nOn Saturday we took the train to Gouda for clogs, cheese and the carillon, then on to Rotterdam: the Cube Houses and the Oude Haven, the Maritime Museum, the mirrored Depot in Museumpark, a city full of choirs for the Rotjekoor festival, and dinner in the Markthal.\n\nOn Sunday, Father's Day, we crossed the IJ on the free ferry to the Eye Filmmuseum and walked home along the canals in the evening sun, past a flower-covered bicycle and the Anne Frank House. On Monday we showed Vishnu our Amersfoort, he spent the afternoon with Van Gogh, and that night we flew to Venice.\n\nThis part of the journal is about walking: mom, dad and son, side by side, from the Dutch canals to the Italian ones."
+      "lede": "Vishnu flew in to join us: museums and canals in Amsterdam, a Saturday in Gouda and Rotterdam, a morning in Amersfoort, two days in Venice, then Michelangelo's Florence and the Leaning Tower of Pisa, the three of us walking side by side.",
+      "story": "On June 14 Vishnu landed at Schiphol, and the family was complete again. We didn't waste a day. From the airport we went straight to Museumplein: the Moco Museum's garden, the Rijksmuseum and the Stedelijk, then a tram to Amsterdam Centraal.\n\nOn Saturday we took the train to Gouda for clogs, cheese and the carillon, then on to Rotterdam: the Cube Houses and the Oude Haven, the Maritime Museum, the mirrored Depot in Museumpark, a city full of choirs for the Rotjekoor festival, and dinner in the Markthal.\n\nOn Sunday, Father's Day, we crossed the IJ on the free ferry to the Eye Filmmuseum and walked home along the canals in the evening sun, past a flower-covered bicycle and the Anne Frank House. On Monday we showed Vishnu our Amersfoort, he spent the afternoon with Van Gogh, and that night we flew to Venice.\n\nVenice is a city where every canal tells a story. We spent two days walking it: Dorsoduro and San Rocco, the Rialto, the Campanile above Piazza San Marco and a sunset from the Accademia Bridge, then a vaporetto to Murano's glass furnaces and the rainbow houses of Burano, before a misty dawn on the Grand Canal on our last morning.\n\nFrom Venice a fast train took us to Florence, the city of Michelangelo: David and the unfinished Prisoners in the Accademia, a panino at I Fratellini, Spain against Italy on the big screen at the Mercato Centrale, Piazza della Signoria and the Uffizi. On Saturday we went to Pisa to hold up the Leaning Tower, lie on the lawn of the Field of Miracles and wander the Lungarni.\n\nThis part of the journal is about walking: mom, dad and son, side by side, from the Dutch canals to the Italian ones."
     }
   ],
   "chapters": [
@@ -6450,6 +6450,1303 @@
             "url": "https://en.wikipedia.org/wiki/60th_Venice_Biennale"
           }
         ]
+      }
+    },
+    {
+      "id": "ven1",
+      "section": "italy",
+      "title": "Venice by Day: Dorsoduro, San Rocco and the Vegetable Barge",
+      "time": "June 18, morning",
+      "cover": "images/photo-1986.jpg",
+      "theme": "lagoon",
+      "text": "Venice is a city where every canal tells a story. On our first full day we simply walked: red houses with their doors on the water, the fruit-and-vegetable barge by the Bridge of Fists, lunch on a wooden board, a little Ave Maria shrine on a red wall, the white marble Scuola Grande di San Rocco, and gondolas sliding past while Mom, Dad and Vishnu took turns posing on the bridges.",
+      "stickers": [
+        {
+          "i": "gondola",
+          "t": "Venice by day",
+          "s": "every canal tells a story"
+        },
+        {
+          "i": "church",
+          "t": "San Rocco",
+          "s": "Tintoretto inside"
+        },
+        {
+          "i": "apple",
+          "t": "The fruit barge",
+          "s": "Ponte dei Pugni"
+        },
+        {
+          "i": "family",
+          "t": "Three of us",
+          "s": "June 18"
+        }
+      ],
+      "about": {
+        "tag": "Scuola Grande di San Rocco",
+        "known_for": "The white marble home of a Venetian confraternity next to the Frari church, filled with more than fifty paintings by Tintoretto, who worked on them for over twenty years.",
+        "facts": [
+          "Tintoretto won the 1564 competition for the ceiling of the Sala dell'Albergo by putting up a finished painting while the other artists brought only sketches.",
+          "The Scuola, founded in 1478, was the only one of Venice's great confraternities not shut down under Napoleon, and it still meets today.",
+          "Round the corner, the vegetable barge moors at Ponte dei Pugni, the Bridge of Fists, where rival gangs from the Castellani and Nicolotti districts fought to knock each other into the canal until the fights were banned in 1705; white marble footprints on the bridge still mark the starting places.",
+          "The church in Campo dei Tolentini, San Nicola da Tolentino, got its tall Corinthian porch in the early 1700s, designed by Andrea Tirali."
+        ],
+        "try": "Cicchetti, Venetian bar snacks on bread, or a tramezzino sandwich from a bacaro.",
+        "web": {
+          "img": "web/ven1.jpg",
+          "label": "Campo San Rocco, painted by Canaletto",
+          "license": "Public domain",
+          "credit": "Canaletto (Giovanni Antonio Canal), c. 1735",
+          "source": "https://commons.wikimedia.org/wiki/File:Giovanni_Antonio_Canal,_il_Canaletto_-_Campo_San_Rocco_-_WGA03908.jpg",
+          "wiki": "https://en.wikipedia.org/wiki/Scuola_Grande_di_San_Rocco"
+        }
+      },
+      "history": {
+        "heading": "Dorsoduro and San Polo through the ages",
+        "events": [
+          {
+            "y": "1478",
+            "t": "The Scuola Grande di San Rocco is founded."
+          },
+          {
+            "y": "1485",
+            "t": "The relics of Saint Roch are brought to Venice."
+          },
+          {
+            "y": "1492",
+            "t": "The great Frari church is consecrated."
+          },
+          {
+            "y": "1518",
+            "t": "Titian's Assumption is unveiled over the Frari's high altar."
+          },
+          {
+            "y": "1564",
+            "t": "Tintoretto starts painting the Scuola's rooms."
+          },
+          {
+            "y": "1705",
+            "t": "The fist fights on Ponte dei Pugni are banned."
+          }
+        ]
+      },
+      "news": {
+        "heading": "The Daily Walk",
+        "date": "June 2024",
+        "items": [
+          {
+            "place": "Venice",
+            "head": "\"Foreigners Everywhere\" at the Biennale",
+            "text": "The 60th Venice Biennale art exhibition, Stranieri Ovunque – Foreigners Everywhere, curated by Adriano Pedrosa, was open in the Giardini and the Arsenale from 20 April to 24 November 2024, so the city was full of art lovers while we walked.",
+            "source": "La Biennale di Venezia",
+            "url": "https://www.labiennale.org/en/art/2024"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ven2",
+      "section": "italy",
+      "title": "Rialto, San Marco and the View from the Campanile",
+      "time": "June 18, evening",
+      "cover": "images/photo-1995.jpg",
+      "theme": "lagoon",
+      "text": "In the evening we walked to the Rialto Bridge and looked down the Grand Canal, crowded with water buses and gondolas, then on to Piazza San Marco: a café orchestra playing under the arcades, the Basilica reflected in a puddle, and a ride to the top of the Campanile for the Salute, San Giorgio and the whole lagoon at our feet.",
+      "stickers": [
+        {
+          "i": "bridge",
+          "t": "Rialto",
+          "s": "stone since 1591"
+        },
+        {
+          "i": "lion",
+          "t": "San Marco",
+          "s": "the winged lion"
+        },
+        {
+          "i": "bell",
+          "t": "Campanile",
+          "s": "98.6 m up"
+        },
+        {
+          "i": "violin",
+          "t": "Café orchestra",
+          "s": "in the Piazza"
+        }
+      ],
+      "about": {
+        "tag": "The Campanile di San Marco",
+        "known_for": "St Mark's bell tower, 98.6 m tall and the tallest structure in Venice, with a lift to the belfry and a view over the whole city and lagoon.",
+        "facts": [
+          "The old tower collapsed on the morning of 14 July 1902. Nobody was killed except the caretaker's cat.",
+          "It was rebuilt \"com'era, dov'era\", as it was and where it was, and reopened on Saint Mark's Day, 25 April 1912.",
+          "In August 1609 Galileo showed his new telescope to Venetian senators from the top of the tower; a plaque by the Piazzetta remembers it.",
+          "The stone Rialto Bridge, designed by Antonio da Ponte and finished in 1591, was the only bridge across the Grand Canal until 1854."
+        ],
+        "try": "A hot chocolate or an espresso at one of the historic cafés on the Piazza, with an orchestra playing.",
+        "web": {
+          "img": "web/ven2.jpg",
+          "label": "St Mark's Campanile",
+          "license": "CC BY-SA 4.0",
+          "credit": "Aciarium",
+          "source": "https://commons.wikimedia.org/wiki/File:DSC06806_Campanile_di_San_Marco,_Venezia,_West_Facade,_2023-04.jpg",
+          "wiki": "https://en.wikipedia.org/wiki/St_Mark%27s_Campanile"
+        }
+      },
+      "history": {
+        "heading": "Rialto and San Marco through the ages",
+        "events": [
+          {
+            "y": "1591",
+            "t": "The stone Rialto Bridge is finished."
+          },
+          {
+            "y": "1609",
+            "t": "Galileo demonstrates his telescope from the Campanile."
+          },
+          {
+            "y": "1720",
+            "t": "Caffè Florian opens on the Piazza."
+          },
+          {
+            "y": "1902",
+            "t": "The Campanile collapses on 14 July."
+          },
+          {
+            "y": "1912",
+            "t": "The rebuilt Campanile opens on 25 April."
+          }
+        ]
+      },
+      "news": {
+        "heading": "The Daily Walk",
+        "date": "April 2024",
+        "items": [
+          {
+            "place": "Piazza San Marco",
+            "head": "Pope Francis visits Venice",
+            "text": "On 28 April 2024 Pope Francis became the first pope to visit the Venice Biennale, crossed the Grand Canal on a pontoon bridge from the Salute, and said Mass for about 10,500 people in Piazza San Marco, the same square we crossed seven weeks later.",
+            "source": "Vatican News",
+            "url": "https://www.vaticannews.va/en/pope/news/2024-04/highlights-of-pope-francis-day-in-venice.html"
+          }
+        ]
+      },
+      "prints": {
+        "heading": "Rialto and the Piazza in old pictures",
+        "items": [
+          {
+            "img": "web/p_rialto.jpg",
+            "label": "The Rialto Bridge, c. 1730",
+            "text": "Canaletto's Rialto, with gondolas on the Grand Canal: the same view Vishnu stood above.",
+            "credit": "Canaletto (Giovanni Antonio Canal)",
+            "license": "Public domain",
+            "source": "https://commons.wikimedia.org/wiki/File:Canaletto_-_Rialto_Bridge,_c._1730.jpg"
+          },
+          {
+            "img": "web/p_rubble.jpg",
+            "label": "After the fall, 1902",
+            "text": "The Piazza the day the Campanile fell: a mountain of bricks in front of the Basilica.",
+            "credit": "Unknown photographer",
+            "license": "Public domain",
+            "source": "https://commons.wikimedia.org/wiki/File:Venezia,_macerie_del_campanile_crollato.jpg"
+          }
+        ],
+        "note": "Public-domain pictures from Wikimedia Commons."
+      }
+    },
+    {
+      "id": "ven3",
+      "section": "italy",
+      "title": "Gondolas, an Accademia Sunset and a Night Walk",
+      "time": "June 18, night",
+      "cover": "images/photo-2008.jpg",
+      "theme": "lagoon",
+      "text": "As the sun went down we wandered past rows of black gondolas waiting for passengers, through Campo Santo Stefano to the wooden Accademia Bridge, where the Grand Canal turned orange behind the dome of the Salute. Then dinner in Dorsoduro, a night walk by Ca' Foscari with lamplight on the water, and gelato in Campo San Barnaba to finish the day.",
+      "stickers": [
+        {
+          "i": "gondola",
+          "t": "Gondolas",
+          "s": "11 m of black"
+        },
+        {
+          "i": "sunset",
+          "t": "Accademia sunset",
+          "s": "8:42 PM"
+        },
+        {
+          "i": "moon",
+          "t": "Night walk",
+          "s": "by Ca' Foscari"
+        },
+        {
+          "i": "gelato",
+          "t": "Gelato",
+          "s": "San Barnaba"
+        }
+      ],
+      "about": {
+        "tag": "The gondola",
+        "known_for": "Venice's flat-bottomed black rowing boat, steered from the stern with a single oar and still built by hand in boatyards such as the Squero di San Trovaso in Dorsoduro.",
+        "facts": [
+          "A gondola is about 11 m long and is built from eight kinds of wood, in around 280 pieces.",
+          "It is lopsided on purpose: one side is about 24 cm wider than the other, so it runs straight even though the gondolier rows on one side only.",
+          "The six teeth of the steel ferro on the prow are said to stand for Venice's six sestieri, its districts.",
+          "Gondolas have been black since a 16th-century law against showy decoration, and in 2010 Giorgia Boscolo became the first woman to qualify as a gondolier."
+        ],
+        "try": "Tiramisù, which comes from the Veneto, and a gelato for the walk home.",
+        "web": {
+          "img": "web/ven3.jpg",
+          "label": "The Squero di San Trovaso gondola boatyard",
+          "license": "CC BY-SA 4.0",
+          "credit": "aconcagua",
+          "source": "https://commons.wikimedia.org/wiki/File:Gondola_boatyard_San_Trovaso_Venice_1.jpg",
+          "wiki": "https://en.wikipedia.org/wiki/Gondola"
+        }
+      },
+      "history": {
+        "heading": "The gondola and the Grand Canal",
+        "events": [
+          {
+            "y": "1094",
+            "t": "Gondolas are first mentioned in a Venetian decree."
+          },
+          {
+            "y": "1453",
+            "t": "Ca' Foscari is built for Doge Francesco Foscari."
+          },
+          {
+            "y": "1687",
+            "t": "Santa Maria della Salute is consecrated."
+          },
+          {
+            "y": "1868",
+            "t": "The school that becomes Ca' Foscari University opens."
+          },
+          {
+            "y": "2010",
+            "t": "Venice's first woman gondolier gets her licence."
+          }
+        ]
+      },
+      "news": {
+        "heading": "The Daily Walk",
+        "date": "Tuesday, 18 June 2024",
+        "items": [
+          {
+            "place": "Germany",
+            "head": "Late winner for Portugal, Turkey roll on",
+            "text": "At Euro 2024 Turkey beat Georgia 3–1 in Dortmund, and Portugal came from behind to beat Czechia 2–1 with a stoppage-time winner from Francisco Conceição. Italy were getting ready to face Spain on Thursday.",
+            "source": "Euronews",
+            "url": "https://www.euronews.com/2024/06/18/euro-2024-latest-turkey-off-to-flying-start-as-montellas-side-see-off-debuting-georgia-3-1"
+          }
+        ]
+      },
+      "prints": {
+        "heading": "The Grand Canal in old pictures",
+        "items": [
+          {
+            "img": "web/p_foscari.jpg",
+            "label": "From Ca' Foscari to the Rialto",
+            "text": "Canaletto's Grand Canal seen from Ca' Foscari, around 1727, full of gondolas.",
+            "credit": "Canaletto (Giovanni Antonio Canal)",
+            "license": "Public domain",
+            "source": "https://commons.wikimedia.org/wiki/File:Canal_Giovanni_Antonio_detto_Canaletto_(1697_-_1768)_-_Il_Canal_Grande_da_Ca%27_Foscari_verso_il_ponte_di_Rialto_-_81LC00094_-_Accademia_Carrara.jpg"
+          },
+          {
+            "img": "web/p_gcphoto.jpg",
+            "label": "A gondola on the Grand Canal",
+            "text": "A gondolier poling past the palaces, in a colour Photochrom print from the 1890s.",
+            "credit": "Detroit Publishing Co.",
+            "license": "Public domain",
+            "source": "https://commons.wikimedia.org/wiki/File:Grand_Canal_photochrom_2c.jpg"
+          },
+          {
+            "img": "web/p_entrance.jpg",
+            "label": "The entrance to the Grand Canal",
+            "text": "Sailing boats and gondolas at the mouth of the Grand Canal, Photochrom, 1890s.",
+            "credit": "Photochrom Print Collection, Library of Congress",
+            "license": "No restrictions",
+            "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_Grand_Canal,_Venice,_Italy_LOC_4754559007.jpg"
+          }
+        ],
+        "note": "Public-domain pictures from Wikimedia Commons and the Library of Congress."
+      }
+    },
+    {
+      "id": "ven4",
+      "section": "italy",
+      "title": "By Vaporetto to San Marco and Murano Glass",
+      "time": "June 19, morning",
+      "cover": "images/photo-2023.jpg",
+      "theme": "lagoon",
+      "text": "The next morning we rode the vaporetto down the Grand Canal to San Marco: the Basilica's mosaics, the Doge's Palace, gondolas bobbing on the open water and the Bridge of Sighs. Then out across the lagoon to Murano, where we watched a glass master pull glowing glass from the furnace and Dad found himself a little red-and-white glass cup.",
+      "stickers": [
+        {
+          "i": "vaporetto",
+          "t": "Vaporetto",
+          "s": "the water bus"
+        },
+        {
+          "i": "palace",
+          "t": "Doge's Palace",
+          "s": "pink and white"
+        },
+        {
+          "i": "bridge",
+          "t": "Bridge of Sighs",
+          "s": "1603"
+        },
+        {
+          "i": "vase",
+          "t": "Murano glass",
+          "s": "since 1291"
+        }
+      ],
+      "about": {
+        "tag": "Murano glass",
+        "known_for": "The island of glassmakers, a short boat ride north of Venice, where furnaces have been working since the Middle Ages.",
+        "facts": [
+          "In 1291 the Republic ordered the glass furnaces out of Venice and onto Murano, partly for fear of fire in a crowded city.",
+          "Glassmakers were honoured citizens, but for centuries they were forbidden to leave the Republic and take their secrets abroad.",
+          "Around 1450 Angelo Barovier perfected cristallo, a clear glass that made Murano famous across Europe.",
+          "The Museo del Vetro, the glass museum, opened in 1861 in Palazzo Giustinian on Murano."
+        ],
+        "try": "Sarde in saor, sweet-and-sour sardines with onions, a Venetian classic.",
+        "web": {
+          "img": "web/ven4.jpg",
+          "label": "Murano's clock tower with a glass sculpture",
+          "license": "CC BY-SA 4.0",
+          "credit": "Clara Polo Sabat",
+          "source": "https://commons.wikimedia.org/wiki/File:Clock_tower_in_Murano_and_Glass_Sculpture_(Campanile_Santo_Stefano,_Murano).jpg",
+          "wiki": "https://en.wikipedia.org/wiki/Murano"
+        }
+      },
+      "history": {
+        "heading": "San Marco to Murano",
+        "events": [
+          {
+            "y": "1291",
+            "t": "Venice moves its glass furnaces to Murano."
+          },
+          {
+            "y": "c. 1340",
+            "t": "Work begins on the Doge's Palace we see today."
+          },
+          {
+            "y": "c. 1450",
+            "t": "Angelo Barovier invents clear cristallo glass."
+          },
+          {
+            "y": "1603",
+            "t": "The Bridge of Sighs is finished."
+          },
+          {
+            "y": "1861",
+            "t": "Murano's glass museum opens."
+          }
+        ]
+      },
+      "news": {
+        "heading": "The Daily Walk",
+        "date": "Summer 2024",
+        "items": [
+          {
+            "place": "Venice",
+            "head": "Tour groups capped at 25",
+            "text": "From 1 August 2024, a few weeks after our visit, Venice limited guided tour groups to 25 people and banned loudspeakers in the historic centre and on Murano, Burano and Torcello. The rule was first planned for June.",
+            "source": "Euronews",
+            "url": "https://www.euronews.com/2024/08/01/venice-puts-further-limits-on-tourists-to-protect-the-city"
+          }
+        ]
+      },
+      "prints": {
+        "heading": "San Marco and Murano in pictures",
+        "items": [
+          {
+            "img": "web/p_sighs.jpg",
+            "label": "The Bridge of Sighs",
+            "text": "The bridge from the Ponte della Paglia, with gondolas below, in a Photochrom print from the 1890s.",
+            "credit": "Photochrom Print Collection, Library of Congress",
+            "license": "No restrictions",
+            "source": "https://commons.wikimedia.org/wiki/File:The_Bridge_of_Sighs,_Venice,_Italy_LOC_4754563027.jpg"
+          },
+          {
+            "img": "web/p_glass.jpg",
+            "label": "A glass artist at work",
+            "text": "A Venetian glassworker shaping glass in the flame.",
+            "credit": "Valentina Dyptan",
+            "license": "CC BY-SA 4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Glassblower._Venice._Italy.jpg"
+          }
+        ],
+        "note": "From Wikimedia Commons: the Photochrom is from the Library of Congress with no known restrictions; the glassworker photo is CC BY-SA 4.0."
+      }
+    },
+    {
+      "id": "ven5",
+      "section": "italy",
+      "title": "Burano: The Rainbow Island",
+      "time": "June 19, afternoon",
+      "cover": "images/photo-2048.jpg",
+      "theme": "lagoon",
+      "text": "In the afternoon the boat took us on to Burano, the island where every house is a different colour: blue, red, pink, lilac and green, with the washing hung out and lace in the shop windows. We posed against bright walls, met a white island cat, crossed little bridges over the canals and walked over to quiet, green Mazzorbo before heading back.",
+      "stickers": [
+        {
+          "i": "rainbow",
+          "t": "Burano",
+          "s": "every colour"
+        },
+        {
+          "i": "cat",
+          "t": "Island cat",
+          "s": "hello!"
+        },
+        {
+          "i": "sparkle",
+          "t": "Burano lace",
+          "s": "by hand"
+        },
+        {
+          "i": "church",
+          "t": "Leaning tower",
+          "s": "San Martino"
+        }
+      ],
+      "about": {
+        "tag": "Burano",
+        "known_for": "The fishing and lace-making island in the northern lagoon, famous for its brightly painted houses.",
+        "facts": [
+          "Legend says fishermen painted their houses bright colours so they could find their way home in the lagoon fog.",
+          "Owners must ask the town for permission before repainting, and only certain colours are allowed for each house.",
+          "Burano needle lace was revived when a lace school opened in 1872; the Lace Museum now stands on the same square.",
+          "The bell tower of San Martino leans noticeably, and a long wooden footbridge links Burano to Mazzorbo next door."
+        ],
+        "try": "Bussolai buranei, Burano's ring- and S-shaped butter biscuits, or risotto de gò made with lagoon goby.",
+        "web": {
+          "img": "web/ven5.jpg",
+          "label": "Burano and its leaning bell tower",
+          "license": "CC BY-SA 4.0",
+          "credit": "kallerna",
+          "source": "https://commons.wikimedia.org/wiki/File:Burano_Venice_4.jpg",
+          "wiki": "https://en.wikipedia.org/wiki/Burano"
+        }
+      },
+      "history": {
+        "heading": "Burano through the ages",
+        "events": [
+          {
+            "y": "1500s",
+            "t": "Burano lace becomes famous across Europe."
+          },
+          {
+            "y": "1872",
+            "t": "A lace school opens to save the craft."
+          },
+          {
+            "y": "1981",
+            "t": "The Lace Museum opens in the old school."
+          },
+          {
+            "y": "2011",
+            "t": "The museum reopens after restoration."
+          }
+        ]
+      },
+      "news": {
+        "heading": "The Daily Walk",
+        "date": "Wednesday, 19 June 2024",
+        "items": [
+          {
+            "place": "Germany",
+            "head": "Germany first into the last 16",
+            "text": "At Euro 2024 the hosts beat Hungary 2–0, Scotland drew 1–1 with Switzerland, and Albania's Klaus Gjasula scored a 95th-minute equaliser for a 2–2 draw with Croatia.",
+            "source": "Euronews",
+            "url": "https://www.euronews.com/2024/06/19/euro-2024-latest-croatia-2-2-albania-in-thriller-hamburg-game"
+          }
+        ]
+      },
+      "prints": {
+        "heading": "Burano in old pictures",
+        "items": [
+          {
+            "img": "web/p_lace.jpg",
+            "label": "Lace makers in Burano, 1905",
+            "text": "Pieretto Bianco's painting of the girls of the lace school at work, rows of white aprons bent over their cushions.",
+            "credit": "Pieretto Bianco",
+            "license": "Public domain",
+            "source": "https://commons.wikimedia.org/wiki/File:Lace_makers_in_Burano_(1905),_by_Pieretto_Bianco.jpg"
+          }
+        ],
+        "note": "A public-domain painting from Wikimedia Commons."
+      }
+    },
+    {
+      "id": "ven6",
+      "section": "italy",
+      "title": "Farewell, Venice: Last Light and a Misty Dawn",
+      "time": "June 19–20",
+      "cover": "images/photo-2059.jpg",
+      "theme": "lagoon",
+      "text": "Back in the city for our last evening: the bronze King Vittorio Emanuele II on the Riva degli Schiavoni, one more photo each in front of St Mark's, gondolas waiting at dusk and a seagull sitting on Tommaseo's head in Campo Santo Stefano. Early next morning we rode the water bus up the Grand Canal through the mist to the station and said arrivederci to Venice.",
+      "stickers": [
+        {
+          "i": "crown",
+          "t": "Vittorio Emanuele II",
+          "s": "1866: Venice joins Italy"
+        },
+        {
+          "i": "wave",
+          "t": "Misty dawn",
+          "s": "June 20"
+        },
+        {
+          "i": "train",
+          "t": "Santa Lucia",
+          "s": "arrivederci"
+        },
+        {
+          "i": "heart",
+          "t": "Venice",
+          "s": "we'll be back"
+        }
+      ],
+      "about": {
+        "tag": "San Simeone Piccolo",
+        "known_for": "The green-domed church on the Grand Canal opposite Santa Lucia station: the first big sight for anyone arriving by train, and the last one we saw.",
+        "facts": [
+          "It was built between 1718 and 1738 by Giovanni Antonio Scalfarotto, who modelled it on the Pantheon in Rome.",
+          "The station is named after the church of Santa Lucia, pulled down in 1861 to make room for it; the saint's relics now rest in nearby San Geremia.",
+          "The railway bridge across the lagoon opened in 1846; before that, Venice could be reached only by boat.",
+          "In Campo Santo Stefano, the statue of the writer Niccolò Tommaseo is nicknamed \"el cagalibri\" because of the pile of books behind him."
+        ],
+        "try": "A paper cone of fritto misto, fried lagoon seafood, for the road.",
+        "web": {
+          "img": "web/ven6.jpg",
+          "label": "San Simeone Piccolo",
+          "license": "CC BY-SA 4.0",
+          "credit": "Didier Descouens",
+          "source": "https://commons.wikimedia.org/wiki/File:San_Simeone_Piccolo_(Venice).jpg",
+          "wiki": "https://en.wikipedia.org/wiki/San_Simeone_Piccolo"
+        }
+      },
+      "history": {
+        "heading": "Arriving and leaving",
+        "events": [
+          {
+            "y": "1738",
+            "t": "San Simeone Piccolo is consecrated."
+          },
+          {
+            "y": "1846",
+            "t": "The railway bridge links Venice to the mainland."
+          },
+          {
+            "y": "1861",
+            "t": "Santa Lucia station replaces the church of the same name."
+          },
+          {
+            "y": "1866",
+            "t": "Venice leaves Austrian rule and joins the Kingdom of Italy."
+          },
+          {
+            "y": "1887",
+            "t": "The Vittorio Emanuele II monument is unveiled on the Riva."
+          },
+          {
+            "y": "1933",
+            "t": "The road bridge, now Ponte della Libertà, opens."
+          }
+        ]
+      },
+      "news": {
+        "heading": "The Daily Walk",
+        "date": "Thursday, 20 June 2024",
+        "items": [
+          {
+            "place": "Gelsenkirchen",
+            "head": "Spain 1, Italy 0",
+            "text": "On the evening of the day we left Venice, Italy lost 1–0 to Spain at Euro 2024, the only goal an own goal by Riccardo Calafiori. Spain topped Group B; Italy still had Croatia to play.",
+            "source": "UEFA",
+            "url": "https://www.uefa.com/euro2024/news/028e-1b2e1255fb56-93c0c6f48350-1000--spain-1-0-italy-calafiori-own-goal-settles-heavyweight-co"
+          }
+        ]
+      },
+      "prints": {
+        "heading": "A cartoon from 1866",
+        "items": [
+          {
+            "img": "web/p_daumier.jpg",
+            "label": "\"Où Venise commence à espérer\"",
+            "text": "Honoré Daumier's cartoon for Le Charivari, 1866: Venice, veiled in mourning, watches two quarrelling soldiers and begins to hope. That summer's war ended Austrian rule, and Venice joined Italy.",
+            "credit": "Honoré Daumier",
+            "license": "CC0",
+            "source": "https://commons.wikimedia.org/wiki/File:Honor%C3%A9_Daumier,_Ou_Venise_commence_a_esp%C3%A9rer,_1866,_NGA_57353.jpg"
+          }
+        ],
+        "note": "Daumier's lithograph is CC0, from the National Gallery of Art via Wikimedia Commons."
+      }
+    },
+    {
+      "id": "fp1",
+      "section": "italy",
+      "title": "Florence: Michelangelo's David and the Prisoners",
+      "time": "June 20, morning",
+      "cover": "images/photo-2074.jpg",
+      "theme": "michelangelo",
+      "text": "We left Venice on an early high-speed train and were in Florence by ten. After a walk through Piazza della Santissima Annunziata we went into the Galleria dell'Accademia: past Giambologna's huge plaster Sabine Women and down a gallery of Michelangelo's unfinished Prisoners, half man and half rough marble, to David himself, standing alone under his skylight. We stood with him for a long time, and then for a photo of the three of us.",
+      "stickers": [
+        {
+          "i": "chisel",
+          "t": "Michelangelo",
+          "s": "1475–1564"
+        },
+        {
+          "i": "train",
+          "t": "Venice → Florence",
+          "s": "June 20"
+        },
+        {
+          "i": "museum",
+          "t": "Accademia",
+          "s": "David's home since 1873"
+        },
+        {
+          "i": "family",
+          "t": "Three of us",
+          "s": "with David"
+        }
+      ],
+      "about": {
+        "tag": "Galleria dell'Accademia",
+        "known_for": "Michelangelo's David, moved here from Piazza della Signoria in 1873, and his four unfinished Prisoners lining the way to it.",
+        "facts": [
+          "David was carved in 1501–1504 from a tall block of Carrara marble that another sculptor had started on and abandoned decades earlier. Florentines called it \"the Giant\".",
+          "It stood outside Palazzo Vecchio as a symbol of the Florentine Republic for almost 370 years before it was brought indoors to save it from the weather; the copy in the piazza went up in 1910.",
+          "The Prisoners were meant for the tomb of Pope Julius II in Rome. Michelangelo never finished them, so you can see how he worked, freeing a figure from the front of the block.",
+          "The Accademia was founded by Grand Duke Pietro Leopoldo in 1784 as a gallery for art students to learn from."
+        ],
+        "try": "A lampredotto panino from a street cart, if you dare: tripe slow-cooked in broth, with green sauce.",
+        "web": {
+          "img": "web/fp1.jpg",
+          "label": "Michelangelo's David in the Accademia",
+          "license": "CC BY-SA 3.0",
+          "credit": "Jörg Bittner Unna",
+          "source": "https://commons.wikimedia.org/wiki/File:%27David%27_by_Michelangelo_Fir_JBU005_denoised.jpg",
+          "wiki": "https://en.wikipedia.org/wiki/David_(Michelangelo)"
+        }
+      },
+      "history": {
+        "heading": "Michelangelo and his David",
+        "events": [
+          {
+            "y": "1475",
+            "t": "Michelangelo Buonarroti is born at Caprese, in Tuscany."
+          },
+          {
+            "y": "1501",
+            "t": "Aged 26, he starts carving David from the abandoned \"Giant\"."
+          },
+          {
+            "y": "1504",
+            "t": "David is set up in front of Palazzo Vecchio."
+          },
+          {
+            "y": "1564",
+            "t": "Michelangelo dies in Rome; his body is brought home to Santa Croce."
+          },
+          {
+            "y": "1873",
+            "t": "David is moved indoors to the Accademia."
+          },
+          {
+            "y": "1910",
+            "t": "A marble copy takes his old place in Piazza della Signoria."
+          }
+        ]
+      },
+      "prints": {
+        "heading": "Michelangelo and David in old pictures",
+        "items": [
+          {
+            "img": "web/p_volterra.jpg",
+            "label": "Michelangelo, about 1545",
+            "text": "A portrait of Michelangelo in his seventies, attributed to his friend and pupil Daniele da Volterra.",
+            "credit": "Attributed to Daniele da Volterra",
+            "license": "Public domain",
+            "source": "https://commons.wikimedia.org/wiki/File:Michelangelo_Daniele_da_Volterra_(dettaglio).jpg"
+          },
+          {
+            "img": "web/p_tribune.jpg",
+            "label": "David in his tribune",
+            "text": "A 19th-century photograph by Eugène Trutat of David in the tribune built for him at the Accademia, looking much as he did on our visit.",
+            "credit": "Eugène Trutat",
+            "license": "Public domain",
+            "source": "https://commons.wikimedia.org/wiki/File:Sculpture_de_David_par_Michel-Ange,_Tribune,_Galerie_antique_et_moderne,_Florence_(5637840980).jpg"
+          }
+        ],
+        "note": "Both pictures are in the public domain, via Wikimedia Commons."
+      }
+    },
+    {
+      "id": "fp2",
+      "section": "italy",
+      "title": "A Fratellini Panino, an Arno Sunset and Spain v Italy",
+      "time": "June 20, afternoon and evening",
+      "cover": "images/photo-2078.jpg",
+      "theme": "michelangelo",
+      "text": "In the afternoon we found I Fratellini, a tiny counter selling panini and wine since 1875, and ate ours standing in the street like everyone else, then stopped to listen to a musician in Piazza della Repubblica. In the evening we walked along the Arno as it turned to glass at sunset, past Santa Maria Novella in the blue hour, and ended up in the food hall of the Mercato Centrale with half of Florence, watching Italy play Spain at Euro 2024 on the big screen.",
+      "stickers": [
+        {
+          "i": "grapes",
+          "t": "I Fratellini",
+          "s": "since 1875"
+        },
+        {
+          "i": "sunset",
+          "t": "Arno sunset",
+          "s": "Lungarno Vespucci"
+        },
+        {
+          "i": "church",
+          "t": "Santa Maria Novella",
+          "s": "Alberti's façade"
+        },
+        {
+          "i": "ball",
+          "t": "Spain 1, Italy 0",
+          "s": "Mercato Centrale"
+        }
+      ],
+      "about": {
+        "tag": "Santa Maria Novella and the Mercato Centrale",
+        "known_for": "The first great church you see from the station, and the 19th-century iron-and-glass market where Florence shops and eats.",
+        "facts": [
+          "The Dominicans began the church of Santa Maria Novella in 1279. Its marble façade was finished around 1470 to a design by Leon Battista Alberti.",
+          "Inside is Masaccio's Holy Trinity, painted around 1427, one of the first paintings to use the new rules of perspective.",
+          "The Mercato Centrale was built in 1874 by Giuseppe Mengoni, who also designed the Galleria Vittorio Emanuele II in Milan. Its upper floor became a food hall in 2014.",
+          "I Fratellini, in a lane off Via dei Calzaiuoli, is barely wider than its counter: you order through the window and put your glass on the wooden racks on the wall outside."
+        ],
+        "try": "Schiacciata, Florence's flat, salty olive-oil bread, split and filled with salami and pecorino.",
+        "web": {
+          "img": "web/fp3.jpg",
+          "label": "Candied fruit at the Mercato Centrale",
+          "license": "CC BY 2.0",
+          "credit": "George M. Groutas",
+          "source": "https://commons.wikimedia.org/wiki/File:Mercato_Centrale_(Florence).jpg",
+          "wiki": "https://en.wikipedia.org/wiki/Mercato_Centrale_(Florence)"
+        }
+      },
+      "history": {
+        "heading": "Santa Maria Novella through the ages",
+        "events": [
+          {
+            "y": "1279",
+            "t": "Work begins on the Dominican church of Santa Maria Novella."
+          },
+          {
+            "y": "c. 1427",
+            "t": "Masaccio paints the Holy Trinity inside."
+          },
+          {
+            "y": "c. 1470",
+            "t": "Alberti's marble façade is completed."
+          },
+          {
+            "y": "1848",
+            "t": "The Leopolda railway links Florence with Pisa and Livorno."
+          },
+          {
+            "y": "1874",
+            "t": "The Mercato Centrale opens in San Lorenzo."
+          },
+          {
+            "y": "2014",
+            "t": "The market's upper floor reopens as a food hall."
+          }
+        ]
+      },
+      "news": {
+        "heading": "The Daily Walk",
+        "date": "Thursday, 20 June 2024",
+        "items": [
+          {
+            "place": "Gelsenkirchen",
+            "head": "Spain 1, Italy 0",
+            "text": "We watched it in the Mercato Centrale: Spain beat Italy 1–0 at Euro 2024 with an own goal by Riccardo Calafiori, and the food hall went quiet. Spain won Group B.",
+            "source": "UEFA",
+            "url": "https://www.uefa.com/euro2024/news/028e-1b2e1255fb56-93c0c6f48350-1000--spain-1-0-italy-calafiori-own-goal-settles-heavyweight-co"
+          },
+          {
+            "place": "Frankfurt",
+            "head": "Denmark 1, England 1",
+            "text": "Harry Kane scored early, but Morten Hjulmand's long-range shot earned Denmark a draw. England stayed top of Group C.",
+            "source": "CBS Sports",
+            "url": "https://www.cbssports.com/soccer/news/uefa-euro-2024-scores-results-highlights-standings-england-held-by-denmark-spain-top-italy-on-own-goal"
+          },
+          {
+            "place": "Munich",
+            "head": "Slovenia 1, Serbia 1",
+            "text": "Luka Jović equalised for Serbia in stoppage time to cancel out Žan Karničnik's goal.",
+            "source": "Sky Sports",
+            "url": "https://skysports.com/football/slovenia-vs-serbia/report/500397"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fp3",
+      "section": "italy",
+      "title": "Piazza della Signoria, Palazzo Vecchio and the Bronze Boar",
+      "time": "June 21, morning",
+      "cover": "images/photo-2085.jpg",
+      "theme": "michelangelo",
+      "text": "Our second morning in Florence took us down to the old political heart of the city: the guild saints in their niches on Orsanmichele, Ammannati's white Neptune in Piazza della Signoria with a copy of David still keeping watch where the original stood, the studded doors of Palazzo Vecchio and the painted cities in its courtyard. Then to the Mercato Nuovo, where Vishnu rubbed the Porcellino's snout so that we would come back.",
+      "stickers": [
+        {
+          "i": "palace",
+          "t": "Palazzo Vecchio",
+          "s": "town hall since 1299"
+        },
+        {
+          "i": "fountain",
+          "t": "Neptune",
+          "s": "il Biancone"
+        },
+        {
+          "i": "lion",
+          "t": "The Marzocco",
+          "s": "Florence's lion"
+        },
+        {
+          "i": "heart",
+          "t": "Il Porcellino",
+          "s": "rub the snout, come back"
+        }
+      ],
+      "about": {
+        "tag": "Piazza della Signoria",
+        "known_for": "Florence's town-hall square: Palazzo Vecchio, the Loggia dei Lanzi's open-air sculptures, and the spot where David stood for almost 370 years.",
+        "facts": [
+          "Palazzo Vecchio was begun in 1299 and is still Florence's town hall.",
+          "Florentines nicknamed Ammannati's Neptune \"il Biancone\", the big white one. They weren't all that impressed.",
+          "On 23 May 1498 the friar Girolamo Savonarola was hanged and burned in the square; a round plaque in the paving marks the spot.",
+          "The bronze boar of the Mercato Nuovo is a copy of Pietro Tacca's 17th-century original. Rub its snout and drop a coin from its mouth into the grate, and you'll return to Florence."
+        ],
+        "try": "Bistecca alla fiorentina: a T-bone steak at least three fingers thick, grilled rare.",
+        "web": {
+          "img": "web/fp4.jpg",
+          "label": "Palazzo Vecchio",
+          "license": "CC0",
+          "credit": "Jebulon",
+          "source": "https://commons.wikimedia.org/wiki/File:Palazzo_vecchio_Florence.jpg",
+          "wiki": "https://en.wikipedia.org/wiki/Palazzo_Vecchio"
+        }
+      },
+      "history": {
+        "heading": "The square through the ages",
+        "events": [
+          {
+            "y": "1299",
+            "t": "Building starts on Palazzo Vecchio."
+          },
+          {
+            "y": "1337",
+            "t": "Orsanmichele is rebuilt as a grain loggia, later turned into a church."
+          },
+          {
+            "y": "1498",
+            "t": "Savonarola is executed in the square."
+          },
+          {
+            "y": "1504",
+            "t": "Michelangelo's David is set up by the palace door."
+          },
+          {
+            "y": "1565",
+            "t": "Neptune's fountain is unveiled and the courtyard painted for a Medici wedding."
+          },
+          {
+            "y": "1910",
+            "t": "The marble copy of David is put in place."
+          }
+        ]
+      },
+      "prints": {
+        "heading": "The square in 1498",
+        "items": [
+          {
+            "img": "web/p_savonarola.jpg",
+            "label": "The Execution of Savonarola, 1498",
+            "text": "A Florentine painting of the friar's execution in Piazza della Signoria, with Palazzo Vecchio on the left; it hangs in the Museo di San Marco, his own convent.",
+            "credit": "Attributed to Filippo Dolciati",
+            "license": "Public domain",
+            "source": "https://commons.wikimedia.org/wiki/File:Filippo_Dolciati_(1443_-_1519)_Execution_of_Girolamo_Savonarola._1498,_Florence,_Museo_di_San_Marco.jpg"
+          }
+        ],
+        "note": "Public domain, via Wikimedia Commons."
+      }
+    },
+    {
+      "id": "fp4",
+      "section": "italy",
+      "title": "The Uffizi: Raphael, Leonardo and Michelangelo",
+      "time": "June 21, afternoon and evening",
+      "cover": "images/photo-2097.jpg",
+      "theme": "michelangelo",
+      "text": "The afternoon was for the Uffizi: gold-ground Madonnas, Piero della Francesca's Duke and Duchess of Urbino face to face, the Baptism of Christ where a teenage Leonardo painted an angel, Raphael's Maddalena Doni and, nearby, Michelangelo's round Holy Family painted for her husband. We looked across the Arno from the windows and stepped out on the roof terrace. In the evening we had dinner together, and Florence's cats came out to see us home.",
+      "stickers": [
+        {
+          "i": "palette",
+          "t": "The Uffizi",
+          "s": "Giotto to Caravaggio"
+        },
+        {
+          "i": "hand",
+          "t": "Doni Tondo",
+          "s": "Michelangelo, c. 1506"
+        },
+        {
+          "i": "crown",
+          "t": "The Medici",
+          "s": "Family Pact, 1737"
+        },
+        {
+          "i": "cat",
+          "t": "Florence cats",
+          "s": "evening friends"
+        }
+      ],
+      "about": {
+        "tag": "The Uffizi",
+        "known_for": "One of the oldest and greatest art museums in the world, in the U-shaped offices the Medici built beside Palazzo Vecchio.",
+        "facts": [
+          "Giorgio Vasari designed the building from 1560 as offices, uffizi, for Florence's magistrates; Francesco I de' Medici turned the top floor into a gallery.",
+          "In 1737 the last of the Medici, Anna Maria Luisa, left the family's art to Florence on condition that it never leave the city.",
+          "Michelangelo's Doni Tondo, painted around 1506 for Agnolo Doni and Maddalena Strozzi, is his only finished panel painting in Florence.",
+          "Federico da Montefeltro is always painted from his left side: he lost his right eye in a tournament."
+        ],
+        "try": "Gelato. Florentines like to say Bernardo Buontalenti invented it for the Medici court; at least try a scoop of \"gusto Buontalenti\", a custard flavour named after him.",
+        "web": {
+          "img": "web/fp5.jpg",
+          "label": "Inside the Uffizi",
+          "license": "CC BY-SA 4.0",
+          "credit": "Txllxt TxllxT",
+          "source": "https://commons.wikimedia.org/wiki/File:Firenze_-_Florence_-_Galleria_degli_Uffizi_-_Vasari_Corridor_1566_-_View_NNE.jpg",
+          "wiki": "https://en.wikipedia.org/wiki/Uffizi"
+        }
+      },
+      "history": {
+        "heading": "The Uffizi through the ages",
+        "events": [
+          {
+            "y": "1560",
+            "t": "Vasari starts building the Uffizi for Cosimo I de' Medici."
+          },
+          {
+            "y": "1565",
+            "t": "The Vasari Corridor joins Palazzo Vecchio to Palazzo Pitti over the Ponte Vecchio."
+          },
+          {
+            "y": "1581",
+            "t": "Francesco I begins the gallery on the top floor."
+          },
+          {
+            "y": "1737",
+            "t": "Anna Maria Luisa de' Medici's Family Pact keeps the art in Florence."
+          },
+          {
+            "y": "1769",
+            "t": "The gallery opens to the public."
+          },
+          {
+            "y": "1993",
+            "t": "A car bomb in Via dei Georgofili damages the Uffizi."
+          }
+        ]
+      },
+      "news": {
+        "heading": "The Daily Walk",
+        "date": "Friday, 21 June 2024",
+        "items": [
+          {
+            "place": "Florence",
+            "head": "The former Uffizi director runs for mayor",
+            "text": "Florence was voting in a run-off that weekend, 23–24 June: Sara Funaro of the centre-left against Eike Schmidt, who until 2023 ran the Uffizi. Funaro won with about 60% and became the city's first woman mayor.",
+            "source": "Yahoo News (Reuters)",
+            "url": "https://au.news.yahoo.com/italys-left-beats-former-uffizi-151623506.html"
+          },
+          {
+            "place": "Leipzig",
+            "head": "Netherlands 0, France 0",
+            "text": "A goalless draw in Group D, with Kylian Mbappé on the bench after breaking his nose against Austria.",
+            "source": "CBS Sports",
+            "url": "https://www.cbssports.com/soccer/news/uefa-euro-2024-scores-results-highlights-standings-france-netherlands-play-out-dull-draw-with-no-mbappe"
+          }
+        ]
+      },
+      "prints": {
+        "heading": "Michelangelo the painter",
+        "items": [
+          {
+            "img": "web/p_doni.jpg",
+            "label": "The Doni Tondo, c. 1506",
+            "text": "Michelangelo's Holy Family, painted for Agnolo Doni and Maddalena Strozzi: the same Maddalena whose portrait by Raphael we saw in the Uffizi.",
+            "credit": "Michelangelo",
+            "license": "Public domain",
+            "source": "https://commons.wikimedia.org/wiki/File:Tondo_Doni,_por_Miguel_%C3%81ngel.jpg"
+          },
+          {
+            "img": "web/p_adam.jpg",
+            "label": "The Creation of Adam, c. 1511",
+            "text": "Two fingers almost touching: Michelangelo's most famous image, on the Sistine Chapel ceiling in Rome, painted standing on scaffolding with his head tipped back, from 1508 to 1512.",
+            "credit": "Michelangelo",
+            "license": "Public domain",
+            "source": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_(cropped).jpg"
+          }
+        ],
+        "note": "Both paintings are in the public domain, via Wikimedia Commons."
+      }
+    },
+    {
+      "id": "fp5",
+      "section": "italy",
+      "title": "Pisa: The Leaning Tower and the Field of Miracles",
+      "time": "June 22, morning",
+      "cover": "images/photo-2110.jpg",
+      "theme": "michelangelo",
+      "text": "On Saturday we took the train to Pisa, crossed the Arno and walked up to the Piazza dei Miracoli. Of course we all held the Leaning Tower up. We climbed the Baptistery's gallery for a view of the cathedral's marble front, then lay on the lawn under the city walls in the sunshine, the white buildings shining against a big blue sky.",
+      "stickers": [
+        {
+          "i": "tower",
+          "t": "Leaning Tower",
+          "s": "begun 1173"
+        },
+        {
+          "i": "church",
+          "t": "The Baptistery",
+          "s": "Pisano's pulpit, 1260"
+        },
+        {
+          "i": "star",
+          "t": "Galileo",
+          "s": "born in Pisa, 1564"
+        },
+        {
+          "i": "family",
+          "t": "Holding it up",
+          "s": "June 22"
+        }
+      ],
+      "about": {
+        "tag": "Piazza dei Miracoli",
+        "known_for": "The walled lawn with Pisa's cathedral, Baptistery, cemetery and the world's most famous leaning bell tower; a UNESCO World Heritage Site since 1987.",
+        "facts": [
+          "The tower was begun in 1173 and started to lean on the soft ground by the time the builders reached the third floor. It took nearly two centuries to finish, and the upper floors bend slightly to make up for the lean.",
+          "Between 1990 and 2001 engineers removed soil from under the north side and reduced the lean from about 5.5 degrees to about 4.",
+          "Galileo was born in Pisa in 1564. The story that he dropped balls from the tower to show they fall at the same speed is probably a legend.",
+          "The Baptistery is the largest in Italy. Every half hour a guard sings a few notes inside to show off its echo."
+        ],
+        "try": "Cecina, a thin, crisp chickpea-flour pancake, eaten hot with black pepper.",
+        "web": {
+          "img": "web/fp6.jpg",
+          "label": "The Leaning Tower of Pisa",
+          "license": "CC0",
+          "credit": "Julian Lupyan",
+          "source": "https://commons.wikimedia.org/wiki/File:Leaning_Tower_of_Pisa,_2023.jpg",
+          "wiki": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa"
+        }
+      },
+      "history": {
+        "heading": "The Field of Miracles through the ages",
+        "events": [
+          {
+            "y": "1063",
+            "t": "Work begins on Pisa Cathedral, paid for with spoils from a sea victory at Palermo."
+          },
+          {
+            "y": "1152",
+            "t": "The Baptistery is begun."
+          },
+          {
+            "y": "1173",
+            "t": "The bell tower is begun, and soon starts to lean."
+          },
+          {
+            "y": "1260",
+            "t": "Nicola Pisano finishes the Baptistery pulpit."
+          },
+          {
+            "y": "1987",
+            "t": "The square becomes a UNESCO World Heritage Site."
+          },
+          {
+            "y": "2001",
+            "t": "The tower reopens after eleven years of straightening work."
+          }
+        ]
+      },
+      "news": {
+        "heading": "The Daily Walk",
+        "date": "Saturday, 22 June 2024",
+        "items": [
+          {
+            "place": "Dortmund",
+            "head": "Portugal 3, Turkey 0",
+            "text": "Portugal reached the last 16 after a calamitous Turkish own goal, and Cristiano Ronaldo set up a goal.",
+            "source": "CBS Sports",
+            "url": "https://www.cbssports.com/soccer/news/uefa-euro-2024-scores-results-highlights-standings-portugal-advance-belgium-get-much-needed-win"
+          },
+          {
+            "place": "Cologne",
+            "head": "Belgium 2, Romania 0",
+            "text": "Belgium bounced back from their opening defeat, leaving all four Group E teams on three points.",
+            "source": "CBS Sports",
+            "url": "https://www.cbssports.com/soccer/news/uefa-euro-2024-scores-results-highlights-standings-portugal-advance-belgium-get-much-needed-win"
+          },
+          {
+            "place": "Hamburg",
+            "head": "Georgia 1, Czechia 1",
+            "text": "Georgia took their first ever point at a European Championship; Patrik Schick scored for the Czechs.",
+            "source": "Yahoo Sports",
+            "url": "https://uk.sports.yahoo.com/news/portugal-cruise-euro-2024-knockout-201009343.html"
+          }
+        ]
+      },
+      "prints": {
+        "heading": "Pisa in old pictures",
+        "items": [
+          {
+            "img": "web/p_pisa.jpg",
+            "label": "The Leaning Tower, about 1890",
+            "text": "A Photochrom print: a black-and-white photograph turned into a colour picture by hand, from the 1890s.",
+            "credit": "Photochrom Print Collection, Library of Congress",
+            "license": "No restrictions",
+            "source": "https://commons.wikimedia.org/wiki/File:The_Leaning_Tower,_Pisa,_Italy_LOC_4755214836.jpg"
+          },
+          {
+            "img": "web/p_galileo.jpg",
+            "label": "Galileo Galilei",
+            "text": "Justus Sustermans' portrait of Pisa's most famous son, painted around 1636, when Galileo was in his seventies.",
+            "credit": "Justus Sustermans",
+            "license": "Public domain",
+            "source": "https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei,_1636.jpg"
+          }
+        ],
+        "note": "Public domain and no known restrictions, via Wikimedia Commons."
+      }
+    },
+    {
+      "id": "fp6",
+      "section": "italy",
+      "title": "Pisa by the Arno: Lungarni, Knights and Galileo",
+      "time": "June 22, afternoon",
+      "cover": "images/photo-2118.jpg",
+      "theme": "michelangelo",
+      "text": "In the afternoon we wandered down Via Santa Maria to the river. Dad tried a shared bike, we rested under Grand Duke Ferdinando I, had pasta for lunch and took siestas on the warm brick walls of the Lungarno. Then Ponte di Mezzo, Corso Italia, the arcades of the old market, a bronze Galileo, and Vasari's painted palace in Piazza dei Cavalieri, before a last rest on the steps by the station and the train back to Florence.",
+      "stickers": [
+        {
+          "i": "bridge",
+          "t": "Ponte di Mezzo",
+          "s": "Gioco del Ponte"
+        },
+        {
+          "i": "cross",
+          "t": "Knights of St Stephen",
+          "s": "1561"
+        },
+        {
+          "i": "bike",
+          "t": "Pisa by bike",
+          "s": "Piazza Carrara"
+        },
+        {
+          "i": "book",
+          "t": "Scuola Normale",
+          "s": "Napoleon, 1810"
+        }
+      ],
+      "about": {
+        "tag": "Piazza dei Cavalieri",
+        "known_for": "Pisa's medieval civic square, rebuilt by the Medici as headquarters for the Knights of St Stephen and now home to the elite Scuola Normale university.",
+        "facts": [
+          "Cosimo I de' Medici founded the Order of the Knights of St Stephen in 1561 to fight pirates in the Mediterranean, and based it in this square.",
+          "Giorgio Vasari remodelled the Palazzo della Carovana in 1562–1564 and covered it in sgraffito: patterns scratched through a layer of plaster.",
+          "Napoleon founded the Scuola Normale in 1810 as a branch of the École normale in Paris. Two of its students, Enrico Fermi and Carlo Rubbia, went on to win the Nobel Prize in Physics.",
+          "On the last Saturday of June, Pisa's two halves, Tramontana and Mezzogiorno, battle on Ponte di Mezzo in the Gioco del Ponte, pushing a heavy cart along a track to drive the other side off the bridge."
+        ],
+        "try": "Torta co' bischeri, Pisa's spiky-edged tart of rice, chocolate, pine nuts and candied fruit.",
+        "web": {
+          "img": "web/fp7.jpg",
+          "label": "Palazzo della Carovana",
+          "license": "CC BY-SA 4.0",
+          "credit": "Superchilum",
+          "source": "https://commons.wikimedia.org/wiki/File:Palazzo_della_Carovana,_Pisa.jpg",
+          "wiki": "https://en.wikipedia.org/wiki/Piazza_dei_Cavalieri"
+        }
+      },
+      "history": {
+        "heading": "Pisa through the ages",
+        "events": [
+          {
+            "y": "1406",
+            "t": "Florence conquers Pisa."
+          },
+          {
+            "y": "1561",
+            "t": "Cosimo I founds the Knights of St Stephen in Piazza dei Cavalieri."
+          },
+          {
+            "y": "1564",
+            "t": "Galileo Galilei is born in Pisa."
+          },
+          {
+            "y": "1810",
+            "t": "Napoleon founds the Scuola Normale."
+          },
+          {
+            "y": "1989",
+            "t": "Keith Haring paints his Tuttomondo mural near the station."
+          },
+          {
+            "y": "2020",
+            "t": "A bronze Galileo is unveiled in Largo Ciro Menotti."
+          }
+        ]
+      },
+      "news": {
+        "heading": "The Daily Walk",
+        "date": "Saturday, 22 June 2024",
+        "items": [
+          {
+            "place": "Pisa",
+            "head": "Next Saturday: the Gioco del Ponte",
+            "text": "A week after our visit, on 29 June, the stands went up on Ponte di Mezzo for the Gioco del Ponte, the last event of the Giugno Pisano festival. After a 3–3 tie, Mezzogiorno won the deciding bout.",
+            "source": "La Nazione",
+            "url": "https://www.lanazione.it/pisa/cronaca/gioco-ponte-pisa-2024-095a5649"
+          }
+        ]
+      },
+      "prints": {
+        "heading": "Knights and stargazers",
+        "items": [
+          {
+            "img": "web/p_cavalieri.jpg",
+            "label": "Piazza dei Cavalieri, 1969",
+            "text": "The Palazzo della Carovana in a 1969 photograph, with the cars of the time parked in front.",
+            "credit": "Fortepan / Nagy Gyula",
+            "license": "CC BY-SA 3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Piazza_dei_Cavalieri,_Palazzo_della_Carovana._Fortepan_50030.jpg"
+          },
+          {
+            "img": "web/p_inquisition.jpg",
+            "label": "Galileo before the Inquisition",
+            "text": "Cristiano Banti's 1857 painting of Galileo, the Pisan scientist, facing the Roman Inquisition in 1633.",
+            "credit": "Cristiano Banti",
+            "license": "Public domain",
+            "source": "https://commons.wikimedia.org/wiki/File:Galileo_facing_the_Roman_Inquisition.jpg"
+          }
+        ],
+        "note": "The 1969 photograph is CC BY-SA 3.0 (Fortepan); Banti's painting is in the public domain. Both via Wikimedia Commons."
       }
     }
   ],
@@ -30016,6 +31313,1910 @@
       "w": 1125,
       "h": 2000,
       "location": "Dorsoduro, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1972.jpg",
+      "type": "photo",
+      "title": "A red house on the water",
+      "description": "A red Venetian house with its water door opening straight onto the canal: our first morning in Dorsoduro.",
+      "chapter": "ven1",
+      "time": "Jun 18, 10:19 AM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Dorsoduro, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1973.jpg",
+      "type": "photo",
+      "title": "Morning in Dorsoduro",
+      "description": "A pink palazzo, a little bridge and a covered boat in the morning sun.",
+      "chapter": "ven1",
+      "time": "Jun 18, 12:56 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Dorsoduro, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1974.jpg",
+      "type": "photo",
+      "title": "Tomatoes from the barge",
+      "description": "Crates of ribbed tomatoes on the floating fruit-and-vegetable barge.",
+      "chapter": "ven1",
+      "time": "Jun 18, 1:13 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Ponte dei Pugni, Dorsoduro, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1975.jpg",
+      "type": "photo",
+      "title": "Lunch on a board",
+      "description": "Little Venetian bites on a wooden board: lunch on the way.",
+      "chapter": "ven1",
+      "time": "Jun 18, 1:20 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Dorsoduro, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1976.jpg",
+      "type": "photo",
+      "title": "Dad on the bridge",
+      "description": "Subhash at the parapet of Ponte San Rocco, a narrow canal behind him.",
+      "chapter": "ven1",
+      "time": "Jun 18, 1:47 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Ponte San Rocco, San Polo, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1977.jpg",
+      "type": "photo",
+      "title": "Mom and Dad",
+      "description": "Anitha and Subhash with a selfie on the bridge.",
+      "chapter": "ven1",
+      "time": "Jun 18, 1:48 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Ponte San Rocco, San Polo, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1978.jpg",
+      "type": "photo",
+      "title": "From Ponte San Rocco",
+      "description": "Red and ochre walls dropping straight into the green water.",
+      "chapter": "ven1",
+      "time": "Jun 18, 1:48 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Ponte San Rocco, San Polo, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1979.jpg",
+      "type": "photo",
+      "title": "The Scuola Grande di San Rocco",
+      "description": "The white marble front of the Scuola, home to more than fifty paintings by Tintoretto.",
+      "chapter": "ven1",
+      "time": "Jun 18, 1:50 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Scuola Grande di San Rocco, San Polo, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1980.jpg",
+      "type": "photo",
+      "title": "A narrow canal",
+      "description": "Old brick walls, wooden balconies and still water.",
+      "chapter": "ven1",
+      "time": "Jun 18, 2:12 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Fondamenta de le Sechere, San Polo, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1981.jpg",
+      "type": "photo",
+      "title": "Ave Maria",
+      "description": "A little street shrine of the Madonna and Child on a red wall.",
+      "chapter": "ven1",
+      "time": "Jun 18, 2:17 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Santa Croce, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1982.jpg",
+      "type": "photo",
+      "title": "Dad at the shrine",
+      "description": "Subhash leaning against the red wall under the Ave Maria shrine.",
+      "chapter": "ven1",
+      "time": "Jun 18, 2:17 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Santa Croce, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1983.jpg",
+      "type": "photo",
+      "title": "Vishnu at the shrine",
+      "description": "Vishnu takes his turn in front of the same red wall.",
+      "chapter": "ven1",
+      "time": "Jun 18, 2:18 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Santa Croce, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1984.jpg",
+      "type": "photo",
+      "title": "Down the church steps",
+      "description": "Anitha and Vishnu coming down from the columned porch of San Nicola da Tolentino.",
+      "chapter": "ven1",
+      "time": "Jun 18, 2:21 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Campo dei Tolentini, Santa Croce, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1985.jpg",
+      "type": "photo",
+      "title": "Mom by the canal",
+      "description": "Anitha in her sun hat, with boats and a gondola behind her.",
+      "chapter": "ven1",
+      "time": "Jun 18, 2:49 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Fondamenta Malcanton, Dorsoduro, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1986.jpg",
+      "type": "photo",
+      "title": "Father and son",
+      "description": "Vishnu and Subhash by the canal in the afternoon sun.",
+      "chapter": "ven1",
+      "time": "Jun 18, 2:50 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Fondamenta Malcanton, Dorsoduro, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1987.jpg",
+      "type": "photo",
+      "title": "The vegetable barge",
+      "description": "The floating greengrocer moored by Ponte dei Pugni, the old Bridge of Fists.",
+      "chapter": "ven1",
+      "time": "Jun 18, 3:07 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Ponte dei Pugni, Dorsoduro, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1988.jpg",
+      "type": "photo",
+      "title": "Through the arch",
+      "description": "Anitha and Vishnu in a Gothic archway, the canal behind them.",
+      "chapter": "ven2",
+      "time": "Jun 18, 6:46 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Dorsoduro, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1989.jpg",
+      "type": "photo",
+      "title": "Boats in a row",
+      "description": "A narrow canal lined with moored boats in the evening light.",
+      "chapter": "ven2",
+      "time": "Jun 18, 6:48 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Dorsoduro, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1990.jpg",
+      "type": "photo",
+      "title": "The three of us",
+      "description": "Subhash, Anitha and Vishnu on a little bridge, colourful houses all around.",
+      "chapter": "ven2",
+      "time": "Jun 18, 6:48 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Ponte del Malpaga, Dorsoduro, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1991.jpg",
+      "type": "photo",
+      "title": "A gondola glides by",
+      "description": "A gondolier rowing down the canal, a leaning bell tower far away.",
+      "chapter": "ven2",
+      "time": "Jun 18, 6:52 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Dorsoduro, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1992.jpg",
+      "type": "photo",
+      "title": "Evening canal",
+      "description": "Boats tied up along a quiet canal in San Polo.",
+      "chapter": "ven2",
+      "time": "Jun 18, 7:14 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "San Polo, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1993.jpg",
+      "type": "photo",
+      "title": "The Grand Canal from the Rialto",
+      "description": "Water buses, gondolas and palaces from the top of the Rialto Bridge.",
+      "chapter": "ven2",
+      "time": "Jun 18, 7:28 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Rialto Bridge, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1994.jpg",
+      "type": "photo",
+      "title": "Vishnu on the Rialto",
+      "description": "Vishnu at the white balustrade, the Grand Canal behind him.",
+      "chapter": "ven2",
+      "time": "Jun 18, 7:29 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Rialto Bridge, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1995.jpg",
+      "type": "photo",
+      "title": "Together on the Rialto",
+      "description": "Anitha, Vishnu and Subhash on the Rialto Bridge.",
+      "chapter": "ven2",
+      "time": "Jun 18, 7:30 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Rialto Bridge, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1996.jpg",
+      "type": "photo",
+      "title": "The Rialto steps",
+      "description": "Walking down between the little shops on the bridge.",
+      "chapter": "ven2",
+      "time": "Jun 18, 7:31 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Rialto Bridge, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1997.jpg",
+      "type": "photo",
+      "title": "Down the Rialto",
+      "description": "Strolling down the bridge's wide steps among the evening crowd.",
+      "chapter": "ven2",
+      "time": "Jun 18, 7:32 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Rialto Bridge, Venice, Italy"
+    },
+    {
+      "file": "videos/video-158.mp4",
+      "type": "video",
+      "title": "The café orchestra",
+      "description": "A café orchestra plays under the arcades as the evening light fills Piazza San Marco.",
+      "chapter": "ven2",
+      "time": "Jun 18, 7:46 PM",
+      "poster": "images/video-158-poster.jpg",
+      "w": 1280,
+      "h": 720,
+      "location": "Piazza San Marco, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1998.jpg",
+      "type": "photo",
+      "title": "Vishnu in the Piazza",
+      "description": "Vishnu in Piazza San Marco, the long arcades of the Procuratie behind.",
+      "chapter": "ven2",
+      "time": "Jun 18, 7:46 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Piazza San Marco, Venice, Italy"
+    },
+    {
+      "file": "images/photo-1999.jpg",
+      "type": "photo",
+      "title": "The café orchestra",
+      "description": "A café orchestra playing under white awnings at the edge of the Piazza.",
+      "chapter": "ven2",
+      "time": "Jun 18, 7:46 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Piazza San Marco, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2000.jpg",
+      "type": "photo",
+      "title": "St Mark's in a puddle",
+      "description": "Anitha and the Basilica reflected in a big puddle on the Piazza.",
+      "chapter": "ven2",
+      "time": "Jun 18, 7:48 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Piazza San Marco, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2001.jpg",
+      "type": "photo",
+      "title": "A balancing act",
+      "description": "Subhash strikes a one-legged pose in front of the Basilica.",
+      "chapter": "ven2",
+      "time": "Jun 18, 7:49 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Piazza San Marco, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2002.jpg",
+      "type": "photo",
+      "title": "Basilica di San Marco",
+      "description": "The golden mosaics and domes of St Mark's, with pigeons on the square.",
+      "chapter": "ven2",
+      "time": "Jun 18, 7:49 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Piazza San Marco, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2003.jpg",
+      "type": "photo",
+      "title": "From the Campanile: the Salute",
+      "description": "Santa Maria della Salute and the Punta della Dogana, seen from the top of the bell tower.",
+      "chapter": "ven2",
+      "time": "Jun 18, 7:58 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Campanile di San Marco, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2004.jpg",
+      "type": "photo",
+      "title": "The Piazza from above",
+      "description": "Piazza San Marco and the red roofs of Venice from the belfry.",
+      "chapter": "ven2",
+      "time": "Jun 18, 7:58 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Campanile di San Marco, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2005.jpg",
+      "type": "photo",
+      "title": "San Giorgio Maggiore",
+      "description": "The island church of San Giorgio across the lagoon.",
+      "chapter": "ven2",
+      "time": "Jun 18, 7:59 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Campanile di San Marco, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2006.jpg",
+      "type": "photo",
+      "title": "Mom in the belfry",
+      "description": "Anitha at the belfry window, the lagoon far below.",
+      "chapter": "ven2",
+      "time": "Jun 18, 8:05 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Campanile di San Marco, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2007.jpg",
+      "type": "photo",
+      "title": "A quiet canal",
+      "description": "A narrow canal in San Marco, shutters and flower boxes on both sides.",
+      "chapter": "ven3",
+      "time": "Jun 18, 8:24 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "San Marco, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2008.jpg",
+      "type": "photo",
+      "title": "Gondolas waiting",
+      "description": "A row of black gondolas and their gondoliers by a restaurant terrace.",
+      "chapter": "ven3",
+      "time": "Jun 18, 8:28 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Fondamenta de le Ostreghe, San Marco, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2009.jpg",
+      "type": "photo",
+      "title": "In Campo Santo Stefano",
+      "description": "Mom and Dad by the statue of Niccolò Tommaseo.",
+      "chapter": "ven3",
+      "time": "Jun 18, 8:35 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Campo Santo Stefano, San Marco, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2010.jpg",
+      "type": "photo",
+      "title": "The red house",
+      "description": "A red house and a little boat by Ponte Giustinian.",
+      "chapter": "ven3",
+      "time": "Jun 18, 8:40 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Ponte Giustinian, San Marco, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2011.jpg",
+      "type": "photo",
+      "title": "On the Accademia Bridge",
+      "description": "Vishnu and Subhash on the wooden bridge at sunset.",
+      "chapter": "ven3",
+      "time": "Jun 18, 8:41 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Accademia Bridge, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2012.jpg",
+      "type": "photo",
+      "title": "Toward the Salute",
+      "description": "The Grand Canal from the Accademia Bridge, the dome of the Salute at the end.",
+      "chapter": "ven3",
+      "time": "Jun 18, 8:42 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Accademia Bridge, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2013.jpg",
+      "type": "photo",
+      "title": "Sunset on the Grand Canal",
+      "description": "A water bus heading up the Grand Canal under an orange sky.",
+      "chapter": "ven3",
+      "time": "Jun 18, 8:42 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Accademia Bridge, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2014.jpg",
+      "type": "photo",
+      "title": "Dinner, first course",
+      "description": "A plate scattered with pistachios at dinner in Dorsoduro.",
+      "chapter": "ven3",
+      "time": "Jun 18, 9:47 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Dorsoduro, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2015.jpg",
+      "type": "photo",
+      "title": "Vishnu digs in",
+      "description": "Vishnu at dinner, fork in hand.",
+      "chapter": "ven3",
+      "time": "Jun 18, 9:48 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Dorsoduro, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2016.jpg",
+      "type": "photo",
+      "title": "Seafood pasta",
+      "description": "Pasta with prawns, mussels and clams.",
+      "chapter": "ven3",
+      "time": "Jun 18, 9:49 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Dorsoduro, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2017.jpg",
+      "type": "photo",
+      "title": "Night canal",
+      "description": "Lamplight on the water by Ca' Foscari.",
+      "chapter": "ven3",
+      "time": "Jun 18, 10:14 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Ca' Foscari, Dorsoduro, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2018.jpg",
+      "type": "photo",
+      "title": "Blue light",
+      "description": "A palace lit blue at the end of a dark canal.",
+      "chapter": "ven3",
+      "time": "Jun 18, 10:14 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Ca' Foscari, Dorsoduro, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2019.jpg",
+      "type": "photo",
+      "title": "Under the Gothic door",
+      "description": "Walking home through a pointed archway and up the steps.",
+      "chapter": "ven3",
+      "time": "Jun 18, 10:14 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Ca' Foscari, Dorsoduro, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2020.jpg",
+      "type": "photo",
+      "title": "Gelato at the end of the day",
+      "description": "A cone of gelato in Campo San Barnaba.",
+      "chapter": "ven3",
+      "time": "Jun 18, 10:41 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Campo San Barnaba, Dorsoduro, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2021.jpg",
+      "type": "photo",
+      "title": "Morning calle",
+      "description": "Off for the day down a narrow Dorsoduro lane.",
+      "chapter": "ven4",
+      "time": "Jun 19, 10:14 AM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Dorsoduro, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2022.jpg",
+      "type": "photo",
+      "title": "Vishnu on the water bus",
+      "description": "Vishnu on the vaporetto along the Grand Canal.",
+      "chapter": "ven4",
+      "time": "Jun 19, 10:50 AM",
+      "w": 1500,
+      "h": 2000,
+      "location": "On the Grand Canal, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2023.jpg",
+      "type": "photo",
+      "title": "Riding the vaporetto",
+      "description": "Anitha and Vishnu on the water bus.",
+      "chapter": "ven4",
+      "time": "Jun 19, 10:50 AM",
+      "w": 1125,
+      "h": 2000,
+      "location": "On the Grand Canal, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2024.jpg",
+      "type": "photo",
+      "title": "At the Basilica doors",
+      "description": "Anitha and Vishnu under the mosaics of St Mark's.",
+      "chapter": "ven4",
+      "time": "Jun 19, 11:03 AM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Piazza San Marco, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2025.jpg",
+      "type": "photo",
+      "title": "Across the Piazzetta",
+      "description": "Anitha and Vishnu walking past the Campanile.",
+      "chapter": "ven4",
+      "time": "Jun 19, 11:05 AM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Piazzetta San Marco, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2026.jpg",
+      "type": "photo",
+      "title": "The Doge's Palace",
+      "description": "The pink and white Gothic arcades of the Doge's Palace, busy with visitors.",
+      "chapter": "ven4",
+      "time": "Jun 19, 11:07 AM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Doge's Palace, Molo, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2027.jpg",
+      "type": "photo",
+      "title": "Gondolas on the Bacino",
+      "description": "Gondolas on open water, San Giorgio Maggiore beyond.",
+      "chapter": "ven4",
+      "time": "Jun 19, 11:08 AM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Ponte della Paglia, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2028.jpg",
+      "type": "photo",
+      "title": "The Bridge of Sighs",
+      "description": "The white stone bridge between the Doge's Palace and the prisons.",
+      "chapter": "ven4",
+      "time": "Jun 19, 11:08 AM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Ponte della Paglia, Venice, Italy"
+    },
+    {
+      "file": "videos/video-159.mp4",
+      "type": "video",
+      "title": "Out on the lagoon",
+      "description": "On the water bus from San Marco, past the waterfront of Castello, on the way to Murano.",
+      "chapter": "ven4",
+      "time": "Jun 19, 11:34 AM",
+      "poster": "images/video-159-poster.jpg",
+      "w": 1280,
+      "h": 720,
+      "location": "Riva degli Schiavoni, Castello, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2029.jpg",
+      "type": "photo",
+      "title": "San Marco from the water",
+      "description": "The Campanile and the waterfront from the boat to Murano.",
+      "chapter": "ven4",
+      "time": "Jun 19, 11:35 AM",
+      "w": 2000,
+      "h": 1125,
+      "location": "On the lagoon, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2030.jpg",
+      "type": "photo",
+      "title": "Dad's Murano glass",
+      "description": "Subhash holding up a little red-and-white Murano glass cup.",
+      "chapter": "ven4",
+      "time": "Jun 19, 12:29 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Fondamenta Vetrai, Murano, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2031.jpg",
+      "type": "photo",
+      "title": "Murano's clock tower",
+      "description": "The brick clock tower in Campo Santo Stefano on Murano.",
+      "chapter": "ven4",
+      "time": "Jun 19, 1:12 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Campo Santo Stefano, Murano, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2032.jpg",
+      "type": "photo",
+      "title": "A Murano canal",
+      "description": "Boats and glass shops along a Murano canal.",
+      "chapter": "ven4",
+      "time": "Jun 19, 1:12 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Murano, Venice, Italy"
+    },
+    {
+      "file": "videos/video-160-1.mp4",
+      "type": "video",
+      "title": "Glassblowing in Murano (part 1 of 2)",
+      "description": "A glass master takes molten glass from the furnace on the end of his pipe.",
+      "chapter": "ven4",
+      "time": "Jun 19, 1:38 PM",
+      "poster": "images/video-160-1-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Murano, Venice, Italy"
+    },
+    {
+      "file": "videos/video-160-2.mp4",
+      "type": "video",
+      "title": "Glassblowing in Murano (part 2 of 2)",
+      "description": "Shaping the hot glass at the bench, turning it all the time.",
+      "chapter": "ven4",
+      "time": "Jun 19, 1:39 PM",
+      "poster": "images/video-160-2-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Murano, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2033.jpg",
+      "type": "photo",
+      "title": "Ponte Longo",
+      "description": "The long bridge over Murano's own Grand Canal.",
+      "chapter": "ven4",
+      "time": "Jun 19, 1:47 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Ponte Longo, Murano, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2034.jpg",
+      "type": "photo",
+      "title": "A mosaic Madonna",
+      "description": "A street shrine of the Madonna in glass mosaic, fitting for Murano.",
+      "chapter": "ven4",
+      "time": "Jun 19, 1:48 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Fondamenta Da Mula, Murano, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2035.jpg",
+      "type": "photo",
+      "title": "Murano's Grand Canal",
+      "description": "The wide canal through the middle of Murano.",
+      "chapter": "ven4",
+      "time": "Jun 19, 2:03 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Ponte Longo, Murano, Venice, Italy"
+    },
+    {
+      "file": "videos/video-161.mp4",
+      "type": "video",
+      "title": "A Burano cat",
+      "description": "A friendly island cat comes over for a scratch.",
+      "chapter": "ven5",
+      "time": "Jun 19, 3:16 PM",
+      "poster": "images/video-161-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Burano, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2036.jpg",
+      "type": "photo",
+      "title": "Burano's colours",
+      "description": "A row of blue, red and pink houses on our first steps into Burano.",
+      "chapter": "ven5",
+      "time": "Jun 19, 3:31 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Burano, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2037.jpg",
+      "type": "photo",
+      "title": "A café corner",
+      "description": "A grey-green house with red shutters and a café below.",
+      "chapter": "ven5",
+      "time": "Jun 19, 3:32 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Burano, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2038.jpg",
+      "type": "photo",
+      "title": "The little square",
+      "description": "Painted houses around a sunny square.",
+      "chapter": "ven5",
+      "time": "Jun 19, 3:32 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Burano, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2039.jpg",
+      "type": "photo",
+      "title": "Pink and red",
+      "description": "Two neighbours in pink and red.",
+      "chapter": "ven5",
+      "time": "Jun 19, 3:33 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Burano, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2040.jpg",
+      "type": "photo",
+      "title": "Lace and linen",
+      "description": "Shops of lace and linen in front of a rainbow of houses.",
+      "chapter": "ven5",
+      "time": "Jun 19, 3:33 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Burano, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2041.jpg",
+      "type": "photo",
+      "title": "Washing day",
+      "description": "Orange, lilac and pink houses with the washing out.",
+      "chapter": "ven5",
+      "time": "Jun 19, 3:34 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Burano, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2042.jpg",
+      "type": "photo",
+      "title": "A white cat",
+      "description": "A Burano cat resting against a green wall.",
+      "chapter": "ven5",
+      "time": "Jun 19, 3:34 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Burano, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2043.jpg",
+      "type": "photo",
+      "title": "Green, orange, red",
+      "description": "Three houses, three colours.",
+      "chapter": "ven5",
+      "time": "Jun 19, 3:40 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Burano, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2044.jpg",
+      "type": "photo",
+      "title": "Along the canal",
+      "description": "Yellow, green and pink houses lining a Burano canal.",
+      "chapter": "ven5",
+      "time": "Jun 19, 4:24 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Burano, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2045.jpg",
+      "type": "photo",
+      "title": "Mom in Burano",
+      "description": "Anitha among the shops and coloured walls.",
+      "chapter": "ven5",
+      "time": "Jun 19, 4:24 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Burano, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2046.jpg",
+      "type": "photo",
+      "title": "Mom and the red wall",
+      "description": "Anitha in a narrow lane beside a bright red wall.",
+      "chapter": "ven5",
+      "time": "Jun 19, 4:27 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Burano, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2047.jpg",
+      "type": "photo",
+      "title": "Vishnu and the red wall",
+      "description": "Vishnu strikes a pose in the same lane.",
+      "chapter": "ven5",
+      "time": "Jun 19, 4:27 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Burano, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2048.jpg",
+      "type": "photo",
+      "title": "Back to back",
+      "description": "Subhash and Vishnu back to back in front of green and red houses.",
+      "chapter": "ven5",
+      "time": "Jun 19, 4:32 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Burano, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2049.jpg",
+      "type": "photo",
+      "title": "On the bridge",
+      "description": "Subhash and Vishnu on a bridge over a Burano canal.",
+      "chapter": "ven5",
+      "time": "Jun 19, 5:04 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Burano, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2050.jpg",
+      "type": "photo",
+      "title": "The canal",
+      "description": "Boats moored along a Burano canal under a grey sky.",
+      "chapter": "ven5",
+      "time": "Jun 19, 5:05 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Burano, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2051.jpg",
+      "type": "photo",
+      "title": "Mom and Vishnu",
+      "description": "Anitha and Vishnu on the bridge.",
+      "chapter": "ven5",
+      "time": "Jun 19, 5:05 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Burano, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2052.jpg",
+      "type": "photo",
+      "title": "Dad takes a break",
+      "description": "Subhash resting in a quiet corner of the island.",
+      "chapter": "ven5",
+      "time": "Jun 19, 5:06 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Burano, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2053.jpg",
+      "type": "photo",
+      "title": "The blue house",
+      "description": "A blue house with lace dresses on display.",
+      "chapter": "ven5",
+      "time": "Jun 19, 5:07 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Burano, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2054.jpg",
+      "type": "photo",
+      "title": "Boats and colours",
+      "description": "Motorboats moored in front of a rainbow of houses.",
+      "chapter": "ven5",
+      "time": "Jun 19, 5:07 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Burano, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2055.jpg",
+      "type": "photo",
+      "title": "From Tre Ponti",
+      "description": "Looking down the canal from the three-way bridge.",
+      "chapter": "ven5",
+      "time": "Jun 19, 5:12 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Burano, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2056.jpg",
+      "type": "photo",
+      "title": "Over to Mazzorbo",
+      "description": "Walking across the green fields of Mazzorbo, Burano's quiet neighbour.",
+      "chapter": "ven5",
+      "time": "Jun 19, 5:23 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Mazzorbo, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2057.jpg",
+      "type": "photo",
+      "title": "Vittorio Emanuele II",
+      "description": "The bronze horseman on the Riva degli Schiavoni.",
+      "chapter": "ven6",
+      "time": "Jun 19, 6:40 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Riva degli Schiavoni, Castello, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2058.jpg",
+      "type": "photo",
+      "title": "The winged lion",
+      "description": "Bronze figures and the lion of St Mark at the foot of the monument.",
+      "chapter": "ven6",
+      "time": "Jun 19, 6:40 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Riva degli Schiavoni, Castello, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2059.jpg",
+      "type": "photo",
+      "title": "Vishnu in the Piazza",
+      "description": "Vishnu in Piazza San Marco, the Basilica behind him.",
+      "chapter": "ven6",
+      "time": "Jun 19, 6:47 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Piazza San Marco, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2060.jpg",
+      "type": "photo",
+      "title": "Mom in the Piazza",
+      "description": "Anitha's turn in front of the Basilica.",
+      "chapter": "ven6",
+      "time": "Jun 19, 6:47 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Piazza San Marco, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2061.jpg",
+      "type": "photo",
+      "title": "Gondolas at dusk",
+      "description": "Gondolas waiting beside a busy canalside terrace.",
+      "chapter": "ven6",
+      "time": "Jun 19, 7:08 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Fondamenta de le Ostreghe, San Marco, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2062.jpg",
+      "type": "photo",
+      "title": "One more canal",
+      "description": "A quiet canal near San Maurizio.",
+      "chapter": "ven6",
+      "time": "Jun 19, 7:12 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "San Marco, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2063.jpg",
+      "type": "photo",
+      "title": "A gull on his head",
+      "description": "Niccolò Tommaseo's statue in Campo Santo Stefano, with a seagull for a hat.",
+      "chapter": "ven6",
+      "time": "Jun 19, 7:13 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Campo Santo Stefano, San Marco, Venice, Italy"
+    },
+    {
+      "file": "videos/video-162.mp4",
+      "type": "video",
+      "title": "Goodbye, Grand Canal",
+      "description": "Early morning on the Grand Canal from the water bus, the city just waking up.",
+      "chapter": "ven6",
+      "time": "Jun 20, 6:23 AM",
+      "poster": "images/video-162-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Campo San Samuele, San Marco, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2064.jpg",
+      "type": "photo",
+      "title": "Early on the Grand Canal",
+      "description": "The Grand Canal at six in the morning, from the San Samuele stop.",
+      "chapter": "ven6",
+      "time": "Jun 20, 6:23 AM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Campo San Samuele, San Marco, Venice, Italy"
+    },
+    {
+      "file": "videos/video-163.mp4",
+      "type": "video",
+      "title": "Into the mist",
+      "description": "Morning mist on the Grand Canal near the station, the green dome of San Simeone Piccolo ahead.",
+      "chapter": "ven6",
+      "time": "Jun 20, 6:48 AM",
+      "poster": "images/video-163-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Cannaregio, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2065.jpg",
+      "type": "photo",
+      "title": "San Simeone Piccolo in the mist",
+      "description": "The green dome of San Simeone Piccolo across from the station on our last morning.",
+      "chapter": "ven6",
+      "time": "Jun 20, 6:56 AM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Santa Lucia station, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2066.jpg",
+      "type": "photo",
+      "title": "All aboard for Florence",
+      "description": "Vishnu at the door of the red high-speed train at Venice Santa Lucia, early on June 20.",
+      "chapter": "fp1",
+      "time": "Jun 20, 7:03 AM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Santa Lucia station, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2067.jpg",
+      "type": "photo",
+      "title": "The red arrow",
+      "description": "Our high-speed train waiting at the platform: Venice to Florence in about two hours.",
+      "chapter": "fp1",
+      "time": "Jun 20, 7:05 AM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Santa Lucia station, Venice, Italy"
+    },
+    {
+      "file": "images/photo-2068.jpg",
+      "type": "photo",
+      "title": "Piazza della Santissima Annunziata",
+      "description": "The square of the Annunziata on a grey morning, with Giambologna's bronze Grand Duke Ferdinando I on horseback in the middle.",
+      "chapter": "fp1",
+      "time": "Jun 20, 11:03 AM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Piazza della Santissima Annunziata, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2069.jpg",
+      "type": "photo",
+      "title": "The Rape of the Sabine Women",
+      "description": "Giambologna's full-size plaster model for his marble group in the Loggia dei Lanzi, in the Accademia's Hall of the Colossus.",
+      "chapter": "fp1",
+      "time": "Jun 20, 1:44 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Galleria dell'Accademia, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2070.jpg",
+      "type": "photo",
+      "title": "A Prisoner in the marble",
+      "description": "One of Michelangelo's unfinished Prisoners, a figure twisting out of the rough block.",
+      "chapter": "fp1",
+      "time": "Jun 20, 1:55 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Galleria dell'Accademia, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2071.jpg",
+      "type": "photo",
+      "title": "Half stone, half man",
+      "description": "Another of the Prisoners: the chisel marks are still on the marble, as Michelangelo left them.",
+      "chapter": "fp1",
+      "time": "Jun 20, 2:01 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Galleria dell'Accademia, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2072.jpg",
+      "type": "photo",
+      "title": "David at the end of the hall",
+      "description": "The first view of David, standing under the skylight of his tribune at the end of the Prisoners' gallery.",
+      "chapter": "fp1",
+      "time": "Jun 20, 2:02 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Galleria dell'Accademia, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2073.jpg",
+      "type": "photo",
+      "title": "Looking up at David",
+      "description": "Michelangelo's David from below: more than five metres of Carrara marble.",
+      "chapter": "fp1",
+      "time": "Jun 20, 2:12 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Galleria dell'Accademia, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2074.jpg",
+      "type": "photo",
+      "title": "The three of us with David",
+      "description": "Anitha, Vishnu and Subhash in front of David.",
+      "chapter": "fp1",
+      "time": "Jun 20, 2:14 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Galleria dell'Accademia, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2075.jpg",
+      "type": "photo",
+      "title": "David's gaze",
+      "description": "David from the side, frowning towards Goliath with the sling over his shoulder.",
+      "chapter": "fp1",
+      "time": "Jun 20, 2:20 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Galleria dell'Accademia, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2076.jpg",
+      "type": "photo",
+      "title": "Vishnu at I Fratellini",
+      "description": "Vishnu gives a thumbs-up at the tiny sandwich-and-wine counter of I Fratellini, open since 1875.",
+      "chapter": "fp2",
+      "time": "Jun 20, 3:33 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "I Fratellini, Via dei Cimatori, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2077.jpg",
+      "type": "photo",
+      "title": "A Fratellini panino",
+      "description": "A fresh panino from I Fratellini, eaten standing up in the street, the Florentine way.",
+      "chapter": "fp2",
+      "time": "Jun 20, 3:34 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "I Fratellini, Via dei Cimatori, Florence, Italy"
+    },
+    {
+      "file": "videos/video-164.mp4",
+      "type": "video",
+      "title": "Music in Piazza della Repubblica",
+      "description": "A street musician plays to the afternoon crowd in Piazza della Repubblica.",
+      "chapter": "fp2",
+      "time": "Jun 20, 3:50 PM",
+      "poster": "images/video-164-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Piazza della Repubblica, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2078.jpg",
+      "type": "photo",
+      "title": "Sunset on the Arno",
+      "description": "The Arno like a mirror at dusk, with the dome of San Frediano in Cestello on the far bank.",
+      "chapter": "fp2",
+      "time": "Jun 20, 9:03 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Lungarno Amerigo Vespucci, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2079.jpg",
+      "type": "photo",
+      "title": "Lamps coming on",
+      "description": "A quiet lane near the river in the blue hour.",
+      "chapter": "fp2",
+      "time": "Jun 20, 9:09 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Via del Moro, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2080.jpg",
+      "type": "photo",
+      "title": "Santa Maria Novella",
+      "description": "Alberti's green-and-white marble façade of Santa Maria Novella at dusk.",
+      "chapter": "fp2",
+      "time": "Jun 20, 9:16 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Piazza di Santa Maria Novella, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2081.jpg",
+      "type": "photo",
+      "title": "The piazza at dusk",
+      "description": "Piazza di Santa Maria Novella in the last light, with its obelisk and lit-up hotel front.",
+      "chapter": "fp2",
+      "time": "Jun 20, 9:17 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Piazza di Santa Maria Novella, Florence, Italy"
+    },
+    {
+      "file": "videos/video-165.mp4",
+      "type": "video",
+      "title": "Match night at the market",
+      "description": "Spain against Italy on the big screen while the food hall carries on around it.",
+      "chapter": "fp2",
+      "time": "Jun 20, 9:32 PM",
+      "poster": "images/video-165-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Mercato Centrale, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2082.jpg",
+      "type": "photo",
+      "title": "Supper at the market",
+      "description": "Supper from the food hall upstairs at the Mercato Centrale.",
+      "chapter": "fp2",
+      "time": "Jun 20, 9:53 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Mercato Centrale, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2083.jpg",
+      "type": "photo",
+      "title": "Spain against Italy",
+      "description": "The whole food hall watching Italy play Spain at Euro 2024 on the big screen.",
+      "chapter": "fp2",
+      "time": "Jun 20, 10:03 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Mercato Centrale, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2084.jpg",
+      "type": "photo",
+      "title": "Orsanmichele",
+      "description": "The old grain market turned church, its niches filled with statues of the guilds' patron saints.",
+      "chapter": "fp3",
+      "time": "Jun 21, 11:21 AM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Orsanmichele, Via dei Lamberti, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2085.jpg",
+      "type": "photo",
+      "title": "Neptune",
+      "description": "Ammannati's marble Neptune, il Biancone, in the middle of his fountain, with a crowd of phones in front.",
+      "chapter": "fp3",
+      "time": "Jun 21, 11:28 AM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Piazza della Signoria, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2086.jpg",
+      "type": "photo",
+      "title": "The door of Palazzo Vecchio",
+      "description": "A huge studded wooden door in the rough stone of Palazzo Vecchio.",
+      "chapter": "fp3",
+      "time": "Jun 21, 11:43 AM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Palazzo Vecchio, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2087.jpg",
+      "type": "photo",
+      "title": "A painted city",
+      "description": "One of the views of Austrian cities painted in 1565 in the courtyard of Palazzo Vecchio for the wedding of Francesco I de' Medici and Joanna of Austria.",
+      "chapter": "fp3",
+      "time": "Jun 21, 11:51 AM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Palazzo Vecchio, Florence, Italy"
+    },
+    {
+      "file": "videos/video-166.mp4",
+      "type": "video",
+      "title": "Rubbing the Porcellino",
+      "description": "Vishnu rubs the bronze boar's shiny snout, which is supposed to bring you back to Florence.",
+      "chapter": "fp3",
+      "time": "Jun 21, 12:33 PM",
+      "poster": "images/video-166-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Mercato Nuovo, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2088.jpg",
+      "type": "photo",
+      "title": "Under the Mercato Nuovo",
+      "description": "Crowds under the arches of the Mercato Nuovo, home of the bronze boar.",
+      "chapter": "fp3",
+      "time": "Jun 21, 12:34 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Mercato Nuovo, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2089.jpg",
+      "type": "photo",
+      "title": "A marble Venus",
+      "description": "A marble Venus holding a drape against herself, lit against a dark wall.",
+      "chapter": "fp4",
+      "time": "Jun 21, 1:42 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Uffizi Gallery, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2090.jpg",
+      "type": "photo",
+      "title": "A gold-ground Madonna",
+      "description": "A Madonna and Child on a gold background, in its carved frame.",
+      "chapter": "fp4",
+      "time": "Jun 21, 1:59 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Uffizi Gallery, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2091.jpg",
+      "type": "photo",
+      "title": "The Duke and Duchess of Urbino",
+      "description": "Piero della Francesca's double portrait of Federico da Montefeltro and Battista Sforza, face to face in profile.",
+      "chapter": "fp4",
+      "time": "Jun 21, 2:01 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Uffizi Gallery, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2092.jpg",
+      "type": "photo",
+      "title": "Madonna in a glass case",
+      "description": "A gold-ground Madonna and Child standing on its own in a bright white room.",
+      "chapter": "fp4",
+      "time": "Jun 21, 2:03 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Uffizi Gallery, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2093.jpg",
+      "type": "photo",
+      "title": "Across the Arno",
+      "description": "The Oltrarno from an Uffizi window: palazzi along the river and green hills behind.",
+      "chapter": "fp4",
+      "time": "Jun 21, 2:35 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Uffizi Gallery, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2094.jpg",
+      "type": "photo",
+      "title": "The Baptism of Christ",
+      "description": "Verrocchio's Baptism of Christ, where the young Leonardo da Vinci painted the angel on the left.",
+      "chapter": "fp4",
+      "time": "Jun 21, 2:44 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Uffizi Gallery, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2095.jpg",
+      "type": "photo",
+      "title": "Maddalena Doni",
+      "description": "Raphael's portrait of Maddalena Doni, with her red-and-blue sleeves and pearl pendant.",
+      "chapter": "fp4",
+      "time": "Jun 21, 2:49 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Uffizi Gallery, Florence, Italy"
+    },
+    {
+      "file": "images/photo-2096.jpg",
+      "type": "photo",
+      "title": "On the Uffizi roof terrace",
+      "description": "Vishnu and Mom on the rooftop terrace above the Loggia dei Lanzi.",
+      "chapter": "fp4",
+      "time": "Jun 21, 2:58 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Uffizi Gallery, Florence, Italy"
+    },
+    {
+      "file": "videos/video-167.mp4",
+      "type": "video",
+      "title": "Evening cats",
+      "description": "A white cat and a tabby come out to say hello on an evening walk.",
+      "chapter": "fp4",
+      "time": "Jun 21, 8:26 PM",
+      "poster": "images/video-167-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Florence, Italy"
+    },
+    {
+      "file": "images/photo-2097.jpg",
+      "type": "photo",
+      "title": "Cheers, Florence",
+      "description": "Dad and Vishnu raise a glass at dinner on our last night in Florence.",
+      "chapter": "fp4",
+      "time": "Jun 21, 9:03 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Florence, Italy"
+    },
+    {
+      "file": "videos/video-168.mp4",
+      "type": "video",
+      "title": "A cat walks us home",
+      "description": "A white cat trots along beside us on the way back at night.",
+      "chapter": "fp4",
+      "time": "Jun 21, 10:32 PM",
+      "poster": "images/video-168-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Florence, Italy"
+    },
+    {
+      "file": "images/photo-2098.jpg",
+      "type": "photo",
+      "title": "Arrived in Pisa",
+      "description": "Vishnu and Dad in the garden outside Pisa Centrale.",
+      "chapter": "fp5",
+      "time": "Jun 22, 9:36 AM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Piazza della Stazione, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2099.jpg",
+      "type": "photo",
+      "title": "The Arno in Pisa",
+      "description": "Clouds over the Arno and the palazzi of the Lungarno, from Ponte Solferino.",
+      "chapter": "fp5",
+      "time": "Jun 22, 9:47 AM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Ponte Solferino, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2100.jpg",
+      "type": "photo",
+      "title": "A tart before the tower",
+      "description": "Vishnu with a fruit tart at a café a few steps from the Piazza dei Miracoli.",
+      "chapter": "fp5",
+      "time": "Jun 22, 10:21 AM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Piazza Manin, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2101.jpg",
+      "type": "photo",
+      "title": "Holding it up",
+      "description": "Mom gives the Leaning Tower a push while Dad helps.",
+      "chapter": "fp5",
+      "time": "Jun 22, 10:54 AM",
+      "w": 2000,
+      "h": 1500,
+      "location": "Piazza dei Miracoli, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2102.jpg",
+      "type": "photo",
+      "title": "Everybody push!",
+      "description": "Mom and Dad doing the famous pose: holding the tower up.",
+      "chapter": "fp5",
+      "time": "Jun 22, 10:55 AM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Piazza dei Miracoli, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2103.jpg",
+      "type": "photo",
+      "title": "Inside the Baptistery",
+      "description": "Nicola Pisano's marble pulpit of 1260 under the Baptistery's great dome.",
+      "chapter": "fp5",
+      "time": "Jun 22, 11:06 AM",
+      "w": 2000,
+      "h": 1125,
+      "location": "The Baptistery, Piazza dei Miracoli, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2104.jpg",
+      "type": "photo",
+      "title": "The cathedral from above",
+      "description": "The façade of Pisa Cathedral from the gallery of the Baptistery, the tower peeping out behind.",
+      "chapter": "fp5",
+      "time": "Jun 22, 11:12 AM",
+      "w": 1125,
+      "h": 2000,
+      "location": "The Baptistery, Piazza dei Miracoli, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2105.jpg",
+      "type": "photo",
+      "title": "Marble lace",
+      "description": "A closer look at the cathedral's arcaded white marble front from the Baptistery gallery.",
+      "chapter": "fp5",
+      "time": "Jun 22, 11:16 AM",
+      "w": 1125,
+      "h": 2000,
+      "location": "The Baptistery, Piazza dei Miracoli, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2106.jpg",
+      "type": "photo",
+      "title": "A nap by the walls",
+      "description": "Mom and Dad stretched out on the lawn under Pisa's medieval walls.",
+      "chapter": "fp5",
+      "time": "Jun 22, 11:47 AM",
+      "w": 1500,
+      "h": 2000,
+      "location": "The city walls, Piazza dei Miracoli, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2107.jpg",
+      "type": "photo",
+      "title": "Mom, the tower and the cathedral",
+      "description": "Anitha on the lawn with the Leaning Tower and the cathedral behind her.",
+      "chapter": "fp5",
+      "time": "Jun 22, 11:59 AM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Piazza dei Miracoli, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2108.jpg",
+      "type": "photo",
+      "title": "Dad and the tower",
+      "description": "Subhash under the Leaning Tower in the bright noon sun.",
+      "chapter": "fp5",
+      "time": "Jun 22, 12:00 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Piazza dei Miracoli, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2109.jpg",
+      "type": "photo",
+      "title": "Two of a kind",
+      "description": "Subhash in front of the tower and the cathedral.",
+      "chapter": "fp5",
+      "time": "Jun 22, 12:04 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Piazza dei Miracoli, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2110.jpg",
+      "type": "photo",
+      "title": "Mom and Dad in Pisa",
+      "description": "Anitha and Subhash in front of the Leaning Tower and the cathedral.",
+      "chapter": "fp5",
+      "time": "Jun 22, 12:06 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Piazza dei Miracoli, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2111.jpg",
+      "type": "photo",
+      "title": "Lazing on the lawn",
+      "description": "Anitha and Vishnu lying on the grass of the Field of Miracles.",
+      "chapter": "fp5",
+      "time": "Jun 22, 12:16 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Piazza dei Miracoli, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2112.jpg",
+      "type": "photo",
+      "title": "Vishnu on the lawn",
+      "description": "Vishnu with his backpack on the lawn beside the cathedral.",
+      "chapter": "fp5",
+      "time": "Jun 22, 12:33 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Piazza dei Miracoli, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2113.jpg",
+      "type": "photo",
+      "title": "Mom and Vishnu at the Baptistery",
+      "description": "Anitha and Vishnu in front of the round Baptistery.",
+      "chapter": "fp5",
+      "time": "Jun 22, 12:57 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "The Baptistery, Piazza dei Miracoli, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2114.jpg",
+      "type": "photo",
+      "title": "The Baptistery",
+      "description": "The Baptistery, the largest in Italy, with the cathedral and tower lined up behind it.",
+      "chapter": "fp5",
+      "time": "Jun 22, 1:01 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Piazza dei Miracoli, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2115.jpg",
+      "type": "photo",
+      "title": "Through the gate",
+      "description": "The Baptistery framed by the Porta Santa Maria, Dad walking in on the right.",
+      "chapter": "fp5",
+      "time": "Jun 22, 1:02 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Piazza dei Miracoli, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2116.jpg",
+      "type": "photo",
+      "title": "Vishnu on Via Santa Maria",
+      "description": "Vishnu on the busy street leading down from the tower towards the river.",
+      "chapter": "fp6",
+      "time": "Jun 22, 1:22 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Via Santa Maria, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2117.jpg",
+      "type": "photo",
+      "title": "Dad on a bike",
+      "description": "Subhash tries out a shared bike in Piazza Carrara.",
+      "chapter": "fp6",
+      "time": "Jun 22, 1:41 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Piazza Carrara, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2118.jpg",
+      "type": "photo",
+      "title": "Under Ferdinando I",
+      "description": "Vishnu and Dad resting at the foot of Pietro Francavilla's statue of Grand Duke Ferdinando I de' Medici.",
+      "chapter": "fp6",
+      "time": "Jun 22, 1:42 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Piazza Carrara, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2119.jpg",
+      "type": "photo",
+      "title": "Mom on the Lungarno",
+      "description": "Anitha in her sun hat on the river wall, the Arno and the bridges behind her.",
+      "chapter": "fp6",
+      "time": "Jun 22, 1:46 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Lungarno Pacinotti, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2120.jpg",
+      "type": "photo",
+      "title": "Dad on the river wall",
+      "description": "Subhash leaning on the brick parapet of the Lungarno.",
+      "chapter": "fp6",
+      "time": "Jun 22, 1:47 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Lungarno Pacinotti, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2121.jpg",
+      "type": "photo",
+      "title": "Siesta on the parapet",
+      "description": "Dad stretched out on the river wall under a big sky.",
+      "chapter": "fp6",
+      "time": "Jun 22, 1:47 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Lungarno Pacinotti, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2122.jpg",
+      "type": "photo",
+      "title": "Dad and the Vespa",
+      "description": "Subhash with a white Vespa against a graffitied wall.",
+      "chapter": "fp6",
+      "time": "Jun 22, 1:50 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Vicolo del Tidi, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2123.jpg",
+      "type": "photo",
+      "title": "Pesto pasta",
+      "description": "A plate of pasta with pistachio pesto and burrata for lunch.",
+      "chapter": "fp6",
+      "time": "Jun 22, 2:24 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2124.jpg",
+      "type": "photo",
+      "title": "Penne for two",
+      "description": "Creamy penne with cheese: our lunch in Pisa.",
+      "chapter": "fp6",
+      "time": "Jun 22, 2:24 PM",
+      "w": 1500,
+      "h": 2000,
+      "location": "Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2125.jpg",
+      "type": "photo",
+      "title": "Under the arcades",
+      "description": "Subhash under the old arcades near Piazza delle Vettovaglie.",
+      "chapter": "fp6",
+      "time": "Jun 22, 3:25 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Via Domenico Cavalca, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2126.jpg",
+      "type": "photo",
+      "title": "Corso Italia",
+      "description": "Pisa's pedestrian shopping street on the south bank of the Arno.",
+      "chapter": "fp6",
+      "time": "Jun 22, 4:09 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Corso Italia, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2127.jpg",
+      "type": "photo",
+      "title": "From Ponte di Mezzo",
+      "description": "The Arno curving away from Ponte di Mezzo, the bridge of the Gioco del Ponte.",
+      "chapter": "fp6",
+      "time": "Jun 22, 5:20 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Ponte di Mezzo, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2128.jpg",
+      "type": "photo",
+      "title": "Dad and Galileo",
+      "description": "Subhash leaning on the pedestal of the bronze Galileo in Largo Ciro Menotti.",
+      "chapter": "fp6",
+      "time": "Jun 22, 5:25 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Largo Ciro Menotti, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2129.jpg",
+      "type": "photo",
+      "title": "Palazzo della Carovana",
+      "description": "Vasari's sgraffito-covered palace in Piazza dei Cavalieri, now the Scuola Normale.",
+      "chapter": "fp6",
+      "time": "Jun 22, 5:31 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Piazza dei Cavalieri, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2130.jpg",
+      "type": "photo",
+      "title": "Vittorio Emanuele II",
+      "description": "The bronze king in the square outside Pisa Centrale.",
+      "chapter": "fp6",
+      "time": "Jun 22, 6:05 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Piazza Vittorio Emanuele II, Pisa, Italy"
+    },
+    {
+      "file": "images/photo-2131.jpg",
+      "type": "photo",
+      "title": "Mom on the monument steps",
+      "description": "Anitha taking a rest on the steps of the monument before the train home.",
+      "chapter": "fp6",
+      "time": "Jun 22, 6:05 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Piazza Vittorio Emanuele II, Pisa, Italy"
     }
   ]
 }

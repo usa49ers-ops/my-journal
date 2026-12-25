@@ -172,6 +172,14 @@
     lattice: '<path d="M12 2L7 22M12 2l5 20M8.5 15h7M10 9h4M7.5 19l9-4M16.5 19l-9-4M10.5 5h3"/>',
     anchor: '<circle cx="12" cy="5" r="2.5"/><path d="M12 7.5V21M7 11h10M4 14c0 4 4 7 8 7s8-3 8-7M4 14l-1.5 2M4 14l2 1.5M20 14l1.5 2M20 14l-2 1.5"/>',
     umbrella: '<path d="M2 12a10 10 0 0 1 20 0z"/><path d="M12 12v7a2 2 0 0 0 4 0M12 2v1"/>',
+    vase: '<path d="M9 3h6M10 3c0 3-4 5-4 10a6 6 0 0 0 12 0c0-5-4-7-4-10"/><path d="M6.5 12h11M8 16.5c2 1 6 1 8 0"/>',
+    cat: '<path d="M5 21v-9L4 4l4.5 4h7L20 4l-1 8v9z"/><path d="M9.5 13.5h.01M14.5 13.5h.01M11 17l1 .8 1-.8"/>',
+    vaporetto: '<path d="M2 16h20l-2.5 4h-15z"/><path d="M5 16v-5h12l2.5 5M8 11V8h6v3M7.5 13.5h2M11 13.5h2M14.5 13.5h1.5"/>',
+    sunset: '<path d="M2 18h20M6 21.5h12M7 15a5 5 0 0 1 10 0"/><path d="M12 4v3M4.6 7.6l2.1 2.1M19.4 7.6l-2.1 2.1"/>',
+    chisel: '<path d="M14 3l7 7-3 3-7-7z"/><path d="M11 6L4 17l3 3 11-7"/><path d="M3 21l2-2"/>',
+    ball: '<circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 4.5h-5L8 10z"/><path d="M12 7V3M16 10l4-1M14.5 14.5l2.5 3.5M9.5 14.5L7 18M8 10L4 9"/>',
+    hand: '<path d="M2 13h7l9-4a1.6 1.6 0 0 1 1 3l-5 2"/><path d="M9 13l3 1.5h5M10 16h6M11 18.5h4"/><path d="M2 17h6"/>',
+    tower: '<path d="M8 21l2.5-17h5L13 21z" transform="rotate(5 12 12)"/><path d="M8.6 17h5.2M9.2 13h5.2M9.8 9h5.2" transform="rotate(5 12 12)"/><path d="M4 21.5h16"/>',
     clog: '<path d="M3 15c0-3 2-4 5-4h3l2-4c1-2 3-2 4-1 2 1 4 3 4 6v3c0 2-1 3-3 3H7c-2 0-4-1-4-3z"/><path d="M11 11c0 2 2 3 4 3"/>',
     family: '<circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="12" cy="4.5" r="2"/><path d="M4 21v-6l-1-1 1-4h4l1 4-1 1v6M16 21v-5h-2l2-6h4l2 6h-2v5M10 21v-7l-1-1 1-4h4l1 4-1 1v7"/>',
     pin: '<path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/>',
@@ -215,7 +223,7 @@
     const homeM = sec.home && K.order.find(m => src(m.file) === src(sec.home));
     const id = decodeURIComponent(location.hash.slice(1));
     const cur = st.find(c => c.id === id), i = st.indexOf(cur);
-    document.body.dataset.theme = (cur && cur.theme) || ""; // e.g. "beatles" (Liverpool), "berlin", "forest" (Saxon Switzerland), "dresden", "prague", "vienna", "budapest", "soundofmusic", "swisscheese" (Switzerland), "swissknife" (Lucerne), "swissalps" (GoldenPass Express), "yashchopra" (Interlaken), "parisromance" (Paris), "parislove" (Paris, city of love); amersfoort.html: "sunflowers" (Amersfoort), "goldenage" (Amsterdam, Rijksmuseum), "starrynight" (Van Gogh Museum), "destijl" (Mondriaan House), "waterloo" (Waterloo battlefield), "windmill" (Zaanse Schans); italy.html: "familywalk" (Vishnu with Mom and Dad), "venicenight" (Venice at night)
+    document.body.dataset.theme = (cur && cur.theme) || ""; // e.g. "beatles" (Liverpool), "berlin", "forest" (Saxon Switzerland), "dresden", "prague", "vienna", "budapest", "soundofmusic", "swisscheese" (Switzerland), "swissknife" (Lucerne), "swissalps" (GoldenPass Express), "yashchopra" (Interlaken), "parisromance" (Paris), "parislove" (Paris, city of love); amersfoort.html: "sunflowers" (Amersfoort), "goldenage" (Amsterdam, Rijksmuseum), "starrynight" (Van Gogh Museum), "destijl" (Mondriaan House), "waterloo" (Waterloo battlefield), "windmill" (Zaanse Schans); italy.html: "familywalk" (Vishnu with Mom and Dad), "venicenight" (Venice at night), "lagoon" (Venice by day: lagoon, paline and the family in a gondola), "michelangelo" (Florence and Pisa: Sistine fresco sky, Florence and Pisa skyline, a Prisoner emerging from marble)
     const itemsOf = c => c.items.filter(m => m !== homeM);
     const short = c => c.title.split(":")[0];
     const thumb = c => { const m = (c.cover && K.order.find(x => x.file === c.cover || x.file.endsWith("/" + c.cover))) || itemsOf(c).find(x => x.type === "photo") || itemsOf(c)[0];
