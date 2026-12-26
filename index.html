@@ -316,11 +316,19 @@
     const hit = eventAt(ev.target); if (!hit) return;
     const e = events.find(x => x.id === hit.id); if (!e || !e.page) return;
     ev.preventDefault();
-    const secs = saved.secs || 4, dir = saved.dir || "newer";
+    const secs = saved.secs || 4; let dir = "newer"; // always starts on Forward
+    // the neighbouring events in date order, for the "then on to …" hint
+    const d0 = x => (x.date_range && x.date_range.start) || "";
+    const chron = events.filter(x => x.page).sort((a, b) => d0(a).localeCompare(d0(b)) || a.id.localeCompare(b.id));
+    const ci = chron.indexOf(e);
+    const hint = d => { const n = chron[d === "newer" ? ci + 1 : ci - 1];
+      return n ? `Then on to ${esc(d0(n).slice(0, 4))} · ${esc(n.name)}${d === "newer" ? " and onwards" : " and earlier"}`
+               : `Then back to the start of the journal`; };
     menu.innerHTML = `<p class="ctx-h">${esc(e.name)}<small>${esc(formatRange(e.date_range))}</small></p>
       <button class="ctx-go" role="menuitem">▶ Scroll through</button>
       <label class="ctx-row"><span>Seconds per screen</span><input type="number" class="ctx-s" min="1" max="60" step="1" value="${secs}"></label>
-      <label class="ctx-row"><span>Then continue to</span><select class="ctx-d"><option value="newer"${dir === "newer" ? " selected" : ""}>newer events</option><option value="older"${dir === "older" ? " selected" : ""}>earlier events</option></select></label>
+      <div class="ctx-dir" role="radiogroup" aria-label="Direction"><button type="button" role="radio" data-d="newer">Forward →</button><button type="button" role="radio" data-d="older">← Backward</button></div>
+      <p class="ctx-hint"></p>
       <hr><button role="menuitem" class="ctx-open">Open event</button>
       <button role="menuitem" class="ctx-show">Show in the journal</button>`;
     menu.hidden = false;
@@ -328,8 +336,13 @@
     menu.style.left = Math.max(8, Math.min(ev.clientX, innerWidth - r.width - 8)) + "px";
     menu.style.top = Math.max(8, Math.min(ev.clientY, innerHeight - r.height - 8)) + "px";
     menu.querySelector(".ctx-go").focus();
+    const setDir = d => { dir = d;
+      menu.querySelectorAll(".ctx-dir button").forEach(b => { const on = b.dataset.d === d; b.classList.toggle("on", on); b.setAttribute("aria-checked", on); });
+      menu.querySelector(".ctx-hint").innerHTML = hint(d); };
+    menu.querySelectorAll(".ctx-dir button").forEach(b => b.onclick = () => setDir(b.dataset.d));
+    setDir(dir);
     const read = () => {
-      const s = Math.max(1, Math.min(60, parseFloat(menu.querySelector(".ctx-s").value) || 4)), d = menu.querySelector(".ctx-d").value;
+      const s = Math.max(1, Math.min(60, parseFloat(menu.querySelector(".ctx-s").value) || 4)), d = dir;
       saved = { secs: s, dir: d }; try { localStorage.setItem("journal.autoscroll", JSON.stringify(saved)); } catch (x) {}
       return saved;
     };

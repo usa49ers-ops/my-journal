@@ -126,6 +126,10 @@ select.search { appearance: none; background-image: linear-gradient(45deg, trans
 .ctx-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 4px 8px; color: var(--muted); font-size: 13px; }
 .ctx-row input, .ctx-row select { font: inherit; color: var(--ink); border: 1px solid rgba(42, 36, 32, .2); border-radius: 6px; padding: 4px 6px; background: #fff; }
 .ctx-row input { width: 56px; text-align: center; }
+.ctx-dir { display: flex; gap: 4px; margin: 4px 8px 2px; padding: 3px; border-radius: 9px; background: rgba(42, 36, 32, .07); }
+.ctx .ctx-dir button { flex: 1; text-align: center; padding: 6px 4px; font-size: 13px; color: var(--muted); border-radius: 7px; }
+.ctx .ctx-dir button.on { background: #fff; color: var(--ink); font-weight: 600; box-shadow: 0 1px 3px rgba(42, 36, 32, .18); }
+.ctx-hint { margin: 2px 8px 4px; font-size: 12px; line-height: 1.35; color: var(--muted); }
 .ctx hr { border: 0; border-top: 1px solid rgba(42, 36, 32, .1); margin: 6px 0; }
 
 /* ---------- posts ---------- */

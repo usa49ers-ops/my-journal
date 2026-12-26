@@ -152,7 +152,7 @@
         <button class="sl" aria-label="Slower" title="Slower (−)">−</button>
         <input class="sp" type="number" min="1" max="60" step="1" aria-label="Seconds per screen">
         <button class="fa" aria-label="Faster" title="Faster (+)">+</button><span class="s">s / screen</span></div>
-      <div class="r hide"><label class="s" for="d">Then</label><select id="d" class="dr"><option value="newer">newer events ↑</option><option value="older">earlier events ↓</option></select>
+      <div class="r hide"><label class="s" for="d">Direction</label><select id="d" class="dr"><option value="newer">Forward → (later years)</option><option value="older">← Backward (earlier years)</option></select>
         <button class="nx" title="Skip ahead (N)">Skip ⏭</button><button class="x" title="Stop scrolling (Esc)">Stop ✕</button></div>
     </div><div class="toast" role="status" aria-live="polite"></div>`;
     document.body.appendChild(host);
