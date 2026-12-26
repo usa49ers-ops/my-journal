@@ -1,0 +1,700 @@
+{
+  "name": "Amar's Engagement",
+  "description": "Amar's Nischaya Tamboola at Nandalike in January 1996: a car full of friends from Mangalore, jasmine and rings, a walk round the village, a day on the beach and cricket at Thannirbhavi on the way back.",
+  "story": "On 26 January 1996 we set off from Mangalore to Nandalike for Amar's engagement, with Amar's friends from Widia and our own friends. Premi and Sheela joined us.\n\nThe engagement was in front of a navy-blue backdrop hung with strings of jasmine and red hibiscus. Amar put the ring on his bride-to-be's finger, and we all lined up with our gifts.\n\nAccording to Amar's dad, I made those girls stand in a line for a picture.\n\nAfterwards we wandered around Nandalike, spent time on the beach, and on our way back we played cricket near Thannirbhavi beach with Ranga and friends, staying on to watch the sunset.",
+  "location": "Nandalike, Karkala taluk, Udupi district, Karnataka, India",
+  "date_start": "1996-01-26",
+  "date_end": "1996-01-26",
+  "type": "Celebration",
+  "categories": [
+    "Celebration",
+    "Friends",
+    "Throwback"
+  ],
+  "tags": [
+    "amar",
+    "engagement",
+    "nischaya tamboola",
+    "nandalike",
+    "karkala",
+    "udupi",
+    "mangalore",
+    "thannirbhavi",
+    "beach",
+    "cricket",
+    "widia",
+    "premi",
+    "sheela",
+    "ranga",
+    "hosa belaku",
+    "1990s",
+    "old photos"
+  ],
+  "cover": "images/photo-06.jpg",
+  "cover_focus": "50% 30%",
+  "hero": "images/photo-07.jpg",
+  "page": "index.html",
+  "closing": "Hosa belaku: a new light, and a new beginning for Amar.",
+  "chapters": [
+    {
+      "id": "road",
+      "title": "The Road to Nandalike",
+      "time": "Setting out",
+      "text": "A car full of friends: Amar's friends from Widia and our own gang, down the ghat roads to the coast, then from Mangalore up into the green Tulu country to Nandalike.",
+      "guests": {
+        "heading": "Who came along",
+        "items": [
+          {
+            "n": "Amar",
+            "s": "the groom"
+          },
+          {
+            "n": "Amar's dad",
+            "s": "who still tells the story of the line-up"
+          },
+          {
+            "n": "Amar's friends from Widia",
+            "s": "his colleagues"
+          },
+          {
+            "n": "Our friends",
+            "s": "the gang"
+          },
+          {
+            "n": "Premi and Sheela",
+            "s": "who joined us"
+          },
+          {
+            "n": "Ranga and friends",
+            "s": "our cricket opponents at Thannirbhavi"
+          }
+        ]
+      },
+      "cartoon": {
+        "heading": "\"Line up, please!\"",
+        "bubble": "In a line, please!",
+        "alt": "A cartoon of Subhash with a camera, asking five girls to stand in a line for a picture",
+        "text": "According to Amar's dad, Subhash made those girls stand in a line for a picture. A cartoon drawn for this page."
+      },
+      "stickers": [
+        {
+          "i": "car",
+          "t": "Road trip",
+          "s": "Mangalore to Nandalike"
+        },
+        {
+          "i": "leaf",
+          "t": "Tulu Nadu",
+          "s": "the land of Tulu"
+        },
+        {
+          "i": "coconut",
+          "t": "Coconut country",
+          "s": "palms all the way"
+        },
+        {
+          "i": "camera",
+          "t": "Film camera",
+          "s": "36 shots a roll"
+        }
+      ],
+      "guides": [
+        {
+          "tag": "Mangalore and the coast",
+          "title": "Mangalore and Tulu Nadu",
+          "known_for": "The port city of coastal Karnataka, gateway to Tulu Nadu, the green coconut and areca country between the Western Ghats and the Arabian Sea, where people speak Tulu as well as Kannada and Konkani.",
+          "facts": [
+            "The red Mangalore tiles that roof houses all over South India were first made here in 1860 by the Basel Mission, from the local clay.",
+            "Tulu has its own old script and a rich oral tradition of folk epics, the paddanas, sung in the fields.",
+            "The famous coastal food includes neer dosa, kori rotti, fish curries with coconut, and Mangalore buns: sweet, fluffy fried puris made with banana."
+          ],
+          "try": "Neer dosa: paper-thin 'water dosa' made from rice batter, with chicken curry or coconut chutney.",
+          "web": {
+            "img": "web/w_tiles.jpg",
+            "label": "Mangalore tiles on a roof",
+            "license": "CC BY-SA 4.0",
+            "credit": "SnapMeUp",
+            "source": "https://commons.wikimedia.org/wiki/File:Mangalore_tiles_closeup_view.jpg",
+            "wiki": "https://en.wikipedia.org/wiki/Mangalore_tiles"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nischaya",
+      "title": "The Nischaya Tamboola",
+      "time": "Friday, 26 January 1996",
+      "text": "The engagement itself, in front of a navy-blue backdrop hung with strings of jasmine and red hibiscus. Amar's bride-to-be wore a pink silk saree with jasmine in her hair; Amar put the ring on her finger, and the friends came up with their gifts.",
+      "stickers": [
+        {
+          "i": "ring",
+          "t": "The ring",
+          "s": "26 January 1996"
+        },
+        {
+          "i": "leaf",
+          "t": "Tamboola",
+          "s": "betel leaves and areca nut"
+        },
+        {
+          "i": "jasmine",
+          "t": "Mallige",
+          "s": "jasmine strings"
+        },
+        {
+          "i": "kalasha",
+          "t": "Shubha",
+          "s": "an auspicious start"
+        },
+        {
+          "i": "reel",
+          "t": "Hosa Belaku",
+          "s": "New Light, 1982"
+        },
+        {
+          "i": "tickets",
+          "t": "Republic Day",
+          "s": "a holiday wedding party"
+        }
+      ],
+      "guides": [
+        {
+          "tag": "The occasion",
+          "title": "Nischaya Tamboola: a Karnataka engagement",
+          "known_for": "The engagement ceremony, where the families of the bride and groom formally agree to the marriage, after the horoscopes have been matched.",
+          "facts": [
+            "Tamboola means betel leaves and areca nut. The families exchange them, with coconut, fruit and flowers, as a sign that the promise is made.",
+            "The wedding date is usually fixed at the engagement, and the couple often exchange rings too.",
+            "Jasmine, mallige in Kannada, is everywhere at a coastal Karnataka celebration: in the bride's hair and strung across the stage, as on Amar's backdrop."
+          ],
+          "try": "Holige (obbattu): sweet flatbread stuffed with jaggery and lentils, a must at any Kannada celebration.",
+          "web": {
+            "img": "web/w_betel.jpg",
+            "label": "A betel vine climbing an areca palm, the two halves of the tamboola",
+            "license": "CC BY-SA 4.0",
+            "credit": "Adsarmah",
+            "source": "https://commons.wikimedia.org/wiki/File:Betel_on_arecanut_tree.jpg",
+            "wiki": "https://en.wikipedia.org/wiki/Betel"
+          }
+        }
+      ],
+      "film": {
+        "kind": "Kannada cinema",
+        "title": "Hosa Belaku",
+        "english": "New Light",
+        "year": 1982,
+        "meta": "Directed by Dorai–Bhagavan · Rajkumar, Saritha · Music by M. Ranga Rao · From Vani's novel",
+        "text": [
+          "Ravi, who works in Delhi, visits his sister's family in Mysore and falls in love with Vatsala, a young woman mistreated by her stepmother. His sister schemes to marry him to her own daughter instead, and Vatsala is pushed into rejecting him. After Ravi is blinded in an accident, the scheming daughter turns him down, and Vatsala is pressed into an arranged marriage, before the story finds its happy ending.",
+          "It ran for 26 weeks, and its songs are still loved. Rajkumar won the Karnataka State Award for Best Actor, and Saritha the Filmfare Award for Best Actress in Kannada. The young boy Puttu is played by 'Master Lohith', later the star Puneeth Rajkumar.",
+          "A good film for an engagement: hosa belaku means 'new light', a new beginning."
+        ],
+        "songs": [
+          "Hosa Belaku",
+          "Ravi Neenu Aagasadinda",
+          "Theredide Mane (words by Kuvempu)",
+          "Kanneera Dhaare",
+          "Cheluveye Ninna Nodalu"
+        ],
+        "note": "Story told in our own words; no film stills or posters are used.",
+        "source": "https://en.wikipedia.org/wiki/Hosa_Belaku"
+      },
+      "news": {
+        "heading": "The Journal Gazette",
+        "date": "Friday, 26 January 1996",
+        "items": [
+          {
+            "place": "New Delhi",
+            "head": "Brazil's President at the Republic Day parade",
+            "text": "President Fernando Henrique Cardoso of Brazil was the chief guest as India marked its 47th Republic Day, the holiday on which we drove to Nandalike.",
+            "source": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/List_of_chief_guests_at_the_Delhi_Republic_Day_parade"
+          },
+          {
+            "place": "Calcutta, Bangalore and beyond",
+            "head": "World Cup fever",
+            "text": "Less than three weeks to go before the Wills World Cup, shared by India, Pakistan and Sri Lanka. The opening ceremony was in Calcutta on 11 February, and Bangalore hosted the India–Pakistan quarter-final on 9 March. Sri Lanka won it.",
+            "source": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/1996_Cricket_World_Cup"
+          },
+          {
+            "place": "New Delhi",
+            "head": "The hawala storm",
+            "text": "That January the CBI charged L. K. Advani and other leaders in the hawala case, and Advani resigned from the Lok Sabha, promising not to stand again until cleared. He was later cleared.",
+            "source": "Business Standard",
+            "url": "https://www.business-standard.com/article/economy-policy/bjp-awaits-advani-fate-in-hawala-case-196082401083_1.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "village",
+      "title": "Around Nandalike",
+      "time": "After the ceremony",
+      "text": "After the ceremony we wandered around: verandas and garden lawns, a walk through the palms, an old house with long swords hanging from its rafters, and a carved wooden hall where the whole gang sat down for a group photo.",
+      "stickers": [
+        {
+          "i": "quill",
+          "t": "Muddana",
+          "s": "born here, 1870"
+        },
+        {
+          "i": "sword",
+          "t": "Swords on the beams",
+          "s": "an old tiled house"
+        },
+        {
+          "i": "leaf",
+          "t": "Areca and coconut",
+          "s": "the village gardens"
+        },
+        {
+          "i": "camera",
+          "t": "Group photo",
+          "s": "everyone in"
+        }
+      ],
+      "guides": [
+        {
+          "tag": "Nandalike",
+          "title": "Nandalike, Karkala taluk",
+          "known_for": "A quiet village of paddy fields and areca gardens, about 15 km from Karkala, famous as the birthplace of the Kannada poet Muddana and for its old Mahalingeshwara temple.",
+          "facts": [
+            "The poet Muddana, Nandalike Lakshminarayanappa, was born here on 24 January 1870, two days short of 126 years before our visit. He wrote Yakshagana plays and the Ramashwamedham, and died at only 31.",
+            "In one of his most-loved pieces his wife Manorame asks him for romantic stories instead of old epics, a good poem for an engagement. India Post put him on a stamp in 2017.",
+            "Local tradition says the village is named after a king, Nanda. Its Mahalingeshwara temple, credited to the saint Vadiraja, holds its big festival, the aayana, in March or April.",
+            "The spirits Abbaga and Daraga are said to have made Nandalike their home even before the temple was built."
+          ],
+          "try": "Kori rotti: crisp rice wafers soaked in a spicy coconut chicken curry, the great dish of Tulu Nadu.",
+          "web": {
+            "img": "web/w_muddana_hall.jpg",
+            "label": "Muddana Smaraka Bhavana, the poet's memorial hall in Nandalike",
+            "license": "CC BY-SA 4.0",
+            "credit": "Shashankthm4823",
+            "source": "https://commons.wikimedia.org/wiki/File:Muddana_Smaraka_Bhavana,_Nandalike.jpg",
+            "wiki": "https://en.wikipedia.org/wiki/Muddana"
+          }
+        },
+        {
+          "tag": "Karkala",
+          "title": "Karkala, the nearby town",
+          "known_for": "The taluk town, known for its Jain monuments, above all the giant statue of Bahubali (Gommateshwara) on a granite hill.",
+          "facts": [
+            "The statue of Bahubali, carved from one block of granite, is about 13 metres (42 feet) tall and was set up in 1432.",
+            "Karkala was the seat of the Jain Bhairarasa rulers, who also built the four-faced Chaturmukha Basadi on a nearby hill.",
+            "The region is a home of Yakshagana, the all-night dance-drama of the coast, for which Muddana wrote plays."
+          ],
+          "try": "Mangalore buns: sweet, puffy fried puris made with ripe banana, best with coffee.",
+          "web": {
+            "img": "web/w_karkala.jpg",
+            "label": "The Gommateshwara statue at Karkala",
+            "license": "CC BY-SA 4.0",
+            "credit": "Vikramkkl",
+            "source": "https://commons.wikimedia.org/wiki/File:Gommateshwara_statue_at_Karkala.jpg",
+            "wiki": "https://en.wikipedia.org/wiki/Karkala"
+          }
+        }
+      ],
+      "prints": {
+        "heading": "The poet and the play",
+        "items": [
+          {
+            "img": "web/w_stamp.jpg",
+            "label": "Kavi Muddana, 2017",
+            "text": "India Post's stamp for the poet from Nandalike.",
+            "credit": "India Post, Government of India",
+            "license": "GODL-India",
+            "source": "https://commons.wikimedia.org/wiki/File:Muddana_2017_stamp_of_India.jpg"
+          },
+          {
+            "img": "web/w_yaksha.jpg",
+            "label": "Yakshagana in South Canara",
+            "text": "A Yakshagana performer in full costume and crown. Muddana's plays are still performed on these stages.",
+            "credit": "Vandana bhat kaustubha",
+            "license": "CC BY-SA 4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Yakshagana_in_South_Canara,_Karnataka_(2022)_14.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "id": "beach",
+      "title": "By the Sea",
+      "time": "A day on the coast",
+      "text": "Then the sea: a long, empty beach in bright sunshine, where we posed in fours, borrowed the bright cap, danced, and finally lined everyone up for one big picture.",
+      "stickers": [
+        {
+          "i": "wave",
+          "t": "Arabian Sea",
+          "s": "the Karavali coast"
+        },
+        {
+          "i": "sun",
+          "t": "Midday sun",
+          "s": "no sunscreen in 1996"
+        },
+        {
+          "i": "camera",
+          "t": "Line up!",
+          "s": "one more picture"
+        }
+      ],
+      "prints": {
+        "heading": "A coastal snack",
+        "items": [
+          {
+            "img": "web/w_buns.jpg",
+            "label": "Mangalore buns",
+            "text": "Sweet, puffy banana puris, the teatime snack of the Udupi and Mangalore coast.",
+            "credit": "Sohom Datta",
+            "license": "CC0",
+            "source": "https://commons.wikimedia.org/wiki/File:Mangalore_buns_in_Udupi.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cricket",
+      "title": "Cricket at Thannirbhavi",
+      "time": "On the way back",
+      "text": "On our way back we stopped near Thannirbhavi beach and played cricket on the sand with Ranga and his friends, then stayed to watch the sun go down over the Arabian Sea.",
+      "stickers": [
+        {
+          "i": "bat",
+          "t": "Beach cricket",
+          "s": "with Ranga and friends"
+        },
+        {
+          "i": "sun",
+          "t": "Sunset",
+          "s": "over the Arabian Sea"
+        },
+        {
+          "i": "wave",
+          "t": "Thannirbhavi",
+          "s": "across the river from Mangalore"
+        }
+      ],
+      "guides": [
+        {
+          "tag": "Thannirbhavi",
+          "title": "Thannirbhavi beach, Mangalore",
+          "known_for": "A long, quiet beach on a strip of land between the Gurupura river and the sea, just north of Mangalore city.",
+          "facts": [
+            "You can reach it by road over the Kuloor bridge, or by a short ferry across the Gurupura river from Sultan Battery.",
+            "Sultan Battery, across the river, is a watchtower that Tipu Sultan is said to have built in 1784 to keep British warships out of the river.",
+            "In 1996 it was still mostly local fishermen and boys playing cricket on the sand, as we found."
+          ],
+          "try": "Goli baje: soft, fluffy fried dumplings of flour and curd, the Mangalore teatime snack.",
+          "web": {
+            "img": "web/w_beach.jpg",
+            "label": "Thannirbhavi beach",
+            "license": "CC0",
+            "credit": "Lpp3535",
+            "source": "https://commons.wikimedia.org/wiki/File:Tannirbhavi_Beach.jpg",
+            "wiki": "https://en.wikipedia.org/wiki/Tannirbhavi_Beach"
+          }
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "file": "images/photo-01.jpg",
+      "type": "photo",
+      "title": "On the ghat road",
+      "description": "Subhash leaning on the car at a bend of a forest road, on the drive down to the coast.",
+      "chapter": "road",
+      "time": "January 1996",
+      "w": 2000,
+      "h": 1359,
+      "location": "Western Ghats, Karnataka"
+    },
+    {
+      "file": "images/photo-02.jpg",
+      "type": "photo",
+      "title": "Over the hills",
+      "description": "Subhash with the forested hills of the Western Ghats rolling away behind him.",
+      "chapter": "road",
+      "time": "January 1996",
+      "w": 2000,
+      "h": 965,
+      "location": "Western Ghats, Karnataka"
+    },
+    {
+      "file": "images/photo-03.jpg",
+      "type": "photo",
+      "title": "Arriving",
+      "description": "The friends gather round the car on a red laterite lane among the trees, with Sheela among the group behind.",
+      "chapter": "road",
+      "time": "January 1996",
+      "w": 2000,
+      "h": 1385,
+      "location": "Nandalike, Karkala taluk, Udupi district, Karnataka"
+    },
+    {
+      "file": "images/photo-04.jpg",
+      "type": "photo",
+      "title": "Walking in",
+      "description": "Three of the friends walk in past a tiled-roof house, with an Ambassador and other cars parked under the coconut palms.",
+      "chapter": "road",
+      "time": "January 1996",
+      "w": 2000,
+      "h": 1365,
+      "location": "Nandalike, Karkala taluk, Udupi district, Karnataka"
+    },
+    {
+      "file": "images/photo-05.jpg",
+      "type": "photo",
+      "title": "The gang and the car",
+      "description": "The friends line up beside the car outside a white house, one sitting in the open door.",
+      "chapter": "road",
+      "time": "January 1996",
+      "w": 2000,
+      "h": 954,
+      "location": "Nandalike, Karkala taluk, Udupi district, Karnataka"
+    },
+    {
+      "file": "images/photo-06.jpg",
+      "type": "photo",
+      "title": "Before the rings",
+      "description": "Amar and his bride-to-be, in a pink silk saree with jasmine in her hair, in front of the jasmine-decked blue backdrop. Sheela, in a white salwar and pink stole, stands on the left and Subhash, in his striped waistcoat, on the right, both holding wrapped gifts.",
+      "chapter": "nischaya",
+      "time": "January 1996",
+      "w": 2000,
+      "h": 1396,
+      "location": "Nandalike, Karkala taluk, Udupi district, Karnataka"
+    },
+    {
+      "file": "images/photo-07.jpg",
+      "type": "photo",
+      "title": "The ring",
+      "description": "Amar slips the ring onto his fiancée's finger.",
+      "chapter": "nischaya",
+      "time": "January 1996",
+      "w": 2000,
+      "h": 1407,
+      "location": "Nandalike, Karkala taluk, Udupi district, Karnataka"
+    },
+    {
+      "file": "images/photo-08.jpg",
+      "type": "photo",
+      "title": "A gift for the couple",
+      "description": "Subhash hands a flower-wrapped gift to Amar and his fiancée.",
+      "chapter": "nischaya",
+      "time": "January 1996",
+      "w": 2000,
+      "h": 1414,
+      "location": "Nandalike, Karkala taluk, Udupi district, Karnataka"
+    },
+    {
+      "file": "images/photo-09.jpg",
+      "type": "photo",
+      "title": "A young guest",
+      "description": "A girl in a yellow and pink dress smiling by the blue-painted wooden window bars of the house.",
+      "chapter": "nischaya",
+      "time": "January 1996",
+      "w": 2000,
+      "h": 1402,
+      "location": "Nandalike, Karkala taluk, Udupi district, Karnataka"
+    },
+    {
+      "file": "images/photo-10.jpg",
+      "type": "photo",
+      "title": "The girls in a row",
+      "description": "Five young women in their best salwars sitting in a row against a blue wall.",
+      "chapter": "nischaya",
+      "time": "January 1996",
+      "w": 2000,
+      "h": 1405,
+      "location": "Nandalike, Karkala taluk, Udupi district, Karnataka"
+    },
+    {
+      "file": "images/photo-11.jpg",
+      "type": "photo",
+      "title": "Premi and Sheela",
+      "description": "Premi, in yellow with a red dupatta, and Sheela, in white with a pink starry stole, laughing, Sheela waving at the camera.",
+      "chapter": "nischaya",
+      "time": "January 1996",
+      "w": 2000,
+      "h": 1366,
+      "location": "Nandalike, Karkala taluk, Udupi district, Karnataka"
+    },
+    {
+      "file": "images/photo-12.jpg",
+      "type": "photo",
+      "title": "Subhash in a bright cap",
+      "description": "Subhash in a colourful Himachali-style cap and his striped waistcoat, beside a friend in front of a pale blue house among the coconut palms.",
+      "chapter": "village",
+      "time": "January 1996",
+      "w": 2000,
+      "h": 1393,
+      "location": "Nandalike, Karkala taluk, Udupi district, Karnataka"
+    },
+    {
+      "file": "images/photo-13.jpg",
+      "type": "photo",
+      "title": "On the veranda",
+      "description": "A friend in a striped T-shirt in front, with Subhash and another friend leaning on the veranda wall behind.",
+      "chapter": "village",
+      "time": "January 1996",
+      "w": 2000,
+      "h": 1362,
+      "location": "Nandalike, Karkala taluk, Udupi district, Karnataka"
+    },
+    {
+      "file": "images/photo-14.jpg",
+      "type": "photo",
+      "title": "Through the palms",
+      "description": "Two of the girls walking along a grassy bank among the coconut palms.",
+      "chapter": "village",
+      "time": "January 1996",
+      "w": 2000,
+      "h": 1387,
+      "location": "Nandalike, Karkala taluk, Udupi district, Karnataka"
+    },
+    {
+      "file": "images/photo-15.jpg",
+      "type": "photo",
+      "title": "A lazy afternoon",
+      "description": "A friend stretched out on a garden lawn, with red-leaved crotons all round.",
+      "chapter": "village",
+      "time": "January 1996",
+      "w": 2000,
+      "h": 1388,
+      "location": "Nandalike, Karkala taluk, Udupi district, Karnataka"
+    },
+    {
+      "file": "images/photo-16.jpg",
+      "type": "photo",
+      "title": "Swords from the rafters",
+      "description": "Under the tiled roof of an old house, the friends try out long curved swords that hang from the beams, Subhash on the right and a friend filming on a video camera.",
+      "chapter": "village",
+      "time": "January 1996",
+      "w": 2000,
+      "h": 1387,
+      "location": "Nandalike, Karkala taluk, Udupi district, Karnataka"
+    },
+    {
+      "file": "images/photo-17.jpg",
+      "type": "photo",
+      "title": "The carved hall",
+      "description": "The whole group sitting on the platform of a traditional hall with carved dark wooden pillars and red walls, with Premi on the far left and Sheela on the far right.",
+      "chapter": "village",
+      "time": "January 1996",
+      "w": 2000,
+      "h": 1365,
+      "location": "Nandalike, Karkala taluk, Udupi district, Karnataka"
+    },
+    {
+      "file": "images/photo-18.jpg",
+      "type": "photo",
+      "title": "Arm in arm",
+      "description": "Sheela, in sunglasses and her pink stole, and Premi, in yellow and red, with Subhash and two friends, one of them in the bright cap, under the trees.",
+      "chapter": "village",
+      "time": "January 1996",
+      "w": 2000,
+      "h": 1370,
+      "location": "Nandalike, Karkala taluk, Udupi district, Karnataka"
+    },
+    {
+      "file": "images/photo-19.jpg",
+      "type": "photo",
+      "title": "At the photo studio",
+      "description": "Subhash in the brightly painted lobby of a photo studio, with a cartoon mural on the wall.",
+      "chapter": "village",
+      "time": "January 1996",
+      "w": 2000,
+      "h": 1390,
+      "location": "Karnataka"
+    },
+    {
+      "file": "images/photo-20.jpg",
+      "type": "photo",
+      "title": "Four on the sand",
+      "description": "Subhash and three friends arm in arm on a long, empty beach, one of them in the bright cap, with Premi walking by in yellow and red behind them.",
+      "chapter": "beach",
+      "time": "January 1996",
+      "w": 2000,
+      "h": 1383,
+      "location": "The coast of Karnataka"
+    },
+    {
+      "file": "images/photo-21.jpg",
+      "type": "photo",
+      "title": "Strike a pose",
+      "description": "On the beach: a friend in sunglasses, Premi wearing the bright cap, a friend dancing behind and Subhash showing off his waistcoat.",
+      "chapter": "beach",
+      "time": "January 1996",
+      "w": 2000,
+      "h": 1385,
+      "location": "The coast of Karnataka"
+    },
+    {
+      "file": "images/photo-22.jpg",
+      "type": "photo",
+      "title": "Everyone in a line",
+      "description": "The whole party lined up on the beach with the sea behind, Sheela in sunglasses near the left and Premi in the bright cap near the right.",
+      "chapter": "beach",
+      "time": "January 1996",
+      "w": 2000,
+      "h": 917,
+      "location": "The coast of Karnataka"
+    },
+    {
+      "file": "images/photo-23.jpg",
+      "type": "photo",
+      "title": "Cricket on the sand",
+      "description": "The bowler runs in on a sandy ground near Thannirbhavi beach, under the coconut palms.",
+      "chapter": "cricket",
+      "time": "January 1996",
+      "w": 2000,
+      "h": 1361,
+      "location": "Near Thannirbhavi beach, Mangalore"
+    },
+    {
+      "file": "images/photo-24.jpg",
+      "type": "photo",
+      "title": "At the crease",
+      "description": "A batsman bends over his bat in front of the stumps, with the fielders waiting.",
+      "chapter": "cricket",
+      "time": "January 1996",
+      "w": 1351,
+      "h": 2000,
+      "location": "Near Thannirbhavi beach, Mangalore"
+    },
+    {
+      "file": "images/photo-25.jpg",
+      "type": "photo",
+      "title": "With Ranga and friends",
+      "description": "Both teams together after the match, with the bats and stumps in front.",
+      "chapter": "cricket",
+      "time": "January 1996",
+      "w": 2000,
+      "h": 1352,
+      "location": "Near Thannirbhavi beach, Mangalore"
+    },
+    {
+      "file": "images/photo-26.jpg",
+      "type": "photo",
+      "title": "Sunset at Thannirbhavi",
+      "description": "Seven of the friends on the beach as the sun goes down, Subhash standing on the left in a blue shirt.",
+      "chapter": "cricket",
+      "time": "January 1996",
+      "w": 2000,
+      "h": 1361,
+      "location": "Near Thannirbhavi beach, Mangalore"
+    },
+    {
+      "file": "images/photo-27.jpg",
+      "type": "photo",
+      "title": "The last light",
+      "description": "Two of the friends grinning into the camera, with the sun setting behind the palms.",
+      "chapter": "cricket",
+      "time": "January 1996",
+      "w": 2000,
+      "h": 1348,
+      "location": "Near Thannirbhavi beach, Mangalore"
+    }
+  ]
+}

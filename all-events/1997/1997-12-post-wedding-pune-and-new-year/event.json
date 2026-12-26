@@ -1,0 +1,910 @@
+{
+  "name": "Post Wedding, New Year Party and Pune Visit",
+  "description": "Just married in December 1997: welcomes and blessings, Dinesh uncle's home in Pune, two days in Mahabaleshwar and Panchgani, a best-couple prize at a Bangalore New Year's Eve party, and a drive up to Tirumala.",
+  "story": "We got married in December 1997, and after the wedding there was a round of dinners, gifts and blessings from family and friends.\n\nThen we left for Pune. We visited Dinesh uncle's place and met my childhood friend Rajesh and his wife, and we visited a few places around Pune, best of all the hill stations of Mahabaleshwar and Panchgani, with their red rocks, deep valleys and a night boat ride.\n\nFor New Year we came back to Bangalore. On New Year's Eve we went to a party with Amar, Rashmi and Raju. It was a fun party: Amar and Rashmi won prizes, and Anitha and I won the best couple prize.\n\nTwo days into 1998, friends drove us up the seven hills to Tirumala.",
+  "location": "Pune and Bangalore, India",
+  "date_start": "1997-12-05",
+  "date_end": "1998-01-02",
+  "type": "Celebration",
+  "categories": [
+    "Celebration",
+    "Travel",
+    "Friends",
+    "Throwback"
+  ],
+  "tags": [
+    "wedding",
+    "post wedding",
+    "honeymoon",
+    "pune",
+    "mahabaleshwar",
+    "panchgani",
+    "bangalore",
+    "new year",
+    "1998",
+    "best couple",
+    "tirumala",
+    "tirupati",
+    "amar",
+    "rashmi",
+    "raju",
+    "rajesh",
+    "dinesh uncle",
+    "kaushal",
+    "sheelu",
+    "veda",
+    "1990s",
+    "old photos"
+  ],
+  "cover": "images/photo-01.jpg",
+  "cover_focus": "50% 30%",
+  "hero": "images/photo-01.jpg",
+  "page": "index.html",
+  "closing": "Married a month, a trophy on the shelf, and a whole new year ahead.",
+  "chapters": [
+    {
+      "id": "married",
+      "title": "Just married",
+      "time": "December 1997",
+      "stamp": "'97 12",
+      "text": "We were married in December 1997. The first days were a blur of garlands, a balcony breakfast and a celebration dinner with Raju and friends, with bubbly and a brass ice bucket on the table.",
+      "stickers": [
+        {
+          "i": "rings",
+          "t": "Just married",
+          "s": "December 1997"
+        },
+        {
+          "i": "garland",
+          "t": "Haara",
+          "s": "rose and jasmine garlands"
+        },
+        {
+          "i": "bubbly",
+          "t": "Cheers!",
+          "s": "the first toast"
+        },
+        {
+          "i": "heart",
+          "t": "Mr & Mrs",
+          "s": "Subhash and Anitha"
+        }
+      ],
+      "guides": [
+        {
+          "tag": "The occasion",
+          "title": "The first weeks after a wedding",
+          "known_for": "In Karnataka, as across India, a wedding doesn't end on the day. Weeks of welcomes, blessings and visits to relatives follow, before the couple settle into their new life.",
+          "facts": [
+            "The bride is welcomed with aarati: a plate with a lamp, and water reddened with turmeric and kumkum, waved in circles to ward off the evil eye.",
+            "In many South Indian homes the bride steps into her new house for the first time by gently tipping over a measure of rice with her right foot, a wish for plenty.",
+            "Newlyweds are invited to meals by relatives in turn, and often come home with gifts, as Subhash did with his carved wooden figure.",
+            "The English word honeymoon is old: it was in print by the 1500s."
+          ],
+          "try": "Kesari bath and chiroti, the sweets of a Kannada wedding feast.",
+          "web": {
+            "img": "web/w_aarti.jpg",
+            "label": "An aarati plate with oil lamps and flowers",
+            "credit": "Pramal",
+            "license": "CC BY 2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:(1)_Aarti_Thali,_Prayer_Plate_India.jpg",
+            "wiki": "https://en.wikipedia.org/wiki/Aarti"
+          }
+        }
+      ],
+      "film": {
+        "title": "Dil To Pagal Hai",
+        "english": "The Heart Is Crazy",
+        "year": 1997,
+        "kind": "Now showing",
+        "meta": "Hindi · Yash Chopra · Shah Rukh Khan, Madhuri Dixit, Karisma Kapoor · released 31 October 1997",
+        "text": [
+          "The romance of our wedding season. Rahul, a dance-troupe director who doesn't believe in true love, is sure there's a girl out there made just for him. He finds her in Pooja, a dancer, while his best friend Nisha quietly loves him.",
+          "It was everywhere that winter: the songs on every cassette player and at every wedding sangeet. Karisma Kapoor won the National Film Award for Best Supporting Actress as Nisha, and the film won the award for Best Popular Film Providing Wholesome Entertainment."
+        ],
+        "songs": [
+          "Dil To Pagal Hai",
+          "Bholi Si Surat",
+          "Are Re Are",
+          "Koi Ladki Hai",
+          "Le Gayi"
+        ],
+        "note": "Told in words; no poster or film stills are copied here.",
+        "source": "https://en.wikipedia.org/wiki/Dil_To_Pagal_Hai"
+      }
+    },
+    {
+      "id": "welcome",
+      "title": "Gifts and blessings",
+      "time": "7–8 December 1997",
+      "stamp": "'97 12 7",
+      "text": "Family and friends gathered to welcome the newlyweds. There was a carved wooden figure for Subhash, a plate of offerings, and blessings from the elders for Anitha. Then came a few quiet days in a hotel room with a painting of dancers on the wall.",
+      "stickers": [
+        {
+          "i": "gift",
+          "t": "Udugore",
+          "s": "a wedding gift"
+        },
+        {
+          "i": "lamp",
+          "t": "Aarati",
+          "s": "a lamp for blessings"
+        },
+        {
+          "i": "laddu",
+          "t": "Sihi",
+          "s": "sweets for the bride"
+        }
+      ]
+    },
+    {
+      "id": "pune",
+      "title": "Dinesh uncle's home in Pune",
+      "time": "11 December 1997",
+      "stamp": "'97 12 11",
+      "text": "After the wedding we left for Pune. We visited Dinesh uncle's place and spent the evening on the cane sofa with Kaushal, Sheelu and little Veda, who stole the show.",
+      "stickers": [
+        {
+          "i": "train",
+          "t": "Deccan Queen",
+          "s": "Bombay–Pune since 1930"
+        },
+        {
+          "i": "rattle",
+          "t": "Little Veda",
+          "s": "the star of the visit"
+        },
+        {
+          "i": "chai",
+          "t": "Cutting chai",
+          "s": "Pune-style"
+        }
+      ],
+      "guides": [
+        {
+          "tag": "Pune",
+          "title": "Pune, the Queen of the Deccan",
+          "known_for": "The old seat of the Peshwas of the Maratha Empire, and later a city of colleges, cool Deccan evenings and army cantonments, often called the Oxford of the East.",
+          "facts": [
+            "Shaniwar Wada, the Peshwas' palace-fort, was completed in 1732. A great fire in 1828 burned most of it, leaving the massive walls and gates.",
+            "Mahatma Gandhi and Kasturba were held at the Aga Khan Palace from 1942 to 1944, and Kasturba died there.",
+            "The Deccan Queen, the first deluxe train of Indian Railways, has run between Bombay and Pune since 1930."
+          ],
+          "try": "Misal pav, fiery sprouted-bean curry with bread, and a box of crisp bakarwadi to take home.",
+          "web": {
+            "img": "web/w_pune.jpg",
+            "label": "The main gate of Shaniwar Wada, Pune",
+            "credit": "Jatin.mittal06",
+            "license": "CC BY-SA 3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Main_gate,_Shaniwar_Wada,_Pune.jpg",
+            "wiki": "https://en.wikipedia.org/wiki/Shaniwar_Wada"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hills",
+      "title": "Mahabaleshwar and Panchgani",
+      "time": "13–14 December 1997",
+      "stamp": "'97 12 14",
+      "text": "We visited a few places around Pune, and the best was the drive up the Sahyadri to Mahabaleshwar and Panchgani. There was dinner on a chilly evening with friends (most likely Rajesh, my childhood friend, and his wife), a night boat ride, and then a whole day of viewpoints, red rocks and denim.",
+      "stickers": [
+        {
+          "i": "berry",
+          "t": "Strawberries",
+          "s": "and cream"
+        },
+        {
+          "i": "boat",
+          "t": "Boat ride",
+          "s": "after dark"
+        },
+        {
+          "i": "peak",
+          "t": "1,350 m",
+          "s": "up in the Sahyadri"
+        },
+        {
+          "i": "camera",
+          "t": "Roll No. 2",
+          "s": "date-stamped '97 12 14"
+        }
+      ],
+      "guides": [
+        {
+          "tag": "Mahabaleshwar & Panchgani",
+          "title": "Mahabaleshwar and Panchgani",
+          "known_for": "Twin hill stations on the Sahyadri, about 120 km from Pune: cool air, deep valleys and viewpoints, and the strawberries of Maharashtra.",
+          "facts": [
+            "Mahabaleshwar was the summer capital of the Bombay Presidency under the British, after Sir John Malcolm set up a sanatorium there in 1828.",
+            "The Krishna River rises here. The old Panchganga temple honours five rivers said to spring from the hill.",
+            "Panchgani takes its name from the five hills around it. Its Table Land is a wide, flat volcanic plateau high above the Krishna valley.",
+            "Below Panchgani the Dhom dam holds back the Krishna; its lake fills the valley seen from the viewpoints."
+          ],
+          "try": "Fresh strawberries with cream, sold from carts all over Mahabaleshwar in winter.",
+          "web": {
+            "img": "web/w_straw.jpg",
+            "label": "Strawberries and cream, Mahabaleshwar",
+            "credit": "Rangan Datta Wiki",
+            "license": "CC BY-SA 4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Strawberry_Cream,_Mahabaleshwar_1.jpg",
+            "wiki": "https://en.wikipedia.org/wiki/Mahabaleshwar"
+          }
+        }
+      ],
+      "prints": {
+        "heading": "Panchgani",
+        "items": [
+          {
+            "img": "web/w_table.jpg",
+            "label": "Table Land, Panchgani",
+            "credit": "Rangan Datta Wiki",
+            "license": "CC BY-SA 4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Table_Land_2.jpg",
+            "text": "The wide flat top of Table Land, one of the sights near Panchgani."
+          }
+        ]
+      }
+    },
+    {
+      "id": "newyear",
+      "title": "New Year's Eve in Bangalore",
+      "time": "31 December 1997 – 1 January 1998",
+      "stamp": "'97 12 31",
+      "text": "For New Year we came back to Bangalore, and on New Year's Eve we went to a party with Amar, Rashmi and Raju. It was a fun party: Amar and Rashmi won prizes, and Anitha and I won the best couple prize.",
+      "stickers": [
+        {
+          "i": "trophy",
+          "t": "Best couple",
+          "s": "Anitha & Subhash"
+        },
+        {
+          "i": "hat",
+          "t": "Party hats",
+          "s": "on!"
+        },
+        {
+          "i": "fire",
+          "t": "Happy 1998",
+          "s": "midnight"
+        },
+        {
+          "i": "disco",
+          "t": "Disco lights",
+          "s": "till late"
+        }
+      ],
+      "cartoon": {
+        "heading": "And the best couple prize goes to…",
+        "bubble": "Best Couple 1998!",
+        "alt": "A cartoon: a compère hands a trophy to a newly married couple on a party stage, with friends cheering under a Happy New Year banner",
+        "text": "Our cartoon of the moment the compère called our names. Amar and Rashmi had already taken their prizes, and Raju cheered loudest. (Drawn for this page, not to scale, and not a likeness.)"
+      },
+      "news": {
+        "heading": "The Journal Times",
+        "date": "December 1997 – January 1998",
+        "items": [
+          {
+            "place": "New Delhi",
+            "head": "Lok Sabha dissolved",
+            "text": "President K. R. Narayanan dissolved the 11th Lok Sabha on 4 December 1997, after Congress withdrew support from the Gujral government. A general election was set for February 1998.",
+            "source": "Business Standard",
+            "url": "https://www.business-standard.com/article/specials/president-dissolves-11th-lok-sabha-197120501057_1.html"
+          },
+          {
+            "place": "Kyoto",
+            "head": "World agrees climate protocol",
+            "text": "On 11 December 1997, as we toured Pune, delegates in Kyoto adopted the Kyoto Protocol, the first treaty to set targets for cutting greenhouse gases.",
+            "source": "UNFCCC",
+            "url": "https://unfccc.int/kyoto_protocol"
+          },
+          {
+            "place": "Hollywood",
+            "head": "Titanic sets sail",
+            "text": "James Cameron's Titanic opened in the United States on 19 December 1997. It would become the highest-grossing film ever made at the time.",
+            "source": "AFI Catalog",
+            "url": "https://catalog.afi.com/Catalog/MovieDetails/55202"
+          },
+          {
+            "place": "Bombay",
+            "head": "Romance of the year",
+            "text": "Dil To Pagal Hai, released at the end of October, was still filling cinemas over New Year.",
+            "source": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Dil_To_Pagal_Hai"
+          }
+        ]
+      },
+      "guides": [
+        {
+          "tag": "Bangalore",
+          "title": "Bangalore, the Garden City",
+          "known_for": "The Garden City, and in the late 1990s fast becoming India's IT capital, with pubs and dance floors on Brigade Road and MG Road that filled up every New Year's Eve.",
+          "facts": [
+            "Kempe Gowda founded Bangalore in 1537, building a mud fort and marking the city's limits with towers.",
+            "The Vidhana Soudha, the seat of Karnataka's legislature, was finished in 1956 in granite, in a style called Neo-Dravidian.",
+            "The New Year's Eve crowd on Brigade Road is a Bangalore tradition."
+          ],
+          "try": "Masala dosa and a tumbler of filter coffee, the cure for any late night.",
+          "web": {
+            "img": "web/w_blr.jpg",
+            "label": "The Vidhana Soudha, Bangalore",
+            "credit": "Moheen Reeyad",
+            "license": "CC BY-SA 4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Vidhana_Soudha,_front_(01).jpg",
+            "wiki": "https://en.wikipedia.org/wiki/Bangalore"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tirumala",
+      "title": "Up the seven hills",
+      "time": "2 January 1998",
+      "stamp": "'98 1 2",
+      "text": "On the second day of the new year friends drove us up to Tirumala in a white Maruti 800. We saw the hills from the ghat road, wind turbines on the ridge, a TTD Anjaneya temple and an old stone gateway, and stopped at a roadside potters' stall.",
+      "stickers": [
+        {
+          "i": "wind",
+          "t": "Windmills",
+          "s": "on the ridge"
+        },
+        {
+          "i": "laddu",
+          "t": "Laddu",
+          "s": "the prasadam"
+        },
+        {
+          "i": "car",
+          "t": "Maruti 800",
+          "s": "five in a small car"
+        },
+        {
+          "i": "temple",
+          "t": "Saptagiri",
+          "s": "the seven hills"
+        }
+      ],
+      "guides": [
+        {
+          "tag": "Tirumala",
+          "title": "Tirumala and Tirupati",
+          "known_for": "The hilltop temple of Sri Venkateswara on the seven hills of the Seshachalam range, one of the most visited pilgrimage places in the world.",
+          "facts": [
+            "The seven hills are said to be the seven hoods of Adisesha, the serpent on whom Vishnu rests.",
+            "Many pilgrims offer their hair to the deity, and climb the footpath from Alipiri at the foot of the hills.",
+            "The temple is run by the Tirumala Tirupati Devasthanams (TTD), whose plaque you can read on the Anjaneya temple in our photo.",
+            "The Tirupati laddu received a Geographical Indication tag in 2009."
+          ],
+          "try": "The Tirupati laddu, of course, carried home in a cloth bag.",
+          "web": {
+            "img": "web/w_tirumala.jpg",
+            "label": "The gopurams of the Tirumala temple",
+            "credit": "Vimalkalyan at English Wikipedia",
+            "license": "Public domain",
+            "source": "https://commons.wikimedia.org/wiki/File:Tirumala_gopurams.JPG",
+            "wiki": "https://en.wikipedia.org/wiki/Venkateswara_Temple,_Tirumala"
+          }
+        }
+      ],
+      "prints": {
+        "heading": "Prasadam",
+        "items": [
+          {
+            "img": "web/w_laddu.jpg",
+            "label": "A Tirupati laddu",
+            "credit": "Thamizhpparithi Maari",
+            "license": "CC BY-SA 4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:A_Tirupathi_laddu.jpg",
+            "text": "The famous laddu, given to pilgrims as prasadam."
+          }
+        ]
+      }
+    }
+  ],
+  "media": [
+    {
+      "file": "images/photo-01.jpg",
+      "type": "photo",
+      "title": "Just married",
+      "description": "Anitha and Subhash at the wedding reception, in garlands of red roses and jasmine, under strings of jasmine and roses.",
+      "chapter": "married",
+      "time": "December 1997",
+      "w": 2000,
+      "h": 1338,
+      "location": "Bangalore, Karnataka"
+    },
+    {
+      "file": "images/photo-02.jpg",
+      "type": "photo",
+      "title": "Five days in",
+      "description": "Anitha, in a blue saree, and Subhash at a little table on a balcony, under a striped beach umbrella.",
+      "chapter": "married",
+      "time": "5 December 1997",
+      "w": 2000,
+      "h": 1347
+    },
+    {
+      "file": "images/photo-03.jpg",
+      "type": "photo",
+      "title": "A toast",
+      "description": "Subhash raises a glass of bubbly, with Anitha in an orange silk saree beside him, on a dinner out with friends.",
+      "chapter": "married",
+      "time": "December 1997",
+      "w": 2000,
+      "h": 1348
+    },
+    {
+      "file": "images/photo-04.jpg",
+      "type": "photo",
+      "title": "Popping the cork",
+      "description": "Subhash eases the cork out of a bottle of bubbly while Anitha laughs.",
+      "chapter": "married",
+      "time": "December 1997",
+      "w": 2000,
+      "h": 1356
+    },
+    {
+      "file": "images/photo-05.jpg",
+      "type": "photo",
+      "title": "Dinner with friends",
+      "description": "Anitha, Subhash, Raju in a cream kurta and a friend in white round the table, under a brass lamp.",
+      "chapter": "married",
+      "time": "December 1997",
+      "w": 2000,
+      "h": 1352
+    },
+    {
+      "file": "images/photo-06.jpg",
+      "type": "photo",
+      "title": "Ice bucket and lamps",
+      "description": "The same dinner from the other end: Anitha, Subhash, Raju and two more friends, a brass ice bucket in the middle of the table.",
+      "chapter": "married",
+      "time": "December 1997",
+      "w": 2000,
+      "h": 1345
+    },
+    {
+      "file": "images/photo-07.jpg",
+      "type": "photo",
+      "title": "An earlier frame",
+      "description": "A frame from earlier on the roll, stamped 5 May 1997: four travellers wait with their bags in a hall lined with advertising boards (blurred).",
+      "chapter": "married",
+      "time": "5 May 1997",
+      "w": 2000,
+      "h": 1336
+    },
+    {
+      "file": "images/photo-08.jpg",
+      "type": "photo",
+      "title": "A gift for the groom",
+      "description": "Anitha, in a maroon saree, hands Subhash a carved wooden figure, with an elder in white and a friend in a checked shirt beside them.",
+      "chapter": "welcome",
+      "time": "7 December 1997",
+      "w": 2000,
+      "h": 1343
+    },
+    {
+      "file": "images/photo-09.jpg",
+      "type": "photo",
+      "title": "The whole gathering",
+      "description": "Family and friends crowd into the front room around Subhash and Anitha.",
+      "chapter": "welcome",
+      "time": "7 December 1997",
+      "w": 2000,
+      "h": 1335
+    },
+    {
+      "file": "images/photo-10.jpg",
+      "type": "photo",
+      "title": "Handing over the carving",
+      "description": "A friend in a grey shirt presents the carving to Subhash and Anitha.",
+      "chapter": "welcome",
+      "time": "7 December 1997",
+      "w": 2000,
+      "h": 1347
+    },
+    {
+      "file": "images/photo-11.jpg",
+      "type": "photo",
+      "title": "Everyone in the frame",
+      "description": "Elders and friends with the newlyweds, the carving and a plate of gifts.",
+      "chapter": "welcome",
+      "time": "7 December 1997",
+      "w": 2000,
+      "h": 1338
+    },
+    {
+      "file": "images/photo-12.jpg",
+      "type": "photo",
+      "title": "A blessing for the bride",
+      "description": "An elder in a white and blue saree, with a younger woman beside her, blesses Anitha from a plate of offerings.",
+      "chapter": "welcome",
+      "time": "7 December 1997",
+      "w": 2000,
+      "h": 1350
+    },
+    {
+      "file": "images/photo-13.jpg",
+      "type": "photo",
+      "title": "The honeymoon room",
+      "description": "Anitha rests on a wrought-iron bed in a hotel room, under a painting of dancers.",
+      "chapter": "welcome",
+      "time": "8 December 1997",
+      "w": 2000,
+      "h": 1346
+    },
+    {
+      "file": "images/photo-14.jpg",
+      "type": "photo",
+      "title": "Room with a painting",
+      "description": "Anitha and Subhash on the same wrought-iron bed, under the painting of dancers.",
+      "chapter": "welcome",
+      "time": "8 December 1997",
+      "w": 2000,
+      "h": 1344
+    },
+    {
+      "file": "images/photo-15.jpg",
+      "type": "photo",
+      "title": "At Dinesh uncle's home",
+      "description": "Dinesh uncle, in a brown sleeveless jacket, with Subhash, Kaushal behind him, Anitha, and Sheelu holding little Veda.",
+      "chapter": "pune",
+      "time": "11 December 1997",
+      "w": 2000,
+      "h": 1406,
+      "location": "Pune, Maharashtra"
+    },
+    {
+      "file": "images/photo-16.jpg",
+      "type": "photo",
+      "title": "On the cane sofa",
+      "description": "Subhash and Anitha on the cane sofa with Sheelu and little Veda.",
+      "chapter": "pune",
+      "time": "11 December 1997",
+      "w": 2000,
+      "h": 1392,
+      "location": "Pune, Maharashtra"
+    },
+    {
+      "file": "images/photo-17.jpg",
+      "type": "photo",
+      "title": "Anitha and Veda",
+      "description": "Anitha holds little Veda up while Dinesh uncle smiles from the dining table.",
+      "chapter": "pune",
+      "time": "11 December 1997",
+      "w": 2000,
+      "h": 1406,
+      "location": "Pune, Maharashtra"
+    },
+    {
+      "file": "images/photo-18.jpg",
+      "type": "photo",
+      "title": "Little Veda",
+      "description": "Little Veda, the littlest host, in her bouncer chair.",
+      "chapter": "pune",
+      "time": "11 December 1997",
+      "w": 2000,
+      "h": 1403,
+      "location": "Pune, Maharashtra"
+    },
+    {
+      "file": "images/photo-19.jpg",
+      "type": "photo",
+      "title": "Dinner in the hills",
+      "description": "A chilly evening's dinner with a couple, most likely Rajesh and his wife, on the left; Subhash in a blue jacket and Anitha on the right.",
+      "chapter": "hills",
+      "time": "13 December 1997",
+      "w": 2000,
+      "h": 1409,
+      "location": "Mahabaleshwar, Maharashtra"
+    },
+    {
+      "file": "images/photo-20.jpg",
+      "type": "photo",
+      "title": "A night boat ride",
+      "description": "Subhash and Anitha, wrapped in jackets, on a boat after dark, with lights across the water. Most likely Venna Lake.",
+      "chapter": "hills",
+      "time": "13 December 1997",
+      "w": 2000,
+      "h": 1393,
+      "location": "Mahabaleshwar, Maharashtra"
+    },
+    {
+      "file": "images/photo-21.jpg",
+      "type": "photo",
+      "title": "At the viewpoint",
+      "description": "Anitha and Subhash at a railed viewpoint above the layered Sahyadri ridges, with other visitors and local men in straw hats.",
+      "chapter": "hills",
+      "time": "14 December 1997",
+      "w": 2000,
+      "h": 1401,
+      "location": "Mahabaleshwar, Maharashtra"
+    },
+    {
+      "file": "images/photo-22.jpg",
+      "type": "photo",
+      "title": "On the edge",
+      "description": "Sitting on a stone wall above the stepped cliffs of the Deccan Traps.",
+      "chapter": "hills",
+      "time": "14 December 1997",
+      "w": 2000,
+      "h": 1405,
+      "location": "Mahabaleshwar, Maharashtra"
+    },
+    {
+      "file": "images/photo-23.jpg",
+      "type": "photo",
+      "title": "Morning on the top",
+      "description": "Anitha and Subhash in matching denim beside a red and white marker pole.",
+      "chapter": "hills",
+      "time": "14 December 1997",
+      "w": 2000,
+      "h": 1406,
+      "location": "Mahabaleshwar, Maharashtra"
+    },
+    {
+      "file": "images/photo-24.jpg",
+      "type": "photo",
+      "title": "Subhash and the ridges",
+      "description": "Subhash with the flat-topped ridges of the Sahyadri behind him.",
+      "chapter": "hills",
+      "time": "14 December 1997",
+      "w": 2000,
+      "h": 1406,
+      "location": "Mahabaleshwar, Maharashtra"
+    },
+    {
+      "file": "images/photo-25.jpg",
+      "type": "photo",
+      "title": "Anitha on the red rock",
+      "description": "Anitha leans on a red laterite boulder under a clear blue sky.",
+      "chapter": "hills",
+      "time": "14 December 1997",
+      "w": 2000,
+      "h": 1407,
+      "location": "Mahabaleshwar, Maharashtra"
+    },
+    {
+      "file": "images/photo-26.jpg",
+      "type": "photo",
+      "title": "Above the haze",
+      "description": "Subhash crouches on the red earth at the edge, the hills fading into haze.",
+      "chapter": "hills",
+      "time": "14 December 1997",
+      "w": 2000,
+      "h": 1400,
+      "location": "Mahabaleshwar, Maharashtra"
+    },
+    {
+      "file": "images/photo-27.jpg",
+      "type": "photo",
+      "title": "The lake below",
+      "description": "Anitha and Subhash at a railing, a reservoir in the valley below, probably the Dhom reservoir on the Krishna.",
+      "chapter": "hills",
+      "time": "14 December 1997",
+      "w": 2000,
+      "h": 1401,
+      "location": "Mahabaleshwar–Panchgani, Maharashtra"
+    },
+    {
+      "file": "images/photo-28.jpg",
+      "type": "photo",
+      "title": "Anitha above the reservoir",
+      "description": "Anitha smiling at the railing, with the lake and fields far below.",
+      "chapter": "hills",
+      "time": "14 December 1997",
+      "w": 2000,
+      "h": 1399,
+      "location": "Mahabaleshwar–Panchgani, Maharashtra"
+    },
+    {
+      "file": "images/photo-29.jpg",
+      "type": "photo",
+      "title": "Mountain light",
+      "description": "Anitha in the morning light, the ridges behind her.",
+      "chapter": "hills",
+      "time": "14 December 1997",
+      "w": 2000,
+      "h": 1409,
+      "location": "Mahabaleshwar, Maharashtra"
+    },
+    {
+      "file": "images/photo-30.jpg",
+      "type": "photo",
+      "title": "In the tall fields",
+      "description": "Anitha and Subhash in front of a field of tall green crop.",
+      "chapter": "hills",
+      "time": "14 December 1997",
+      "w": 2000,
+      "h": 1407,
+      "location": "Mahabaleshwar–Panchgani, Maharashtra"
+    },
+    {
+      "file": "images/photo-31.jpg",
+      "type": "photo",
+      "title": "Arm in arm",
+      "description": "The two of them laughing at a railing against the blue sky.",
+      "chapter": "hills",
+      "time": "December 1997",
+      "w": 2000,
+      "h": 1409,
+      "location": "Mahabaleshwar–Panchgani, Maharashtra"
+    },
+    {
+      "file": "images/photo-32.jpg",
+      "type": "photo",
+      "title": "On the parapet",
+      "description": "Anitha sits on a white wall above a sea of treetops.",
+      "chapter": "hills",
+      "time": "14 December 1997",
+      "w": 2000,
+      "h": 1403,
+      "location": "Mahabaleshwar–Panchgani, Maharashtra"
+    },
+    {
+      "file": "images/photo-33.jpg",
+      "type": "photo",
+      "title": "A rest on the rocks",
+      "description": "A group of visitors resting on a rocky path through the woods.",
+      "chapter": "hills",
+      "time": "14 December 1997",
+      "w": 2000,
+      "h": 1382,
+      "location": "Mahabaleshwar, Maharashtra"
+    },
+    {
+      "file": "images/photo-34.jpg",
+      "type": "photo",
+      "title": "Garden café",
+      "description": "Subhash under the canopies of a hotel garden.",
+      "chapter": "hills",
+      "time": "14 December 1997",
+      "w": 2000,
+      "h": 1402,
+      "location": "Mahabaleshwar, Maharashtra"
+    },
+    {
+      "file": "images/photo-35.jpg",
+      "type": "photo",
+      "title": "Back at the hotel",
+      "description": "A playful moment at the end of a long day in the hills.",
+      "chapter": "hills",
+      "time": "14 December 1997",
+      "w": 2000,
+      "h": 1402,
+      "location": "Mahabaleshwar, Maharashtra"
+    },
+    {
+      "file": "images/photo-36.jpg",
+      "type": "photo",
+      "title": "New Year's Eve",
+      "description": "The dance floor on 31 December: Subhash in a red check shirt on the left, and a friend in glasses and a blue polo, most likely Amar, in the middle.",
+      "chapter": "newyear",
+      "time": "31 December 1997",
+      "w": 2000,
+      "h": 1364,
+      "location": "Bangalore, Karnataka"
+    },
+    {
+      "file": "images/photo-37.jpg",
+      "type": "photo",
+      "title": "On the floor",
+      "description": "Subhash dancing, a streak of disco light overhead.",
+      "chapter": "newyear",
+      "time": "31 December 1997",
+      "w": 1319,
+      "h": 2000,
+      "location": "Bangalore, Karnataka"
+    },
+    {
+      "file": "images/photo-38.jpg",
+      "type": "photo",
+      "title": "Hand in hand",
+      "description": "Subhash grinning, and the friend in the blue polo dancing with a woman in a red and gold top.",
+      "chapter": "newyear",
+      "time": "31 December 1997",
+      "w": 1318,
+      "h": 2000,
+      "location": "Bangalore, Karnataka"
+    },
+    {
+      "file": "images/photo-39.jpg",
+      "type": "photo",
+      "title": "Group hug",
+      "description": "Subhash laughing in a tangle of a hug with friends.",
+      "chapter": "newyear",
+      "time": "31 December 1997",
+      "w": 1316,
+      "h": 2000,
+      "location": "Bangalore, Karnataka"
+    },
+    {
+      "file": "images/photo-40.jpg",
+      "type": "photo",
+      "title": "Into 1998",
+      "description": "Just past midnight: Raju, in a checked shirt, doubles up laughing as Subhash grabs him from behind.",
+      "chapter": "newyear",
+      "time": "1 January 1998",
+      "w": 2000,
+      "h": 1358,
+      "location": "Bangalore, Karnataka"
+    },
+    {
+      "file": "images/photo-41.jpg",
+      "type": "photo",
+      "title": "Ready to roll",
+      "description": "A friend, the man in glasses (most likely Amar), a young woman in maroon and Anitha with a white Maruti 800 outside a roadside tiffin stall. Number plates blurred.",
+      "chapter": "tirumala",
+      "time": "2 January 1998",
+      "w": 2000,
+      "h": 1351,
+      "location": "Tirupati, Andhra Pradesh"
+    },
+    {
+      "file": "images/photo-42.jpg",
+      "type": "photo",
+      "title": "At the Anjaneya temple",
+      "description": "Anitha, a young woman in a floral sweater and the friend in glasses outside the TTD Sri Prasanna Anjaneya Swamy temple.",
+      "chapter": "tirumala",
+      "time": "2 January 1998",
+      "w": 2000,
+      "h": 1361,
+      "location": "Tirumala, Andhra Pradesh"
+    },
+    {
+      "file": "images/photo-43.jpg",
+      "type": "photo",
+      "title": "Seven hills",
+      "description": "Three on a railing above the forested Tirumala hills, one flashing a victory sign.",
+      "chapter": "tirumala",
+      "time": "2 January 1998",
+      "w": 2000,
+      "h": 887,
+      "location": "Tirumala, Andhra Pradesh"
+    },
+    {
+      "file": "images/photo-44.jpg",
+      "type": "photo",
+      "title": "Under the windmills",
+      "description": "Subhash and Anitha above the valley, with wind turbines on the ridge behind.",
+      "chapter": "tirumala",
+      "time": "2 January 1998",
+      "w": 2000,
+      "h": 1355,
+      "location": "Tirumala, Andhra Pradesh"
+    },
+    {
+      "file": "images/photo-45.jpg",
+      "type": "photo",
+      "title": "Ghat road view",
+      "description": "Anitha and Subhash at a striped railing on the hill road.",
+      "chapter": "tirumala",
+      "time": "2 January 1998",
+      "w": 2000,
+      "h": 905,
+      "location": "Tirumala, Andhra Pradesh"
+    },
+    {
+      "file": "images/photo-46.jpg",
+      "type": "photo",
+      "title": "The old stone gateway",
+      "description": "Anitha, and Subhash in a blue jacket, in a carved stone temple gateway whose blocks are numbered for rebuilding.",
+      "chapter": "tirumala",
+      "time": "2 January 1998",
+      "w": 2000,
+      "h": 1352,
+      "location": "Tirupati area, Andhra Pradesh"
+    },
+    {
+      "file": "images/photo-47.jpg",
+      "type": "photo",
+      "title": "The potters' stall",
+      "description": "Subhash, in a bandana and sunglasses, holds a black clay elephant beside a boy at a roadside potters' stall.",
+      "chapter": "tirumala",
+      "time": "2 January 1998",
+      "w": 2000,
+      "h": 1350,
+      "location": "On the road to Tirupati"
+    }
+  ]
+}

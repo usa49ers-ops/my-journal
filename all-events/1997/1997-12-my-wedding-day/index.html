@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Wedding Day</title>
+<!--
+  Concept: "Lagna Patrike", a Kannada wedding invitation card and a 1990s wedding album.
+  The page is deep maroon silk with a faint gold zari pattern, under a thorana of mango leaves and marigolds strung
+  across the top. The hero is the invitation itself: a gold-bordered card headed ಶುಭ ವಿವಾಹ ("auspicious wedding")
+  whose two flaps swing open to show the couple in an arched frame. A sticky "programme" bar lists every chapter like
+  the order of events on an invitation; a rangoli divider marks each day (reception on 3 December, wedding on the 4th).
+  Each chapter opens with a brass kalasha carrying its number in Kannada numerals; photos sit in gold album frames with
+  photo corners on cream mats; stickers are little brass plates. Place and occasion guides (Mysore, the wedding feast,
+  how a Kannada wedding unfolds) with Wikimedia Commons pictures, a December 1997 newspaper, and a drawn cartoon of
+  the groom crashing into bed. Fonts: Kalnia + Laila.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalnia:wght@400;600;700&family=Laila:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--maroon:#5c0f1e;--maroon2:#3e0813;--gold:#d9a93a;--gold2:#f3d27a;--cream:#fbf3e0;--ink:#2b1a10;--pink:#d6336c;--green:#3f7d3a;--marigold:#f39c12}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--maroon);color:#f7e9d4;font:400 19px/1.6 Laila,Georgia,serif;overflow-x:hidden;
+  background-image:radial-gradient(ellipse at 50% 0,#7a1a2c 0,transparent 55%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Cg fill='none' stroke='%23d9a93a' stroke-opacity='.09'%3E%3Cpath d='M32 6c6 8 6 16 0 22-6-6-6-14 0-22zM32 58c6-8 6-16 0-22-6 6-6 14 0 22zM6 32c8-6 16-6 22 0-6 6-14 6-22 0zM58 32c-8-6-16-6-22 0 6 6 14 6 22 0z'/%3E%3C/g%3E%3C/svg%3E")}
+a{color:var(--gold2)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+/* thorana */
+.toran{display:block;width:100%;height:90px}
+.hero{position:relative;padding:0 0 46px;text-align:center}
+.back{display:inline-block;margin:6px 0 0;padding:5px 16px;border:2px solid var(--gold);border-radius:99px;color:var(--gold2);text-decoration:none;font-size:17px;background:rgba(0,0,0,.2)}
+.invite{position:relative;max-width:820px;margin:26px auto 0;perspective:1600px}
+.card{position:relative;background:linear-gradient(160deg,#7d1628,#4b0b17);border-radius:10px;padding:34px 30px 30px;
+  box-shadow:0 0 0 3px var(--gold),0 0 0 9px var(--maroon2),0 0 0 11px var(--gold),0 24px 50px rgba(0,0,0,.55)}
+.card::before{content:"";position:absolute;inset:12px;border:2px dashed rgba(243,210,122,.45);border-radius:6px;pointer-events:none}
+.card .kn{font:600 22px/1 "Noto Sans Kannada","Kannada Sangam MN","Tunga",Laila,serif;color:var(--gold2);letter-spacing:.1em}
+.card h1{margin:10px 0 0;font:700 clamp(40px,7.5vw,82px)/1.02 Kalnia,serif;color:var(--gold2);text-shadow:0 2px 0 #3a0610}
+.card h1 small{display:block;font:400 clamp(18px,2.6vw,26px) Kalnia;color:#f7e9d4;margin:6px 0}
+.card .when{margin-top:12px;font:600 clamp(15px,2vw,19px) Laila;color:#f7e9d4;letter-spacing:.06em}
+.card .when b{color:var(--gold2)}
+.frame{position:relative;width:min(360px,70%);margin:24px auto 0;border-radius:999px 999px 10px 10px;overflow:hidden;aspect-ratio:3/4;border:8px solid var(--gold);box-shadow:0 0 0 4px var(--maroon2),0 0 0 6px var(--gold);cursor:zoom-in}
+.frame img{width:100%;height:100%;object-fit:cover;display:block}
+.flaps{position:absolute;inset:0;display:flex;pointer-events:none;z-index:2}
+.flap{flex:1;background:linear-gradient(160deg,#8a1a2e,#4b0b17);border:3px solid var(--gold);transform-origin:left center;animation:open 1.6s .5s cubic-bezier(.6,0,.2,1) forwards;
+  display:flex;align-items:center;justify-content:center;font:700 54px Kalnia;color:var(--gold2)}
+.flap.r{transform-origin:right center}
+@keyframes open{to{transform:rotateY(-105deg);opacity:0}}
+.flap.r{animation-name:openr}@keyframes openr{to{transform:rotateY(105deg);opacity:0}}
+@media (prefers-reduced-motion:reduce){.flaps{display:none}}
+.lede{max-width:800px;margin:30px auto 0;font-size:20px}
+
+/* programme bar */
+.prog{position:sticky;top:0;z-index:20;background:rgba(62,8,19,.94);border-top:2px solid var(--gold);border-bottom:2px solid var(--gold);backdrop-filter:blur(4px)}
+.prog .in{display:flex;gap:8px;overflow-x:auto;padding:8px 70px 8px 16px;scrollbar-width:thin;max-width:100%}
+.prog b{flex:none;font:700 15px Kalnia;color:var(--gold2);align-self:center;margin-right:4px}
+.prog a{flex:none;font-size:14px;color:#f7e9d4;text-decoration:none;border:1px solid rgba(217,169,58,.55);border-radius:99px;padding:3px 12px;white-space:nowrap}
+.prog a:hover,.prog a.on{background:var(--gold);color:var(--maroon2)}
+
+/* story */
+.story{max-width:840px;margin:44px auto 0;background:var(--cream);color:var(--ink);border-radius:8px;padding:30px 38px 24px;position:relative;
+  box-shadow:0 0 0 4px var(--gold),0 18px 36px rgba(0,0,0,.45)}
+.story h2{margin:0 0 6px;font:700 34px Kalnia;color:var(--maroon)}
+.story .sig{text-align:right;font:700 24px Kalnia;color:var(--pink);margin:0}
+
+/* day divider */
+.day{text-align:center;padding:70px 0 0}
+.day svg{width:150px;height:150px;display:block;margin:0 auto}
+.day h2{margin:10px 0 0;font:700 clamp(32px,5vw,52px)/1.1 Kalnia;color:var(--gold2)}
+.day p{margin:4px 0 0;font-size:18px;color:#f0d9b8;letter-spacing:.14em;text-transform:uppercase}
+
+/* chapters */
+.ch{padding:56px 0 10px;scroll-margin-top:60px}
+.chead{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;margin-bottom:28px}
+.kal{width:96px;height:120px;display:block}
+.chead .t{color:var(--gold2);font-size:15px;letter-spacing:.2em;text-transform:uppercase}
+.chead h2{margin:0 0 6px;font:700 clamp(30px,4.6vw,50px)/1.05 Kalnia;color:#fff3dc}
+.chead p{margin:0;max-width:780px;color:#f0dcc0}
+
+/* album photos */
+.row{display:flex;gap:28px;margin:0 0 32px}
+.row.solo{max-width:520px;margin-left:auto;margin-right:auto}
+.row>.ph:only-child{max-width:780px;margin:0 auto}
+.ph{margin:0;min-width:0}
+.alb{position:relative;background:var(--cream);padding:14px;border-radius:3px;box-shadow:0 0 0 3px var(--gold),0 0 0 6px var(--maroon2),0 0 0 7px var(--gold),0 12px 24px rgba(0,0,0,.45)}
+.alb::before,.alb::after,.alb>i::before,.alb>i::after{content:"";position:absolute;width:26px;height:26px;background:linear-gradient(135deg,var(--gold) 50%,transparent 50%)}
+.alb::before{left:6px;top:6px}.alb::after{right:6px;top:6px;transform:rotate(90deg)}
+.alb>i::before{right:6px;bottom:6px;transform:rotate(180deg)}.alb>i::after{left:6px;bottom:6px;transform:rotate(270deg)}
+.alb>div{cursor:zoom-in}
+.ph img{display:block;width:100%;height:auto}
+.ph figcaption{padding:12px 2px 0;font-size:17px;line-height:1.45;color:#f0dcc0}
+.ph figcaption b{display:block;font:700 20px/1.2 Kalnia;color:var(--gold2)}
+
+/* guides */
+.guide{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;background:var(--cream);color:var(--ink);border-radius:8px;padding:22px;margin:0 0 32px;box-shadow:0 0 0 3px var(--gold),0 12px 26px rgba(0,0,0,.4);border-left:12px solid var(--pink)}
+.guide .tag{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--pink);font-weight:600}
+.guide h3{margin:2px 0 6px;font:700 28px/1.1 Kalnia;color:var(--maroon)}
+.guide p{margin:0 0 8px}.guide ul{margin:0 0 10px;padding-left:20px}.guide li{margin:3px 0}
+.guide .try{background:#fde3a7;padding:8px 12px;border-radius:4px;font-size:17px}
+.guide figure{margin:0}
+.guide img{width:100%;max-height:360px;object-fit:cover;border-radius:4px;display:block}
+.guide figcaption{font-size:14px;color:#6b5540;line-height:1.4;margin-top:6px}
+
+/* brass plate stickers */
+.stk{list-style:none;display:flex;flex-wrap:wrap;gap:22px;justify-content:center;padding:0;margin:0 0 36px}
+.stk li{width:122px;height:122px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff1b8,#e3b347 45%,#a8761e 100%);color:var(--maroon2);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px;transform:rotate(var(--r));
+  box-shadow:0 0 0 4px #8a5e14,0 0 0 7px #f3d27a,0 8px 14px rgba(0,0,0,.45)}
+.stk svg{width:34px;height:34px;fill:none;stroke:var(--maroon);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.stk b{font:700 15px/1.05 Kalnia;margin-top:2px}
+.stk small{font-size:12px;line-height:1.15;color:#4b2a10}
+
+.paper{background:#f4ecd9;color:#222;padding:18px 22px;margin:0 0 34px;box-shadow:0 8px 20px rgba(0,0,0,.35);transform:rotate(-.4deg)}
+.paper .mast{display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px double #333;padding-bottom:6px;margin-bottom:12px;gap:10px;flex-wrap:wrap}
+.paper .mast b{font:700 32px/1 Kalnia}.paper .mast small{font-size:14px;color:#555}
+.paper .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.paper article{border-right:1px solid #cfc5ac;padding-right:14px;font-size:16px;line-height:1.45}.paper article:last-child{border-right:0}
+.paper article small{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7a6b50}
+.paper h4{margin:2px 0 4px;font:700 20px/1.15 Kalnia}
+.paper p{margin:0 0 4px}.paper a{font-size:14px;color:#6b1020}
+.cartoon{background:var(--cream);color:var(--ink);border-radius:8px;padding:20px;margin:0 0 34px;box-shadow:0 0 0 4px var(--gold)}
+.cartoon h3{margin:0 0 8px;font:700 30px Kalnia;color:var(--maroon)}
+.cartoon svg{width:100%;height:auto;display:block}
+.cartoon p{margin:8px 0 0;font-size:16px;color:#6b5540}
+
+.end{background:var(--maroon2);padding:0 0 60px;text-align:center;border-top:3px solid var(--gold);margin-top:40px}
+.end .close{font:700 clamp(26px,3.6vw,40px)/1.2 Kalnia;margin:26px 0 18px;color:var(--gold2)}
+.end nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.end nav a,.chips a{color:var(--gold2);border:2px solid rgba(217,169,58,.6);padding:5px 14px;border-radius:99px;text-decoration:none;font-size:17px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}.chips a{font-size:14px}
+
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+@media (max-width:820px){
+  body{font-size:18px}.wrap{padding:0 15px}
+  .toran{height:60px}
+  .card{padding:28px 16px 22px}
+  .story{margin:40px 4px 0;padding:24px 20px 20px}
+  .chead{grid-template-columns:1fr;gap:12px}.kal{width:72px;height:90px}
+  .row{flex-direction:column;gap:26px}.row .ph{flex:none!important}
+  .guide{grid-template-columns:1fr;padding:18px}
+  .paper .cols{grid-template-columns:1fr 1fr}.paper article:nth-child(2n){border-right:0}
+  .stk{gap:14px}.stk li{width:106px;height:106px}
+}
+@media (max-width:480px){.paper .cols{grid-template-columns:1fr}.paper article{border-right:0;border-bottom:1px solid #cfc5ac;padding:0 0 10px}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../../../journal.js"></script>
+<script src="../../../assets/event-kit.js"></script>
+<script>
+const K = EventKit.init();
+if (K) {
+  const { e, esc, src } = K, k = m => K.order.indexOf(m);
+  const W = p => src(e.folder + p);  // pictures saved in this event's web/ folder
+  const byFile = f => e.media.find(m => m.file.endsWith("/" + f));
+  const heroM = (e.hero && byFile(e.hero.split("/").slice(-2).join("/"))) || K.order[0];
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* thorana: mango leaves and marigolds, drawn for this page */
+  const toran = `<svg class="toran" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 8Q600 34 1200 8" stroke="#8a5e14" stroke-width="4" fill="none"/>
+    ${Array.from({ length: 40 }, (_, i) => { const x = 15 + i * 30, y = 8 + 26 * Math.sin(Math.PI * x / 1200) * .5 + 6;
+      return i % 2 ? `<path d="M${x} ${y}c-9 14-9 34 0 52 9-18 9-38 0-52z" fill="${i % 4 === 1 ? "#3f7d3a" : "#5a9a3c"}" stroke="#2c5a28" stroke-width="1"/><path d="M${x} ${y + 4}v44" stroke="#2c5a28" stroke-width="1"/>`
+        : `${[0, 1, 2].map(j => `<circle cx="${x}" cy="${y + 8 + j * 13}" r="7" fill="${j % 2 ? "#f39c12" : "#f5b041"}" stroke="#c0700a" stroke-width="1"/>`).join("")}`; }).join("")}</svg>`;
+
+  /* brass kalasha with the chapter's Kannada numeral */
+  const kal = n => `<svg class="kal" viewBox="0 0 96 120" aria-hidden="true">
+    <path d="M30 34c-6-10 4-18 8-14-2-8 8-12 10-6 2-6 12-2 10 6 4-4 14 4 8 14z" fill="#3f7d3a" stroke="#2c5a28"/>
+    <circle cx="48" cy="22" r="11" fill="#a0522d" stroke="#5c2e10" stroke-width="2"/>
+    <path d="M28 40h40l-4 8c18 6 22 22 18 36-4 16-18 26-34 26S18 100 14 84c-4-14 0-30 18-36z" fill="url(#br${n})" stroke="#7a5212" stroke-width="2.5"/>
+    <defs><linearGradient id="br${n}" x1="0" x2="1"><stop offset="0" stop-color="#a8761e"/><stop offset=".45" stop-color="#f3d27a"/><stop offset="1" stop-color="#a8761e"/></linearGradient></defs>
+    <path d="M22 66h52" stroke="#7a5212" stroke-width="2"/><circle cx="48" cy="56" r="4" fill="#d6336c"/>
+    <text x="48" y="96" text-anchor="middle" font-size="22" font-weight="700" fill="#5c0f1e" font-family="Noto Sans Kannada,Kannada Sangam MN,Tunga,sans-serif">${esc(n)}</text></svg>`;
+
+  /* rangoli for the day dividers */
+  const rangoli = `<svg viewBox="0 0 150 150" aria-hidden="true">${Array.from({ length: 8 }, (_, i) => `<ellipse cx="75" cy="38" rx="12" ry="30" fill="${["#d6336c", "#f39c12", "#3f7d3a", "#f3d27a"][i % 4]}" opacity=".9" transform="rotate(${i * 45} 75 75)"/>`).join("")}
+    ${Array.from({ length: 16 }, (_, i) => `<circle cx="${75 + 66 * Math.cos(i * Math.PI / 8)}" cy="${75 + 66 * Math.sin(i * Math.PI / 8)}" r="4" fill="#fbf3e0"/>`).join("")}
+    <circle cx="75" cy="75" r="16" fill="#5c0f1e" stroke="#f3d27a" stroke-width="4"/><circle cx="75" cy="75" r="5" fill="#f3d27a"/></svg>`;
+
+  const IC = {
+    lamp: '<path d="M4 14c3 3 13 3 16 0-2 4-6 5-8 5s-6-1-8-5zM12 19v2M8 21h8M12 12c-2-2-1-5 0-7 1 2 2 5 0 7z"/>',
+    toran: '<path d="M2 4q10 5 20 0"/><path d="M5 5c-2 3-2 7 0 10 2-3 2-7 0-10zM12 6c-2 3-2 7 0 10 2-3 2-7 0-10zM19 5c-2 3-2 7 0 10 2-3 2-7 0-10z"/>',
+    card: '<rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 6l9 7 9-7"/>',
+    kalasha: '<path d="M8 8h8l-1 2c4 1 5 5 4 8-1 3-4 4-7 4s-6-1-7-4c-1-3 0-7 4-8zM9 8c-2-3 1-5 3-4 2-1 5 1 3 4"/>',
+    peta: '<path d="M4 15c0-6 4-10 8-10s8 4 8 10zM4 15h16M7 10c3 1 7 1 10 0M15 5c2-1 4 0 4 2"/>',
+    leaf: '<path d="M4 20C4 10 10 4 20 4c0 10-6 16-16 16zM4 20L14 10"/>',
+    banana: '<path d="M4 6c0 9 6 14 15 13 1 0 2-1 1-2-7 0-11-5-12-12 0-1-1-1-2-1z"/>',
+    coconut: '<circle cx="12" cy="13" r="8"/><circle cx="9.5" cy="11" r="1"/><circle cx="14.5" cy="11" r="1"/><circle cx="12" cy="15" r="1"/>',
+    flower: '<circle cx="12" cy="12" r="2.5"/><path d="M12 3c2 3 2 5 0 6.5C10 8 10 6 12 3zM12 21c2-3 2-5 0-6.5-2 1.5-2 3.5 0 6.5zM3 12c3-2 5-2 6.5 0C8 14 6 14 3 12zM21 12c-3-2-5-2-6.5 0 1.5 2 3.5 2 6.5 0z"/>',
+    sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/>',
+    rings: '<circle cx="9" cy="14" r="5"/><circle cx="15" cy="14" r="5"/><path d="M8 6l1-2h2l-1 2z"/>',
+    garland: '<path d="M4 4c0 10 4 16 8 16s8-6 8-16"/><circle cx="5" cy="9" r="1.6"/><circle cx="7" cy="14" r="1.6"/><circle cx="12" cy="18" r="1.6"/><circle cx="17" cy="14" r="1.6"/><circle cx="19" cy="9" r="1.6"/>',
+    heart: '<path d="M12 20s-8-5-8-11a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 6-8 11-8 11z"/>',
+    camera: '<rect x="3" y="7" width="18" height="12" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 7l2-3h4l2 3"/>',
+    people: '<circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M3 20c0-4 2-7 5-7s5 3 5 7M11 20c0-4 2-7 5-7s5 3 5 7"/>',
+    clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+    sweet: '<rect x="4" y="9" width="7" height="7" rx="1"/><rect x="13" y="9" width="7" height="7" rx="1"/><path d="M4 12h7M13 12h7"/>',
+    pot: '<path d="M4 10h16l-2 9H6zM3 10h18M9 10V7h6v3"/>',
+    bangle: '<ellipse cx="12" cy="12" rx="9" ry="4"/><ellipse cx="12" cy="10" rx="9" ry="4"/>',
+    hand: '<path d="M7 21v-8l-2-3c-1-2 1-3 2-2l2 2V4a1.5 1.5 0 0 1 3 0v6V3a1.5 1.5 0 0 1 3 0v7-5a1.5 1.5 0 0 1 3 0v10c0 4-3 6-6 6z"/><circle cx="13" cy="15" r="1.5"/>',
+    drop: '<path d="M12 3c4 6 6 9 6 12a6 6 0 0 1-12 0c0-3 2-6 6-12z"/>',
+    knot: '<path d="M4 6c0 8 4 12 8 12s8-4 8-12"/><circle cx="12" cy="18" r="2.5"/><circle cx="9" cy="17" r="1.3"/><circle cx="15" cy="17" r="1.3"/>',
+    rice: '<path d="M7 18c-3-1-3-6 0-8M12 20c-3-3-3-9 0-12 3 3 3 9 0 12M17 18c3-1 3-6 0-8"/>',
+    car: '<path d="M3 15l2-5c.4-1 1.2-2 2.5-2h9c1.3 0 2.1 1 2.5 2l2 5v3H3zM3 15h18"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/><circle cx="10" cy="6" r="1.2"/><circle cx="14" cy="6" r="1.2"/>',
+    bed: '<path d="M2 18V8M2 14h20v4M22 18v-4M6 14v-3h6v3"/><path d="M15 4h3l-3 4h3"/>'
+  };
+  const stickers = L => !L || !L.length ? "" : `<ul class="stk reveal" aria-label="Stickers">${L.map((x, n) => `<li style="--r:${[-5, 4, -3, 6][n % 4]}deg"><svg viewBox="0 0 24 24" aria-hidden="true">${IC[x.i] || ""}</svg><b>${esc(x.t)}</b>${x.s ? `<small>${esc(x.s)}</small>` : ""}</li>`).join("")}</ul>`;
+  const credit = w => `Picture: ${esc(w.credit)}, ${esc(w.license)}, via <a href="${esc(w.source)}" target="_blank" rel="noopener">Wikimedia Commons</a>.`;
+  const guide = g => `<section class="guide reveal" aria-label="${esc(g.tag)}"><div><span class="tag">Guide · ${esc(g.tag)}</span><h3>${esc(g.title || g.tag)}</h3><p>${esc(g.known_for)}</p>
+      <ul>${(g.facts || []).map(f => `<li>${esc(f)}</li>`).join("")}</ul>${g.try ? `<div class="try"><b>Try:</b> ${esc(g.try)}</div>` : ""}</div>
+      ${g.web ? `<figure><img src="${W(g.web.img)}" alt="${esc(g.web.label)}" loading="lazy"><figcaption>${esc(g.web.label)}. ${credit(g.web)}${g.web.wiki ? ` <a href="${esc(g.web.wiki)}" target="_blank" rel="noopener">Read more ↗</a>` : ""}</figcaption></figure>` : ""}</section>`;
+  const news = n => !n ? "" : `<section class="paper reveal" aria-label="${esc(n.heading)}"><div class="mast"><b>${esc(n.heading)}</b><small>${esc(n.date)}</small></div>
+      <div class="cols">${n.items.map(x => `<article><small>${esc(x.place)}</small><h4>${esc(x.head)}</h4><p>${esc(x.text)}</p>${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source)} ↗</a>` : ""}</article>`).join("")}</div></section>`;
+
+  /* cartoon: the groom crashes into bed, drawn for this page (not a likeness) */
+  const cartoon = c => !c ? "" : `<section class="cartoon reveal" aria-label="${esc(c.heading)}"><h3>${esc(c.heading)}</h3>
+    <svg viewBox="0 0 640 300" role="img" aria-label="${esc(c.alt)}">
+      <rect x="2" y="2" width="636" height="296" rx="10" fill="#2a1630" stroke="#1b1b1b" stroke-width="3"/>
+      <circle cx="560" cy="60" r="26" fill="#f3d27a"/><circle cx="572" cy="52" r="24" fill="#2a1630"/>
+      ${Array.from({ length: 9 }, (_, i) => `<circle cx="${40 + i * 52}" cy="${30 + (i % 3) * 14}" r="2" fill="#fff"/>`).join("")}
+      <rect x="150" y="170" width="330" height="60" rx="8" fill="#f7e9d4" stroke="#1b1b1b" stroke-width="3"/>
+      <rect x="140" y="130" width="22" height="130" rx="6" fill="#8a5a2e" stroke="#1b1b1b" stroke-width="3"/><rect x="470" y="160" width="22" height="100" rx="6" fill="#8a5a2e" stroke="#1b1b1b" stroke-width="3"/>
+      <rect x="166" y="150" width="70" height="30" rx="12" fill="#fff" stroke="#1b1b1b" stroke-width="2.5"/>
+      <path d="M240 175h190q20 0 20 12H240z" fill="#fff" stroke="#1b1b1b" stroke-width="2.5"/>
+      <path d="M232 166c10-10 40-14 60-8l140 8c10 1 12 14 2 16l-150 6c-30 2-56-6-52-22z" fill="#f2f2f2" stroke="#1b1b1b" stroke-width="2.5"/>
+      <circle cx="222" cy="160" r="18" fill="#a8764c" stroke="#1b1b1b" stroke-width="2.5"/>
+      <path d="M200 150c4-16 36-18 44-4 4 8-2 12-6 10-10-6-26-6-38-6z" fill="#f3e2b3" stroke="#1b1b1b" stroke-width="2.5"/>
+      ${Array.from({ length: 7 }, (_, i) => `<circle cx="${252 + i * 12}" cy="${180 + (i % 2) * 6}" r="5" fill="${i % 2 ? "#d6336c" : "#fff"}" stroke="#1b1b1b" stroke-width="1"/>`).join("")}
+      <path d="M440 260l12-12h14l-6 12zM400 268l10-10h14l-4 10z" fill="#1b1b1b"/>
+      <text x="300" y="120" font-family="Kalnia" font-weight="700" font-size="30" fill="#f3d27a">Z</text><text x="330" y="96" font-family="Kalnia" font-weight="700" font-size="38" fill="#f3d27a">Z</text><text x="368" y="66" font-family="Kalnia" font-weight="700" font-size="46" fill="#f3d27a">Z</text>
+      <g><path d="M548 290l-6-70h30l-6 70z" fill="#d6336c" stroke="#1b1b1b" stroke-width="2.5"/><circle cx="557" cy="198" r="16" fill="#a8764c" stroke="#1b1b1b" stroke-width="2.5"/><path d="M541 194q16-22 32 0" fill="#1b1b1b"/><path d="M549 204q8 8 16 0" stroke="#1b1b1b" stroke-width="2" fill="#fff"/>
+        <path d="M545 232l-16 -10M571 232l14 -8" stroke="#1b1b1b" stroke-width="5" stroke-linecap="round"/></g>
+      <path d="M40 200h200a12 12 0 0 1 12 12v40a12 12 0 0 1-12 12H140l-16 22 2-22H40a12 12 0 0 1-12-12v-40a12 12 0 0 1 12-12z" fill="#fff" stroke="#1b1b1b" stroke-width="3" transform="translate(0 -150)"/>
+      ${(() => { const p = c.bubble.split("..."); return `<text x="140" y="80" text-anchor="middle" font-family="Kalnia" font-weight="700" font-size="20" fill="#1b1b1b"><tspan x="140">${esc(p[0].trim())}</tspan><tspan x="140" dy="24">${esc(p[1] ? "…" + p[1].trim() : "")}</tspan></text>`; })()}
+    </svg><p>${esc(c.text)}</p></section>`;
+
+  const media = m => `<div data-k="${k(m)}" tabindex="0" role="button" aria-label="Open photo: ${esc(m.title)}"><img src="${src(m.file)}" width="${m.w}" height="${m.h}" alt="${esc(m.description)}" loading="lazy"></div>`;
+  const photo = m => `<figure class="ph reveal" style="flex:${(K.ratio(m) * 10).toFixed(2)} 1 0"><div class="alb"><i></i>${media(m)}</div><figcaption><b>${esc(m.title)}</b>${esc(m.description)}</figcaption></figure>`;
+  const rowsOf = a => { let h = ""; for (let i = 0; i < a.length; i += 2) { const r = a.slice(i, i + 2); h += `<div class="row${r.length === 1 && K.ratio(r[0]) < 1.2 ? " solo" : ""}">${r.map(photo).join("")}</div>`; } return h; };
+
+  const DAYS = { "Reception day": ["3 December 1997", "The reception"], "Wedding day": ["4 December 1997", "The wedding"] };
+  let lastDay = "";
+  const chapter = c => { let d = "";
+    if (c.day && c.day !== lastDay) { lastDay = c.day; const [a, b] = DAYS[c.day] || [c.day, ""]; d = `<div class="day reveal">${rangoli}<h2>${esc(b)}</h2><p>${esc(a)}</p></div>`; }
+    return `${d}<section class="ch" id="${esc(c.id)}"><div class="wrap">
+    <header class="chead reveal">${kal(c.kn || "")}<div><span class="t">${esc(c.time)}</span><h2>${esc(c.title)}</h2><p>${esc(c.text)}</p></div></header>
+    ${(c.guides || []).map(guide).join("")}${stickers(c.stickers)}${news(c.news)}${cartoon(c.cartoon)}
+    ${rowsOf(c.items)}</div></section>`; };
+
+  document.getElementById("app").innerHTML = `
+  ${toran}
+  <header class="hero"><div class="wrap"><a class="back" href="${K.home}">← Back to the journal</a>
+    <div class="invite"><div class="card">
+      <div class="kn">ಶುಭ ವಿವಾಹ</div>
+      <h1><small>${esc(e.name)}</small>Anitha &amp; Subhash</h1>
+      <div class="when">Reception <b>3 December 1997</b> · Wedding <b>4 December 1997</b> · Mysore</div>
+      <div class="frame" data-k="${k(heroM)}" tabindex="0" role="button" aria-label="Open photo: ${esc(heroM.title)}"><img src="${src(heroM.file)}" alt="${esc(heroM.description)}">
+        <div class="flaps" aria-hidden="true"><div class="flap">ಶು</div><div class="flap r">ಭ</div></div></div>
+    </div></div>
+    <p class="lede">${esc(e.description)}</p></div></header>
+  <nav class="prog" aria-label="Programme"><div class="in"><b>Programme</b>${K.chapters.map(c => `<a href="#${esc(c.id)}">${esc(c.title)}</a>`).join("")}</div></nav>
+  <div class="wrap"><article class="story reveal" aria-label="The story"><h2>You are cordially invited…</h2>${K.paras.map(p => `<p>${esc(p)}</p>`).join("")}<p class="sig">Subhash</p></article></div>
+  ${K.chapters.map(chapter).join("")}
+  <footer class="end">${toran}<div class="wrap"><p class="close">${esc(e.closing || "")}</p>
+    <nav>${K.prev ? `<a href="${src(K.prev.page)}">Earlier: ${esc(K.prev.name)}</a>` : ""}<a href="${K.home}">Back to the journal</a>${K.next ? `<a href="${src(K.next.page)}">Next: ${esc(K.next.name)}</a>` : ""}</nav>
+    <div class="chips">${K.chipLinks().map(c => `<a href="${c.href}">${esc(c.label)}</a>`).join("")}</div></div></footer>`;
+
+  /* highlight the programme item for the chapter in view */
+  const links = [...document.querySelectorAll(".prog a")], secs = [...document.querySelectorAll(".ch")];
+  const spy = () => { let cur = 0; secs.forEach((s, i) => { if (s.getBoundingClientRect().top < innerHeight * .35) cur = i; });
+    links.forEach((a, i) => a.classList.toggle("on", i === cur)); };
+  addEventListener("scroll", spy, { passive: true }); spy();
+
+  document.querySelectorAll("[data-k]").forEach(t => t.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); t.click(); } }));
+  EventKit.lightbox(K, { accent: "#f3d27a", font: 'Laila, Georgia, serif', titleFont: '700 1.8rem/1.1 Kalnia, serif', bg: "rgba(40,6,14,.97)", radius: 6 });
+  EventKit.reveal();
+}
+</script>
+<script src="../../../assets/autoscroll.js"></script>
+<script src="../../../assets/home-button.js"></script>
+</body>
+</html>

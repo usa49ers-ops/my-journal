@@ -91,6 +91,16 @@
       ${g.note ? `<p class="pr-note">${esc(g.note)}</p>` : ""}
     </section>`;
   }
+  /* Gladiators on screen and in comics (chapter.screen {heading, note, items [{kind, title, year, quote, who, text}]}):
+     a comic strip of story panels, each with a speech bubble; drawn for this page, no film stills or comic art */
+  function screen(c) {
+    const g = c.screen; if (!g) return "";
+    return `<section class="screen reveal" aria-label="${esc(g.heading)}">
+      <h2 class="sc-h">${esc(g.heading)}</h2>
+      <ol class="sc-strip">${(g.items || []).map(x => `<li><span class="sc-kind">${esc(x.kind)}</span><h3>${esc(x.title)} <em>${esc(String(x.year || ""))}</em></h3>${x.quote ? `<q class="sc-bub">${esc(x.quote)}</q>${x.who ? `<small class="sc-who">${esc(x.who)}</small>` : ""}` : ""}<p>${esc(x.text)}</p></li>`).join("")}</ol>
+      ${g.note ? `<p class="sc-note">${esc(g.note)}</p>` : ""}
+    </section>`;
+  }
   /* "The Daily Walk" (chapter.news {heading, date, items[{place, head, text, source, url}]}): a newspaper clipping of what
      was in the news that day, each item linked to its source */
   function news(c) {
@@ -176,6 +186,22 @@
     cat: '<path d="M5 21v-9L4 4l4.5 4h7L20 4l-1 8v9z"/><path d="M9.5 13.5h.01M14.5 13.5h.01M11 17l1 .8 1-.8"/>',
     vaporetto: '<path d="M2 16h20l-2.5 4h-15z"/><path d="M5 16v-5h12l2.5 5M8 11V8h6v3M7.5 13.5h2M11 13.5h2M14.5 13.5h1.5"/>',
     sunset: '<path d="M2 18h20M6 21.5h12M7 15a5 5 0 0 1 10 0"/><path d="M12 4v3M4.6 7.6l2.1 2.1M19.4 7.6l-2.1 2.1"/>',
+    helmet: '<path d="M5 14V10a7 7 0 0 1 14 0v4"/><path d="M5 14h4v6H5zM15 14h4v6h-4zM9 14h6M12 3v11M9 8h6M9 11h6"/><path d="M12 3c2-2 5-2 7 0"/>',
+    shield: '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M12 3v18M4 12h16"/><circle cx="12" cy="12" r="2"/>',
+    swords: '<path d="M4 4l11 11M4 4h3.5L17 13.5M4 4v3.5L13.5 17M20 4L9 15M20 4h-3.5L7 13.5M20 4v3.5L10.5 17"/><path d="M14 16l2.5 2.5M10 16l-2.5 2.5M17.5 17.5L20 20M6.5 17.5L4 20"/>',
+    thumb: '<path d="M7 11V21H4V11z"/><path d="M7 20h8.5a2 2 0 0 0 2-1.6l1.3-6A2 2 0 0 0 16.8 10H13V5.5A2.5 2.5 0 0 0 10.5 3L7 11"/>',
+    amphi: '<ellipse cx="12" cy="10" rx="9" ry="4"/><ellipse cx="12" cy="10" rx="4.5" ry="1.8"/><path d="M3 10v6c0 2.2 4 4 9 4s9-1.8 9-4v-6M6 13.2v5M9 14v5.6M12 14.2V20M15 14v5.6M18 13.2v5"/>',
+    column: '<path d="M6 4h12M7 6h10M8 6v13M12 6v13M16 6v13M6 19h12M5 21h14"/><path d="M6 4c0-1 1-1.5 2-1.5h8c1 0 2 .5 2 1.5"/>',
+    pizza: '<path d="M12 21L3 5c6-3 12-3 18 0z"/><path d="M4.5 7.5c5-2.2 10-2.2 15 0"/><circle cx="10" cy="10" r="1.2"/><circle cx="14" cy="11" r="1.2"/><circle cx="12" cy="15" r="1.2"/>',
+    wolf: '<path d="M4 20l2-9 -2-6 5 3h6l5-3-2 6 2 9"/><path d="M9 13h.01M15 13h.01M10 17l2 1.5 2-1.5"/>',
+    keys: '<path d="M7 4l12 15M17 4L5 19"/><circle cx="6" cy="4" r="2"/><circle cx="18" cy="4" r="2"/><path d="M17 17l2 -1.6M15.8 15.6l1.6 -1.3M7 17l-2 -1.6M8.2 15.6l-1.6 -1.3"/>',
+    tiara: '<path d="M7 20h10M7.5 20c-.5-6 1-12 4.5-16 3.5 4 5 10 4.5 16"/><path d="M8 16h8M8.6 12h6.8M9.8 8h4.4M12 4V2M11 3h2"/>',
+    dome: '<path d="M4 20h16M6 20v-5h12v5M5 15h14M7 15a5 6 0 0 1 10 0M12 9V6M10.5 6h3M12 6V3.5M11 4.5h2"/><path d="M9.5 15c0-3 1-5 2.5-6M14.5 15c0-3-1-5-2.5-6"/>',
+    dove: '<path d="M3 13c3 0 5-1 7-4l3-4 1 4 6 1-4 3c-1 4-5 6-10 5l2-2c-2 0-4-1-5-3z"/><path d="M16 11h.01"/>',
+    halberd: '<path d="M12 3v18"/><path d="M12 5c-3 0-5 2-6 5 2-1 4-1 6-1M12 5c2 0 3.5 1 4 3l-4 1"/><path d="M12 3l1.5-1.5"/>',
+    smoke: '<path d="M9 21v-7h4v7M8 14h6M5 21h12"/><path d="M11 11c-2 0-2.5-2-1-3-1-2 1-3.5 2.5-2.5 1-1.5 3.5-1 3.5 1 1.5.3 1.5 2.5 0 3"/>',
+    coin: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="5.5"/><path d="M12 9v6M10 10.5c0-1 4-1 4 0s-4 2-4 3 4 1 4 0"/>',
+    obelisk: '<path d="M10 20l1-14 1-2 1 2 1 14zM8 20h8M7 22h10M12 4V2"/>',
     chisel: '<path d="M14 3l7 7-3 3-7-7z"/><path d="M11 6L4 17l3 3 11-7"/><path d="M3 21l2-2"/>',
     ball: '<circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 4.5h-5L8 10z"/><path d="M12 7V3M16 10l4-1M14.5 14.5l2.5 3.5M9.5 14.5L7 18M8 10L4 9"/>',
     hand: '<path d="M2 13h7l9-4a1.6 1.6 0 0 1 1 3l-5 2"/><path d="M9 13l3 1.5h5M10 16h6M11 18.5h4"/><path d="M2 17h6"/>',
@@ -223,7 +249,7 @@
     const homeM = sec.home && K.order.find(m => src(m.file) === src(sec.home));
     const id = decodeURIComponent(location.hash.slice(1));
     const cur = st.find(c => c.id === id), i = st.indexOf(cur);
-    document.body.dataset.theme = (cur && cur.theme) || ""; // e.g. "beatles" (Liverpool), "berlin", "forest" (Saxon Switzerland), "dresden", "prague", "vienna", "budapest", "soundofmusic", "swisscheese" (Switzerland), "swissknife" (Lucerne), "swissalps" (GoldenPass Express), "yashchopra" (Interlaken), "parisromance" (Paris), "parislove" (Paris, city of love); amersfoort.html: "sunflowers" (Amersfoort), "goldenage" (Amsterdam, Rijksmuseum), "starrynight" (Van Gogh Museum), "destijl" (Mondriaan House), "waterloo" (Waterloo battlefield), "windmill" (Zaanse Schans); italy.html: "familywalk" (Vishnu with Mom and Dad), "venicenight" (Venice at night), "lagoon" (Venice by day: lagoon, paline and the family in a gondola), "michelangelo" (Florence and Pisa: Sistine fresco sky, Florence and Pisa skyline, a Prisoner emerging from marble)
+    document.body.dataset.theme = (cur && cur.theme) || ""; // e.g. "beatles" (Liverpool), "berlin", "forest" (Saxon Switzerland), "dresden", "prague", "vienna", "budapest", "soundofmusic", "swisscheese" (Switzerland), "swissknife" (Lucerne), "swissalps" (GoldenPass Express), "yashchopra" (Interlaken), "parisromance" (Paris), "parislove" (Paris, city of love); amersfoort.html: "sunflowers" (Amersfoort), "goldenage" (Amsterdam, Rijksmuseum), "starrynight" (Van Gogh Museum), "destijl" (Mondriaan House), "waterloo" (Waterloo battlefield), "windmill" (Zaanse Schans); italy.html: "familywalk" (Vishnu with Mom and Dad), "venicenight" (Venice at night), "lagoon" (Venice by day: lagoon, paline and the family in a gondola), "michelangelo" (Florence and Pisa: Sistine fresco sky, Florence and Pisa skyline, a Prisoner emerging from marble), "colosseum" (a day in Rome: velarium, Colosseum skyline, gladiator helmet and shield), "vatican" (St Peter's and the Pope: papal bunting, colonnade and dome skyline, crossed keys and tiara, white smoke)
     const itemsOf = c => c.items.filter(m => m !== homeM);
     const short = c => c.title.split(":")[0];
     const thumb = c => { const m = (c.cover && K.order.find(x => x.file === c.cover || x.file.endsWith("/" + c.cover))) || itemsOf(c).find(x => x.type === "photo") || itemsOf(c)[0];
@@ -248,7 +274,7 @@
       body = `<header class="top sm"><div class="wrap"><div class="kick"><a class="spoor" href="#" aria-label="${esc(sec.title)} overview">${sec.no}</a><a href="#">${esc(sec.title)}</a><span>·</span><span>Stop ${i + 1} of ${st.length}</span></div>
         <h1>${esc(cur.title)}</h1><p class="sub">${esc([cur.time, count(cur)].filter(Boolean).join(" · "))}</p>${cur.text ? `<p class="lede">${esc(cur.text)}</p>` : ""}</div></header>
       ${subnav}
-      <main class="wrap">${guide(cur)}${stickers(cur)}${chronicle(cur)}${memorial(cur)}${news(cur)}${prints(cur)}${jukebox(cur)}<section class="stop one">${rowsOf(itemsOf(cur))}</section>
+      <main class="wrap">${guide(cur)}${stickers(cur)}${chronicle(cur)}${memorial(cur)}${news(cur)}${prints(cur)}${screen(cur)}${jukebox(cur)}<section class="stop one">${rowsOf(itemsOf(cur))}</section>
         <nav class="pns" aria-label="Previous and next stop">${pn(pv, "prev")}${pn(nx, "next")}</nav></main>`;
     } else {
       body = `<header class="top"><div class="wrap"><div class="kick"><span class="spoor">${sec.no}</span><span>Part ${sec.no} of ${S.length}${sec.when ? " · " + esc(sec.when) : ""}</span></div>

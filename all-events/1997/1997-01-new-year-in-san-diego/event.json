@@ -1,0 +1,585 @@
+{
+  "name": "New Year in San Diego 1997",
+  "description": "New Year 1997 down the California coast: Amtrak from Salinas to San Diego, Rosarito Beach in Baja with Diwakar, Soumya and little Daksha, a day with rhinos and lorikeets at the Wild Animal Park, and holiday lights after dark.",
+  "story": "Over the New Year holidays of 1997 I took the Amtrak from Salinas to San Diego, the Coast Starlight to Los Angeles and the San Diegan along the ocean.\n\nWith Diwakar, Soumya and their daughter Daksha I crossed into Mexico and visited Rosarito Beach, with its grand old hotel and a wide winter beach.\n\nWe went to the zoo too. The photos are from the Wild Animal Park, the San Diego Zoo's open-range park, with rhinos, oryx and lorikeets, and holiday lights after dark.\n\nI never knew then that San Diego would become my home after 2001.",
+  "location": "San Diego, California, USA",
+  "date_start": "1997-01-01",
+  "date_end": "1997-01-05",
+  "type": "Travel",
+  "categories": [
+    "Travel",
+    "Friends",
+    "Throwback"
+  ],
+  "tags": [
+    "san diego",
+    "new year",
+    "1997",
+    "amtrak",
+    "san diegan",
+    "rosarito",
+    "baja california",
+    "mexico",
+    "wild animal park",
+    "san diego zoo",
+    "lorikeets",
+    "old town",
+    "sea world",
+    "diwakar",
+    "soumya",
+    "daksha",
+    "1990s",
+    "old photos"
+  ],
+  "cover": "images/photo-19.jpg",
+  "cover_focus": "45% 30%",
+  "hero": "images/photo-19.jpg",
+  "page": "index.html",
+  "closing": "A holiday trip in 1997. Four years later, San Diego became home.",
+  "chapters": [
+    {
+      "id": "sandiego",
+      "title": "Down the coast to San Diego",
+      "time": "New Year 1997",
+      "pc": "San Diego",
+      "text": "Over the New Year holidays I took the Amtrak from Salinas down to San Diego: first the Coast Starlight to Los Angeles, then the San Diegan along the ocean. Diwakar and Soumya showed me around, with a stop in Old Town.",
+      "ticket": {
+        "from": "Salinas",
+        "to": "San Diego",
+        "via": "Los Angeles",
+        "date": "Jan 1997",
+        "trains": [
+          "Coast Starlight · Salinas to Los Angeles",
+          "San Diegan · Los Angeles to San Diego"
+        ],
+        "text": "Back then the trains between Los Angeles and San Diego were called the San Diegans. In June 2000 Amtrak renamed them the Pacific Surfliner, the name they have today.",
+        "source": "https://en.wikipedia.org/wiki/San_Diegan_(train)"
+      },
+      "stickers": [
+        {
+          "i": "train",
+          "t": "All aboard",
+          "s": "Salinas to San Diego"
+        },
+        {
+          "i": "palm",
+          "t": "Palm trees",
+          "s": "in January!"
+        },
+        {
+          "i": "walkman",
+          "t": "Walkman",
+          "s": "mixtape for the train"
+        },
+        {
+          "i": "pager",
+          "t": "Beep beep",
+          "s": "pagers were cool"
+        }
+      ],
+      "guides": [
+        {
+          "tag": "San Diego",
+          "title": "San Diego, America's Finest City",
+          "known_for": "Sunshine, beaches, the Navy and the zoo. In 1997 it was a sunny Navy town, years before the tech-and-biotech boom.",
+          "facts": [
+            "Juan Rodríguez Cabrillo sailed into San Diego Bay in 1542, the first European to reach what is now California.",
+            "In 1769 Spanish missionaries founded Mission San Diego de Alcalá on Presidio Hill above Old Town, the first of California's 21 missions.",
+            "Balboa Park's grand Spanish-style buildings were put up for the Panama–California Exposition of 1915.",
+            "San Diego hosted the America's Cup yacht races in 1988, 1992 and 1995."
+          ],
+          "try": "A Baja-style fish taco: battered fish, cabbage, salsa and crema in a corn tortilla.",
+          "web": {
+            "img": "web/w_depot.jpg",
+            "label": "Santa Fe Depot, where the train pulls in",
+            "credit": "Ctorbann",
+            "license": "CC BY-SA 3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:San_Diego_Santa_Fe_Depot_06.JPG",
+            "wiki": "https://en.wikipedia.org/wiki/Santa_Fe_Depot_(San_Diego)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rosarito",
+      "title": "Rosarito Beach",
+      "time": "January 1997",
+      "pc": "Rosarito",
+      "text": "We crossed the border into Baja California and drove down to Rosarito with Diwakar, Soumya and their daughter Daksha. We saw the grand old hotel, walked a grey winter beach, and saw the wagon-wheel wall at El Nido.",
+      "stickers": [
+        {
+          "i": "passport",
+          "t": "¡Bienvenidos!",
+          "s": "into Baja"
+        },
+        {
+          "i": "taco",
+          "t": "Lobster tacos",
+          "s": "Puerto Nuevo style"
+        },
+        {
+          "i": "wave",
+          "t": "Pacific",
+          "s": "cold in January"
+        },
+        {
+          "i": "film",
+          "t": "Titanic",
+          "s": "filming next door"
+        }
+      ],
+      "guides": [
+        {
+          "tag": "Rosarito",
+          "title": "Rosarito, Baja California",
+          "known_for": "A beach town about 30 km south of the border, a weekend escape for Southern Californians since the 1920s.",
+          "facts": [
+            "The Rosarito Beach Hotel opened in the mid-1920s, during Prohibition, when Californians crossed the border for a legal drink. Hollywood stars soon followed.",
+            "Rosarito became its own municipality in 1995, split off from Tijuana. The campaign was led by the hotel's owner, Hugo Torres Chabert, whose name is on the Chabert's restaurant sign in our photos.",
+            "Fox built a film studio on the beach just south of town in 1996. When we visited, James Cameron was in the middle of filming Titanic there, from September 1996 to March 1997."
+          ],
+          "try": "Puerto Nuevo lobster, fried and served with rice, beans and big flour tortillas, from the fishing village a few miles south.",
+          "web": {
+            "img": "web/w_rosarito.jpg",
+            "label": "The Rosarito Beach Hotel",
+            "credit": "tj scenes",
+            "license": "CC BY 2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Rosarito_Beach_Hotel.jpg",
+            "wiki": "https://en.wikipedia.org/wiki/Rosarito"
+          }
+        }
+      ]
+    },
+    {
+      "id": "park",
+      "title": "Wild Animal Park",
+      "time": "January 1997",
+      "pc": "Wild Animals",
+      "text": "Then came a day with the animals. The photos show open hillsides of oryx, camels and wild horses seen from above, the way you saw them from the old monorail at the San Diego Zoo's Wild Animal Park, then rhinos, lions, and lorikeets that landed on whoever held a cup of nectar.",
+      "stickers": [
+        {
+          "i": "rhino",
+          "t": "Rhino!",
+          "s": "close enough to touch"
+        },
+        {
+          "i": "bird",
+          "t": "Lorikeets",
+          "s": "rainbow on my arm"
+        },
+        {
+          "i": "mono",
+          "t": "Monorail",
+          "s": "the Wgasa Bush Line"
+        },
+        {
+          "i": "camera",
+          "t": "24 exposures",
+          "s": "use them wisely"
+        }
+      ],
+      "guides": [
+        {
+          "tag": "Wild Animal Park",
+          "title": "The San Diego Zoo's Wild Animal Park",
+          "known_for": "The zoo's big sister in the hills near Escondido, where herds roam open savanna-style enclosures instead of cages.",
+          "facts": [
+            "It opened in 1972. For 35 years visitors toured the field enclosures on the Wgasa Bush Line monorail, which was replaced by a tram in 2007.",
+            "In 2010 it was renamed the San Diego Zoo Safari Park.",
+            "It was central to saving the California condor: the last wild condors were taken into breeding programmes in 1987, and released back into the wild from 1992."
+          ],
+          "try": "Feeding the lorikeets: a little cup of nectar and you're a perch.",
+          "web": {
+            "img": "web/w_lori.jpg",
+            "label": "A rainbow lorikeet",
+            "credit": "User:Fir0002",
+            "license": "GFDL 1.2",
+            "source": "https://commons.wikimedia.org/wiki/File:Rainbow_lorikeet.jpg",
+            "wiki": "https://en.wikipedia.org/wiki/San_Diego_Zoo_Safari_Park"
+          }
+        }
+      ],
+      "cartoon": {
+        "heading": "Lorikeet landing",
+        "bubble": "I think they like the nectar, not me!",
+        "alt": "A cartoon: Subhash in a denim varsity jacket holds out a cup while rainbow lorikeets land on his arms and head",
+        "text": "Our cartoon of the lorikeet aviary, where a cup of nectar made you the most popular person in the room. (Drawn for this page, not a likeness.)"
+      }
+    },
+    {
+      "id": "lights",
+      "title": "Holiday lights after dark",
+      "time": "January 1997",
+      "pc": "Night Lights",
+      "text": "We stayed on after dark, when the park was still decked out for the holidays: giant toy soldiers, a nativity under the palm thatch, a big bronze animal to climb, and a pair of giant ears to listen through.",
+      "stickers": [
+        {
+          "i": "star",
+          "t": "Happy 1997",
+          "s": "new year, new coast"
+        },
+        {
+          "i": "ears",
+          "t": "All ears",
+          "s": "fennec-fox hearing"
+        },
+        {
+          "i": "soldier",
+          "t": "Toy soldiers",
+          "s": "holiday parade"
+        }
+      ],
+      "news": {
+        "heading": "The Sunny Times",
+        "date": "January 1997",
+        "items": [
+          {
+            "place": "Washington",
+            "head": "Clinton sworn in again",
+            "text": "President Bill Clinton took the oath for his second term on 20 January 1997.",
+            "source": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Second_inauguration_of_Bill_Clinton"
+          },
+          {
+            "place": "New Orleans",
+            "head": "Packers win Super Bowl XXXI",
+            "text": "Green Bay beat New England 35–21 on 26 January 1997, the Packers' first title in nearly 30 years.",
+            "source": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Super_Bowl_XXXI"
+          },
+          {
+            "place": "Hollywood",
+            "head": "Star Wars is back",
+            "text": "The Star Wars Special Edition opened on 31 January 1997, 20 years after the original, and set a January box-office record.",
+            "source": "Box Office Mojo",
+            "url": "https://www.boxofficemojo.com/release/rl3379725825/"
+          },
+          {
+            "place": "Rosarito",
+            "head": "A Titanic on the beach",
+            "text": "Just south of Rosarito, Fox's new studio held a near full-size Titanic set, with filming running until March 1997.",
+            "source": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Baja_Studios"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seaworld",
+      "title": "Under the sea",
+      "time": "January 1997",
+      "pc": "Sea World",
+      "text": "One more stop before the train home: a walk through a glass tunnel with fish and sharks gliding overhead. I never knew then that San Diego would become my home after 2001.",
+      "stickers": [
+        {
+          "i": "fish",
+          "t": "Shark tunnel",
+          "s": "fish overhead"
+        },
+        {
+          "i": "home",
+          "t": "Future home",
+          "s": "from 2001"
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "file": "images/photo-01.jpg",
+      "type": "photo",
+      "title": "Ready to roll",
+      "description": "Subhash in his denim varsity jacket beside a white Toyota Camry (plate blurred).",
+      "chapter": "sandiego",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1355
+    },
+    {
+      "file": "images/photo-02.jpg",
+      "type": "photo",
+      "title": "Old Town",
+      "description": "Subhash by a barrel fountain in front of wooden storefronts, one advertising old-time photos. Most likely Old Town San Diego.",
+      "chapter": "sandiego",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1369,
+      "location": "Old Town, San Diego, California"
+    },
+    {
+      "file": "images/photo-03.jpg",
+      "type": "photo",
+      "title": "South of the border",
+      "description": "The divided highway cuts through bare hills on the way from Tijuana towards Rosarito, with a sign for the next exit to Playas (café sign blurred).",
+      "chapter": "rosarito",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1377,
+      "location": "Tijuana, Baja California, Mexico"
+    },
+    {
+      "file": "images/photo-04.jpg",
+      "type": "photo",
+      "title": "The Rosarito Beach Hotel",
+      "description": "Subhash outside the Rosarito Beach Hotel, with its tiled archway and the sign for Chabert's restaurant.",
+      "chapter": "rosarito",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1366,
+      "location": "Rosarito, Baja California, Mexico"
+    },
+    {
+      "file": "images/photo-05.jpg",
+      "type": "photo",
+      "title": "Diwakar, Soumya and Daksha",
+      "description": "Diwakar, Soumya in a colour-block jacket, and little Daksha in front of the Rosarito Beach Hotel.",
+      "chapter": "rosarito",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1367,
+      "location": "Rosarito, Baja California, Mexico"
+    },
+    {
+      "file": "images/photo-06.jpg",
+      "type": "photo",
+      "title": "One more for the album",
+      "description": "The same three under the hotel's red letters.",
+      "chapter": "rosarito",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1373,
+      "location": "Rosarito, Baja California, Mexico"
+    },
+    {
+      "file": "images/photo-07.jpg",
+      "type": "photo",
+      "title": "On Rosarito beach",
+      "description": "Diwakar and Soumya on the wide, grey winter beach, hotels lined up behind them.",
+      "chapter": "rosarito",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1368,
+      "location": "Rosarito, Baja California, Mexico"
+    },
+    {
+      "file": "images/photo-08.jpg",
+      "type": "photo",
+      "title": "Waves and seagulls",
+      "description": "Diwakar and Daksha at the edge of the surf, a seagull keeping its distance.",
+      "chapter": "rosarito",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1367,
+      "location": "Rosarito, Baja California, Mexico"
+    },
+    {
+      "file": "images/photo-09.jpg",
+      "type": "photo",
+      "title": "Daksha and the sea",
+      "description": "Daksha, in a navy sweatshirt, has the whole Pacific to herself.",
+      "chapter": "rosarito",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1374,
+      "location": "Rosarito, Baja California, Mexico"
+    },
+    {
+      "file": "images/photo-10.jpg",
+      "type": "photo",
+      "title": "El Nido",
+      "description": "Soumya and Diwakar against a wall of old wagon wheels outside El Nido, a Rosarito restaurant.",
+      "chapter": "rosarito",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1363,
+      "location": "Rosarito, Baja California, Mexico"
+    },
+    {
+      "file": "images/photo-11.jpg",
+      "type": "photo",
+      "title": "From the monorail",
+      "description": "Long-horned Watusi cattle among the palms on the open hillsides.",
+      "chapter": "park",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1364,
+      "location": "Wild Animal Park, Escondido, California"
+    },
+    {
+      "file": "images/photo-12.jpg",
+      "type": "photo",
+      "title": "Scimitar-horned oryx",
+      "description": "Two white oryx with long curved horns graze the slope.",
+      "chapter": "park",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1370,
+      "location": "Wild Animal Park, Escondido, California"
+    },
+    {
+      "file": "images/photo-13.jpg",
+      "type": "photo",
+      "title": "Camels on the ridge",
+      "description": "Camels and antelope on a grassy ridge under the palms.",
+      "chapter": "park",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1373,
+      "location": "Wild Animal Park, Escondido, California"
+    },
+    {
+      "file": "images/photo-14.jpg",
+      "type": "photo",
+      "title": "A wild horse",
+      "description": "A small, stocky horse, probably a Przewalski's horse, by a lone pine.",
+      "chapter": "park",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1372,
+      "location": "Wild Animal Park, Escondido, California"
+    },
+    {
+      "file": "images/photo-15.jpg",
+      "type": "photo",
+      "title": "Rhino at the fence",
+      "description": "Diwakar watches a white rhino pass, with Daksha climbing the fence for a better look.",
+      "chapter": "park",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1381,
+      "location": "Wild Animal Park, Escondido, California"
+    },
+    {
+      "file": "images/photo-16.jpg",
+      "type": "photo",
+      "title": "Daksha meets the rhino",
+      "description": "Subhash, in sunglasses, holds Daksha up to see the rhino.",
+      "chapter": "park",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1373,
+      "location": "Wild Animal Park, Escondido, California"
+    },
+    {
+      "file": "images/photo-17.jpg",
+      "type": "photo",
+      "title": "Lions behind the wire",
+      "description": "Subhash at the lion enclosure, the big cats resting on the grass behind.",
+      "chapter": "park",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1366,
+      "location": "Wild Animal Park, Escondido, California"
+    },
+    {
+      "file": "images/photo-18.jpg",
+      "type": "photo",
+      "title": "At the rail",
+      "description": "Visitors, young and old, lean over a rail for a look at the animals.",
+      "chapter": "park",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1358,
+      "location": "Wild Animal Park, Escondido, California"
+    },
+    {
+      "file": "images/photo-19.jpg",
+      "type": "photo",
+      "title": "Lorikeet landing",
+      "description": "Subhash grins as rainbow lorikeets land on his arms and shoulder.",
+      "chapter": "park",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1377,
+      "location": "Wild Animal Park, Escondido, California"
+    },
+    {
+      "file": "images/photo-20.jpg",
+      "type": "photo",
+      "title": "Birds on every arm",
+      "description": "Subhash with lorikeets on his hand, and Soumya and Daksha behind with a bird of their own.",
+      "chapter": "park",
+      "time": "January 1997",
+      "w": 1373,
+      "h": 2000,
+      "location": "Wild Animal Park, Escondido, California"
+    },
+    {
+      "file": "images/photo-21.jpg",
+      "type": "photo",
+      "title": "Nectar time",
+      "description": "Soumya laughs as a lorikeet sips from Daksha's cup.",
+      "chapter": "park",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1367,
+      "location": "Wild Animal Park, Escondido, California"
+    },
+    {
+      "file": "images/photo-22.jpg",
+      "type": "photo",
+      "title": "By the lagoon",
+      "description": "Diwakar, Soumya and Daksha beside the lagoon as dusk falls.",
+      "chapter": "park",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1370,
+      "location": "Wild Animal Park, Escondido, California"
+    },
+    {
+      "file": "images/photo-23.jpg",
+      "type": "photo",
+      "title": "Picnic with the toy soldiers",
+      "description": "Soumya, Daksha and Diwakar at lunch under a row of giant holiday toy soldiers.",
+      "chapter": "lights",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1392,
+      "location": "Wild Animal Park, Escondido, California"
+    },
+    {
+      "file": "images/photo-24.jpg",
+      "type": "photo",
+      "title": "All ears",
+      "description": "Subhash puts his head between a pair of giant listening ears, to hear the night the way a fennec fox or jackrabbit does.",
+      "chapter": "lights",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1367,
+      "location": "Wild Animal Park, Escondido, California"
+    },
+    {
+      "file": "images/photo-25.jpg",
+      "type": "photo",
+      "title": "A nativity in the village",
+      "description": "Subhash beside a holiday nativity scene under a palm-thatch roof.",
+      "chapter": "lights",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1370,
+      "location": "Wild Animal Park, Escondido, California"
+    },
+    {
+      "file": "images/photo-26.jpg",
+      "type": "photo",
+      "title": "Riding the bronze",
+      "description": "Subhash and some children perched on a big bronze animal under a thatched roof.",
+      "chapter": "lights",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1364,
+      "location": "Wild Animal Park, Escondido, California"
+    },
+    {
+      "file": "images/photo-27.jpg",
+      "type": "photo",
+      "title": "Inside the shark tunnel",
+      "description": "Subhash in a clear acrylic tunnel with fish swimming overhead. Most likely Shark Encounter at Sea World.",
+      "chapter": "seaworld",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1381,
+      "location": "Mission Bay, San Diego, California"
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "name": "Visit to Santa Barbara",
+  "description": "April 1997: a couple of days in Santa Barbara visiting Gucci (Udgosh Bhabore), with sunny State Street by day and O'Malley's Irish pub by night, where the highlight was Michael Jordan serving drinks behind the counter.",
+  "story": "Gucci (Udgosh Bhabore) used to live in Santa Barbara, so in April 1997 I went down to see him and spent a couple of days in the city.\n\nWe walked State Street under the palms, past white stucco arcades and an antique sale, poked around the shops and lazed on a patio.\n\nThe highlight came at night, in an Irish pub downtown: Michael Jordan, behind the counter, serving drinks.",
+  "location": "Santa Barbara, California, USA",
+  "date_start": "1997-04-01",
+  "date_end": "1997-04-30",
+  "type": "Travel",
+  "categories": [
+    "Travel",
+    "Friends",
+    "Throwback"
+  ],
+  "tags": [
+    "santa barbara",
+    "state street",
+    "american riviera",
+    "o'malley's",
+    "irish pub",
+    "michael jordan",
+    "gucci",
+    "udgosh bhabore",
+    "california",
+    "friends",
+    "1997",
+    "1990s",
+    "old photos"
+  ],
+  "cover": "images/photo-02.jpg",
+  "cover_focus": "50% 30%",
+  "hero": "images/photo-02.jpg",
+  "page": "index.html",
+  "closing": "Sun on State Street, and a story for life.",
+  "chapters": [
+    {
+      "id": "state",
+      "title": "State Street",
+      "time": "April 1997",
+      "tile": "sun",
+      "text": "Gucci (Udgosh Bhabore) lived in Santa Barbara, so we drove down to see him. Days were for State Street: red-brick sidewalks, palm trees, white stucco arcades and an antique sale.",
+      "stickers": [
+        {
+          "i": "palm",
+          "t": "American Riviera",
+          "s": "72° and sunny"
+        },
+        {
+          "i": "bell",
+          "t": "The Mission",
+          "s": "since 1786"
+        },
+        {
+          "i": "shades",
+          "t": "Sunglasses",
+          "s": "mandatory"
+        }
+      ],
+      "guides": [
+        {
+          "tag": "Santa Barbara",
+          "title": "Santa Barbara, the American Riviera",
+          "known_for": "A small city between the Santa Ynez Mountains and the Pacific, about 95 miles up the coast from Los Angeles, famous for its Spanish-style white walls and red tile roofs.",
+          "facts": [
+            "Its mission was founded on 4 December 1786, the feast day of Saint Barbara, and is called the Queen of the Missions.",
+            "An earthquake in 1925 wrecked much of State Street, and the city rebuilt it in the Spanish Colonial Revival style you see in these photos.",
+            "The coast here faces south, not west, so the sun rises and sets over the ocean for part of the year."
+          ],
+          "try": "Santa Barbara spot prawns, or fish tacos down at the wharf.",
+          "web": {
+            "img": "web/w_mission.jpg",
+            "label": "Old Mission Santa Barbara",
+            "credit": "Bernard Gagnon",
+            "license": "CC BY-SA 3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Mission_Santa_Barbara.jpg",
+            "wiki": "https://en.wikipedia.org/wiki/Mission_Santa_Barbara"
+          }
+        }
+      ]
+    },
+    {
+      "id": "paseo",
+      "title": "Shops and a shady patio",
+      "time": "April 1997",
+      "tile": "flower",
+      "text": "Window shopping in a downtown arcade, then a lazy afternoon on a patio full of plants.",
+      "stickers": [
+        {
+          "i": "bag",
+          "t": "Window shopping",
+          "s": "just looking"
+        },
+        {
+          "i": "pot",
+          "t": "Patio life",
+          "s": "feet up"
+        }
+      ],
+      "guides": [
+        {
+          "tag": "State Street",
+          "title": "State Street and Stearns Wharf",
+          "known_for": "Santa Barbara's main street, running from the hills straight down to the beach and out onto Stearns Wharf.",
+          "facts": [
+            "Stearns Wharf was built in 1872 and is the oldest working wharf in California.",
+            "Downtown State Street is lined with paseos, little Spanish-style courtyards and lanes full of shops and cafés.",
+            "Palm-lined Cabrillo Boulevard runs along the beach where State Street meets the sea."
+          ],
+          "try": "An ice cream on Stearns Wharf, watching the pelicans.",
+          "web": {
+            "img": "web/w_wharf.jpg",
+            "label": "Stearns Wharf, at the foot of State Street",
+            "credit": "Jllm06",
+            "license": "CC BY-SA 3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Stearns_Wharf_from_the_beach.JPG",
+            "wiki": "https://en.wikipedia.org/wiki/Stearns_Wharf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pub",
+      "title": "A night at O'Malley's",
+      "time": "April 1997",
+      "tile": "clover",
+      "text": "Nights were for the Irish pub on State Street: a packed bar, bartenders dancing on the counter, and the highlight of the whole trip.",
+      "stickers": [
+        {
+          "i": "pint",
+          "t": "Pint o' the black",
+          "s": "sláinte!"
+        },
+        {
+          "i": "ball",
+          "t": "His Airness",
+          "s": "behind the bar?"
+        },
+        {
+          "i": "clover",
+          "t": "Luck of the Irish",
+          "s": "on State Street"
+        },
+        {
+          "i": "music",
+          "t": "Jukebox",
+          "s": "all night"
+        }
+      ],
+      "highlight": {
+        "heading": "The night Michael Jordan poured the drinks",
+        "text": "The highlight of the trip, as we remember it: Michael Jordan himself behind the counter of the Irish pub, serving drinks. We still tell the story."
+      },
+      "cartoon": {
+        "heading": "Last call",
+        "bubble": "What'll it be? ...nothing but net!",
+        "alt": "A cartoon: a very tall bartender spins a basketball on one finger behind a bar while friends cheer",
+        "text": "Our cartoon of that night at the bar. (Drawn for this page, not a likeness.)"
+      },
+      "news": {
+        "heading": "The Riviera Register",
+        "date": "April 1997",
+        "items": [
+          {
+            "place": "Night sky",
+            "head": "Hale-Bopp lights up spring",
+            "text": "The great comet passed closest to the Sun on 1 April 1997 and outshone every star except Sirius.",
+            "source": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Comet_Hale%E2%80%93Bopp",
+            "web": {
+              "img": "web/w_comet.jpg",
+              "label": "Comet Hale-Bopp in 1997",
+              "credit": "Philipp Salzgeber",
+              "license": "CC BY-SA 2.0 at",
+              "source": "https://commons.wikimedia.org/wiki/File:Comet-Hale-Bopp-29-03-1997_hires_adj.jpg"
+            }
+          },
+          {
+            "place": "Augusta",
+            "head": "Tiger, 21, wins the Masters by 12",
+            "text": "Tiger Woods won his first major on 13 April 1997 at 18 under par, a record margin.",
+            "source": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/1997_Masters_Tournament"
+          },
+          {
+            "place": "Chicago",
+            "head": "Bulls finish 69–13",
+            "text": "Michael Jordan's Bulls closed the regular season in April with the league's best record, on their way to a fifth title.",
+            "source": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/1996%E2%80%9397_Chicago_Bulls_season"
+          },
+          {
+            "place": "Hollywood",
+            "head": "\"Yep, I'm gay\"",
+            "text": "Ellen DeGeneres's sitcom character came out in \"The Puppy Episode\" on 30 April 1997.",
+            "source": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Puppy_Episode"
+          }
+        ]
+      }
+    }
+  ],
+  "media": [
+    {
+      "file": "images/photo-01.jpg",
+      "type": "photo",
+      "title": "Sunshine on State Street",
+      "description": "The friend in the white polo and sunglasses on the red-brick sidewalk of State Street, white stucco and green awnings behind him.",
+      "chapter": "state",
+      "time": "April 1997",
+      "w": 2000,
+      "h": 1376,
+      "location": "State Street, Santa Barbara"
+    },
+    {
+      "file": "images/photo-02.jpg",
+      "type": "photo",
+      "title": "Antique sale",
+      "description": "Subhash in a black shirt and sunglasses in front of the State St Antique Mall (passers-by blurred).",
+      "chapter": "state",
+      "time": "April 1997",
+      "w": 2000,
+      "h": 1379,
+      "location": "State Street, Santa Barbara"
+    },
+    {
+      "file": "images/photo-03.jpg",
+      "type": "photo",
+      "title": "Palms and arcades",
+      "description": "The friend in the plaid shirt at a crossing, with palm trees, stucco arcades and Saturday shoppers down State Street.",
+      "chapter": "state",
+      "time": "April 1997",
+      "w": 2000,
+      "h": 1367,
+      "location": "State Street, Santa Barbara"
+    },
+    {
+      "file": "images/photo-04.jpg",
+      "type": "photo",
+      "title": "Street corner",
+      "description": "A friend in a denim shirt leans on a lamp post at a busy crossing, with flags strung across the street (a passer-by blurred).",
+      "chapter": "state",
+      "time": "April 1997",
+      "w": 2000,
+      "h": 1363,
+      "location": "State Street, Santa Barbara"
+    },
+    {
+      "file": "images/photo-05.jpg",
+      "type": "photo",
+      "title": "A moment later",
+      "description": "The same corner a few seconds on, as shoppers stroll past (faces blurred).",
+      "chapter": "state",
+      "time": "April 1997",
+      "w": 2000,
+      "h": 1383,
+      "location": "State Street, Santa Barbara"
+    },
+    {
+      "file": "images/photo-06.jpg",
+      "type": "photo",
+      "title": "At the mall",
+      "description": "Two friends at a railing in a downtown shopping arcade, a third friend leaning in from the side.",
+      "chapter": "paseo",
+      "time": "April 1997",
+      "w": 2000,
+      "h": 1368,
+      "location": "Santa Barbara, California"
+    },
+    {
+      "file": "images/photo-07.jpg",
+      "type": "photo",
+      "title": "Patio time",
+      "description": "Subhash and a friend take it easy on a patio full of potted plants and climbing vines.",
+      "chapter": "paseo",
+      "time": "April 1997",
+      "w": 2000,
+      "h": 1362,
+      "location": "Santa Barbara, California"
+    },
+    {
+      "file": "images/photo-08.jpg",
+      "type": "photo",
+      "title": "O'Malley's",
+      "description": "The Irish pub on State Street, its doors thrown open and the crowd inside cheering at the camera.",
+      "chapter": "pub",
+      "time": "April 1997",
+      "w": 2000,
+      "h": 1378,
+      "location": "O'Malley's, State Street, Santa Barbara"
+    },
+    {
+      "file": "images/photo-09.jpg",
+      "type": "photo",
+      "title": "Night out",
+      "description": "Subhash in a black jacket with the friend in the plaid shirt and two new friends from the pub.",
+      "chapter": "pub",
+      "time": "April 1997",
+      "w": 2000,
+      "h": 1374,
+      "location": "O'Malley's, State Street, Santa Barbara"
+    },
+    {
+      "file": "images/photo-10.jpg",
+      "type": "photo",
+      "title": "The party crowd",
+      "description": "The pub crowd mugging for the camera (faces blurred).",
+      "chapter": "pub",
+      "time": "April 1997",
+      "w": 2000,
+      "h": 1357,
+      "location": "O'Malley's, State Street, Santa Barbara"
+    },
+    {
+      "file": "images/photo-11.jpg",
+      "type": "photo",
+      "title": "Dancing on the bar",
+      "description": "A bartender dances along the bar top at O'Malley's (her face and the beer signs blurred).",
+      "chapter": "pub",
+      "time": "April 1997",
+      "w": 2000,
+      "h": 1367,
+      "location": "O'Malley's, State Street, Santa Barbara"
+    },
+    {
+      "file": "images/photo-12.jpg",
+      "type": "photo",
+      "title": "Up on the bar",
+      "description": "More dancing on the bar while the crowd below cheers (faces and beer signs blurred).",
+      "chapter": "pub",
+      "time": "April 1997",
+      "w": 2000,
+      "h": 1381,
+      "location": "O'Malley's, State Street, Santa Barbara"
+    }
+  ]
+}

@@ -1,0 +1,772 @@
+{
+  "name": "Reno with Salinas Friends",
+  "description": "January 1997 with the Salinas gang: a drive over the Sierra to Reno with Jaanaki, Ramnath's parents and Tommy, with neon, fur hats, golf into a lake and a mountain lake on the way, plus Salinas days, Pacific bluffs and a short flying trip.",
+  "story": "In January 1997 I was living in Salinas, in an apartment with a computer corner, a TV and a steady stream of friends.\n\nWe spent weekends on the bluffs above Monterey Bay and at a park pond full of geese, and I took a short trip by plane.\n\nThen we went to Reno: Jaanaki, Ramnath's parents, Tommy and the rest of us, over the Sierra past a mountain lake to the Biggest Little City in the World. There was neon, a midway, fur hats and leis, golf balls hit into a lake and hot rods and bronze horses in the casino lobbies.",
+  "location": "Reno, Nevada, USA",
+  "date_start": "1997-01-01",
+  "date_end": "1997-01-31",
+  "type": "Travel",
+  "categories": [
+    "Travel",
+    "Friends",
+    "Throwback"
+  ],
+  "tags": [
+    "reno",
+    "nevada",
+    "casinos",
+    "biggest little city",
+    "donner lake",
+    "sierra nevada",
+    "salinas",
+    "monterey bay",
+    "jaanaki",
+    "ramnath",
+    "tommy",
+    "friends",
+    "1997",
+    "1990s",
+    "old photos"
+  ],
+  "cover": "images/photo-27.jpg",
+  "cover_focus": "50% 35%",
+  "hero": "images/photo-27.jpg",
+  "page": "index.html",
+  "closing": "What happens in Reno goes in the journal.",
+  "chapters": [
+    {
+      "id": "salinas",
+      "title": "Salinas days",
+      "time": "January 1997",
+      "suit": "♠",
+      "text": "Life in Salinas before the trip: the apartment with its computer corner and TV, a guinea pig visitor, the green Maxima, and dinners out with friends.",
+      "stickers": [
+        {
+          "i": "lettuce",
+          "t": "Salad Bowl",
+          "s": "of the World"
+        },
+        {
+          "i": "car",
+          "t": "The Maxima",
+          "s": "ready to roll"
+        },
+        {
+          "i": "pc",
+          "t": "Pentium!",
+          "s": "the 1997 desk"
+        }
+      ],
+      "guides": [
+        {
+          "tag": "Salinas",
+          "title": "Salinas, the Salad Bowl of the World",
+          "known_for": "The farm town of the Salinas Valley, inland from Monterey Bay, which grows much of America's lettuce.",
+          "facts": [
+            "John Steinbeck was born here in 1902, and set East of Eden in the valley.",
+            "The California Rodeo Salinas has been held every July since 1911.",
+            "Cool fog from Monterey Bay makes the valley ideal for lettuce, broccoli and strawberries."
+          ],
+          "try": "Artichokes from nearby Castroville, the self-styled artichoke capital of the world.",
+          "web": {
+            "img": "web/w_salinas.jpg",
+            "label": "The Steinbeck House, Salinas",
+            "credit": "Ken Lund",
+            "license": "CC BY-SA 2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:John_Steinbeck_House,_Salinas,_California.jpg",
+            "wiki": "https://en.wikipedia.org/wiki/Salinas,_California"
+          }
+        }
+      ]
+    },
+    {
+      "id": "coast",
+      "title": "Ponds and Pacific bluffs",
+      "time": "January 1997",
+      "suit": "♣",
+      "text": "Weekends meant the coast: windy bluffs above Monterey Bay, and a park pond full of geese that expected bread.",
+      "stickers": [
+        {
+          "i": "goose",
+          "t": "Honk!",
+          "s": "the pond gang"
+        },
+        {
+          "i": "wave",
+          "t": "Pacific",
+          "s": "grey and wild"
+        }
+      ]
+    },
+    {
+      "id": "flight",
+      "title": "Up in the air",
+      "time": "January 1997",
+      "suit": "♦",
+      "text": "A short flying trip: a window seat over a city grid, an airport with Oregon Trail displays and a jet flight deck to look at, and a hotel with a glass fireplace.",
+      "stickers": [
+        {
+          "i": "plane",
+          "t": "Window seat",
+          "s": "always"
+        },
+        {
+          "i": "key",
+          "t": "Room key",
+          "s": "hotel life"
+        }
+      ]
+    },
+    {
+      "id": "sierra",
+      "title": "Over the Sierra",
+      "time": "January 1997",
+      "suit": "♥",
+      "text": "Then the big one: a drive over the Sierra Nevada to Reno with Jaanaki, Ramnath's parents and Tommy, stopping at a mountain lake on the way.",
+      "stickers": [
+        {
+          "i": "peak",
+          "t": "Donner Pass",
+          "s": "7,056 ft"
+        },
+        {
+          "i": "pine",
+          "t": "Sierra pines",
+          "s": "and snowy peaks"
+        },
+        {
+          "i": "cooler",
+          "t": "Cooler",
+          "s": "sodas for the road"
+        }
+      ],
+      "guides": [
+        {
+          "tag": "Donner Lake",
+          "title": "Donner Lake and the Sierra crossing",
+          "known_for": "A clear alpine lake below Donner Pass, on Interstate 80, the main road from the Bay Area to Reno.",
+          "facts": [
+            "It's named after the Donner Party, emigrants trapped here by snow in the winter of 1846–47.",
+            "The first transcontinental railroad was blasted through Donner Pass by the Central Pacific in the 1860s.",
+            "Donner Pass is one of the snowiest places in the lower 48 states."
+          ],
+          "try": "A hot chocolate in the old railroad town of Truckee, just down the road.",
+          "web": {
+            "img": "web/w_donner.jpg",
+            "label": "Donner Lake from Donner Pass",
+            "credit": "Sallyrob at English Wikipedia",
+            "license": "Public domain",
+            "source": "https://commons.wikimedia.org/wiki/File:Donner_Lake_from_Donner_Pass.jpg",
+            "wiki": "https://en.wikipedia.org/wiki/Donner_Lake"
+          }
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "title": "The Biggest Little City at night",
+      "time": "January 1997",
+      "suit": "♠",
+      "text": "Reno after dark: neon columns, the midway with its teddy-bear prizes, fur hats in a souvenir shop, and a driving range where you hit golf balls into a lake.",
+      "stickers": [
+        {
+          "i": "dice",
+          "t": "Roll the dice",
+          "s": "lucky sevens"
+        },
+        {
+          "i": "chip",
+          "t": "$5 chip",
+          "s": "high rollers"
+        },
+        {
+          "i": "cards",
+          "t": "Blackjack",
+          "s": "hit me"
+        },
+        {
+          "i": "golf",
+          "t": "Splash!",
+          "s": "golf into the lake"
+        }
+      ],
+      "guides": [
+        {
+          "tag": "Reno",
+          "title": "Reno, the Biggest Little City in the World",
+          "known_for": "Nevada's casino town at the foot of the Sierra, on the Truckee River, famous for gambling, quick weddings and, once, quick divorces.",
+          "facts": [
+            "The slogan won a city contest in 1929 and went up on the arch over Virginia Street that June. Today's arch went up in 1987.",
+            "In 1931 Nevada legalised gambling and cut the residency needed for a divorce to six weeks, and Reno became the divorce capital of America.",
+            "Weddings are quick here too: no waiting period, so chapels marry couples every day.",
+            "On New Year's Day 1997 the Truckee River flooded downtown Reno, pouring over bridges and into casinos."
+          ],
+          "try": "A Basque family-style dinner and a picon punch, a Reno tradition from the sheepherding days.",
+          "web": {
+            "img": "web/w_arch.jpg",
+            "label": "The Reno Arch on Virginia Street",
+            "credit": "Ken Lund from Reno, Nevada, USA",
+            "license": "CC BY-SA 2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Reno_Arch,_Reno,_Nevada_(169701908).jpg",
+            "wiki": "https://en.wikipedia.org/wiki/Reno_Arch"
+          }
+        }
+      ],
+      "cartoon": {
+        "heading": "Jackpot!",
+        "bubble": "Jackpot! …all 25 cents of it",
+        "alt": "A cartoon: a slot machine showing three sevens spills coins while friends cheer",
+        "text": "Our cartoon of the casino floor, where every win felt like a fortune. (Drawn for this page, not a likeness.)"
+      }
+    },
+    {
+      "id": "day",
+      "title": "Reno by day",
+      "time": "January 1997",
+      "suit": "♦",
+      "text": "Daylight Reno: sodas around a cooler in the casino garage, hot rods and bronze mustangs in the lobbies, and a lazy bench on Virginia Street.",
+      "stickers": [
+        {
+          "i": "bells",
+          "t": "Wedding capital",
+          "s": "no waiting"
+        },
+        {
+          "i": "horse",
+          "t": "Mustangs",
+          "s": "in bronze"
+        },
+        {
+          "i": "hotrod",
+          "t": "Hot rods",
+          "s": "chrome everywhere"
+        },
+        {
+          "i": "soda",
+          "t": "Pop break",
+          "s": "on the sidewalk"
+        }
+      ],
+      "news": {
+        "heading": "The Silver State Gazette",
+        "date": "January 1997",
+        "items": [
+          {
+            "place": "Reno",
+            "head": "New Year's flood swamps downtown",
+            "text": "Warm rain on deep snow sent the Truckee River over its banks on 1 January 1997, closing most downtown streets and flooding casinos.",
+            "source": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/1997_Nevada_floods"
+          },
+          {
+            "place": "Washington",
+            "head": "Clinton's second term begins",
+            "text": "President Bill Clinton was sworn in for a second term on 20 January 1997.",
+            "source": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Second_inauguration_of_Bill_Clinton"
+          },
+          {
+            "place": "New Orleans",
+            "head": "Packers take Super Bowl XXXI",
+            "text": "Green Bay beat New England 35–21 on 26 January 1997.",
+            "source": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Super_Bowl_XXXI"
+          },
+          {
+            "place": "Hollywood",
+            "head": "Star Wars returns",
+            "text": "The Star Wars Special Edition opened on 31 January 1997 and set a January box-office record.",
+            "source": "Box Office Mojo",
+            "url": "https://www.boxofficemojo.com/release/rl3379725825/"
+          }
+        ]
+      }
+    }
+  ],
+  "media": [
+    {
+      "file": "images/photo-01.jpg",
+      "type": "photo",
+      "title": "Home in Salinas",
+      "description": "Subhash in the apartment, the TV on behind him.",
+      "chapter": "salinas",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1372,
+      "location": "Salinas, California"
+    },
+    {
+      "file": "images/photo-02.jpg",
+      "type": "photo",
+      "title": "The desk corner",
+      "description": "Subhash by the computer desk, his denim jacket over the chair.",
+      "chapter": "salinas",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1388,
+      "location": "Salinas, California"
+    },
+    {
+      "file": "images/photo-03.jpg",
+      "type": "photo",
+      "title": "Roommate's turn",
+      "description": "A roommate in the same corner, by the computer and the fireplace.",
+      "chapter": "salinas",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1371,
+      "location": "Salinas, California"
+    },
+    {
+      "file": "images/photo-04.jpg",
+      "type": "photo",
+      "title": "Flowers and a balloon",
+      "description": "Subhash by the TV stand, with white roses and a balloon.",
+      "chapter": "salinas",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1377,
+      "location": "Salinas, California"
+    },
+    {
+      "file": "images/photo-05.jpg",
+      "type": "photo",
+      "title": "A furry guest",
+      "description": "Subhash holding a guinea pig.",
+      "chapter": "salinas",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1382,
+      "location": "Salinas, California"
+    },
+    {
+      "file": "images/photo-06.jpg",
+      "type": "photo",
+      "title": "Morning rush",
+      "description": "Two of us at the bathroom sink, one washing up, one waiting his turn.",
+      "chapter": "salinas",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1377,
+      "location": "Salinas, California"
+    },
+    {
+      "file": "images/photo-07.jpg",
+      "type": "photo",
+      "title": "The car",
+      "description": "The dark green Nissan Maxima in an empty car park.",
+      "chapter": "salinas",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1367,
+      "location": "Salinas, California"
+    },
+    {
+      "file": "images/photo-08.jpg",
+      "type": "photo",
+      "title": "Soda by the car",
+      "description": "Subhash in a bright windbreaker with a can of soda by the Maxima (plate blurred).",
+      "chapter": "salinas",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1350,
+      "location": "Monterey Bay area, California"
+    },
+    {
+      "file": "images/photo-09.jpg",
+      "type": "photo",
+      "title": "Light rail",
+      "description": "A light-rail train glides past on the drive up to the Bay Area.",
+      "chapter": "salinas",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1372,
+      "location": "San Jose, California"
+    },
+    {
+      "file": "images/photo-10.jpg",
+      "type": "photo",
+      "title": "Dinner out with friends",
+      "description": "A table of friends at a restaurant with red-check tablecloths.",
+      "chapter": "salinas",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1359,
+      "location": "California"
+    },
+    {
+      "file": "images/photo-11.jpg",
+      "type": "photo",
+      "title": "On the bluff",
+      "description": "Subhash on a sandy bluff above a curving beach and the Pacific.",
+      "chapter": "coast",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1356,
+      "location": "Monterey Bay coast, California"
+    },
+    {
+      "file": "images/photo-12.jpg",
+      "type": "photo",
+      "title": "Two on the edge",
+      "description": "Two friends at the edge of the cliff, the grey ocean behind.",
+      "chapter": "coast",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1356,
+      "location": "Monterey Bay coast, California"
+    },
+    {
+      "file": "images/photo-13.jpg",
+      "type": "photo",
+      "title": "Fountains in the pond",
+      "description": "Subhash in front of a pond with fountains and white geese.",
+      "chapter": "coast",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1351,
+      "location": "Salinas, California"
+    },
+    {
+      "file": "images/photo-14.jpg",
+      "type": "photo",
+      "title": "The welcome committee",
+      "description": "Two white geese strut across the grass.",
+      "chapter": "coast",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1333,
+      "location": "Salinas, California"
+    },
+    {
+      "file": "images/photo-15.jpg",
+      "type": "photo",
+      "title": "Feeding time",
+      "description": "Subhash surrounded by geese and ducks on the lawn.",
+      "chapter": "coast",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1353,
+      "location": "Salinas, California"
+    },
+    {
+      "file": "images/photo-16.jpg",
+      "type": "photo",
+      "title": "Walking the pond",
+      "description": "Subhash walks along the edge of the pond, geese following.",
+      "chapter": "coast",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1349,
+      "location": "Salinas, California"
+    },
+    {
+      "file": "images/photo-17.jpg",
+      "type": "photo",
+      "title": "A lazy afternoon",
+      "description": "Sitting on the grass by the water, a goose for company.",
+      "chapter": "coast",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1333,
+      "location": "Salinas, California"
+    },
+    {
+      "file": "images/photo-18.jpg",
+      "type": "photo",
+      "title": "At the window",
+      "description": "Subhash silhouetted against the airport window, the runway beyond.",
+      "chapter": "flight",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1376,
+      "location": "On the way"
+    },
+    {
+      "file": "images/photo-19.jpg",
+      "type": "photo",
+      "title": "From the air",
+      "description": "A city grid seen through the clouds from the plane.",
+      "chapter": "flight",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1373,
+      "location": "In the air"
+    },
+    {
+      "file": "images/photo-20.jpg",
+      "type": "photo",
+      "title": "Waiting to board",
+      "description": "Subhash in an airport lounge, with displays on the Oregon Trail behind him.",
+      "chapter": "flight",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1388,
+      "location": "An airport, probably in the Pacific Northwest"
+    },
+    {
+      "file": "images/photo-21.jpg",
+      "type": "photo",
+      "title": "Flight deck",
+      "description": "Subhash by a jet-nose flight-deck exhibit at the airport.",
+      "chapter": "flight",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1383,
+      "location": "An airport, probably in the Pacific Northwest"
+    },
+    {
+      "file": "images/photo-22.jpg",
+      "type": "photo",
+      "title": "Hotel sofa",
+      "description": "Subhash relaxing on a flowered sofa in the hotel.",
+      "chapter": "flight",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1375,
+      "location": "On the trip"
+    },
+    {
+      "file": "images/photo-23.jpg",
+      "type": "photo",
+      "title": "By the fireplace",
+      "description": "Subhash by the hotel lobby's glass fireplace.",
+      "chapter": "flight",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1381,
+      "location": "On the trip"
+    },
+    {
+      "file": "images/photo-24.jpg",
+      "type": "photo",
+      "title": "Lobby lounge",
+      "description": "Subhash in the hotel lobby among armchairs and lamps.",
+      "chapter": "flight",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1359,
+      "location": "On the trip"
+    },
+    {
+      "file": "images/photo-25.jpg",
+      "type": "photo",
+      "title": "Road trip ready",
+      "description": "Subhash leans on the car in a parking lot by the freeway (plate blurred).",
+      "chapter": "sierra",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1341,
+      "location": "On I-80"
+    },
+    {
+      "file": "images/photo-26.jpg",
+      "type": "photo",
+      "title": "Back seat",
+      "description": "Friends in the back seat on the drive over the mountains.",
+      "chapter": "sierra",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1344,
+      "location": "On I-80"
+    },
+    {
+      "file": "images/photo-27.jpg",
+      "type": "photo",
+      "title": "At the lake",
+      "description": "The friend in glasses, Subhash, the young woman and the friend in a black shirt by a pine-ringed mountain lake. Most likely Donner Lake.",
+      "chapter": "sierra",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1344,
+      "location": "Donner Lake, California"
+    },
+    {
+      "file": "images/photo-28.jpg",
+      "type": "photo",
+      "title": "On the rocks",
+      "description": "Friends on the rocky shore of the sparkling lake.",
+      "chapter": "sierra",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1338,
+      "location": "Donner Lake, California"
+    },
+    {
+      "file": "images/photo-29.jpg",
+      "type": "photo",
+      "title": "Neon and parking",
+      "description": "Two of us between the cars under a casino's red neon columns.",
+      "chapter": "night",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1340,
+      "location": "Reno, Nevada"
+    },
+    {
+      "file": "images/photo-30.jpg",
+      "type": "photo",
+      "title": "At the midway",
+      "description": "The whole group, including an elderly couple, in front of a carnival game hung with teddy bears.",
+      "chapter": "night",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1336,
+      "location": "Reno, Nevada"
+    },
+    {
+      "file": "images/photo-31.jpg",
+      "type": "photo",
+      "title": "Food court break",
+      "description": "Subhash pours out a drink at a casino food court.",
+      "chapter": "night",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1347,
+      "location": "Reno, Nevada"
+    },
+    {
+      "file": "images/photo-32.jpg",
+      "type": "photo",
+      "title": "Fur hats and leis",
+      "description": "Subhash and the friend in glasses try on fur hats and yellow leis in a souvenir shop.",
+      "chapter": "night",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1339,
+      "location": "Reno, Nevada"
+    },
+    {
+      "file": "images/photo-33.jpg",
+      "type": "photo",
+      "title": "Fashion show",
+      "description": "The fur hats get the laugh they deserve.",
+      "chapter": "night",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1353,
+      "location": "Reno, Nevada"
+    },
+    {
+      "file": "images/photo-34.jpg",
+      "type": "photo",
+      "title": "Driving into the lake",
+      "description": "Teeing off at a driving range where you hit balls into a lake towards floating greens.",
+      "chapter": "night",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1339,
+      "location": "Reno, Nevada"
+    },
+    {
+      "file": "images/photo-35.jpg",
+      "type": "photo",
+      "title": "Full swing",
+      "description": "A friend follows through, the mountains behind the water.",
+      "chapter": "night",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1348,
+      "location": "Reno, Nevada"
+    },
+    {
+      "file": "images/photo-36.jpg",
+      "type": "photo",
+      "title": "Three on the range",
+      "description": "Three golfers on the mats at sunset.",
+      "chapter": "night",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1343,
+      "location": "Reno, Nevada"
+    },
+    {
+      "file": "images/photo-37.jpg",
+      "type": "photo",
+      "title": "Casino arrivals",
+      "description": "Crowds with luggage at a casino-hotel entrance.",
+      "chapter": "day",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1346,
+      "location": "Reno, Nevada"
+    },
+    {
+      "file": "images/photo-38.jpg",
+      "type": "photo",
+      "title": "Tailgate time",
+      "description": "The friend in glasses, the young woman and the friend in black share sodas around a cooler, with Subhash sitting on it, in a casino garage (plate blurred).",
+      "chapter": "day",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1347,
+      "location": "Reno, Nevada"
+    },
+    {
+      "file": "images/photo-39.jpg",
+      "type": "photo",
+      "title": "Hot rods in the lobby",
+      "description": "Subhash between a purple hot rod and a blue '55 Chevy on show at a casino entrance.",
+      "chapter": "day",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1323,
+      "location": "Reno, Nevada"
+    },
+    {
+      "file": "images/photo-40.jpg",
+      "type": "photo",
+      "title": "Wild horses",
+      "description": "Subhash by a big bronze sculpture of galloping mustangs.",
+      "chapter": "day",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1325,
+      "location": "Reno, Nevada"
+    },
+    {
+      "file": "images/photo-41.jpg",
+      "type": "photo",
+      "title": "Taking it easy",
+      "description": "Subhash stretched out on a bench on Virginia Street.",
+      "chapter": "day",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1343,
+      "location": "Reno, Nevada"
+    },
+    {
+      "file": "images/photo-42.jpg",
+      "type": "photo",
+      "title": "Sodas on the sidewalk",
+      "description": "Subhash, the friend in glasses and the young woman with sodas, the friend in black behind them, with the Thunderbird Motel sign and casino towers down the street.",
+      "chapter": "day",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1339,
+      "location": "Reno, Nevada"
+    },
+    {
+      "file": "images/photo-43.jpg",
+      "type": "photo",
+      "title": "Downtown stroll",
+      "description": "Subhash on a downtown sidewalk lined with lamp posts.",
+      "chapter": "day",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1340,
+      "location": "Reno, Nevada"
+    },
+    {
+      "file": "images/photo-45.jpg",
+      "type": "photo",
+      "title": "Only in Nevada",
+      "description": "Subhash in a car park in front of a sign we've blurred.",
+      "chapter": "day",
+      "time": "January 1997",
+      "w": 2000,
+      "h": 1344,
+      "location": "Reno, Nevada"
+    }
+  ]
+}

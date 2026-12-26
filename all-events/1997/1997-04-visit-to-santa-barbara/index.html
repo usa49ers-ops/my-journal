@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visit to Santa Barbara</title>
+<!--
+  Concept: "Riviera Tile", Santa Barbara's Spanish Colonial Revival streetscape.
+  The page is sunlit white stucco under a scalloped band of red clay roof tiles. The hero is an arcade of three
+  stucco arches (like the courthouse and State Street paseos), each framing a photo, with bougainvillea tumbling
+  over the top. Chapters open with a hand-painted Talavera-style tile (sun, flower, clover) drawn in SVG; photos are
+  hung in thin blue-and-yellow tile borders on a white mat; stickers are square painted tiles. The night chapter
+  switches to the Irish pub: dark green chalkboard, a hanging gold-lettered pub sign, a chalk "highlight" panel for
+  the Michael Jordan story, a drawn bar cartoon and an April 1997 newspaper. A hand-drawn coast map follows US 101
+  from Salinas to Santa Barbara with a little car that drives as you scroll. Place guides (Santa Barbara, State
+  Street and Stearns Wharf) carry Wikimedia Commons pictures. Fonts: Almendra + Mate.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almendra:ital,wght@0,400;0,700;1,400&family=Mate:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--stucco:#f8f3e9;--ink:#2d2620;--terra:#b5482b;--blue:#1f4e9c;--yellow:#e8b23a;--bloom:#c2185b;--leaf:#2f6d3a;--night:#0f2a20;--chalk:#f1efe6}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--stucco);color:var(--ink);font:400 19px/1.6 Mate,Georgia,serif;overflow-x:hidden;
+  background-image:radial-gradient(rgba(120,90,50,.05) 1px,transparent 1.5px),radial-gradient(rgba(120,90,50,.04) 1px,transparent 1.5px);background-size:7px 7px,11px 11px;background-position:0 0,3px 5px}
+a{color:var(--blue)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+/* roof tiles */
+.roof{height:46px;background:
+  radial-gradient(circle at 50% 0,transparent 21px,#9c3a20 22px,#b5482b 26px,#c8603d 34px,transparent 35px) 0 0/48px 46px,
+  linear-gradient(#7d2d17,#9c3a20);box-shadow:0 6px 10px rgba(80,30,10,.25)}
+.hero{position:relative;padding:0 0 40px;text-align:center}
+.back{display:inline-block;margin:22px 0 0;padding:5px 16px;border:2px solid var(--terra);border-radius:99px;color:var(--terra);text-decoration:none;font-size:17px;background:#fff}
+.hero .pre{margin:26px 0 0;font:italic 400 20px Almendra;color:var(--terra);letter-spacing:.06em}
+.hero h1{margin:0;font:700 clamp(52px,10vw,118px)/1 Almendra,serif;color:var(--blue);text-shadow:3px 3px 0 #fff,5px 5px 0 rgba(31,78,156,.18)}
+.hero .sub{font:400 clamp(18px,2.4vw,24px) Almendra;color:var(--ink);margin-top:4px}
+.arcade{position:relative;display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:22px;align-items:end;max-width:980px;margin:36px auto 0;padding:26px 26px 0;background:#fffdf8;border-radius:6px;
+  box-shadow:0 18px 40px rgba(90,60,30,.18),inset 0 -14px 0 #efe6d4}
+.arch{position:relative;border-radius:999px 999px 0 0;overflow:hidden;aspect-ratio:3/4;border:10px solid #fff;outline:2px solid #e2d6c0;box-shadow:inset 0 0 0 2px rgba(0,0,0,.06);cursor:zoom-in;background:#ddd}
+.arch.mid{aspect-ratio:4/5}
+.arch img{width:100%;height:100%;object-fit:cover;display:block}
+.bloom{overflow:hidden;position:absolute;left:-10px;width:calc(100% + 20px);top:-22px;height:60px;pointer-events:none}
+.lede{max-width:800px;margin:30px auto 0;font-size:20px}
+
+/* painted tile borders */
+.tileb{--t:14px;padding:var(--t);background:
+  repeating-conic-gradient(from 45deg,var(--blue) 0 25%,#fff 0 50%) 0 0/var(--t) var(--t);border-radius:4px}
+.story{max-width:840px;margin:44px auto 0}
+.story .in{background:#fffdf8;padding:28px 36px 22px}
+.story h2{margin:0 0 6px;font:700 34px Almendra;color:var(--terra)}
+.story .sig{text-align:right;font:italic 700 24px Almendra;color:var(--blue);margin:0}
+
+/* map */
+.route{margin:54px 0 0;background:#fbf6ea;border:2px solid #e2d6c0;border-radius:8px;padding:20px 20px 6px;box-shadow:0 10px 24px rgba(90,60,30,.12)}
+.route h2{margin:0;font:700 32px Almendra;color:var(--blue)}
+.route .s{margin:0 0 6px;color:#6b5d4a;font-size:16px}
+.route svg{width:100%;height:auto;display:block}
+.route .stop{cursor:pointer}.route .stop:hover circle{fill:var(--bloom)}
+
+/* chapters */
+.ch{padding:64px 0 10px}
+.chead{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;margin-bottom:28px}
+.ptile{width:112px;height:112px;border-radius:6px;box-shadow:0 6px 14px rgba(0,0,0,.25);display:block}
+.chead .t{color:var(--terra);font-size:15px;letter-spacing:.22em;text-transform:uppercase}
+.chead h2{margin:0 0 6px;font:700 clamp(34px,5vw,54px)/1.05 Almendra;color:var(--blue)}
+.chead p{margin:0;max-width:760px}
+
+/* photos */
+.row{display:flex;gap:28px;margin:0 0 32px}
+.row.solo{max-width:560px;margin-left:auto;margin-right:auto}
+.row>.ph:only-child{max-width:780px;margin:0 auto}
+.ph{margin:0;min-width:0}
+.ph .tileb{--t:10px;box-shadow:0 10px 22px rgba(60,40,20,.25)}
+.ph .mat{background:#fff;padding:10px}
+.ph .mat>div{cursor:zoom-in}
+.ph img{display:block;width:100%;height:auto}
+.ph figcaption{padding:10px 2px 0;font-size:17px;line-height:1.45}
+.ph figcaption b{display:block;font:700 21px/1.2 Almendra;color:var(--terra)}
+
+/* guides */
+.guide{margin:0 0 32px}
+.guide .in{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;background:#fffdf8;padding:22px}
+.guide .tag{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--terra)}
+.guide h3{margin:2px 0 6px;font:700 30px/1.1 Almendra;color:var(--blue)}
+.guide p{margin:0 0 8px}.guide ul{margin:0 0 10px;padding-left:20px}.guide li{margin:3px 0}
+.guide .try{background:#fbe7b0;padding:8px 12px;border-radius:4px;font-size:17px}
+.guide figure{margin:0}
+.guide img{width:100%;max-height:340px;object-fit:cover;border-radius:4px;display:block}
+.guide figcaption{font-size:14px;color:#6b5d4a;line-height:1.4;margin-top:6px}
+
+/* square tile stickers */
+.stk{list-style:none;display:flex;flex-wrap:wrap;gap:22px;justify-content:center;padding:0;margin:0 0 36px}
+.stk li{width:124px;height:124px;background:#fff;border:6px solid var(--c);outline:2px solid #fff;box-shadow:0 0 0 8px var(--yellow),0 8px 14px rgba(0,0,0,.25);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8px;transform:rotate(var(--r));margin:8px}
+.stk svg{width:36px;height:36px;fill:none;stroke:var(--c);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.stk b{font:700 16px/1.05 Almendra;color:var(--c);margin-top:3px}
+.stk small{font-size:12px;line-height:1.15;color:#5a4d3c}
+
+/* night at the pub */
+.ch.night{background:var(--night);color:#e6ece6;margin-top:50px;padding-bottom:40px;
+  background-image:radial-gradient(ellipse at 50% 0,#1d4a37 0,transparent 60%),radial-gradient(rgba(255,255,255,.03) 1px,transparent 1.5px);background-size:auto,9px 9px}
+.night .chead h2{color:#f6d57a}.night .chead .t{color:#9fd3a8}.night .chead p{color:#d5e0d7}
+.night .ph figcaption{color:#d5e0d7}.night .ph figcaption b{color:#f6d57a}
+.night .stk li{background:#fbf6ea}
+.pubsign{position:relative;width:112px;height:136px}
+.pubsign .board{position:absolute;left:0;right:0;top:24px;bottom:0;background:linear-gradient(#2f6d3a,#1d4a27);border:5px solid #b8862f;border-radius:8px;display:flex;align-items:center;justify-content:center;
+  font:700 44px Almendra;color:#f6d57a;box-shadow:0 8px 14px rgba(0,0,0,.5)}
+.pubsign::before,.pubsign::after{content:"";position:absolute;top:0;width:3px;height:26px;background:#b8862f}
+.pubsign::before{left:22px}.pubsign::after{right:22px}
+.chalkb{background:#20332b;border:12px solid #6b4a2a;border-radius:6px;padding:22px 26px;margin:0 0 34px;box-shadow:inset 0 0 40px rgba(0,0,0,.5),0 10px 22px rgba(0,0,0,.4);color:var(--chalk)}
+.chalkb h3{margin:0 0 8px;font:700 clamp(26px,3.4vw,36px)/1.15 Almendra;color:#fff6c9;text-shadow:0 0 1px #fff}
+.chalkb p{margin:0;font:italic 400 20px Mate;max-width:820px}
+.chalkb .ball{float:right;width:84px;height:84px;margin:0 0 8px 16px}
+.paper{background:#f4efe2;color:#222;padding:18px 22px;margin:0 0 34px;box-shadow:0 8px 20px rgba(0,0,0,.35);transform:rotate(-.4deg)}
+.paper .mast{display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px double #333;padding-bottom:6px;margin-bottom:12px;gap:10px;flex-wrap:wrap}
+.paper .mast b{font:700 34px/1 Almendra}.paper .mast small{font-size:14px;color:#555}
+.paper .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.paper article{border-right:1px solid #cfc5ac;padding-right:14px;font-size:16px;line-height:1.45}.paper article:last-child{border-right:0}
+.paper article small{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7a6b50}
+.paper h4{margin:2px 0 4px;font:700 20px/1.15 Almendra}
+.paper p{margin:0 0 4px}.paper a{font-size:14px;color:#6b1020}
+.paper figure{margin:0 0 6px}.paper figure img{width:100%;height:110px;object-fit:cover;display:block;filter:grayscale(.2)}
+.paper figcaption{font-size:11px;color:#6b5d4a;line-height:1.3}
+.cartoon{background:#fbf6ea;color:var(--ink);border-radius:8px;padding:20px;margin:0 0 34px;border:4px solid #b8862f}
+.cartoon h3{margin:0 0 8px;font:700 30px Almendra;color:var(--leaf)}
+.cartoon svg{width:100%;height:auto;display:block}
+.cartoon p{margin:8px 0 0;font-size:16px;color:#5d5444}
+
+/* footer */
+.end{background:#7d2d17;color:#fbeee2;padding:0 0 60px;text-align:center}
+.end .close{font:italic 700 clamp(24px,3.4vw,38px)/1.2 Almendra;margin:40px 0 18px;color:#fff3d6}
+.end nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.end nav a,.chips a{color:#fff3d6;border:2px solid rgba(255,243,214,.6);padding:5px 14px;border-radius:99px;text-decoration:none;font-size:17px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}.chips a{font-size:14px}
+
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+@media (max-width:820px){
+  body{font-size:18px}.wrap{padding:0 15px}
+  .arcade{gap:10px;padding:14px 12px 0}.arch{border-width:6px}
+  .story .in{padding:22px 18px 18px}
+  .chead{grid-template-columns:1fr;gap:14px}.ptile{width:88px;height:88px}
+  .row{flex-direction:column;gap:24px}.row .ph{flex:none!important}
+  .guide .in{grid-template-columns:1fr;padding:18px}
+  .paper .cols{grid-template-columns:1fr 1fr}.paper article:nth-child(2n){border-right:0}
+  .stk{gap:14px}.stk li{width:108px;height:108px}
+  .chalkb{padding:18px 16px;border-width:9px}
+}
+@media (max-width:480px){.paper .cols{grid-template-columns:1fr}.paper article{border-right:0;border-bottom:1px solid #cfc5ac;padding:0 0 10px}.arcade{grid-template-columns:1fr 1fr}.arcade .arch:last-child{display:none}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../../../journal.js"></script>
+<script src="../../../assets/event-kit.js"></script>
+<script>
+const K = EventKit.init();
+if (K) {
+  const { e, esc, src } = K, k = m => K.order.indexOf(m);
+  const W = p => src(e.folder + p);  // pictures saved in this event's web/ folder
+  const byFile = f => e.media.find(m => m.file.endsWith("/" + f));
+  const heroM = (e.hero && byFile(e.hero.split("/").slice(-2).join("/"))) || K.order[0];
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const arches = [byFile("photo-01.jpg") || K.order[0], heroM, byFile("photo-04.jpg") || K.order[1]];
+  const arch = (m, i) => `<div class="arch${i === 1 ? " mid" : ""}" data-k="${k(m)}" tabindex="0" role="button" aria-label="Open photo: ${esc(m.title)}"><img src="${src(m.file)}" alt="${esc(m.description)}"></div>`;
+  const bloom = `<svg class="bloom" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true">${Array.from({ length: 46 }, (_, i) => { const x = 14 + i * 21 + (i % 3) * 3, y = 14 + ((i * 37) % 30);
+      return `<circle cx="${x}" cy="${y}" r="${7 + (i % 4)}" fill="${["#c2185b", "#d81b60", "#ad1457", "#e91e63"][i % 4]}" opacity=".9"/>${i % 2 ? `<ellipse cx="${x + 9}" cy="${y + 6}" rx="7" ry="3.5" fill="#2f6d3a" transform="rotate(30 ${x + 9} ${y + 6})"/>` : ""}`; }).join("")}</svg>`;
+
+  /* hand-painted chapter tiles (Talavera-style, drawn for this page) */
+  const TILE = {
+    sun: `<circle cx="50" cy="50" r="16" fill="#e8b23a" stroke="#1f4e9c" stroke-width="3"/>${Array.from({ length: 12 }, (_, i) => `<path d="M50 50L${50 + 34 * Math.cos(i * Math.PI / 6 - .13)} ${50 + 34 * Math.sin(i * Math.PI / 6 - .13)}L${50 + 34 * Math.cos(i * Math.PI / 6 + .13)} ${50 + 34 * Math.sin(i * Math.PI / 6 + .13)}z" fill="#1f4e9c" opacity=".85"/>`).join("")}<circle cx="50" cy="50" r="14" fill="#e8b23a"/>`,
+    flower: `${Array.from({ length: 8 }, (_, i) => `<ellipse cx="50" cy="26" rx="9" ry="18" fill="${i % 2 ? "#e8b23a" : "#1f4e9c"}" transform="rotate(${i * 45} 50 50)"/>`).join("")}<circle cx="50" cy="50" r="9" fill="#b5482b"/>`,
+    clover: `${[0, 120, 240].map(a => `<circle cx="50" cy="32" r="14" fill="#2f6d3a" transform="rotate(${a} 50 50)"/>`).join("")}<path d="M50 52q4 22 14 30" stroke="#2f6d3a" stroke-width="5" fill="none"/><circle cx="50" cy="50" r="6" fill="#e8b23a"/>`
+  };
+  const ptile = t => `<svg class="ptile" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" fill="#fbf6ea"/><rect x="4" y="4" width="92" height="92" fill="none" stroke="#1f4e9c" stroke-width="3"/>
+    ${[[0, 0], [100, 0], [0, 100], [100, 100]].map(([x, y]) => `<path d="M${x} ${y}m${x ? -18 : 18} 0q${x ? 4 : -4} ${y ? -14 : 14} ${x ? 18 : -18} ${y ? -18 : 18}" fill="#e8b23a" stroke="#1f4e9c" stroke-width="1.5"/>`).join("")}
+    ${TILE[t] || TILE.sun}</svg>`;
+
+  /* stickers: square painted tiles with line icons drawn for this page (no logos) */
+  const IC = {
+    palm: '<path d="M12 22V10M12 10c-2-3-6-4-9-3 3 0 6 1 9 3zM12 10c2-3 6-4 9-3-3 0-6 1-9 3zM12 10c-1-3-1-6 1-8M12 10c-3-1-6 1-7 4M12 10c3-1 6 1 7 4"/><path d="M8 22h8"/>',
+    bell: '<path d="M6 17c1-2 1-8 6-9 5 1 5 7 6 9zM4 17h16M12 8V5M10 20a2 2 0 0 0 4 0"/><path d="M8 4h8"/>',
+    shades: '<path d="M2 9h20M4 9l1 5c.3 1.5 1.5 2 3 2s2.7-.6 3-2l.5-3h1l.5 3c.3 1.4 1.5 2 3 2s2.7-.5 3-2l1-5"/>',
+    bag: '<path d="M5 8h14l-1 13H6zM9 8V6a3 3 0 0 1 6 0v2"/>',
+    pot: '<path d="M7 13h10l-1.5 8h-7zM6 13h12M12 13V6M12 8c-2-3-5-3-6-2 1 2 4 3 6 2zM12 7c2-3 5-3 6-2-1 2-4 3-6 2z"/>',
+    pint: '<path d="M7 4h10l-1.5 17h-7zM7.4 8h9.2"/><path d="M8 4c0-1.5 2-2 4-1 2-1 4-.5 4 1"/>',
+    ball: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M5.6 5.6c3 3 3 9.8 0 12.8M18.4 5.6c-3 3-3 9.8 0 12.8"/>',
+    clover: '<circle cx="12" cy="7" r="3.6"/><circle cx="7.5" cy="13" r="3.6"/><circle cx="16.5" cy="13" r="3.6"/><path d="M12 13v8"/>',
+    music: '<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>'
+  };
+  const COLS = ["#1f4e9c", "#b5482b", "#2f6d3a", "#c2185b"];
+  const stickers = L => !L || !L.length ? "" : `<ul class="stk reveal" aria-label="Stickers">${L.map((x, n) => `<li style="--c:${COLS[n % COLS.length]};--r:${[-5, 4, -3, 6][n % 4]}deg"><svg viewBox="0 0 24 24" aria-hidden="true">${IC[x.i] || ""}</svg><b>${esc(x.t)}</b>${x.s ? `<small>${esc(x.s)}</small>` : ""}</li>`).join("")}</ul>`;
+  const credit = w => `Photo: ${esc(w.credit)}, ${esc(w.license)}, via <a href="${esc(w.source)}" target="_blank" rel="noopener">Wikimedia Commons</a>.`;
+  const guide = g => `<section class="guide tileb reveal" aria-label="${esc(g.tag)}"><div class="in"><div><span class="tag">Place guide · ${esc(g.tag)}</span><h3>${esc(g.title || g.tag)}</h3><p>${esc(g.known_for)}</p>
+      <ul>${(g.facts || []).map(f => `<li>${esc(f)}</li>`).join("")}</ul>${g.try ? `<div class="try"><b>Try:</b> ${esc(g.try)}</div>` : ""}</div>
+      ${g.web ? `<figure><img src="${W(g.web.img)}" alt="${esc(g.web.label)}" loading="lazy"><figcaption>${esc(g.web.label)}. ${credit(g.web)}${g.web.wiki ? ` <a href="${esc(g.web.wiki)}" target="_blank" rel="noopener">Read more ↗</a>` : ""}</figcaption></figure>` : ""}</div></section>`;
+  const news = n => !n ? "" : `<section class="paper reveal" aria-label="${esc(n.heading)}"><div class="mast"><b>${esc(n.heading)}</b><small>${esc(n.date)}</small></div>
+      <div class="cols">${n.items.map(x => `<article>${x.web ? `<figure><img src="${W(x.web.img)}" alt="${esc(x.web.label)}" loading="lazy"><figcaption>${credit(x.web)}</figcaption></figure>` : ""}<small>${esc(x.place)}</small><h4>${esc(x.head)}</h4><p>${esc(x.text)}</p>${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source)} ↗</a>` : ""}</article>`).join("")}</div></section>`;
+  const highlight = h => !h ? "" : `<section class="chalkb reveal" aria-label="${esc(h.heading)}"><svg class="ball" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#f6a54a" stroke-width="1.4">${IC.ball}</svg><h3>${esc(h.heading)}</h3><p>${esc(h.text)}</p></section>`;
+
+  /* cartoon: last call at the bar, drawn for this page (not a likeness) */
+  const pal = (x, c, up) => `<g><path d="M${x - 18} 262l6-62h24l6 62z" fill="${c}" stroke="#1b1b1b" stroke-width="2.5"/><circle cx="${x}" cy="184" r="15" fill="#a8764c" stroke="#1b1b1b" stroke-width="2.5"/><path d="M${x - 15} 180q15-20 30 0" fill="#1b1b1b"/><path d="M${x - 6} 190q6 6 12 0" stroke="#1b1b1b" stroke-width="2" fill="none"/>
+    <path d="M${x - 14} 210l-${up ? 14 : 8} -${up ? 36 : 14}M${x + 14} 210l${up ? 14 : 8} -${up ? 36 : 14}" stroke="#1b1b1b" stroke-width="5" stroke-linecap="round"/></g>`;
+  const cartoon = c => !c ? "" : `<section class="cartoon reveal" aria-label="${esc(c.heading)}"><h3>${esc(c.heading)}</h3>
+    <svg viewBox="0 0 640 290" role="img" aria-label="${esc(c.alt)}">
+      <rect x="2" y="2" width="636" height="286" rx="10" fill="#14281f" stroke="#1b1b1b" stroke-width="3"/>
+      ${Array.from({ length: 7 }, (_, i) => `<rect x="${40 + i * 34}" y="40" width="14" height="44" rx="4" fill="${["#7a3e12", "#2f6d3a", "#b8862f", "#5a1a1a"][i % 4]}"/><rect x="${44 + i * 34}" y="30" width="6" height="12" fill="#333"/>`).join("")}
+      <rect x="30" y="88" width="270" height="6" fill="#6b4a2a"/>
+      <g transform="translate(300 34)">
+        <rect x="-22" y="64" width="64" height="120" rx="10" fill="#2f6d3a" stroke="#1b1b1b" stroke-width="3"/>
+        <rect x="-10" y="80" width="40" height="60" rx="6" fill="#fbf6ea" stroke="#1b1b1b" stroke-width="2"/>
+        <circle cx="10" cy="40" r="22" fill="#6b4330" stroke="#1b1b1b" stroke-width="3"/>
+        <path d="M2 46q8 7 16 0" stroke="#1b1b1b" stroke-width="2.5" fill="none"/><circle cx="2" cy="36" r="2.5" fill="#1b1b1b"/><circle cx="18" cy="36" r="2.5" fill="#1b1b1b"/>
+        <path d="M40 80l30-50" stroke="#1b1b1b" stroke-width="8" stroke-linecap="round"/><path d="M40 80l30-50" stroke="#6b4330" stroke-width="5" stroke-linecap="round"/>
+        <g><circle cx="72" cy="12" r="16" fill="#f08a24" stroke="#1b1b1b" stroke-width="2.5"/><path d="M56 12h32M72 -4v32M61 1c6 6 6 16 0 22M83 1c-6 6-6 16 0 22" stroke="#1b1b1b" stroke-width="1.5" fill="none"/>
+          ${still ? "" : `<animateTransform attributeName="transform" type="rotate" from="0 72 12" to="360 72 12" dur="1.2s" repeatCount="indefinite"/>`}</g>
+        <path d="M-20 90l-26 40" stroke="#1b1b1b" stroke-width="8" stroke-linecap="round"/><path d="M-20 90l-26 40" stroke="#6b4330" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <rect x="20" y="196" width="600" height="20" rx="4" fill="#8a5a2e" stroke="#1b1b1b" stroke-width="3"/><rect x="30" y="216" width="580" height="60" fill="#5e3b1c" stroke="#1b1b1b" stroke-width="3"/>
+      ${[230, 262, 420, 452].map(x => `<path d="M${x} 168h20l-3 28h-14z" fill="#f2c14e" stroke="#1b1b1b" stroke-width="2"/><path d="M${x} 168h20v6h-20z" fill="#fff"/>`).join("")}
+      ${pal(110, "#1f4e9c", 1)}${pal(170, "#c2185b", 1)}${pal(520, "#e8b23a", 1)}
+      <path d="M400 34h200a12 12 0 0 1 12 12v44a12 12 0 0 1-12 12H440l-30 22 8-22h-18a12 12 0 0 1-12-12V46a12 12 0 0 1 12-12z" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>
+      ${(() => { const p = c.bubble.split("..."); return `<text x="500" y="64" text-anchor="middle" font-family="Almendra" font-weight="700" font-size="20" fill="#1b1b1b"><tspan x="500">${esc(p[0].trim())}</tspan><tspan x="500" dy="24">${esc(p[1] ? "…" + p[1].trim() : "")}</tspan></text>`; })()}
+    </svg><p>${esc(c.text)}</p></section>`;
+
+  const media = m => `<div data-k="${k(m)}" tabindex="0" role="button" aria-label="Open photo: ${esc(m.title)}"><img src="${src(m.file)}" width="${m.w}" height="${m.h}" alt="${esc(m.description)}" loading="lazy"></div>`;
+  const photo = m => `<figure class="ph reveal" style="flex:${(K.ratio(m) * 10).toFixed(2)} 1 0"><div class="tileb"><div class="mat">${media(m)}</div></div><figcaption><b>${esc(m.title)}</b>${esc(m.description)}</figcaption></figure>`;
+  const rowsOf = a => { let h = ""; for (let i = 0; i < a.length; i += 2) { const r = a.slice(i, i + 2); h += `<div class="row${r.length === 1 && K.ratio(r[0]) < 1.2 ? " solo" : ""}">${r.map(photo).join("")}</div>`; } return h; };
+
+  const chapter = c => { const night = c.tile === "clover";
+    return `<section class="ch${night ? " night" : ""}" id="${esc(c.id)}"><div class="wrap">
+    <header class="chead reveal">${night ? `<div class="pubsign" aria-hidden="true"><div class="board">☘</div></div>` : ptile(c.tile)}
+      <div><span class="t">${esc(c.time)}</span><h2>${esc(c.title)}</h2><p>${esc(c.text)}</p></div></header>
+    ${(c.guides || []).map(guide).join("")}${stickers(c.stickers)}${highlight(c.highlight)}${cartoon(c.cartoon)}${news(c.news)}
+    ${rowsOf(c.items)}</div></section>`; };
+
+  /* coast map (not to scale): Salinas down US 101 to Santa Barbara */
+  const STOPS = [[null, 250, 40, "Salinas", "home base", 0], [null, 330, 120, "King City", "", 0], [null, 420, 190, "Paso Robles", "", 0], [null, 430, 260, "San Luis Obispo", "", 0], ["state", 640, 350, "Santa Barbara", "State Street", 1]];
+  const RP = "M250 40C280 80 310 100 330 120S400 160 420 190 420 240 430 260 520 330 640 350";
+  const route = `<section class="route reveal" aria-label="Route of the trip"><h2>Down the coast on US 101</h2><p class="s">A hand-drawn map, not to scale. Tap Santa Barbara to jump there.</p>
+    <svg viewBox="0 0 900 400" role="img" aria-label="Map from Salinas down US 101 to Santa Barbara">
+      <path d="M0 0h200C170 70 230 140 300 200S380 300 470 330 640 380 900 370V400H0z" fill="#a9d6e8"/>
+      <text x="90" y="230" font-size="18" font-style="italic" fill="#1d6f8c">Pacific Ocean</text>
+      ${Array.from({ length: 9 }, (_, i) => `<path d="M${520 + i * 34} ${300 - (i % 3) * 16}l20-44 20 44z" fill="#9aa97e" opacity=".55"/>`).join("")}
+      <text x="600" y="240" font-size="14" fill="#5b6a44">Santa Ynez Mountains</text>
+      <path id="rp" d="${RP}" fill="none" stroke="#b5482b" stroke-width="5" stroke-dasharray="12 8" stroke-linecap="round"/>
+      <g transform="translate(470 120)"><path d="M0 -16l14 6v12c0 9-6 15-14 18-8-3-14-9-14-18v-12z" fill="#fff" stroke="#1b1b1b" stroke-width="2"/><text x="0" y="8" text-anchor="middle" font-size="12" font-weight="700" fill="#1b1b1b">101</text></g>
+      ${STOPS.map(([id, x, y, a, b, left]) => { const tx = left ? x + 18 : x + 18, an = "start";
+        const inner = `<circle cx="${x}" cy="${y}" r="10" fill="${id ? "#c2185b" : "#1f4e9c"}" stroke="#fff" stroke-width="3"/><text x="${tx}" y="${y + 6}" text-anchor="${an}" font-size="20" font-weight="700" font-family="Almendra" fill="#2d2620" paint-order="stroke" stroke="#fbf6ea" stroke-width="4">${esc(a)}</text>${b ? `<text x="${tx}" y="${y + 26}" text-anchor="${an}" font-size="14" fill="#6b5d4a" paint-order="stroke" stroke="#fbf6ea" stroke-width="3">${esc(b)}</text>` : ""}`;
+        return id ? `<a class="stop" href="#${id}">${inner}</a>` : `<g>${inner}</g>`; }).join("")}
+      <g id="mini"><path d="M-20 4l3-8c1-2 2-3 4-3h18c2 0 3 1 4 3l3 8v5h-32z" fill="#1f4e9c" stroke="#1b1b1b" stroke-width="2"/><rect x="-10" y="-5" width="18" height="6" fill="#cfe9f5"/><circle cx="-11" cy="10" r="3.5" fill="#1b1b1b"/><circle cx="11" cy="10" r="3.5" fill="#1b1b1b"/></g>
+    </svg></section>`;
+
+  document.getElementById("app").innerHTML = `
+  <div class="roof" aria-hidden="true"></div>
+  <header class="hero"><div class="wrap"><a class="back" href="${K.home}">← Back to the journal</a>
+    <div class="pre">a couple of days on the American Riviera</div><h1>Santa Barbara</h1><div class="sub">${esc(e.name)} · April 1997</div>
+    <div class="arcade">${bloom}${arches.map(arch).join("")}</div>
+    <p class="lede">${esc(e.description)}</p></div></header>
+  <article class="story tileb reveal" aria-label="The story"><div class="in"><h2>Postcard from the Riviera</h2>${K.paras.map(p => `<p>${esc(p)}</p>`).join("")}<p class="sig">Subhash</p></div></article>
+  <div class="wrap">${route}</div>
+  ${K.chapters.map(chapter).join("")}
+  <footer class="end"><div class="roof" aria-hidden="true"></div><div class="wrap"><p class="close">${esc(e.closing || "")}</p>
+    <nav>${K.prev ? `<a href="${src(K.prev.page)}">Earlier: ${esc(K.prev.name)}</a>` : ""}<a href="${K.home}">Back to the journal</a>${K.next ? `<a href="${src(K.next.page)}">Next: ${esc(K.next.name)}</a>` : ""}</nav>
+    <div class="chips">${K.chipLinks().map(c => `<a href="${c.href}">${esc(c.label)}</a>`).join("")}</div></div></footer>`;
+
+  /* the car drives down the coast as the chapters scroll past */
+  const rp = document.getElementById("rp"), mini = document.getElementById("mini"), L = rp.getTotalLength();
+  const secs = [...document.querySelectorAll(".ch")];
+  const place = f => { f = Math.max(0, Math.min(1, f)); const p = rp.getPointAtLength(f * L); mini.setAttribute("transform", `translate(${p.x.toFixed(1)} ${(p.y - 8).toFixed(1)})`); };
+  const tick = () => { const top = secs[0].getBoundingClientRect().top + scrollY, bot = secs[secs.length - 1].getBoundingClientRect().bottom + scrollY;
+    place(still ? 0 : (scrollY + innerHeight * .5 - top) / (bot - top)); };
+  addEventListener("scroll", tick, { passive: true }); addEventListener("resize", tick); tick();
+
+  document.querySelectorAll("[data-k]").forEach(t => t.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); t.click(); } }));
+  EventKit.lightbox(K, { accent: "#e8b23a", font: 'Mate, Georgia, serif', titleFont: '700 1.8rem/1.1 Almendra, serif', bg: "rgba(20,16,12,.96)", radius: 6 });
+  EventKit.reveal();
+}
+</script>
+<script src="../../../assets/autoscroll.js"></script>
+<script src="../../../assets/home-button.js"></script>
+</body>
+</html>
