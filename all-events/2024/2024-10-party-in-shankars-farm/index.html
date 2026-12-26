@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Party in Shankar's Farm</title>
+<!--
+  Concept: "Now Singing", the whole page is a karaoke machine.
+  A control strip runs across the top with an LED track counter and a bouncing VU meter. The hero is the karaoke
+  screen: the group photo behind a lyric line ("Music · Masti · Madness") whose words light up one after another
+  in the classic karaoke colour wipe, with a bouncing ball hopping from word to word. Below it a "songbook" lists
+  the five chapters as tracks to jump to, and a little road map follows the drive from Mysuru to the farm on the
+  KRS backwaters. Each chapter opens with a "Now playing" card: seven-segment LED track digits drawn in SVG and an
+  animated equaliser. The two day tracks are warm afternoon paper; the three night tracks (Music, Masti, Madness)
+  turn deep purple like the tent lights in the videos, with neon-glow photo frames. Stickers are neon signs; place
+  and karaoke guides are CD liner notes with Wikimedia Commons pictures; a drawn cartoon puts the farm dog on
+  backing vocals; an October 2024 newspaper; and the footer is the end-of-song screen with the score.
+  Fonts: Tilt Neon + Chivo.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tilt+Neon&family=Chivo:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#fff5e8;--ink:#2a1c2e;--pink:#ff3cac;--cyan:#2be3e3;--yellow:#ffd23f;--violet:#8a4dff;--deep:#1a0b2e;--deep2:#120722;--leaf:#2f8f5b}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font:400 18px/1.65 Chivo,system-ui,sans-serif;overflow-x:hidden}
+a{color:#b0127a}
+img,video{display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3,h4{font-family:"Tilt Neon",system-ui,sans-serif;font-weight:400;margin:0;line-height:1.05}
+
+/* control strip */
+.deck{background:linear-gradient(#2b2236,#17111f);color:#cfc6dc;border-bottom:3px solid #000;padding:8px 0}
+.deck .wrap{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.deck .lcd{background:#0b1a0f;color:#7dff9a;font:600 13px/1 ui-monospace,Menlo,monospace;letter-spacing:.14em;padding:7px 10px;border-radius:4px;box-shadow:inset 0 0 8px rgba(0,0,0,.8);text-shadow:0 0 6px #45ff74}
+.vu{display:flex;gap:3px;align-items:flex-end;height:22px}
+.vu i{width:5px;background:linear-gradient(to top,#2be36b 0 60%,#ffd23f 60% 85%,#ff3c3c 85%);height:var(--h);animation:vu .9s ease-in-out infinite alternate;animation-delay:var(--d)}
+@keyframes vu{from{height:20%}to{height:var(--h)}}
+.deck .back{margin-left:auto;color:#fff;text-decoration:none;font-size:14px;border:1px solid #5a4d6b;border-radius:99px;padding:4px 14px}
+
+/* hero: the karaoke screen */
+.hero{background:radial-gradient(ellipse at 50% 0,#3a1a5e,var(--deep) 60%);padding:34px 0 46px;color:#fff;text-align:center}
+.hero .kick{font:800 13px Chivo;letter-spacing:.3em;color:var(--cyan);text-transform:uppercase}
+.hero h1{font-size:clamp(46px,8.6vw,104px);color:#fff;text-shadow:0 0 6px #fff,0 0 18px var(--pink),0 0 40px var(--pink);margin:6px 0 2px}
+.hero .sub{color:#d9c9f2;font-size:17px}
+.screen{position:relative;max-width:940px;margin:28px auto 0;border-radius:22px;padding:14px;background:linear-gradient(#3a3344,#1c1724);box-shadow:0 30px 60px rgba(0,0,0,.5),inset 0 0 0 2px #514760}
+.screen .tv{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:16/9;background:#000;cursor:zoom-in}
+.screen .tv img{width:100%;height:100%;object-fit:cover;filter:saturate(1.05) brightness(.82)}
+.screen .tv::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(transparent 0 3px,rgba(0,0,0,.12) 3px 4px);pointer-events:none}
+.lyrics{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 18px;background:linear-gradient(transparent,rgba(10,0,25,.85));text-align:center;pointer-events:none}
+.lyrics .ball{position:relative;height:26px}
+.lyrics .ball i{position:absolute;top:0;width:16px;height:16px;border-radius:50%;background:var(--yellow);box-shadow:0 0 10px var(--yellow);left:var(--x,20%);transition:left .45s ease-in-out;animation:hop .45s ease-in-out infinite alternate}
+@keyframes hop{from{transform:translateY(10px)}to{transform:translateY(-4px)}}
+.lyrics .line{font:400 clamp(26px,4.6vw,52px)/1.1 "Tilt Neon";letter-spacing:.02em}
+.lyrics .w{display:inline-block;margin:0 .18em;color:#fff;-webkit-text-stroke:1px rgba(0,0,0,.25);background:linear-gradient(90deg,var(--pink) 0 50%,#fff 50% 100%) 100% 0/200% 100% no-repeat;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;transition:background-position 1.1s linear}
+.lyrics .w.on{background-position:0 0}
+.lyrics .tag{font:600 12px Chivo;letter-spacing:.2em;color:var(--cyan);text-transform:uppercase;margin-top:4px}
+.lede{max-width:820px;margin:28px auto 0;color:#e8dcf8;font-size:19px}
+
+/* songbook */
+.book{max-width:940px;margin:-26px auto 0;position:relative;background:#fff;border-radius:14px;box-shadow:0 18px 40px rgba(42,28,46,.18);overflow:hidden}
+.book h2{font-size:26px;padding:16px 22px 6px;color:#b0127a}
+.book ol{list-style:none;margin:0;padding:0 0 8px}
+.book li a{display:grid;grid-template-columns:54px 1fr auto;gap:14px;align-items:center;padding:10px 22px;text-decoration:none;color:var(--ink);border-top:1px dashed #eadff0}
+.book li a:hover{background:#fff0fa}
+.book .no{font:600 22px ui-monospace,Menlo,monospace;color:#7a6a86}
+.book .ti{font:400 21px/1.2 "Tilt Neon"}.book .ti small{display:block;font:400 14px Chivo;color:#7a6a86}
+.book .ct{font-size:13px;color:#7a6a86;white-space:nowrap}
+.story{max-width:820px;margin:40px auto 0;padding:0 4px}
+.story h2{font-size:36px;color:#b0127a;margin-bottom:6px}
+.story p{margin:0 0 12px}
+.story .slogan{font:400 26px/1.25 "Tilt Neon";color:var(--violet)}
+.story .sig{text-align:right;font:400 24px "Tilt Neon";color:#b0127a}
+.route{margin:40px 0 0;background:#fff;border-radius:14px;padding:16px 20px 6px;box-shadow:0 10px 24px rgba(42,28,46,.1)}
+.route h2{font-size:28px;color:var(--leaf)}
+.route .s{margin:0 0 4px;color:#7a6a86;font-size:14px}
+.route svg{width:100%;height:auto;display:block}
+
+/* chapters */
+.ch{padding:70px 0 20px}
+.now{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;margin-bottom:30px;background:#fff;border-radius:16px;padding:18px 22px;box-shadow:0 12px 26px rgba(42,28,46,.12)}
+.led{display:flex;gap:6px;background:#160a12;border-radius:10px;padding:10px 12px;box-shadow:inset 0 0 10px #000}
+.led svg{width:40px;height:66px}
+.now .t{font:800 12px Chivo;letter-spacing:.24em;text-transform:uppercase;color:#b0127a}
+.now h2{font-size:clamp(32px,4.8vw,52px);margin:2px 0 6px;color:var(--ink)}
+.now p{margin:0;max-width:760px}
+.eq{display:flex;gap:4px;align-items:flex-end;height:26px;margin-top:10px}
+.eq i{width:7px;border-radius:2px;background:var(--pink);height:var(--h);animation:vu .7s ease-in-out infinite alternate;animation-delay:var(--d)}
+.eq i:nth-child(3n){background:var(--cyan)}.eq i:nth-child(4n){background:var(--yellow)}
+
+.row{display:flex;gap:26px;margin:0 0 34px}
+.row.solo{max-width:460px;margin-left:auto;margin-right:auto}
+.ph{margin:0;min-width:0}
+.card{background:#fff;padding:10px;border-radius:14px;box-shadow:8px 8px 0 var(--c,#ffd23f),0 12px 22px rgba(42,28,46,.15)}
+.card>div{cursor:zoom-in}
+.ph img,.ph video{width:100%;height:auto;border-radius:8px;background:#efe3f2}
+.ph figcaption{padding:12px 4px 0;font-size:16px;line-height:1.5}
+.ph figcaption b{display:block;font:400 22px/1.15 "Tilt Neon";color:#b0127a}
+.ph figcaption .tm{font:600 11px Chivo;letter-spacing:.16em;color:#8a7a96;text-transform:uppercase}
+
+/* liner notes */
+.liner{margin:0 0 36px;display:grid;grid-template-columns:1.15fr .85fr;gap:0;background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 12px 26px rgba(42,28,46,.15)}
+.liner .tx{padding:22px 26px;border-left:10px solid var(--c,#ff3cac)}
+.liner .tag{font:800 11px Chivo;letter-spacing:.26em;text-transform:uppercase;color:#8a7a96}
+.liner h3{font-size:30px;margin:4px 0 8px;color:var(--ink)}
+.liner p{margin:0 0 8px}.liner ul{margin:0 0 10px;padding-left:20px}.liner li{margin:4px 0}
+.liner .try{background:#fff0fa;padding:8px 12px;border-radius:8px;font-size:16px}
+.liner figure{margin:0;background:#111;display:flex;flex-direction:column}
+.liner figure img{width:100%;flex:1;min-height:220px;object-fit:cover}
+.liner figcaption{font-size:12px;line-height:1.4;color:#cfc6dc;padding:8px 12px}
+.liner figcaption a{color:var(--cyan)}
+
+/* neon sign stickers */
+.stk{list-style:none;display:flex;flex-wrap:wrap;gap:18px;justify-content:center;padding:0;margin:0 0 38px}
+.stk li{display:flex;align-items:center;gap:10px;padding:10px 18px;border-radius:14px;background:#1a0b2e;border:2px solid var(--c);color:#fff;transform:rotate(var(--r));
+  box-shadow:0 0 8px var(--c),inset 0 0 8px var(--c),0 8px 14px rgba(0,0,0,.25)}
+.stk li:nth-child(2){animation:flick 5s infinite}
+@keyframes flick{0%,92%,100%{opacity:1}93%{opacity:.4}94%{opacity:1}96%{opacity:.55}97%{opacity:1}}
+.stk svg{width:30px;height:30px;flex:none;fill:none;stroke:var(--c);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 3px var(--c))}
+.stk b{display:block;font:400 20px/1 "Tilt Neon";color:#fff;text-shadow:0 0 6px var(--c)}
+.stk small{display:block;font-size:12px;color:#d9c9f2}
+
+/* night tracks */
+.night{background:var(--deep);color:#eadcff;background-image:radial-gradient(ellipse at 20% 0,rgba(255,60,172,.18),transparent 50%),radial-gradient(ellipse at 90% 30%,rgba(138,77,255,.22),transparent 55%)}
+.night .now{background:#24123d;box-shadow:0 0 0 1px #3d2563,0 12px 26px rgba(0,0,0,.4)}
+.night .now h2{color:#fff;text-shadow:0 0 8px var(--pink)}.night .now .t{color:var(--cyan)}.night .now p{color:#dccbf5}
+.night .card{background:#24123d;box-shadow:0 0 0 2px var(--c,#ff3cac),0 0 18px var(--c,#ff3cac)}
+.night .ph figcaption{color:#dccbf5}.night .ph figcaption b{color:#fff;text-shadow:0 0 6px var(--pink)}.night .ph figcaption .tm{color:#a993c9}
+.night .liner{background:#24123d;color:#eadcff}.night .liner h3{color:#fff}.night .liner .try{background:#331a55}
+.cartoon{background:#fff;color:var(--ink);border-radius:14px;padding:18px;margin:0 0 36px}
+.cartoon h3{font-size:30px;color:#b0127a;margin-bottom:6px}
+.cartoon svg{width:100%;height:auto;display:block}
+.cartoon p{margin:8px 0 0;font-size:15px;color:#6a5a76}
+.paper{background:#f4efe2;color:#222;padding:18px 22px;margin:0 0 36px;box-shadow:0 8px 20px rgba(0,0,0,.4);transform:rotate(.4deg)}
+.paper .mast{display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px double #333;padding-bottom:6px;margin-bottom:12px;gap:10px;flex-wrap:wrap}
+.paper .mast b{font:400 36px/1 "Tilt Neon"}.paper .mast small{font-size:14px;color:#555}
+.paper .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.paper article{border-right:1px solid #cfc5ac;padding-right:14px;font-size:15px;line-height:1.5}.paper article:last-child{border-right:0}
+.paper article small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#7a6b50}
+.paper h4{margin:2px 0 4px;font-size:21px}
+.paper p{margin:0 0 4px}.paper a{font-size:13px;color:#6b1020}
+
+/* end screen */
+.end{background:var(--deep2);color:#eadcff;text-align:center;padding:56px 0 60px}
+.end .fin{display:inline-block;border:3px solid var(--cyan);border-radius:18px;padding:20px 34px;box-shadow:0 0 18px var(--cyan),inset 0 0 18px rgba(43,227,227,.4)}
+.end .fin small{display:block;font:800 12px Chivo;letter-spacing:.3em;color:var(--cyan);text-transform:uppercase}
+.end .fin b{display:block;font:400 clamp(40px,7vw,76px)/1 "Tilt Neon";color:#fff;text-shadow:0 0 10px var(--pink),0 0 30px var(--pink)}
+.end .close{font:400 clamp(22px,3vw,32px)/1.25 "Tilt Neon";margin:26px 0 18px;color:#fff}
+.end nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.end nav a,.chips a{color:#eadcff;border:2px solid rgba(255,60,172,.6);padding:5px 14px;border-radius:99px;text-decoration:none;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}.chips a{font-size:13px}
+
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.vu i,.eq i,.lyrics .ball i,.stk li{animation:none}}
+@media (max-width:820px){
+  body{font-size:17px}.wrap{padding:0 15px}
+  .deck .lcd.x{display:none}
+  .screen{padding:8px;border-radius:14px}.lyrics{padding:24px 8px 10px}
+  .book{margin-top:-18px}.book li a{grid-template-columns:40px 1fr;padding:10px 14px}.book .ct{display:none}
+  .now{grid-template-columns:1fr;gap:12px;padding:16px}.led svg{width:30px;height:50px}.led{justify-self:start}
+  .row{flex-direction:column;gap:24px}.row .ph{flex:none!important}
+  .liner{grid-template-columns:1fr}.liner .tx{padding:18px}
+  .paper .cols{grid-template-columns:1fr 1fr}.paper article:nth-child(2n){border-right:0}
+  .stk li{padding:8px 14px}
+}
+@media (max-width:480px){.paper .cols{grid-template-columns:1fr}.paper article{border-right:0;border-bottom:1px solid #cfc5ac;padding:0 0 10px}.end .fin{padding:16px 18px}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../../../journal.js"></script>
+<script src="../../../assets/event-kit.js"></script>
+<script>
+const K = EventKit.init();
+if (K) {
+  const { e, esc, src } = K, k = m => K.order.indexOf(m);
+  const W = p => src(e.folder + p);  // pictures saved in this event's web/ folder
+  const byFile = f => e.media.find(m => m.file.endsWith("/" + f));
+  const heroM = (e.hero && byFile(e.hero.split("/").slice(-1)[0])) || K.order[0];
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const NIGHT = ["music", "masti", "madness"];
+  const COLS = ["#ff3cac", "#2be3e3", "#ffd23f", "#8a4dff", "#3ddc84"];
+
+  const bars = (n, cls) => `<div class="${cls}" aria-hidden="true">${Array.from({ length: n }, (_, i) => `<i style="--h:${30 + ((i * 47) % 70)}%;--d:-${((i * 0.37) % 0.9).toFixed(2)}s"></i>`).join("")}</div>`;
+
+  /* seven-segment LED digits, drawn for this page */
+  const SEG = { a: "M8 4h24l-4 4H12z", b: "M33 5v24l-4-3V9z", c: "M33 35v24l-4-4V38z", d: "M8 60h24l-4-4H12z", e: "M7 35v24l4-4V38z", f: "M7 5v24l4-3V9z", g: "M9 32l3-3h16l3 3-3 3H12z" };
+  const DIG = { 0: "abcdef", 1: "bc", 2: "abdeg", 3: "abcdg", 4: "bcfg", 5: "acdfg", 6: "acdefg", 7: "abc", 8: "abcdefg", 9: "abcdfg" };
+  const led = s => `<div class="led" aria-label="Track ${esc(s)}">${[...s].map(ch => `<svg viewBox="0 0 40 64" aria-hidden="true">${Object.entries(SEG).map(([n, d]) => `<path d="${d}" fill="${DIG[ch].includes(n) ? "#ff3cac" : "#3a1430"}" ${DIG[ch].includes(n) ? 'style="filter:drop-shadow(0 0 3px #ff3cac)"' : ""}/>`).join("")}</svg>`).join("")}</div>`;
+
+  /* neon stickers, line icons drawn for this page (no logos) */
+  const IC = {
+    leaf: '<path d="M4 20c0-10 6-16 16-16 0 10-6 16-16 16zM4 20l9-9"/>',
+    gift: '<path d="M3 9h18v4H3zM5 13h14v8H5zM12 9v12M12 9c-2-4-6-4-6-1s4 1 6 1zm0 0c2-4 6-4 6-1s-4 1-6 1z"/>',
+    car: '<path d="M3 15l2-6h14l2 6v4H3zM6 19v2M18 19v2M3 15h18"/><circle cx="7" cy="16.5" r="1"/><circle cx="17" cy="16.5" r="1"/>',
+    tree: '<path d="M12 22v-8M12 14c-5 0-8-3-8-6s3-5 8-5 8 2 8 5-3 6-8 6zM8 22h8"/>',
+    paw: '<circle cx="7" cy="9" r="2"/><circle cx="12" cy="6" r="2"/><circle cx="17" cy="9" r="2"/><path d="M8 18c0-4 2-6 4-6s4 2 4 6c0 2-2 2-4 1-2 1-4 1-4-1z"/>',
+    sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/>',
+    mic: '<rect x="9" y="2" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8"/>',
+    notes: '<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>',
+    star: '<path d="M12 2l3 7h7l-5.5 4.5 2 7.5L12 16.5 5.5 21l2-7.5L2 9h7z"/>',
+    replay: '<path d="M4 12a8 8 0 1 0 3-6.2M4 4v4h4"/>',
+    fire: '<path d="M12 22c4 0 7-3 7-7 0-5-4-7-5-12-2 3-1 6-3 7-1-2-2-3-2-3-2 3-4 5-4 8 0 4 3 7 7 7z"/>',
+    chat: '<path d="M4 5h16v10H9l-5 4z"/>',
+    moon: '<path d="M20 14A8 8 0 1 1 10 4a7 7 0 0 0 10 10z"/>',
+    dance: '<circle cx="13" cy="4" r="2"/><path d="M13 7l-2 6 3 3v6M11 13l-4 3M13 9l5-2M14 16l-4 6"/>',
+    bolt: '<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>'
+  };
+  const stickers = L => !L || !L.length ? "" : `<ul class="stk reveal" aria-label="Stickers">${L.map((x, n) => `<li style="--c:${COLS[n % COLS.length]};--r:${[-3, 2, -1.5, 3][n % 4]}deg"><svg viewBox="0 0 24 24" aria-hidden="true">${IC[x.i] || ""}</svg><span><b>${esc(x.t)}</b>${x.s ? `<small>${esc(x.s)}</small>` : ""}</span></li>`).join("")}</ul>`;
+  const credit = w => `Photo: ${esc(w.credit)}, ${esc(w.license)}, via <a href="${esc(w.source)}" target="_blank" rel="noopener">Wikimedia Commons</a>.`;
+  const liner = (g, n) => `<section class="liner reveal" style="--c:${COLS[n % COLS.length]}" aria-label="${esc(g.tag)}"><div class="tx"><span class="tag">Liner notes · ${esc(g.tag)}</span><h3>${esc(g.title || g.tag)}</h3><p>${esc(g.known_for)}</p>
+      <ul>${(g.facts || []).map(f => `<li>${esc(f)}</li>`).join("")}</ul>${g.try ? `<div class="try"><b>Try:</b> ${esc(g.try)}</div>` : ""}</div>
+      ${g.web ? `<figure><img src="${W(g.web.img)}" alt="${esc(g.web.label)}" loading="lazy"><figcaption>${esc(g.web.label)}. ${credit(g.web)}${g.web.wiki ? ` <a href="${esc(g.web.wiki)}" target="_blank" rel="noopener">Read more ↗</a>` : ""}</figcaption></figure>` : ""}</section>`;
+  const news = n => !n ? "" : `<section class="paper reveal" aria-label="${esc(n.heading)}"><div class="mast"><b>${esc(n.heading)}</b><small>${esc(n.date)}</small></div>
+      <div class="cols">${n.items.map(x => `<article><small>${esc(x.place)}</small><h4>${esc(x.head)}</h4><p>${esc(x.text)}</p>${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source)} ↗</a>` : ""}</article>`).join("")}</div></section>`;
+
+  /* cartoon: the farm dog on backing vocals (drawn for this page, not a likeness) */
+  const singer = (x, shirt, cap, arm) => `<g><path d="M${x - 16} 250l6-62h20l6 62z" fill="${shirt}" stroke="#1b1b1b" stroke-width="2.5"/><circle cx="${x}" cy="168" r="16" fill="#a8764c" stroke="#1b1b1b" stroke-width="2.5"/>
+    ${cap ? `<path d="M${x - 16} 162q16-18 32 0zM${x + 14} 160h12" fill="#f2f2f2" stroke="#1b1b1b" stroke-width="2.5"/>` : `<path d="M${x - 15} 163q15-18 30 0" fill="#1b1b1b"/>`}
+    <ellipse cx="${x}" cy="176" rx="5" ry="6" fill="#5a1b1b"/>
+    <path d="M${x + 12} 196l${arm ? 18 : 14} ${arm ? -40 : -16}" stroke="#1b1b1b" stroke-width="5" stroke-linecap="round"/>
+    ${arm ? "" : `<rect x="${x + 22}" y="170" width="7" height="16" rx="3" fill="#333" transform="rotate(25 ${x + 25} 178)"/>`}
+    <path d="M${x - 12} 196l-12 22" stroke="#1b1b1b" stroke-width="5" stroke-linecap="round"/></g>`;
+  const cartoon = c => !c ? "" : `<section class="cartoon reveal" aria-label="${esc(c.heading)}"><h3>${esc(c.heading)}</h3>
+    <svg viewBox="0 0 640 300" role="img" aria-label="${esc(c.alt)}">
+      <rect x="2" y="2" width="636" height="296" rx="12" fill="#1a0b2e" stroke="#1b1b1b" stroke-width="3"/>
+      <path d="M40 40L320 10 600 40v20H40z" fill="#f4f0ff" stroke="#1b1b1b" stroke-width="2.5"/>
+      ${Array.from({ length: 10 }, (_, i) => `<path d="M${40 + i * 56} 60q28 26 56 0" fill="${i % 2 ? "#ff3cac" : "#c21d7f"}" stroke="#1b1b1b" stroke-width="2"/>`).join("")}
+      <rect x="40" y="250" width="420" height="20" fill="#3d2563" stroke="#1b1b1b" stroke-width="2.5"/>
+      <path d="M250 250v-70M232 176h36l-4 14h-28z" stroke="#1b1b1b" stroke-width="3" fill="#222"/>
+      ${singer(120, "#1f3a6e", 1, 1)}${singer(190, "#f2c14e", 0, 0)}${singer(330, "#1b1b1b", 0, 1)}
+      ${["♪", "♫", "♪", "♬", "♫"].map((n, i) => `<text x="${150 + i * 60}" y="${120 - (i % 2) * 24}" font-size="34" fill="${COLS[i % COLS.length]}">${n}</text>`).join("")}
+      <g transform="translate(520 210)"><ellipse cx="0" cy="30" rx="44" ry="20" fill="#c98a4b" stroke="#1b1b1b" stroke-width="2.5"/><circle cx="34" cy="0" r="20" fill="#c98a4b" stroke="#1b1b1b" stroke-width="2.5"/>
+        <path d="M24 -16l6-14 8 12M42 -18l8-12 4 14" fill="#a86a33" stroke="#1b1b1b" stroke-width="2"/><ellipse cx="46" cy="10" rx="5" ry="7" fill="#5a1b1b"/><circle cx="32" cy="-4" r="2.5" fill="#1b1b1b"/>
+        <path d="M-40 26q-16-10-12-26" stroke="#1b1b1b" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+      <path d="M470 110h140a12 12 0 0 1 12 12v34a12 12 0 0 1-12 12h-70l-10 26-14-26h-46a12 12 0 0 1-12-12v-34a12 12 0 0 1 12-12z" fill="#fff" stroke="#1b1b1b" stroke-width="2.5"/>
+      <text x="540" y="146" text-anchor="middle" font-family="Tilt Neon" font-size="24" fill="#1b1b1b">${esc(c.bubble)}</text>
+      <rect x="490" y="24" width="120" height="56" rx="8" fill="#0b1a0f" stroke="#2be36b" stroke-width="2"/><text x="550" y="46" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="12" fill="#7dff9a">SCORE</text><text x="550" y="72" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="24" font-weight="700" fill="#7dff9a">100</text>
+    </svg><p>${esc(c.text)}</p></section>`;
+
+  const media = m => m.type === "video"
+    ? `<video src="${src(m.file)}" poster="${src(m.poster)}" width="${m.w}" height="${m.h}" controls playsinline preload="none" aria-label="${esc(m.description)}"></video>`
+    : `<div data-k="${k(m)}" tabindex="0" role="button" aria-label="Open photo: ${esc(m.title)}"><img src="${src(m.file)}" width="${m.w}" height="${m.h}" alt="${esc(m.description)}" loading="lazy"></div>`;
+  let ci = 0;
+  const photo = m => `<figure class="ph reveal" style="flex:${(K.ratio(m) * 10).toFixed(2)} 1 0;--c:${COLS[ci++ % COLS.length]}"><div class="card">${media(m)}</div><figcaption><span class="tm">${esc((m.time || "").split(", ").slice(-1)[0])}${m.type === "video" ? " · video" : ""}</span><b>${esc(m.title)}</b>${esc(m.description)}</figcaption></figure>`;
+  const rowsOf = a => { let h = ""; for (let i = 0; i < a.length; i += 2) { const r = a.slice(i, i + 2); h += `<div class="row${r.length === 1 && K.ratio(r[0]) < 1.2 ? " solo" : ""}">${r.map(photo).join("")}</div>`; } return h; };
+
+  const chapter = c => `<section class="ch${NIGHT.includes(c.id) ? " night" : ""}" id="${esc(c.id)}"><div class="wrap">
+    <header class="now reveal">${led(c.track || "00")}<div><span class="t">Now playing · ${esc(c.time)}</span><h2>${esc(c.title)}</h2><p>${esc(c.text)}</p>${bars(16, "eq")}</div></header>
+    ${stickers(c.stickers)}${(c.guides || []).map(liner).join("")}${cartoon(c.cartoon)}${news(c.news)}
+    ${rowsOf(c.items)}</div></section>`;
+
+  /* road map (schematic, not to scale): Mysuru to the farm near KRS, about 20 km */
+  const RP = "M760 250C690 240 640 200 580 180S440 150 380 120 260 80 200 70";
+  const route = `<section class="route reveal" aria-label="The drive to the farm"><h2>The drive: Mysuru to the KRS backwaters</h2><p class="s">A hand-drawn map, not to scale, and the farm is only roughly placed. About 20 km.</p>
+    <svg viewBox="0 0 960 300" role="img" aria-label="Map from Mysuru north-west to a farm on the KRS backwaters">
+      <path d="M20 20h420c-30 40-80 60-140 70S120 140 60 200 20 260 20 280z" fill="#bfe5f2"/>
+      <path d="M300 40c40 20 70 30 120 20" stroke="#7a6a86" stroke-width="6" stroke-linecap="round"/><text x="300" y="34" font-size="15" fill="#4a3a56">KRS dam</text>
+      <text x="70" y="150" font-size="17" font-style="italic" fill="#2a7fa0">KRS backwaters</text>
+      <path id="rp" d="${RP}" fill="none" stroke="#ff3cac" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="round"/>
+      <g><circle cx="760" cy="250" r="11" fill="#8a4dff" stroke="#fff" stroke-width="3"/><text x="760" y="284" text-anchor="middle" font-family="Tilt Neon" font-size="22" fill="#2a1c2e">Mysuru</text><text x="840" y="240" font-size="13" fill="#7a6a86">breakfast &amp; sweets</text></g>
+      <a href="#farm"><circle cx="200" cy="70" r="12" fill="#ff3cac" stroke="#fff" stroke-width="3"/><text x="200" y="104" text-anchor="middle" font-family="Tilt Neon" font-size="22" fill="#2a1c2e" paint-order="stroke" stroke="#bfe5f2" stroke-width="4">Shankar's farm</text></a>
+      <g id="mini"><path d="M-18 4l3-8c1-2 2-3 4-3h22c2 0 3 1 4 3l3 8v5h-36z" fill="#ff3cac" stroke="#1b1b1b" stroke-width="2"/><rect x="-10" y="-5" width="20" height="6" fill="#d9f6ff"/><circle cx="-10" cy="10" r="3.5" fill="#1b1b1b"/><circle cx="10" cy="10" r="3.5" fill="#1b1b1b"/>
+        <text x="0" y="-12" text-anchor="middle" font-size="16" fill="#8a4dff">♪</text></g>
+    </svg></section>`;
+
+  const WORDS = ["Music", "·", "Masti", "·", "Madness"];
+  document.getElementById("app").innerHTML = `
+  <div class="deck"><div class="wrap"><span class="lcd">TRK 01–05</span><span class="lcd x">KEY ♭0 · ECHO ▮▮▮</span>${bars(14, "vu")}<a class="back" href="${K.home}">← Back to the journal</a></div></div>
+  <header class="hero"><div class="wrap">
+    <div class="kick">13 October 2024 · KRS backwaters, Mysuru</div><h1>Karaoke Party</h1><div class="sub">${esc(e.name)}</div>
+    <div class="screen"><div class="tv" data-k="${k(heroM)}" tabindex="0" role="button" aria-label="Open photo: ${esc(heroM.title)}"><img src="${src(heroM.file)}" alt="${esc(heroM.description)}">
+      <div class="lyrics" aria-hidden="true"><div class="ball"><i></i></div><div class="line">${WORDS.map(w => `<span class="w">${esc(w)}</span>`).join("")}</div><div class="tag">where they meet!</div></div></div></div>
+    <p class="lede">${esc(e.description)}</p></div></header>
+  <nav class="book reveal" aria-label="Songbook"><h2>Songbook</h2><ol>${K.chapters.map(c => `<li><a href="#${esc(c.id)}"><span class="no">${esc(c.track || "")}</span><span class="ti">${esc(c.title)}<small>${esc(c.time)}</small></span><span class="ct">${c.items.length} ${c.items.length === 1 ? "track" : "tracks"}</span></a></li>`).join("")}</ol></nav>
+  <div class="wrap"><article class="story reveal" aria-label="The story"><h2>Liner notes, by Subhash</h2>${K.paras.map((p, i) => `<p${i === 0 ? ' class="slogan"' : ""}>${esc(p)}</p>`).join("")}<p class="sig">Subhash</p></article>${route}</div>
+  ${K.chapters.map(chapter).join("")}
+  <footer class="end"><div class="wrap"><div class="fin"><small>Thank you for singing!</small><b>SCORE 100</b></div><p class="close">${esc(e.closing || "")}</p>
+    <nav>${K.prev ? `<a href="${src(K.prev.page)}">Earlier: ${esc(K.prev.name)}</a>` : ""}<a href="${K.home}">Back to the journal</a>${K.next ? `<a href="${src(K.next.page)}">Next: ${esc(K.next.name)}</a>` : ""}</nav>
+    <div class="chips">${K.chipLinks().map(c => `<a href="${c.href}">${esc(c.label)}</a>`).join("")}</div></div></footer>`;
+
+  /* the karaoke lyric wipe and bouncing ball */
+  const ws = [...document.querySelectorAll(".lyrics .w")].filter(w => w.textContent !== "·"), ball = document.querySelector(".lyrics .ball i"), line = document.querySelector(".lyrics .line");
+  let wi = 0;
+  const step = () => { if (wi >= ws.length) { ws.forEach(w => w.classList.remove("on")); wi = 0; }
+    const w = ws[wi], r = w.getBoundingClientRect(), lr = line.getBoundingClientRect();
+    ball.style.setProperty("--x", (r.left - lr.left + r.width / 2 - 8) + "px"); w.classList.add("on"); wi++; };
+  if (still) ws.forEach(w => w.classList.add("on")); else { step(); setInterval(step, 1300); }
+
+  /* the car drives to the farm as the chapters scroll past */
+  const rp = document.getElementById("rp"), mini = document.getElementById("mini"), L = rp.getTotalLength();
+  const secs = [...document.querySelectorAll(".ch")];
+  const place = f => { f = Math.max(0, Math.min(1, f)); const p = rp.getPointAtLength(f * L); mini.setAttribute("transform", `translate(${p.x.toFixed(1)} ${(p.y - 8).toFixed(1)})`); };
+  const tick = () => { const top = secs[0].getBoundingClientRect().top + scrollY, far = secs[1].getBoundingClientRect().top + scrollY;  // arrives as the farm track starts
+    place(still ? 1 : (scrollY + innerHeight * .5 - top) / (far - top)); };
+  addEventListener("scroll", tick, { passive: true }); addEventListener("resize", tick); tick();
+
+  /* one video at a time; part 1 rolls into part 2 */
+  const vids = [...document.querySelectorAll("video")];
+  vids.forEach((v, i) => {
+    v.addEventListener("play", () => vids.forEach(o => o !== v && o.pause()));
+    v.addEventListener("ended", () => { const nx = vids[i + 1], a = v.getAttribute("src"), b = nx && nx.getAttribute("src");
+      if (b && /-\d+-\d+\.mp4$/.test(a) && /-\d+-\d+\.mp4$/.test(b) && a.replace(/-\d+\.mp4$/, "") === b.replace(/-\d+\.mp4$/, "")) { nx.scrollIntoView({ behavior: "smooth", block: "center" }); nx.play(); } });
+  });
+  document.querySelectorAll("[data-k]").forEach(t => t.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); t.click(); } }));
+  EventKit.lightbox(K, { accent: "#ff3cac", font: "Chivo, system-ui, sans-serif", titleFont: '400 1.9rem/1.1 "Tilt Neon", system-ui, sans-serif', bg: "rgba(18,7,34,.97)", radius: 12 });
+  EventKit.reveal();
+}
+</script>
+<script src="../../../assets/autoscroll.js"></script>
+<script src="../../../assets/home-button.js"></script>
+</body>
+</html>

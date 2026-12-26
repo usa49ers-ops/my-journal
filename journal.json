@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T19:14:54",
+  "generated": "2026-12-26T07:20:54",
   "profile": {
     "name": "Subhash",
     "title": "Subhash's Journal",
@@ -7,20 +7,44 @@
     "photo": "profile/subhash.jpg",
     "collage": [
       {
-        "file": "all-events/2020/2020-02-being-a-mentor-for-tye/images/photo-11.jpg",
-        "title": "The supportive sandwich",
-        "subtitle": "Being a Mentor for TYE (TiE Young Entrepreneurs) · Feb 2020",
-        "w": 1500,
-        "h": 2000,
+        "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-22.jpg",
+        "title": "Sky first",
+        "subtitle": "The Ultimate Jigsaw Showdown · May 2020",
+        "w": 2000,
+        "h": 1125,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2020-02-being-a-mentor-for-tye"
+        "event": "2020-05-the-ultimate-jigsaw-showdown"
       },
       {
-        "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-18.jpg",
-        "title": "On the path",
+        "file": "all-events/2026/2026-02-camping-with-inder-family-at-guajome/images/photo-01.jpg",
+        "title": "Sunset on the trail",
+        "subtitle": "Camping with the Inder Family at Guajome Regional Park · Feb 2026",
+        "w": 1687,
+        "h": 3000,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-02-camping-with-inder-family-at-guajome"
+      },
+      {
+        "file": "all-events/1991/1991-01-life-at-alpha-systems/images/photo-07.jpg",
+        "title": "With Viswanath sir in Chennai",
+        "subtitle": "Life at Alpha Systems · Jan 1991",
+        "w": 2000,
+        "h": 1410,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "1991-01-life-at-alpha-systems"
+      },
+      {
+        "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/images/photo-02.jpg",
+        "title": "The skyline across the water",
         "subtitle": "Visit to Coronado with Aunt and Uncle · Jan 2020",
         "w": 2000,
         "h": 1500,
@@ -31,86 +55,63 @@
         "event": "2020-01-visit-to-coronado-with-aunt-and-uncle"
       },
       {
-        "file": "all-events/2024/2024-04-europe/images/photo-357.jpg",
-        "title": "Centraal",
-        "subtitle": "Europe · Apr 2024",
+        "file": "all-events/2017/2017-06-karthik-and-christine-wedding/images/photo-10.jpg",
+        "title": "A row of sarees",
+        "subtitle": "Karthik and Christine Wedding · Jun 2017",
         "w": 2000,
-        "h": 1500,
+        "h": 1336,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2024-04-europe"
+        "event": "2017-06-karthik-and-christine-wedding"
       },
       {
-        "file": "all-events/1997/1997-04-visit-to-santa-barbara/images/photo-06.jpg",
-        "title": "At the mall",
-        "subtitle": "Visit to Santa Barbara · Apr 1997",
+        "file": "all-events/1997/1997-01-reno-with-salinas-friends/images/photo-01.jpg",
+        "title": "Home in Salinas",
+        "subtitle": "Reno with Salinas Friends · Jan 1997",
         "w": 2000,
-        "h": 1368,
+        "h": 1372,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "1997-04-visit-to-santa-barbara"
+        "event": "1997-01-reno-with-salinas-friends"
       },
       {
-        "file": "all-events/2026/2026-06-vishnu-graduation/images/photo-23.jpg",
-        "title": "The Lion King moment",
-        "subtitle": "Vishnu Graduation · Jun 2026",
-        "w": 1200,
-        "h": 1800,
+        "file": "all-events/2020/2020-01-snowy-all-over/images/photo-22.jpg",
+        "title": "Night flop",
+        "subtitle": "Snowy All Over · Jan 2020",
+        "w": 1125,
+        "h": 2000,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2026-06-vishnu-graduation"
+        "event": "2020-01-snowy-all-over"
       },
       {
-        "file": "all-events/2026/2026-05-nehas-high-school-graduation/images/photo-15.jpg",
-        "title": "Goodnight, graduate",
+        "file": "all-events/2026/2026-05-nehas-high-school-graduation/images/photo-07.jpg",
+        "title": "Cap, gown and leis",
         "subtitle": "Neha's High School Graduation · May 2026",
-        "w": 900,
+        "w": 1200,
         "h": 1600,
         "focus": [
           0.5,
           0.4
         ],
         "event": "2026-05-nehas-high-school-graduation"
-      },
-      {
-        "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/images/photo-36.jpg",
-        "title": "Spires to the horizon",
-        "subtitle": "Road Trip to Southern National Parks · Dec 2019",
-        "w": 2000,
-        "h": 1500,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2019-12-road-trip-to-southern-national-parks"
-      },
-      {
-        "file": "all-events/2026/2026-01-thaipusam-in-the-bay-area/images/photo-07.jpg",
-        "title": "Smiles in the sunshine",
-        "subtitle": "Thaipusam in the Bay Area · Jan 2026",
-        "w": 1600,
-        "h": 900,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-01-thaipusam-in-the-bay-area"
       }
     ]
   },
-  "event_count": 40,
+  "event_count": 42,
   "types": [
     "Birthday",
     "Camping",
     "Celebration",
     "Family",
     "Family Outing",
+    "Festival",
     "Graduation",
     "Hike",
     "Meditation Retreat",
@@ -165,14 +166,17 @@
     "1997",
     "1998",
     "2020",
+    "2024",
     "2026",
     "58th",
     "787 deodar",
     "a-frame",
+    "abhimanyu",
     "adiyogi",
     "alan manzagol",
     "alpha systems",
     "amar",
+    "ambari",
     "ambika",
     "american riviera",
     "amersfoort",
@@ -184,11 +188,13 @@
     "aravindante athidhikal",
     "arizona",
     "arun",
+    "ashok",
     "atomium",
     "atul patil",
     "aunt",
     "azhar",
     "baby",
+    "backwaters",
     "backyard",
     "baja california",
     "balaji temple",
@@ -196,6 +202,7 @@
     "bangalore",
     "banking",
     "banksy",
+    "bannimantap",
     "bay area",
     "beach",
     "beach day",
@@ -209,6 +216,7 @@
     "bindu",
     "birmingham",
     "birthday",
+    "bonfire",
     "brandon",
     "brown",
     "brussels",
@@ -282,7 +290,9 @@
     "donner lake",
     "drielandenpunt",
     "drone",
+    "drone show",
     "dunes",
+    "elephant parade",
     "engagement",
     "england",
     "europe",
@@ -302,6 +312,7 @@
     "garden",
     "geisel library",
     "goa",
+    "golden howdah",
     "goodbye",
     "gotcha day",
     "gouda",
@@ -343,6 +354,7 @@
     "italy",
     "jaanaki",
     "jaki",
+    "jamboo savari",
     "jani",
     "jaya",
     "jeep",
@@ -350,6 +362,7 @@
     "jim",
     "john muir trail",
     "kalyani",
+    "karaoke",
     "karkala",
     "karnataka",
     "karthik",
@@ -362,8 +375,10 @@
     "kodachadri",
     "kollur",
     "koningsnacht",
+    "krishna raja sagara",
     "krishnamurthy",
     "krishnan",
+    "krs",
     "lakshmi",
     "lata mohan",
     "lawyers",
@@ -408,14 +423,21 @@
     "morning walk",
     "mt wilson",
     "muhurtha",
+    "murli",
     "murugan",
     "museum hilversum",
     "museum speelklok",
     "museums",
+    "music masti madness",
     "my team",
     "mysore",
+    "mysore buddies",
+    "mysore dasara",
+    "mysore palace",
     "mysore paper mills",
     "mysore peta",
+    "mysuru",
+    "mysuru dasara",
     "naming ceremony",
     "nandalike",
     "nandini nadig",
@@ -483,6 +505,7 @@
     "race",
     "radhika",
     "raghunandan gosavi",
+    "rain",
     "rajesh",
     "raji",
     "raju",
@@ -534,6 +557,7 @@
     "shalima sidhik",
     "shankar",
     "shankar dada",
+    "shankar's farm",
     "shankaracharya",
     "sharu",
     "sheela",
@@ -586,6 +610,7 @@
     "tirumala",
     "tirupati",
     "tommy",
+    "torchlight parade",
     "torrey pines",
     "trail",
     "tucson",
@@ -612,6 +637,7 @@
     "vijay",
     "vijay balakrishna",
     "vijay nadig",
+    "vijayadashami",
     "violin",
     "vishal",
     "vishnu",
@@ -6433,6 +6459,1653 @@
         }
       ],
       "closing": "Welcome home."
+    },
+    {
+      "id": "2024-10-party-in-shankars-farm",
+      "name": "Party in Shankar's Farm",
+      "folder": "all-events/2024/2024-10-party-in-shankars-farm/",
+      "description": "13 October 2024, the day after Dasara: breakfast in Mysuru, then an afternoon and a long night at Shankar's farm on the KRS backwaters. Karaoke Party: where Music, Masti and Madness meet, singing and dancing with my Mysore buddies.",
+      "story": "Karaoke Party: where Music, Masti and Madness meet!\n\nThe day after Dasara we had breakfast in Mysuru, picked up sweets and drove out to Shankar's farm on the backwaters of KRS.\n\nAn afternoon by the water, a bonfire at dusk, and then a karaoke tent with purple lights: singing and dancing with my Mysore buddies till nearly midnight.",
+      "location": "Shankar's farm, near KRS, Mysuru",
+      "date_range": {
+        "start": "2024-10-13",
+        "end": "2024-10-13"
+      },
+      "type": "Celebration",
+      "categories": [
+        "Celebration",
+        "Friends",
+        "Dance",
+        "Outdoors"
+      ],
+      "tags": [
+        "shankar's farm",
+        "karaoke",
+        "music masti madness",
+        "mysore buddies",
+        "krs",
+        "krishna raja sagara",
+        "backwaters",
+        "bonfire",
+        "dance",
+        "mysuru",
+        "raju",
+        "amar",
+        "azhar",
+        "2024"
+      ],
+      "cover": "all-events/2024/2024-10-party-in-shankars-farm/images/photo-04.jpg",
+      "cover_focus": "48% 30%",
+      "page": "all-events/2024/2024-10-party-in-shankars-farm/index.html",
+      "photo_count": 17,
+      "video_count": 36,
+      "media": [
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-01.mp4",
+          "type": "video",
+          "title": "Breakfast table banter",
+          "description": "Friends round a breakfast table by the window, breakfast plates out and everyone talking at once.",
+          "chapter": "morning",
+          "time": "Oct 13, 2024, 9:08 AM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-01-poster.jpg",
+          "w": 1280,
+          "h": 720,
+          "location": "Mysuru, Karnataka"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/images/photo-01.jpg",
+          "type": "photo",
+          "title": "Poori on a banana leaf",
+          "description": "Breakfast fuel: three puffed pooris with a potato curry and coconut chutney, served on a banana leaf.",
+          "chapter": "morning",
+          "time": "Oct 13, 2024, 9:09 AM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Mysuru, Karnataka"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/images/photo-02.jpg",
+          "type": "photo",
+          "title": "Sweets for the farm",
+          "description": "Picking up treats for the party: butterscotch soan papdi, Bombay halwa and Kerala sharkara varatty (jaggery banana chips). Brand logos blurred.",
+          "chapter": "morning",
+          "time": "Oct 13, 2024, 9:42 AM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Mysuru, Karnataka"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/images/photo-03.jpg",
+          "type": "photo",
+          "title": "The gang assembles",
+          "description": "Mysore buddies gathering on a tree-lined pavement in the city before the drive out.",
+          "chapter": "morning",
+          "time": "Oct 13, 2024, 11:01 AM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Mysuru, Karnataka"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/images/photo-04.jpg",
+          "type": "photo",
+          "title": "Selfie of the day",
+          "description": "A wide group selfie in front of a building: Subhash, Amar (grey hair and glasses), Azhar and Raju with the rest of the Mysore buddies.",
+          "chapter": "morning",
+          "time": "Oct 13, 2024, Morning",
+          "w": 1600,
+          "h": 1204,
+          "location": "Mysuru, Karnataka"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/images/photo-05.jpg",
+          "type": "photo",
+          "title": "Line-up on the street",
+          "description": "The whole gang lined up under the trees, Subhash, Azhar, Amar and Raju among them, before heading to the farm.",
+          "chapter": "morning",
+          "time": "Oct 13, 2024, Morning",
+          "w": 1280,
+          "h": 597,
+          "location": "Mysuru, Karnataka"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/images/photo-06.jpg",
+          "type": "photo",
+          "title": "The tree by the water",
+          "description": "A wide old tree on the bank of the KRS backwaters, coconut palms beside it and the reservoir stretching to the hills.",
+          "chapter": "farm",
+          "time": "Oct 13, 2024, 3:45 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/images/photo-07.jpg",
+          "type": "photo",
+          "title": "Big sky over the backwaters",
+          "description": "Clouds piling up over the water, the party tables just visible on the grass.",
+          "chapter": "farm",
+          "time": "Oct 13, 2024, 4:07 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/images/photo-08.jpg",
+          "type": "photo",
+          "title": "Bonfire, built and waiting",
+          "description": "A teepee of firewood in a brick ring, tables with yellow skirts and friends settling into chairs by the water.",
+          "chapter": "farm",
+          "time": "Oct 13, 2024, 4:07 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/images/photo-09.jpg",
+          "type": "photo",
+          "title": "Farm security",
+          "description": "The farm dog takes its job very seriously: fast asleep on the red earth.",
+          "chapter": "farm",
+          "time": "Oct 13, 2024, 4:34 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-02-1.mp4",
+          "type": "video",
+          "title": "Chairs in a circle (part 1 of 2)",
+          "description": "Plastic chairs in a circle on the grass, feet up, stories flying, one friend on his feet telling the best one.",
+          "chapter": "farm",
+          "time": "Oct 13, 2024, 4:41 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-02-1-poster.jpg",
+          "w": 1280,
+          "h": 720,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-02-2.mp4",
+          "type": "video",
+          "title": "Chairs in a circle (part 2 of 2)",
+          "description": "Plastic chairs in a circle on the grass, feet up, stories flying, one friend on his feet telling the best one.",
+          "chapter": "farm",
+          "time": "Oct 13, 2024, 4:41 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-02-2-poster.jpg",
+          "w": 1280,
+          "h": 720,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/images/photo-10.jpg",
+          "type": "photo",
+          "title": "Strike a pose",
+          "description": "Subhash in a cap and checked shirt, one foot up on the rocks at the water's edge, the reservoir behind him.",
+          "chapter": "farm",
+          "time": "Oct 13, 2024, Afternoon",
+          "w": 597,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/images/photo-11.jpg",
+          "type": "photo",
+          "title": "Hero shot",
+          "description": "The same pose a second later, hand on the cap, with the backwaters and the far hills behind.",
+          "chapter": "farm",
+          "time": "Oct 13, 2024, Afternoon",
+          "w": 597,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/images/photo-12.jpg",
+          "type": "photo",
+          "title": "Mysore buddies by the backwaters",
+          "description": "The group lined up on the bank under the big tree, Raju in pink among them.",
+          "chapter": "farm",
+          "time": "Oct 13, 2024, Afternoon",
+          "w": 1280,
+          "h": 597,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/images/photo-13.jpg",
+          "type": "photo",
+          "title": "Cross-legged on the table",
+          "description": "Subhash sitting cross-legged on a party table under the tent, with a plate of bananas, apples and pomegranate.",
+          "chapter": "farm",
+          "time": "Oct 13, 2024, Afternoon",
+          "w": 597,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/images/photo-14.jpg",
+          "type": "photo",
+          "title": "Tables in the grove",
+          "description": "Evening light through the trees as the tables fill up around the unlit bonfire.",
+          "chapter": "farm",
+          "time": "Oct 13, 2024, 5:55 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/images/photo-15.jpg",
+          "type": "photo",
+          "title": "Dusk on the water",
+          "description": "The tree, the tables and the still backwaters as the sun goes down.",
+          "chapter": "farm",
+          "time": "Oct 13, 2024, 5:56 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-03-1.mp4",
+          "type": "video",
+          "title": "Lights up on the stage (part 1 of 5)",
+          "description": "Night falls and the karaoke tent lights up in purple; a friend throws his arms wide in front of the glowing stage as the first song starts.",
+          "chapter": "music",
+          "time": "Oct 13, 2024, 6:31 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-03-1-poster.jpg",
+          "w": 1280,
+          "h": 720,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-03-2.mp4",
+          "type": "video",
+          "title": "Lights up on the stage (part 2 of 5)",
+          "description": "Night falls and the karaoke tent lights up in purple; a friend throws his arms wide in front of the glowing stage as the first song starts.",
+          "chapter": "music",
+          "time": "Oct 13, 2024, 6:31 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-03-2-poster.jpg",
+          "w": 1280,
+          "h": 720,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-03-3.mp4",
+          "type": "video",
+          "title": "Lights up on the stage (part 3 of 5)",
+          "description": "Night falls and the karaoke tent lights up in purple; a friend throws his arms wide in front of the glowing stage as the first song starts.",
+          "chapter": "music",
+          "time": "Oct 13, 2024, 6:31 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-03-3-poster.jpg",
+          "w": 1280,
+          "h": 720,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-03-4.mp4",
+          "type": "video",
+          "title": "Lights up on the stage (part 4 of 5)",
+          "description": "Night falls and the karaoke tent lights up in purple; a friend throws his arms wide in front of the glowing stage as the first song starts.",
+          "chapter": "music",
+          "time": "Oct 13, 2024, 6:31 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-03-4-poster.jpg",
+          "w": 1280,
+          "h": 720,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-03-5.mp4",
+          "type": "video",
+          "title": "Lights up on the stage (part 5 of 5)",
+          "description": "Night falls and the karaoke tent lights up in purple; a friend throws his arms wide in front of the glowing stage as the first song starts.",
+          "chapter": "music",
+          "time": "Oct 13, 2024, 6:31 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-03-5-poster.jpg",
+          "w": 1280,
+          "h": 720,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-06.mp4",
+          "type": "video",
+          "title": "First voices on the mic",
+          "description": "Three friends on the stage with a music stand of lyrics, taking turns at the mic.",
+          "chapter": "music",
+          "time": "Oct 13, 2024, 7:20 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-06-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-07-1.mp4",
+          "type": "video",
+          "title": "Three on the mic (part 1 of 9)",
+          "description": "Subhash in his cap and checked shirt sings with two friends under the purple tent, the whole song from start to finish.",
+          "chapter": "music",
+          "time": "Oct 13, 2024, 8:15 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-07-1-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-07-2.mp4",
+          "type": "video",
+          "title": "Three on the mic (part 2 of 9)",
+          "description": "Subhash in his cap and checked shirt sings with two friends under the purple tent, the whole song from start to finish.",
+          "chapter": "music",
+          "time": "Oct 13, 2024, 8:15 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-07-2-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-07-3.mp4",
+          "type": "video",
+          "title": "Three on the mic (part 3 of 9)",
+          "description": "Subhash in his cap and checked shirt sings with two friends under the purple tent, the whole song from start to finish.",
+          "chapter": "music",
+          "time": "Oct 13, 2024, 8:15 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-07-3-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-07-4.mp4",
+          "type": "video",
+          "title": "Three on the mic (part 4 of 9)",
+          "description": "Subhash in his cap and checked shirt sings with two friends under the purple tent, the whole song from start to finish.",
+          "chapter": "music",
+          "time": "Oct 13, 2024, 8:15 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-07-4-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-07-5.mp4",
+          "type": "video",
+          "title": "Three on the mic (part 5 of 9)",
+          "description": "Subhash in his cap and checked shirt sings with two friends under the purple tent, the whole song from start to finish.",
+          "chapter": "music",
+          "time": "Oct 13, 2024, 8:15 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-07-5-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-07-6.mp4",
+          "type": "video",
+          "title": "Three on the mic (part 6 of 9)",
+          "description": "Subhash in his cap and checked shirt sings with two friends under the purple tent, the whole song from start to finish.",
+          "chapter": "music",
+          "time": "Oct 13, 2024, 8:15 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-07-6-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-07-7.mp4",
+          "type": "video",
+          "title": "Three on the mic (part 7 of 9)",
+          "description": "Subhash in his cap and checked shirt sings with two friends under the purple tent, the whole song from start to finish.",
+          "chapter": "music",
+          "time": "Oct 13, 2024, 8:15 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-07-7-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-07-8.mp4",
+          "type": "video",
+          "title": "Three on the mic (part 8 of 9)",
+          "description": "Subhash in his cap and checked shirt sings with two friends under the purple tent, the whole song from start to finish.",
+          "chapter": "music",
+          "time": "Oct 13, 2024, 8:15 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-07-8-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-07-9.mp4",
+          "type": "video",
+          "title": "Three on the mic (part 9 of 9)",
+          "description": "Subhash in his cap and checked shirt sings with two friends under the purple tent, the whole song from start to finish.",
+          "chapter": "music",
+          "time": "Oct 13, 2024, 8:15 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-07-9-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-08.mp4",
+          "type": "video",
+          "title": "From a friend's phone",
+          "description": "Another trio at the lyric stand, filmed from the side by one of the buddies.",
+          "chapter": "music",
+          "time": "Oct 13, 2024, Night",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-08-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-11-1.mp4",
+          "type": "video",
+          "title": "The last duet (part 1 of 9)",
+          "description": "Past eleven and still going: Raju and a friend in black sing one more, arms in the air for the chorus.",
+          "chapter": "music",
+          "time": "Oct 13, 2024, 11:01 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-11-1-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-11-2.mp4",
+          "type": "video",
+          "title": "The last duet (part 2 of 9)",
+          "description": "Past eleven and still going: Raju and a friend in black sing one more, arms in the air for the chorus.",
+          "chapter": "music",
+          "time": "Oct 13, 2024, 11:01 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-11-2-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-11-3.mp4",
+          "type": "video",
+          "title": "The last duet (part 3 of 9)",
+          "description": "Past eleven and still going: Raju and a friend in black sing one more, arms in the air for the chorus.",
+          "chapter": "music",
+          "time": "Oct 13, 2024, 11:01 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-11-3-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-11-4.mp4",
+          "type": "video",
+          "title": "The last duet (part 4 of 9)",
+          "description": "Past eleven and still going: Raju and a friend in black sing one more, arms in the air for the chorus.",
+          "chapter": "music",
+          "time": "Oct 13, 2024, 11:01 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-11-4-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-11-5.mp4",
+          "type": "video",
+          "title": "The last duet (part 5 of 9)",
+          "description": "Past eleven and still going: Raju and a friend in black sing one more, arms in the air for the chorus.",
+          "chapter": "music",
+          "time": "Oct 13, 2024, 11:01 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-11-5-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-11-6.mp4",
+          "type": "video",
+          "title": "The last duet (part 6 of 9)",
+          "description": "Past eleven and still going: Raju and a friend in black sing one more, arms in the air for the chorus.",
+          "chapter": "music",
+          "time": "Oct 13, 2024, 11:01 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-11-6-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-11-7.mp4",
+          "type": "video",
+          "title": "The last duet (part 7 of 9)",
+          "description": "Past eleven and still going: Raju and a friend in black sing one more, arms in the air for the chorus.",
+          "chapter": "music",
+          "time": "Oct 13, 2024, 11:01 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-11-7-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-11-8.mp4",
+          "type": "video",
+          "title": "The last duet (part 8 of 9)",
+          "description": "Past eleven and still going: Raju and a friend in black sing one more, arms in the air for the chorus.",
+          "chapter": "music",
+          "time": "Oct 13, 2024, 11:01 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-11-8-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-11-9.mp4",
+          "type": "video",
+          "title": "The last duet (part 9 of 9)",
+          "description": "Past eleven and still going: Raju and a friend in black sing one more, arms in the air for the chorus.",
+          "chapter": "music",
+          "time": "Oct 13, 2024, 11:01 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-11-9-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-04-1.mp4",
+          "type": "video",
+          "title": "Lighting the bonfire (part 1 of 2)",
+          "description": "The party lights come on over the stage and the firewood teepee, then friends settle into chairs round the fire in the dark.",
+          "chapter": "masti",
+          "time": "Oct 13, 2024, 7:09 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-04-1-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-04-2.mp4",
+          "type": "video",
+          "title": "Lighting the bonfire (part 2 of 2)",
+          "description": "The party lights come on over the stage and the firewood teepee, then friends settle into chairs round the fire in the dark.",
+          "chapter": "masti",
+          "time": "Oct 13, 2024, 7:09 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-04-2-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/images/photo-16.jpg",
+          "type": "photo",
+          "title": "The bonfire roars",
+          "description": "The bonfire blazing in its brick ring under purple party lights, friends standing round it.",
+          "chapter": "masti",
+          "time": "Oct 13, 2024, 7:27 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/images/photo-17.jpg",
+          "type": "photo",
+          "title": "Sparks into the dark",
+          "description": "Later, the fire throws sparks up into the night sky over the farm.",
+          "chapter": "masti",
+          "time": "Oct 13, 2024, 9:29 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-10.mp4",
+          "type": "video",
+          "title": "The circle by the fire",
+          "description": "Everyone pulled up chairs around the fire and the tables, the night still warm.",
+          "chapter": "masti",
+          "time": "Oct 13, 2024, 10:49 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-10-poster.jpg",
+          "w": 1280,
+          "h": 720,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-05.mp4",
+          "type": "video",
+          "title": "Dancing in the firelight",
+          "description": "A friend breaks into a dance in the orange glow by the bonfire.",
+          "chapter": "madness",
+          "time": "Oct 13, 2024, 7:14 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-05-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-09-1.mp4",
+          "type": "video",
+          "title": "Dance floor on the grass (part 1 of 4)",
+          "description": "The music takes over and the buddies dance on the lawn, arms up, nobody holding back.",
+          "chapter": "madness",
+          "time": "Oct 13, 2024, 9:15 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-09-1-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-09-2.mp4",
+          "type": "video",
+          "title": "Dance floor on the grass (part 2 of 4)",
+          "description": "The music takes over and the buddies dance on the lawn, arms up, nobody holding back.",
+          "chapter": "madness",
+          "time": "Oct 13, 2024, 9:15 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-09-2-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-09-3.mp4",
+          "type": "video",
+          "title": "Dance floor on the grass (part 3 of 4)",
+          "description": "The music takes over and the buddies dance on the lawn, arms up, nobody holding back.",
+          "chapter": "madness",
+          "time": "Oct 13, 2024, 9:15 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-09-3-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        },
+        {
+          "file": "all-events/2024/2024-10-party-in-shankars-farm/videos/video-09-4.mp4",
+          "type": "video",
+          "title": "Dance floor on the grass (part 4 of 4)",
+          "description": "The music takes over and the buddies dance on the lawn, arms up, nobody holding back.",
+          "chapter": "madness",
+          "time": "Oct 13, 2024, 9:15 PM",
+          "poster": "all-events/2024/2024-10-party-in-shankars-farm/images/video-09-4-poster.jpg",
+          "w": 720,
+          "h": 1280,
+          "location": "Shankar's farm, near KRS, Mandya district"
+        }
+      ],
+      "hero": "all-events/2024/2024-10-party-in-shankars-farm/images/photo-12.jpg",
+      "chapters": [
+        {
+          "id": "morning",
+          "track": "01",
+          "title": "Morning raga: Mysuru",
+          "time": "Breakfast in the city",
+          "text": "The day after Dasara. First stop: a proper Mysuru breakfast with the buddies, sweets for the farm, and the gang assembling for the drive out to KRS.",
+          "stickers": [
+            {
+              "i": "leaf",
+              "t": "Poori power",
+              "s": "breakfast of champions"
+            },
+            {
+              "i": "gift",
+              "t": "Sweet tooth",
+              "s": "for the farm"
+            },
+            {
+              "i": "car",
+              "t": "Road trip",
+              "s": "Mysuru to KRS"
+            }
+          ]
+        },
+        {
+          "id": "farm",
+          "track": "02",
+          "title": "Backwater blues: Shankar's farm",
+          "time": "Afternoon by the reservoir",
+          "text": "Shankar's farm sits on the backwaters of the KRS reservoir: a big old tree, coconut palms, wide water and sky. Tables out, chairs in a circle, a bonfire built and waiting for dark.",
+          "stickers": [
+            {
+              "i": "tree",
+              "t": "Shade tree",
+              "s": "best seat on the farm"
+            },
+            {
+              "i": "paw",
+              "t": "Paws for applause",
+              "s": "the farm dog"
+            },
+            {
+              "i": "sun",
+              "t": "Golden hour",
+              "s": "on the backwaters"
+            }
+          ],
+          "guides": [
+            {
+              "tag": "KRS",
+              "title": "Krishna Raja Sagara dam",
+              "known_for": "The dam across the Kaveri about 20 km north-west of Mysuru, whose reservoir supplies drinking water to Mysuru, Mandya and most of Bengaluru, with Brindavan Gardens and its musical fountain below it.",
+              "facts": [
+                "Work began in 1911 under chief engineer Sir M. Visvesvaraya; it is named after Maharaja Krishnaraja Wadiyar IV, who backed it during a famine.",
+                "It is about 40 m high and 2.6 km long, built with surki (brick-lime) mortar because cement wasn't made in India then.",
+                "Its 48 automatic sluice gates open and close by themselves with the water level, using floats, counterweights and chains.",
+                "Ranganathittu Bird Sanctuary, just downstream, has recorded about 220 bird species."
+              ],
+              "try": "The evening musical fountain at Brindavan Gardens, then fresh fish fry from the stalls on the way back.",
+              "web": {
+                "img": "web/w_krs.jpg",
+                "label": "The Krishna Raja Sagara dam",
+                "credit": "Nandhinikandhasamy",
+                "license": "CC BY-SA 4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Krishna_Raja_Sagara_dam_and_fountains.jpg",
+                "wiki": "https://en.wikipedia.org/wiki/Krishna_Raja_Sagara"
+              }
+            },
+            {
+              "tag": "The backwaters",
+              "title": "A temple that came back from the water",
+              "known_for": "When the reservoir filled in the 1930s it drowned villages along the backwaters, including old Kannambadi and its temples.",
+              "facts": [
+                "Kannambadi's 12th-century Hoysala-era Venugopala Swamy temple went under the water and reappeared only in dry years.",
+                "From the early 2000s it was taken apart, every stone numbered, and rebuilt on higher ground near Hosa (new) Kannambadi.",
+                "When the reservoir is full, the water comes right up to the rebuilt temple's outer walls."
+              ],
+              "try": "Sunset at the Venugopala Swamy temple on the backwaters.",
+              "web": {
+                "img": "web/w_back.jpg",
+                "label": "The Venugopala Swamy temple being rebuilt on the KRS backwaters (2013)",
+                "credit": "Madhusudan MV",
+                "license": "CC BY-SA 4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:KRS_Backwaters.jpg",
+                "wiki": "https://en.wikipedia.org/wiki/Venugopala_Swamy_Temple"
+              }
+            }
+          ]
+        },
+        {
+          "id": "music",
+          "track": "03",
+          "title": "Music: the karaoke tent",
+          "time": "Night · the main event",
+          "text": "Karaoke Party: where Music, Masti and Madness meet! A tent with purple lights, a music stand of lyrics, two mics and a crowd of Mysore buddies who all think they can sing.",
+          "stickers": [
+            {
+              "i": "mic",
+              "t": "Mic drop",
+              "s": "every five minutes"
+            },
+            {
+              "i": "notes",
+              "t": "Off-key",
+              "s": "but on fire"
+            },
+            {
+              "i": "star",
+              "t": "Score: 100",
+              "s": "the machine says so"
+            },
+            {
+              "i": "replay",
+              "t": "Encore!",
+              "s": "one more song"
+            }
+          ],
+          "guides": [
+            {
+              "tag": "Karaoke",
+              "title": "The empty orchestra",
+              "known_for": "Karaoke is Japanese: kara (empty) plus ōkesutora (orchestra), the band without the singer.",
+              "facts": [
+                "Daisuke Inoue, a musician in Kobe, is usually credited with the first machine in 1971, the 8 Juke, which played backing tracks from 8-track tapes for 100 yen a song.",
+                "He never patented it.",
+                "In 2004 he won an Ig Nobel Peace Prize for giving people \"an entirely new way to learn to tolerate each other\"."
+              ],
+              "try": "A Kishore Kumar classic, then an old Kannada hit everyone knows the words to.",
+              "web": {
+                "img": "web/w_mic.jpg",
+                "label": "A microphone on a karaoke night",
+                "credit": "Kane Reinholdtsen kanereinholdtsen",
+                "license": "CC0",
+                "source": "https://commons.wikimedia.org/wiki/File:Microphone_on_a_karaoke_night_(Unsplash).jpg",
+                "wiki": "https://en.wikipedia.org/wiki/Karaoke"
+              }
+            }
+          ],
+          "cartoon": {
+            "heading": "The judge has spoken",
+            "bubble": "Aaaa-ooooo!",
+            "alt": "A cartoon: friends belt out a song on a small stage while the farm dog howls along and musical notes fly",
+            "text": "Our cartoon of the karaoke stage, with the farm dog joining in. (Drawn for this page, not a likeness.)"
+          },
+          "news": {
+            "heading": "The Masti Times",
+            "date": "Sunday, 13 October 2024",
+            "items": [
+              {
+                "place": "Hyderabad",
+                "head": "Samson's 111 powers India to 297",
+                "text": "On Saturday Sanju Samson hit his first T20I hundred and India piled up 297/6 against Bangladesh, the highest T20I total by a Test nation.",
+                "source": "ICC",
+                "url": "https://www.icc-cricket.com/news/india-record-new-t20i-high-narrowly-miss-300-run-mark-in-hyderabad"
+              },
+              {
+                "place": "Sharjah",
+                "head": "Heartbreak by nine runs",
+                "text": "India's women lost to Australia by nine runs at the T20 World Cup, leaving their semi-final hopes hanging.",
+                "source": "Olympics.com",
+                "url": "https://olympics.com/en/news/women-t20-world-cup-2024-india-vs-australia-cricket-match-report"
+              },
+              {
+                "place": "Texas",
+                "head": "Rocket caught by chopsticks",
+                "text": "SpaceX's Super Heavy booster flew back and was caught by the launch tower's arms for the first time.",
+                "source": "Space.com",
+                "url": "https://www.space.com/spacex-starship-flight-5-launch-super-heavy-booster-catch-success-video"
+              },
+              {
+                "place": "Stockholm",
+                "head": "Monday: economics Nobel",
+                "text": "The next day the prize went to Acemoglu, Johnson and Robinson for showing how institutions shape prosperity.",
+                "source": "NobelPrize.org",
+                "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/press-release/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "masti",
+          "track": "04",
+          "title": "Masti: round the bonfire",
+          "time": "Between songs",
+          "text": "Between songs, the bonfire: chairs pulled close, stories, leg-pulling and the kind of laughing only old friends manage.",
+          "stickers": [
+            {
+              "i": "fire",
+              "t": "Bonfire",
+              "s": "lit at seven"
+            },
+            {
+              "i": "chat",
+              "t": "Gossip corner",
+              "s": "no recording"
+            },
+            {
+              "i": "moon",
+              "t": "Under the stars",
+              "s": "on the backwaters"
+            }
+          ]
+        },
+        {
+          "id": "madness",
+          "track": "05",
+          "title": "Madness: the dance floor",
+          "time": "When the music takes over",
+          "text": "And then the madness: the lawn became a dance floor and nobody, absolutely nobody, held back.",
+          "stickers": [
+            {
+              "i": "dance",
+              "t": "Step up",
+              "s": "no choreography"
+            },
+            {
+              "i": "bolt",
+              "t": "Full power",
+              "s": "till midnight"
+            }
+          ]
+        }
+      ],
+      "closing": "Music, masti and madness. Same time next Dasara?"
+    },
+    {
+      "id": "2024-10-mysore-dasara-and-torch-light-parade",
+      "name": "Mysore Dasara and Torch Light Parade",
+      "folder": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/",
+      "description": "Vijayadashami, 12 October 2024: golden-pass seats in front of Mysuru Palace for the Jamboo Savari, a downpour we watched from under the canopy, Abhimanyu and the golden howdah, then the torchlight parade and a 1,500-drone show at Bannimantap.",
+      "story": "Murli got us golden passes, so Azhar and I went to the Dasara procession at Mysuru Palace, with seats right in front of the palace.\n\nIt rained a lot. Fortunately we were under the canopy, while all around us people held plastic chairs over their heads and stayed to watch the elephants, the tableaux and finally the golden howdah.\n\nAt night, along with Ashok, we went to the torchlight parade at Bannimantap to see the drone show. Spectacular.",
+      "location": "Mysuru, Karnataka, India",
+      "date_range": {
+        "start": "2024-10-12",
+        "end": "2024-10-12"
+      },
+      "type": "Festival",
+      "categories": [
+        "Festival",
+        "Culture",
+        "Friends",
+        "Travel"
+      ],
+      "tags": [
+        "mysore dasara",
+        "mysuru dasara",
+        "jamboo savari",
+        "elephant parade",
+        "golden howdah",
+        "ambari",
+        "abhimanyu",
+        "mysore palace",
+        "torchlight parade",
+        "bannimantap",
+        "drone show",
+        "vijayadashami",
+        "rain",
+        "azhar",
+        "murli",
+        "ashok",
+        "2024"
+      ],
+      "cover": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/photo-04.jpg",
+      "cover_focus": "52% 38%",
+      "page": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/index.html",
+      "photo_count": 16,
+      "video_count": 20,
+      "media": [
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/photo-01.jpg",
+          "type": "photo",
+          "title": "Through the palace gates",
+          "description": "Late morning on the road inside the palace walls: police, an ambulance on standby, and the domes of Amba Vilas Palace under a big blue sky. The procession is still hours away.",
+          "chapter": "pass",
+          "time": "Oct 12, 2024, 11:40 AM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Mysuru Palace grounds, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/photo-02.jpg",
+          "type": "photo",
+          "title": "Our seats, front of the palace",
+          "description": "Subhash under the red-and-white canopy of the pass enclosure, with the whole palace facade lined up behind him.",
+          "chapter": "pass",
+          "time": "Oct 12, 2024, 12:09 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Mysuru Palace grounds, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/photo-03.jpg",
+          "type": "photo",
+          "title": "Azhar in the enclosure",
+          "description": "Azhar standing in the same spot, rows of white plastic chairs filling up behind him.",
+          "chapter": "pass",
+          "time": "Oct 12, 2024, 12:09 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Mysuru Palace grounds, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/photo-04.jpg",
+          "type": "photo",
+          "title": "Selfie with the palace",
+          "description": "Subhash's selfie from under the canopy, the crowd settling in and the palace domes peeking over the stands.",
+          "chapter": "pass",
+          "time": "Oct 12, 2024, 12:15 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Mysuru Palace grounds, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/photo-05.jpg",
+          "type": "photo",
+          "title": "Waves from the open jeep",
+          "description": "Dignitaries in white ride past the stands in an open vehicle and wave to the crowd, a little after the Nandi Dhwaja puja at the palace gate.",
+          "chapter": "nandi",
+          "time": "Oct 12, 2024, 2:09 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Mysuru Palace grounds, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/photo-06.jpg",
+          "type": "photo",
+          "title": "The flag elephant",
+          "description": "An elephant in a pink caparison carries a mahout and the flag past the palace: the Nishane elephant that leads the procession.",
+          "chapter": "nandi",
+          "time": "Oct 12, 2024, 2:17 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Mysuru Palace grounds, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/photo-07.jpg",
+          "type": "photo",
+          "title": "More elephants follow",
+          "description": "Two more caparisoned elephants with painted faces walk along the front of the palace, the arches packed with people.",
+          "chapter": "nandi",
+          "time": "Oct 12, 2024, 2:23 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Mysuru Palace grounds, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/photo-08.jpg",
+          "type": "photo",
+          "title": "The tableaux begin",
+          "description": "The first tableaux roll past the palace: a tower, a big blue sky scene and a milk-can float from the districts of Karnataka.",
+          "chapter": "rain",
+          "time": "Oct 12, 2024, 2:32 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Mysuru Palace grounds, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/videos/video-01-1.mp4",
+          "type": "video",
+          "title": "Troupes in the rain (part 1 of 3)",
+          "description": "Folk troupes in red and yellow dance past the palace as the rain comes down and umbrellas pop open across the stands.",
+          "chapter": "rain",
+          "time": "Oct 12, 2024, 2:43 PM",
+          "poster": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/video-01-1-poster.jpg",
+          "w": 1920,
+          "h": 1080,
+          "location": "Mysuru Palace grounds, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/videos/video-01-2.mp4",
+          "type": "video",
+          "title": "Troupes in the rain (part 2 of 3)",
+          "description": "Folk troupes in red and yellow dance past the palace as the rain comes down and umbrellas pop open across the stands.",
+          "chapter": "rain",
+          "time": "Oct 12, 2024, 2:43 PM",
+          "poster": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/video-01-2-poster.jpg",
+          "w": 1920,
+          "h": 1080,
+          "location": "Mysuru Palace grounds, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/videos/video-01-3.mp4",
+          "type": "video",
+          "title": "Troupes in the rain (part 3 of 3)",
+          "description": "Folk troupes in red and yellow dance past the palace as the rain comes down and umbrellas pop open across the stands.",
+          "chapter": "rain",
+          "time": "Oct 12, 2024, 2:43 PM",
+          "poster": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/video-01-3-poster.jpg",
+          "w": 1920,
+          "h": 1080,
+          "location": "Mysuru Palace grounds, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/photo-09.jpg",
+          "type": "photo",
+          "title": "Floats under grey skies",
+          "description": "A float of giant trunks, one with ಅಂಬೇಡ್ಕರ್ (Ambedkar) painted on it in Kannada, with seated figures and a \"50\" Karnataka-map badge, rolls past as the sky turns grey.",
+          "chapter": "rain",
+          "time": "Oct 12, 2024, 2:53 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Mysuru Palace grounds, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/videos/video-02-1.mp4",
+          "type": "video",
+          "title": "Plastic-chair umbrellas (part 1 of 2)",
+          "description": "The rain blows in, and all around us people lift their plastic chairs over their heads as roofs while the floats roll past the palace.",
+          "chapter": "rain",
+          "time": "Oct 12, 2024, 2:56 PM",
+          "poster": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/video-02-1-poster.jpg",
+          "w": 1920,
+          "h": 1080,
+          "location": "Mysuru Palace grounds, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/videos/video-02-2.mp4",
+          "type": "video",
+          "title": "Plastic-chair umbrellas (part 2 of 2)",
+          "description": "The rain blows in, and all around us people lift their plastic chairs over their heads as roofs while the floats roll past the palace.",
+          "chapter": "rain",
+          "time": "Oct 12, 2024, 2:56 PM",
+          "poster": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/video-02-2-poster.jpg",
+          "w": 1920,
+          "h": 1080,
+          "location": "Mysuru Palace grounds, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/videos/video-03-1.mp4",
+          "type": "video",
+          "title": "Standing in the downpour (part 1 of 2)",
+          "description": "The crowd on its feet under umbrellas, cheering the next tableau past the palace.",
+          "chapter": "rain",
+          "time": "Oct 12, 2024, 3:01 PM",
+          "poster": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/video-03-1-poster.jpg",
+          "w": 1920,
+          "h": 1080,
+          "location": "Mysuru Palace grounds, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/videos/video-03-2.mp4",
+          "type": "video",
+          "title": "Standing in the downpour (part 2 of 2)",
+          "description": "The crowd on its feet under umbrellas, cheering the next tableau past the palace.",
+          "chapter": "rain",
+          "time": "Oct 12, 2024, 3:01 PM",
+          "poster": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/video-03-2-poster.jpg",
+          "w": 1920,
+          "h": 1080,
+          "location": "Mysuru Palace grounds, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/videos/video-04.mp4",
+          "type": "video",
+          "title": "Beneath the palace towers",
+          "description": "A tall tableau sways past the palace towers as the clouds start to break.",
+          "chapter": "ambari",
+          "time": "Oct 12, 2024, 4:46 PM",
+          "poster": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/video-04-poster.jpg",
+          "w": 1920,
+          "h": 1080,
+          "location": "Mysuru Palace grounds, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/photo-10.jpg",
+          "type": "photo",
+          "title": "The pushparchane dais",
+          "description": "The marigold-draped dais beside the palace where the Chief Minister and guests shower petals on the golden howdah before the procession sets off.",
+          "chapter": "ambari",
+          "time": "Oct 12, 2024, 4:57 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Mysuru Palace grounds, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/photo-11.jpg",
+          "type": "photo",
+          "title": "The golden howdah",
+          "description": "Abhimanyu carries the 750 kg golden howdah with the idol of Goddess Chamundeshwari past the palace, phones up everywhere.",
+          "chapter": "ambari",
+          "time": "Oct 12, 2024, 5:04 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Mysuru Palace grounds, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/photo-12.jpg",
+          "type": "photo",
+          "title": "Ambari against the clouds",
+          "description": "A second later: the howdah's red-and-gold canopy glowing against the stormy sky and the palace's tallest tower.",
+          "chapter": "ambari",
+          "time": "Oct 12, 2024, 5:04 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Mysuru Palace grounds, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/photo-13.jpg",
+          "type": "photo",
+          "title": "Lights at Highway Circle",
+          "description": "Walking to Bannimantap at night past a giant lit hand holding up the map of Karnataka, with crowds streaming towards the parade ground.",
+          "chapter": "torch",
+          "time": "Oct 12, 2024, 7:41 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Highway Circle, Bannimantap, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/photo-14.jpg",
+          "type": "photo",
+          "title": "Contingents on the parade ground",
+          "description": "Police contingents march across the floodlit ground for the guard of honour, stands packed all round.",
+          "chapter": "torch",
+          "time": "Oct 12, 2024, 7:56 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Torchlight Parade Grounds, Bannimantap, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/videos/video-05.mp4",
+          "type": "video",
+          "title": "Floodlights over Bannimantap",
+          "description": "The parade ground under its floodlights, the stands filled for the torchlight parade.",
+          "chapter": "torch",
+          "time": "Oct 12, 2024, 8:08 PM",
+          "poster": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/video-05-poster.jpg",
+          "w": 1920,
+          "h": 1080,
+          "location": "Torchlight Parade Grounds, Bannimantap, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/videos/video-06-1.mp4",
+          "type": "video",
+          "title": "The flag in the sky (part 1 of 3)",
+          "description": "The drone show begins: the tricolour drawn in the night sky, then the drones twist into new shapes.",
+          "chapter": "drones",
+          "time": "Oct 12, 2024, 8:12 PM",
+          "poster": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/video-06-1-poster.jpg",
+          "w": 1920,
+          "h": 1080,
+          "location": "Torchlight Parade Grounds, Bannimantap, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/videos/video-06-2.mp4",
+          "type": "video",
+          "title": "The flag in the sky (part 2 of 3)",
+          "description": "The drone show begins: the tricolour drawn in the night sky, then the drones twist into new shapes.",
+          "chapter": "drones",
+          "time": "Oct 12, 2024, 8:12 PM",
+          "poster": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/video-06-2-poster.jpg",
+          "w": 1920,
+          "h": 1080,
+          "location": "Torchlight Parade Grounds, Bannimantap, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/videos/video-06-3.mp4",
+          "type": "video",
+          "title": "The flag in the sky (part 3 of 3)",
+          "description": "The drone show begins: the tricolour drawn in the night sky, then the drones twist into new shapes.",
+          "chapter": "drones",
+          "time": "Oct 12, 2024, 8:12 PM",
+          "poster": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/video-06-3-poster.jpg",
+          "w": 1920,
+          "h": 1080,
+          "location": "Torchlight Parade Grounds, Bannimantap, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/videos/video-07-1.mp4",
+          "type": "video",
+          "title": "Planets and a globe (part 1 of 5)",
+          "description": "Drones form a solar system with orbiting planets, scatter into sparkles, then build a glowing globe with a plane flying round it.",
+          "chapter": "drones",
+          "time": "Oct 12, 2024, 8:14 PM",
+          "poster": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/video-07-1-poster.jpg",
+          "w": 1920,
+          "h": 1080,
+          "location": "Torchlight Parade Grounds, Bannimantap, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/videos/video-07-2.mp4",
+          "type": "video",
+          "title": "Planets and a globe (part 2 of 5)",
+          "description": "Drones form a solar system with orbiting planets, scatter into sparkles, then build a glowing globe with a plane flying round it.",
+          "chapter": "drones",
+          "time": "Oct 12, 2024, 8:14 PM",
+          "poster": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/video-07-2-poster.jpg",
+          "w": 1920,
+          "h": 1080,
+          "location": "Torchlight Parade Grounds, Bannimantap, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/videos/video-07-3.mp4",
+          "type": "video",
+          "title": "Planets and a globe (part 3 of 5)",
+          "description": "Drones form a solar system with orbiting planets, scatter into sparkles, then build a glowing globe with a plane flying round it.",
+          "chapter": "drones",
+          "time": "Oct 12, 2024, 8:14 PM",
+          "poster": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/video-07-3-poster.jpg",
+          "w": 1920,
+          "h": 1080,
+          "location": "Torchlight Parade Grounds, Bannimantap, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/videos/video-07-4.mp4",
+          "type": "video",
+          "title": "Planets and a globe (part 4 of 5)",
+          "description": "Drones form a solar system with orbiting planets, scatter into sparkles, then build a glowing globe with a plane flying round it.",
+          "chapter": "drones",
+          "time": "Oct 12, 2024, 8:14 PM",
+          "poster": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/video-07-4-poster.jpg",
+          "w": 1920,
+          "h": 1080,
+          "location": "Torchlight Parade Grounds, Bannimantap, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/videos/video-07-5.mp4",
+          "type": "video",
+          "title": "Planets and a globe (part 5 of 5)",
+          "description": "Drones form a solar system with orbiting planets, scatter into sparkles, then build a glowing globe with a plane flying round it.",
+          "chapter": "drones",
+          "time": "Oct 12, 2024, 8:14 PM",
+          "poster": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/video-07-5-poster.jpg",
+          "w": 1920,
+          "h": 1080,
+          "location": "Torchlight Parade Grounds, Bannimantap, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/photo-15.jpg",
+          "type": "photo",
+          "title": "A burst of violet",
+          "description": "Drones bloom into a pink and violet burst above the floodlight towers, the stands below a sea of phone lights.",
+          "chapter": "drones",
+          "time": "Oct 12, 2024, 8:21 PM",
+          "w": 2000,
+          "h": 1125,
+          "location": "Torchlight Parade Grounds, Bannimantap, Mysuru"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/photo-16.jpg",
+          "type": "photo",
+          "title": "Tableau number 44",
+          "description": "After the parade, one of the day's tableaux parked by the road: a green hillside with a figure in glasses and a white beard holding a fishing rod.",
+          "chapter": "late",
+          "time": "Oct 12, 2024, 9:20 PM",
+          "w": 1125,
+          "h": 2000,
+          "location": "Mysuru, Karnataka"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/videos/video-08-1.mp4",
+          "type": "video",
+          "title": "Late night on the street (part 1 of 3)",
+          "description": "On the way back, a roadside shrine glows with lights and music, and the street is still full of people dancing.",
+          "chapter": "late",
+          "time": "Oct 12, 2024, 10:09 PM",
+          "poster": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/video-08-1-poster.jpg",
+          "w": 1080,
+          "h": 1920,
+          "location": "Mysuru, Karnataka"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/videos/video-08-2.mp4",
+          "type": "video",
+          "title": "Late night on the street (part 2 of 3)",
+          "description": "On the way back, a roadside shrine glows with lights and music, and the street is still full of people dancing.",
+          "chapter": "late",
+          "time": "Oct 12, 2024, 10:09 PM",
+          "poster": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/video-08-2-poster.jpg",
+          "w": 1080,
+          "h": 1920,
+          "location": "Mysuru, Karnataka"
+        },
+        {
+          "file": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/videos/video-08-3.mp4",
+          "type": "video",
+          "title": "Late night on the street (part 3 of 3)",
+          "description": "On the way back, a roadside shrine glows with lights and music, and the street is still full of people dancing.",
+          "chapter": "late",
+          "time": "Oct 12, 2024, 10:09 PM",
+          "poster": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/video-08-3-poster.jpg",
+          "w": 1080,
+          "h": 1920,
+          "location": "Mysuru, Karnataka"
+        }
+      ],
+      "hero": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/images/photo-11.jpg",
+      "chapters": [
+        {
+          "id": "pass",
+          "title": "The golden pass",
+          "time": "Late morning · Palace enclosure",
+          "text": "Murli got us golden passes, so Azhar and I had seats in the enclosure right in front of Mysuru Palace for the Jamboo Savari, the elephant procession that closes ten days of Dasara.",
+          "stickers": [
+            {
+              "i": "ticket",
+              "t": "Gold pass",
+              "s": "thank you, Murli!"
+            },
+            {
+              "i": "palace",
+              "t": "Amba Vilas",
+              "s": "front-row view"
+            },
+            {
+              "i": "chair",
+              "t": "Seat saved",
+              "s": "under the canopy"
+            }
+          ],
+          "guides": [
+            {
+              "tag": "Mysuru Dasara",
+              "title": "Nada Habba: Mysuru Dasara",
+              "known_for": "Karnataka's state festival, ten days of Navaratri that end on Vijayadashami, the day Goddess Chamundeshwari is said to have slain the buffalo-demon Mahishasura, who gave Mysuru its name.",
+              "facts": [
+                "The Wadiyar kings carried on the festival from the Vijayanagara empire; Raja Wadiyar I first held it at Srirangapatna in 1610.",
+                "2024 was the 414th Mysuru Dasara.",
+                "Every evening of the festival the palace is lit with close to 100,000 bulbs.",
+                "The two-headed bird Gandabherunda, the Wadiyars' royal emblem carved all over the palace, is now Karnataka's state emblem."
+              ],
+              "try": "A Mysore masala dosa at one of the old city hotels, and the Dasara gombe doll displays in homes.",
+              "web": {
+                "img": "web/w_lit.jpg",
+                "label": "Mysuru Palace lit up for Dasara",
+                "credit": "V N GUPTA",
+                "license": "CC BY-SA 4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Mysore_Palace_Dussehra_Illumination.jpg",
+                "wiki": "https://en.wikipedia.org/wiki/Mysore_Dasara"
+              }
+            }
+          ],
+          "emblem": {
+            "img": "web/w_emblem.jpg",
+            "label": "The Gandabherunda, carved in the palace",
+            "credit": "Shaymmm",
+            "license": "CC BY-SA 4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Gandabherunda_Emblem_in_Mysore_Palace.jpg",
+            "wiki": "https://en.wikipedia.org/wiki/Gandabherunda"
+          }
+        },
+        {
+          "id": "nandi",
+          "title": "Nandi Dhwaja and the first elephants",
+          "time": "Early afternoon",
+          "text": "Around two o'clock the Nandi Dhwaja puja at the palace gate opens the procession. Dignitaries rode past, and then the first elephants came, led by the flag-bearer.",
+          "stickers": [
+            {
+              "i": "elephant",
+              "t": "Jamboo Savari",
+              "s": "11 elephants"
+            },
+            {
+              "i": "flag",
+              "t": "Nishane",
+              "s": "the flag leads"
+            },
+            {
+              "i": "drum",
+              "t": "Naufath",
+              "s": "drums next"
+            }
+          ],
+          "guides": [
+            {
+              "tag": "The Dasara elephants",
+              "title": "From forest camp to palace",
+              "known_for": "The procession elephants come from forest camps in the Mysuru and Kodagu region weeks before the festival and live on the palace grounds while they train.",
+              "facts": [
+                "They practise for weeks, carrying sandbags and then a wooden copy of the howdah through the city streets, and getting used to cannon fire.",
+                "Each has a job: the Nishane elephant carries the flag at the front, the Naufath elephant comes next, and the howdah elephant walks near the end.",
+                "In 2024 eleven elephants walked; reports name Dhananjaya as the Nishane elephant."
+              ],
+              "try": "A walk past the palace in the early morning in the weeks before Dasara, when the elephants are out on their training walks.",
+              "web": {
+                "img": "web/w_eleret.jpg",
+                "label": "Dasara elephants walking back to the palace",
+                "credit": "Basavaraj M",
+                "license": "CC BY-SA 4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Elephants_returning_to_palace.jpg",
+                "wiki": "https://en.wikipedia.org/wiki/Mysore_Dasara"
+              }
+            }
+          ]
+        },
+        {
+          "id": "rain",
+          "title": "Tableaux in the rain",
+          "time": "Afternoon showers",
+          "text": "Then it rained, and rained a lot. Fortunately our seats were under the canopy. All around us people put their plastic chairs on their heads and stayed put as the tableaux and folk troupes kept coming.",
+          "stickers": [
+            {
+              "i": "umbrella",
+              "t": "Monsoon encore",
+              "s": "rare on Dasara day"
+            },
+            {
+              "i": "chair",
+              "t": "Chair hat",
+              "s": "Mysuru style"
+            },
+            {
+              "i": "cloud",
+              "t": "Under the canopy",
+              "s": "dry, luckily"
+            }
+          ],
+          "cartoon": {
+            "heading": "Best seats in the house",
+            "bubble": "Good thing Murli's pass came with a roof!",
+            "alt": "A cartoon: two friends sit dry under a striped canopy while the crowd outside holds plastic chairs over their heads in the rain and an elephant walks past",
+            "text": "Our cartoon of the afternoon downpour. (Drawn for this page, not a likeness.)"
+          },
+          "highlight": {
+            "heading": "Rain on the parade",
+            "text": "Star of Mysore reported that the rain began just as the procession set off, one of the few times in two decades it has rained on the Dasara procession, and that the crowd stayed anyway."
+          }
+        },
+        {
+          "id": "ambari",
+          "title": "The golden howdah",
+          "time": "Around five o'clock",
+          "text": "Just before five, petals were showered on the golden howdah at the dais, the cannons fired, and Abhimanyu walked past us carrying Goddess Chamundeshwari. The highlight of the day.",
+          "stickers": [
+            {
+              "i": "howdah",
+              "t": "Ambari",
+              "s": "750 kg"
+            },
+            {
+              "i": "flower",
+              "t": "Pushparchane",
+              "s": "petals at five"
+            },
+            {
+              "i": "cannon",
+              "t": "Cannon salute",
+              "s": "as the howdah sets off"
+            }
+          ],
+          "guides": [
+            {
+              "tag": "Golden howdah",
+              "title": "The Ambari and Abhimanyu",
+              "known_for": "The centrepiece of the Jamboo Savari: a 750 kg howdah with a wooden core under about 85 kg of gold sheet, carrying the idol of Goddess Chamundeshwari from the palace to Bannimantap.",
+              "facts": [
+                "The Wadiyar kings once rode in it themselves; since the end of royal rule it has carried the goddess.",
+                "Balarama carried it 13 times between 1999 and 2011, then Arjuna took over.",
+                "In 2024 Abhimanyu, 58, carried it for the fifth time, flanked by the female elephants Lakshmi and Hiranya.",
+                "The procession set off at 5:02 pm and reached Bannimantap at 7:04 pm."
+              ],
+              "try": "Stand on Sayyaji Rao Road next year for a free view of the howdah going by.",
+              "web": {
+                "img": "web/w_ambari.jpg",
+                "label": "The golden howdah with the idol of Chamundeshwari",
+                "credit": "Lava1996",
+                "license": "CC BY-SA 4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Mysore_ambari.jpg",
+                "wiki": "https://en.wikipedia.org/wiki/Golden_Howdah"
+              }
+            }
+          ]
+        },
+        {
+          "id": "torch",
+          "title": "Torchlight parade at Bannimantap",
+          "time": "Evening · with Ashok",
+          "text": "At night Ashok joined us and we went to the torchlight parade at Bannimantap, where the procession ends and the evening closes with marching contingents, stunts and fire.",
+          "stickers": [
+            {
+              "i": "torch",
+              "t": "Panjina Kavayatthu",
+              "s": "the torchlight parade"
+            },
+            {
+              "i": "horse",
+              "t": "Mounted police",
+              "s": "musical ride"
+            },
+            {
+              "i": "star",
+              "t": "Guard of honour",
+              "s": "for the Governor"
+            }
+          ],
+          "guides": [
+            {
+              "tag": "Bannimantap",
+              "title": "Bannimantap and the torchlight parade",
+              "known_for": "The parade ground at the end of the Jamboo Savari route, named after the banni (shami) tree the kings worshipped here on Vijayadashami.",
+              "facts": [
+                "The banni tree is remembered as the tree where the Pandavas hid their weapons; worshipping it on Vijayadashami is a Dasara custom.",
+                "In 2024 Governor Thaawarchand Gehlot took the guard of honour from 18 contingents, and 21 rounds were fired from seven cannons.",
+                "About 300 police trainees spelled out messages with torches, Army bikers did stunts and two teams of 16 horses did a musical ride.",
+                "It drizzled again from about 6:15 pm, so the ground was covered with sand for the acrobatics."
+              ],
+              "try": "Kadlekai (roasted groundnuts) and hot coffee from the stalls on the way out.",
+              "web": {
+                "img": "web/w_hwy.jpg",
+                "label": "The elephant fountain at Highway Circle, Bannimantap",
+                "credit": "Prof tpms",
+                "license": "CC BY-SA 4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Highway_Circle,_Bannimantap.jpg",
+                "wiki": "https://en.wikipedia.org/wiki/Mysore_Dasara"
+              }
+            }
+          ]
+        },
+        {
+          "id": "drones",
+          "title": "1,500 drones",
+          "time": "8 PM · the drone show",
+          "text": "The reason we came: the drone show. Spectacular. Hundreds of lights rising together over the floodlight towers and redrawing the sky every few seconds.",
+          "stickers": [
+            {
+              "i": "drone",
+              "t": "1,500 drones",
+              "s": "one sky"
+            },
+            {
+              "i": "globe",
+              "t": "Around the world",
+              "s": "in 15 minutes"
+            },
+            {
+              "i": "phone",
+              "t": "Phones up",
+              "s": "everyone filming"
+            }
+          ],
+          "news": {
+            "heading": "The Dasara Daily",
+            "date": "Saturday, 12 October 2024",
+            "items": [
+              {
+                "place": "Mysuru",
+                "head": "Rain can't stop the Jamboo Savari",
+                "text": "Abhimanyu carried the golden howdah for a fifth time as lakhs watched in the rain, one of the few wet Dasara processions in two decades.",
+                "source": "Star of Mysore",
+                "url": "https://starofmysore.com/jumboo-savari/amp"
+              },
+              {
+                "place": "Mumbai",
+                "head": "Ratan Tata dies at 86",
+                "text": "The man who took the Tata Group global died in a Mumbai hospital on 9 October.",
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/economy/2024/10/9/ratan-tata-titan-of-indian-business-dies-at-86"
+              },
+              {
+                "place": "Oslo",
+                "head": "Peace prize for Hiroshima and Nagasaki survivors",
+                "text": "On 11 October the Nobel Peace Prize went to Nihon Hidankyo, the Japanese group of atomic-bomb survivors.",
+                "source": "NobelPrize.org",
+                "url": "https://www.nobelprize.org/prizes/peace/2024/press-release/"
+              },
+              {
+                "place": "Texas",
+                "head": "Tomorrow: a rocket caught by chopsticks",
+                "text": "The next day, 13 October, SpaceX caught its returning Super Heavy booster with the arms of the launch tower for the first time.",
+                "source": "Space.com",
+                "url": "https://www.space.com/spacex-starship-flight-5-launch-super-heavy-booster-catch-success-video"
+              }
+            ]
+          }
+        },
+        {
+          "id": "late",
+          "title": "Late night in the city",
+          "time": "After the show",
+          "text": "Heading home through streets that were still celebrating: tableaux parked by the road and roadside shrines lit up with music.",
+          "stickers": [
+            {
+              "i": "lamp",
+              "t": "Dasara lights",
+              "s": "all night"
+            },
+            {
+              "i": "moon",
+              "t": "Home late",
+              "s": "worth it"
+            }
+          ]
+        }
+      ],
+      "closing": "Elephants in the rain, drones in the sky. Jai Chamundeshwari."
     },
     {
       "id": "2024-09-half-dome-hike-with-lawyers",

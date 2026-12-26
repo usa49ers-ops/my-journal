@@ -1,0 +1,881 @@
+{
+  "name": "Party in Shankar's Farm",
+  "description": "13 October 2024, the day after Dasara: breakfast in Mysuru, then an afternoon and a long night at Shankar's farm on the KRS backwaters. Karaoke Party: where Music, Masti and Madness meet, singing and dancing with my Mysore buddies.",
+  "story": "Karaoke Party: where Music, Masti and Madness meet!\n\nThe day after Dasara we had breakfast in Mysuru, picked up sweets and drove out to Shankar's farm on the backwaters of KRS.\n\nAn afternoon by the water, a bonfire at dusk, and then a karaoke tent with purple lights: singing and dancing with my Mysore buddies till nearly midnight.",
+  "location": "Shankar's farm, near KRS, Mysuru",
+  "date_start": "2024-10-13",
+  "date_end": "2024-10-13",
+  "type": "Celebration",
+  "categories": [
+    "Celebration",
+    "Friends",
+    "Dance",
+    "Outdoors"
+  ],
+  "tags": [
+    "shankar's farm",
+    "karaoke",
+    "music masti madness",
+    "mysore buddies",
+    "krs",
+    "krishna raja sagara",
+    "backwaters",
+    "bonfire",
+    "dance",
+    "mysuru",
+    "raju",
+    "amar",
+    "azhar",
+    "2024"
+  ],
+  "cover": "images/photo-04.jpg",
+  "cover_focus": "48% 30%",
+  "hero": "images/photo-12.jpg",
+  "page": "index.html",
+  "closing": "Music, masti and madness. Same time next Dasara?",
+  "chapters": [
+    {
+      "id": "morning",
+      "track": "01",
+      "title": "Morning raga: Mysuru",
+      "time": "Breakfast in the city",
+      "text": "The day after Dasara. First stop: a proper Mysuru breakfast with the buddies, sweets for the farm, and the gang assembling for the drive out to KRS.",
+      "stickers": [
+        {
+          "i": "leaf",
+          "t": "Poori power",
+          "s": "breakfast of champions"
+        },
+        {
+          "i": "gift",
+          "t": "Sweet tooth",
+          "s": "for the farm"
+        },
+        {
+          "i": "car",
+          "t": "Road trip",
+          "s": "Mysuru to KRS"
+        }
+      ]
+    },
+    {
+      "id": "farm",
+      "track": "02",
+      "title": "Backwater blues: Shankar's farm",
+      "time": "Afternoon by the reservoir",
+      "text": "Shankar's farm sits on the backwaters of the KRS reservoir: a big old tree, coconut palms, wide water and sky. Tables out, chairs in a circle, a bonfire built and waiting for dark.",
+      "stickers": [
+        {
+          "i": "tree",
+          "t": "Shade tree",
+          "s": "best seat on the farm"
+        },
+        {
+          "i": "paw",
+          "t": "Paws for applause",
+          "s": "the farm dog"
+        },
+        {
+          "i": "sun",
+          "t": "Golden hour",
+          "s": "on the backwaters"
+        }
+      ],
+      "guides": [
+        {
+          "tag": "KRS",
+          "title": "Krishna Raja Sagara dam",
+          "known_for": "The dam across the Kaveri about 20 km north-west of Mysuru, whose reservoir supplies drinking water to Mysuru, Mandya and most of Bengaluru, with Brindavan Gardens and its musical fountain below it.",
+          "facts": [
+            "Work began in 1911 under chief engineer Sir M. Visvesvaraya; it is named after Maharaja Krishnaraja Wadiyar IV, who backed it during a famine.",
+            "It is about 40 m high and 2.6 km long, built with surki (brick-lime) mortar because cement wasn't made in India then.",
+            "Its 48 automatic sluice gates open and close by themselves with the water level, using floats, counterweights and chains.",
+            "Ranganathittu Bird Sanctuary, just downstream, has recorded about 220 bird species."
+          ],
+          "try": "The evening musical fountain at Brindavan Gardens, then fresh fish fry from the stalls on the way back.",
+          "web": {
+            "img": "web/w_krs.jpg",
+            "label": "The Krishna Raja Sagara dam",
+            "credit": "Nandhinikandhasamy",
+            "license": "CC BY-SA 4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Krishna_Raja_Sagara_dam_and_fountains.jpg",
+            "wiki": "https://en.wikipedia.org/wiki/Krishna_Raja_Sagara"
+          }
+        },
+        {
+          "tag": "The backwaters",
+          "title": "A temple that came back from the water",
+          "known_for": "When the reservoir filled in the 1930s it drowned villages along the backwaters, including old Kannambadi and its temples.",
+          "facts": [
+            "Kannambadi's 12th-century Hoysala-era Venugopala Swamy temple went under the water and reappeared only in dry years.",
+            "From the early 2000s it was taken apart, every stone numbered, and rebuilt on higher ground near Hosa (new) Kannambadi.",
+            "When the reservoir is full, the water comes right up to the rebuilt temple's outer walls."
+          ],
+          "try": "Sunset at the Venugopala Swamy temple on the backwaters.",
+          "web": {
+            "img": "web/w_back.jpg",
+            "label": "The Venugopala Swamy temple being rebuilt on the KRS backwaters (2013)",
+            "credit": "Madhusudan MV",
+            "license": "CC BY-SA 4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:KRS_Backwaters.jpg",
+            "wiki": "https://en.wikipedia.org/wiki/Venugopala_Swamy_Temple"
+          }
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "track": "03",
+      "title": "Music: the karaoke tent",
+      "time": "Night · the main event",
+      "text": "Karaoke Party: where Music, Masti and Madness meet! A tent with purple lights, a music stand of lyrics, two mics and a crowd of Mysore buddies who all think they can sing.",
+      "stickers": [
+        {
+          "i": "mic",
+          "t": "Mic drop",
+          "s": "every five minutes"
+        },
+        {
+          "i": "notes",
+          "t": "Off-key",
+          "s": "but on fire"
+        },
+        {
+          "i": "star",
+          "t": "Score: 100",
+          "s": "the machine says so"
+        },
+        {
+          "i": "replay",
+          "t": "Encore!",
+          "s": "one more song"
+        }
+      ],
+      "guides": [
+        {
+          "tag": "Karaoke",
+          "title": "The empty orchestra",
+          "known_for": "Karaoke is Japanese: kara (empty) plus ōkesutora (orchestra), the band without the singer.",
+          "facts": [
+            "Daisuke Inoue, a musician in Kobe, is usually credited with the first machine in 1971, the 8 Juke, which played backing tracks from 8-track tapes for 100 yen a song.",
+            "He never patented it.",
+            "In 2004 he won an Ig Nobel Peace Prize for giving people \"an entirely new way to learn to tolerate each other\"."
+          ],
+          "try": "A Kishore Kumar classic, then an old Kannada hit everyone knows the words to.",
+          "web": {
+            "img": "web/w_mic.jpg",
+            "label": "A microphone on a karaoke night",
+            "credit": "Kane Reinholdtsen kanereinholdtsen",
+            "license": "CC0",
+            "source": "https://commons.wikimedia.org/wiki/File:Microphone_on_a_karaoke_night_(Unsplash).jpg",
+            "wiki": "https://en.wikipedia.org/wiki/Karaoke"
+          }
+        }
+      ],
+      "cartoon": {
+        "heading": "The judge has spoken",
+        "bubble": "Aaaa-ooooo!",
+        "alt": "A cartoon: friends belt out a song on a small stage while the farm dog howls along and musical notes fly",
+        "text": "Our cartoon of the karaoke stage, with the farm dog joining in. (Drawn for this page, not a likeness.)"
+      },
+      "news": {
+        "heading": "The Masti Times",
+        "date": "Sunday, 13 October 2024",
+        "items": [
+          {
+            "place": "Hyderabad",
+            "head": "Samson's 111 powers India to 297",
+            "text": "On Saturday Sanju Samson hit his first T20I hundred and India piled up 297/6 against Bangladesh, the highest T20I total by a Test nation.",
+            "source": "ICC",
+            "url": "https://www.icc-cricket.com/news/india-record-new-t20i-high-narrowly-miss-300-run-mark-in-hyderabad"
+          },
+          {
+            "place": "Sharjah",
+            "head": "Heartbreak by nine runs",
+            "text": "India's women lost to Australia by nine runs at the T20 World Cup, leaving their semi-final hopes hanging.",
+            "source": "Olympics.com",
+            "url": "https://olympics.com/en/news/women-t20-world-cup-2024-india-vs-australia-cricket-match-report"
+          },
+          {
+            "place": "Texas",
+            "head": "Rocket caught by chopsticks",
+            "text": "SpaceX's Super Heavy booster flew back and was caught by the launch tower's arms for the first time.",
+            "source": "Space.com",
+            "url": "https://www.space.com/spacex-starship-flight-5-launch-super-heavy-booster-catch-success-video"
+          },
+          {
+            "place": "Stockholm",
+            "head": "Monday: economics Nobel",
+            "text": "The next day the prize went to Acemoglu, Johnson and Robinson for showing how institutions shape prosperity.",
+            "source": "NobelPrize.org",
+            "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/press-release/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "masti",
+      "track": "04",
+      "title": "Masti: round the bonfire",
+      "time": "Between songs",
+      "text": "Between songs, the bonfire: chairs pulled close, stories, leg-pulling and the kind of laughing only old friends manage.",
+      "stickers": [
+        {
+          "i": "fire",
+          "t": "Bonfire",
+          "s": "lit at seven"
+        },
+        {
+          "i": "chat",
+          "t": "Gossip corner",
+          "s": "no recording"
+        },
+        {
+          "i": "moon",
+          "t": "Under the stars",
+          "s": "on the backwaters"
+        }
+      ]
+    },
+    {
+      "id": "madness",
+      "track": "05",
+      "title": "Madness: the dance floor",
+      "time": "When the music takes over",
+      "text": "And then the madness: the lawn became a dance floor and nobody, absolutely nobody, held back.",
+      "stickers": [
+        {
+          "i": "dance",
+          "t": "Step up",
+          "s": "no choreography"
+        },
+        {
+          "i": "bolt",
+          "t": "Full power",
+          "s": "till midnight"
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "file": "videos/video-01.mp4",
+      "type": "video",
+      "title": "Breakfast table banter",
+      "description": "Friends round a breakfast table by the window, breakfast plates out and everyone talking at once.",
+      "chapter": "morning",
+      "time": "Oct 13, 2024, 9:08 AM",
+      "poster": "images/video-01-poster.jpg",
+      "w": 1280,
+      "h": 720,
+      "location": "Mysuru, Karnataka"
+    },
+    {
+      "file": "images/photo-01.jpg",
+      "type": "photo",
+      "title": "Poori on a banana leaf",
+      "description": "Breakfast fuel: three puffed pooris with a potato curry and coconut chutney, served on a banana leaf.",
+      "chapter": "morning",
+      "time": "Oct 13, 2024, 9:09 AM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Mysuru, Karnataka"
+    },
+    {
+      "file": "images/photo-02.jpg",
+      "type": "photo",
+      "title": "Sweets for the farm",
+      "description": "Picking up treats for the party: butterscotch soan papdi, Bombay halwa and Kerala sharkara varatty (jaggery banana chips). Brand logos blurred.",
+      "chapter": "morning",
+      "time": "Oct 13, 2024, 9:42 AM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Mysuru, Karnataka"
+    },
+    {
+      "file": "images/photo-03.jpg",
+      "type": "photo",
+      "title": "The gang assembles",
+      "description": "Mysore buddies gathering on a tree-lined pavement in the city before the drive out.",
+      "chapter": "morning",
+      "time": "Oct 13, 2024, 11:01 AM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Mysuru, Karnataka"
+    },
+    {
+      "file": "images/photo-04.jpg",
+      "type": "photo",
+      "title": "Selfie of the day",
+      "description": "A wide group selfie in front of a building: Subhash, Amar (grey hair and glasses), Azhar and Raju with the rest of the Mysore buddies.",
+      "chapter": "morning",
+      "time": "Oct 13, 2024, Morning",
+      "w": 1600,
+      "h": 1204,
+      "location": "Mysuru, Karnataka"
+    },
+    {
+      "file": "images/photo-05.jpg",
+      "type": "photo",
+      "title": "Line-up on the street",
+      "description": "The whole gang lined up under the trees, Subhash, Azhar, Amar and Raju among them, before heading to the farm.",
+      "chapter": "morning",
+      "time": "Oct 13, 2024, Morning",
+      "w": 1280,
+      "h": 597,
+      "location": "Mysuru, Karnataka"
+    },
+    {
+      "file": "images/photo-06.jpg",
+      "type": "photo",
+      "title": "The tree by the water",
+      "description": "A wide old tree on the bank of the KRS backwaters, coconut palms beside it and the reservoir stretching to the hills.",
+      "chapter": "farm",
+      "time": "Oct 13, 2024, 3:45 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "images/photo-07.jpg",
+      "type": "photo",
+      "title": "Big sky over the backwaters",
+      "description": "Clouds piling up over the water, the party tables just visible on the grass.",
+      "chapter": "farm",
+      "time": "Oct 13, 2024, 4:07 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "images/photo-08.jpg",
+      "type": "photo",
+      "title": "Bonfire, built and waiting",
+      "description": "A teepee of firewood in a brick ring, tables with yellow skirts and friends settling into chairs by the water.",
+      "chapter": "farm",
+      "time": "Oct 13, 2024, 4:07 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "images/photo-09.jpg",
+      "type": "photo",
+      "title": "Farm security",
+      "description": "The farm dog takes its job very seriously: fast asleep on the red earth.",
+      "chapter": "farm",
+      "time": "Oct 13, 2024, 4:34 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-02-1.mp4",
+      "type": "video",
+      "title": "Chairs in a circle (part 1 of 2)",
+      "description": "Plastic chairs in a circle on the grass, feet up, stories flying, one friend on his feet telling the best one.",
+      "chapter": "farm",
+      "time": "Oct 13, 2024, 4:41 PM",
+      "poster": "images/video-02-1-poster.jpg",
+      "w": 1280,
+      "h": 720,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-02-2.mp4",
+      "type": "video",
+      "title": "Chairs in a circle (part 2 of 2)",
+      "description": "Plastic chairs in a circle on the grass, feet up, stories flying, one friend on his feet telling the best one.",
+      "chapter": "farm",
+      "time": "Oct 13, 2024, 4:41 PM",
+      "poster": "images/video-02-2-poster.jpg",
+      "w": 1280,
+      "h": 720,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "images/photo-10.jpg",
+      "type": "photo",
+      "title": "Strike a pose",
+      "description": "Subhash in a cap and checked shirt, one foot up on the rocks at the water's edge, the reservoir behind him.",
+      "chapter": "farm",
+      "time": "Oct 13, 2024, Afternoon",
+      "w": 597,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "images/photo-11.jpg",
+      "type": "photo",
+      "title": "Hero shot",
+      "description": "The same pose a second later, hand on the cap, with the backwaters and the far hills behind.",
+      "chapter": "farm",
+      "time": "Oct 13, 2024, Afternoon",
+      "w": 597,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "images/photo-12.jpg",
+      "type": "photo",
+      "title": "Mysore buddies by the backwaters",
+      "description": "The group lined up on the bank under the big tree, Raju in pink among them.",
+      "chapter": "farm",
+      "time": "Oct 13, 2024, Afternoon",
+      "w": 1280,
+      "h": 597,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "images/photo-13.jpg",
+      "type": "photo",
+      "title": "Cross-legged on the table",
+      "description": "Subhash sitting cross-legged on a party table under the tent, with a plate of bananas, apples and pomegranate.",
+      "chapter": "farm",
+      "time": "Oct 13, 2024, Afternoon",
+      "w": 597,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "images/photo-14.jpg",
+      "type": "photo",
+      "title": "Tables in the grove",
+      "description": "Evening light through the trees as the tables fill up around the unlit bonfire.",
+      "chapter": "farm",
+      "time": "Oct 13, 2024, 5:55 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "images/photo-15.jpg",
+      "type": "photo",
+      "title": "Dusk on the water",
+      "description": "The tree, the tables and the still backwaters as the sun goes down.",
+      "chapter": "farm",
+      "time": "Oct 13, 2024, 5:56 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-03-1.mp4",
+      "type": "video",
+      "title": "Lights up on the stage (part 1 of 5)",
+      "description": "Night falls and the karaoke tent lights up in purple; a friend throws his arms wide in front of the glowing stage as the first song starts.",
+      "chapter": "music",
+      "time": "Oct 13, 2024, 6:31 PM",
+      "poster": "images/video-03-1-poster.jpg",
+      "w": 1280,
+      "h": 720,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-03-2.mp4",
+      "type": "video",
+      "title": "Lights up on the stage (part 2 of 5)",
+      "description": "Night falls and the karaoke tent lights up in purple; a friend throws his arms wide in front of the glowing stage as the first song starts.",
+      "chapter": "music",
+      "time": "Oct 13, 2024, 6:31 PM",
+      "poster": "images/video-03-2-poster.jpg",
+      "w": 1280,
+      "h": 720,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-03-3.mp4",
+      "type": "video",
+      "title": "Lights up on the stage (part 3 of 5)",
+      "description": "Night falls and the karaoke tent lights up in purple; a friend throws his arms wide in front of the glowing stage as the first song starts.",
+      "chapter": "music",
+      "time": "Oct 13, 2024, 6:31 PM",
+      "poster": "images/video-03-3-poster.jpg",
+      "w": 1280,
+      "h": 720,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-03-4.mp4",
+      "type": "video",
+      "title": "Lights up on the stage (part 4 of 5)",
+      "description": "Night falls and the karaoke tent lights up in purple; a friend throws his arms wide in front of the glowing stage as the first song starts.",
+      "chapter": "music",
+      "time": "Oct 13, 2024, 6:31 PM",
+      "poster": "images/video-03-4-poster.jpg",
+      "w": 1280,
+      "h": 720,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-03-5.mp4",
+      "type": "video",
+      "title": "Lights up on the stage (part 5 of 5)",
+      "description": "Night falls and the karaoke tent lights up in purple; a friend throws his arms wide in front of the glowing stage as the first song starts.",
+      "chapter": "music",
+      "time": "Oct 13, 2024, 6:31 PM",
+      "poster": "images/video-03-5-poster.jpg",
+      "w": 1280,
+      "h": 720,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-06.mp4",
+      "type": "video",
+      "title": "First voices on the mic",
+      "description": "Three friends on the stage with a music stand of lyrics, taking turns at the mic.",
+      "chapter": "music",
+      "time": "Oct 13, 2024, 7:20 PM",
+      "poster": "images/video-06-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-07-1.mp4",
+      "type": "video",
+      "title": "Three on the mic (part 1 of 9)",
+      "description": "Subhash in his cap and checked shirt sings with two friends under the purple tent, the whole song from start to finish.",
+      "chapter": "music",
+      "time": "Oct 13, 2024, 8:15 PM",
+      "poster": "images/video-07-1-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-07-2.mp4",
+      "type": "video",
+      "title": "Three on the mic (part 2 of 9)",
+      "description": "Subhash in his cap and checked shirt sings with two friends under the purple tent, the whole song from start to finish.",
+      "chapter": "music",
+      "time": "Oct 13, 2024, 8:15 PM",
+      "poster": "images/video-07-2-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-07-3.mp4",
+      "type": "video",
+      "title": "Three on the mic (part 3 of 9)",
+      "description": "Subhash in his cap and checked shirt sings with two friends under the purple tent, the whole song from start to finish.",
+      "chapter": "music",
+      "time": "Oct 13, 2024, 8:15 PM",
+      "poster": "images/video-07-3-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-07-4.mp4",
+      "type": "video",
+      "title": "Three on the mic (part 4 of 9)",
+      "description": "Subhash in his cap and checked shirt sings with two friends under the purple tent, the whole song from start to finish.",
+      "chapter": "music",
+      "time": "Oct 13, 2024, 8:15 PM",
+      "poster": "images/video-07-4-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-07-5.mp4",
+      "type": "video",
+      "title": "Three on the mic (part 5 of 9)",
+      "description": "Subhash in his cap and checked shirt sings with two friends under the purple tent, the whole song from start to finish.",
+      "chapter": "music",
+      "time": "Oct 13, 2024, 8:15 PM",
+      "poster": "images/video-07-5-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-07-6.mp4",
+      "type": "video",
+      "title": "Three on the mic (part 6 of 9)",
+      "description": "Subhash in his cap and checked shirt sings with two friends under the purple tent, the whole song from start to finish.",
+      "chapter": "music",
+      "time": "Oct 13, 2024, 8:15 PM",
+      "poster": "images/video-07-6-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-07-7.mp4",
+      "type": "video",
+      "title": "Three on the mic (part 7 of 9)",
+      "description": "Subhash in his cap and checked shirt sings with two friends under the purple tent, the whole song from start to finish.",
+      "chapter": "music",
+      "time": "Oct 13, 2024, 8:15 PM",
+      "poster": "images/video-07-7-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-07-8.mp4",
+      "type": "video",
+      "title": "Three on the mic (part 8 of 9)",
+      "description": "Subhash in his cap and checked shirt sings with two friends under the purple tent, the whole song from start to finish.",
+      "chapter": "music",
+      "time": "Oct 13, 2024, 8:15 PM",
+      "poster": "images/video-07-8-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-07-9.mp4",
+      "type": "video",
+      "title": "Three on the mic (part 9 of 9)",
+      "description": "Subhash in his cap and checked shirt sings with two friends under the purple tent, the whole song from start to finish.",
+      "chapter": "music",
+      "time": "Oct 13, 2024, 8:15 PM",
+      "poster": "images/video-07-9-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-08.mp4",
+      "type": "video",
+      "title": "From a friend's phone",
+      "description": "Another trio at the lyric stand, filmed from the side by one of the buddies.",
+      "chapter": "music",
+      "time": "Oct 13, 2024, Night",
+      "poster": "images/video-08-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-11-1.mp4",
+      "type": "video",
+      "title": "The last duet (part 1 of 9)",
+      "description": "Past eleven and still going: Raju and a friend in black sing one more, arms in the air for the chorus.",
+      "chapter": "music",
+      "time": "Oct 13, 2024, 11:01 PM",
+      "poster": "images/video-11-1-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-11-2.mp4",
+      "type": "video",
+      "title": "The last duet (part 2 of 9)",
+      "description": "Past eleven and still going: Raju and a friend in black sing one more, arms in the air for the chorus.",
+      "chapter": "music",
+      "time": "Oct 13, 2024, 11:01 PM",
+      "poster": "images/video-11-2-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-11-3.mp4",
+      "type": "video",
+      "title": "The last duet (part 3 of 9)",
+      "description": "Past eleven and still going: Raju and a friend in black sing one more, arms in the air for the chorus.",
+      "chapter": "music",
+      "time": "Oct 13, 2024, 11:01 PM",
+      "poster": "images/video-11-3-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-11-4.mp4",
+      "type": "video",
+      "title": "The last duet (part 4 of 9)",
+      "description": "Past eleven and still going: Raju and a friend in black sing one more, arms in the air for the chorus.",
+      "chapter": "music",
+      "time": "Oct 13, 2024, 11:01 PM",
+      "poster": "images/video-11-4-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-11-5.mp4",
+      "type": "video",
+      "title": "The last duet (part 5 of 9)",
+      "description": "Past eleven and still going: Raju and a friend in black sing one more, arms in the air for the chorus.",
+      "chapter": "music",
+      "time": "Oct 13, 2024, 11:01 PM",
+      "poster": "images/video-11-5-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-11-6.mp4",
+      "type": "video",
+      "title": "The last duet (part 6 of 9)",
+      "description": "Past eleven and still going: Raju and a friend in black sing one more, arms in the air for the chorus.",
+      "chapter": "music",
+      "time": "Oct 13, 2024, 11:01 PM",
+      "poster": "images/video-11-6-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-11-7.mp4",
+      "type": "video",
+      "title": "The last duet (part 7 of 9)",
+      "description": "Past eleven and still going: Raju and a friend in black sing one more, arms in the air for the chorus.",
+      "chapter": "music",
+      "time": "Oct 13, 2024, 11:01 PM",
+      "poster": "images/video-11-7-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-11-8.mp4",
+      "type": "video",
+      "title": "The last duet (part 8 of 9)",
+      "description": "Past eleven and still going: Raju and a friend in black sing one more, arms in the air for the chorus.",
+      "chapter": "music",
+      "time": "Oct 13, 2024, 11:01 PM",
+      "poster": "images/video-11-8-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-11-9.mp4",
+      "type": "video",
+      "title": "The last duet (part 9 of 9)",
+      "description": "Past eleven and still going: Raju and a friend in black sing one more, arms in the air for the chorus.",
+      "chapter": "music",
+      "time": "Oct 13, 2024, 11:01 PM",
+      "poster": "images/video-11-9-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-04-1.mp4",
+      "type": "video",
+      "title": "Lighting the bonfire (part 1 of 2)",
+      "description": "The party lights come on over the stage and the firewood teepee, then friends settle into chairs round the fire in the dark.",
+      "chapter": "masti",
+      "time": "Oct 13, 2024, 7:09 PM",
+      "poster": "images/video-04-1-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-04-2.mp4",
+      "type": "video",
+      "title": "Lighting the bonfire (part 2 of 2)",
+      "description": "The party lights come on over the stage and the firewood teepee, then friends settle into chairs round the fire in the dark.",
+      "chapter": "masti",
+      "time": "Oct 13, 2024, 7:09 PM",
+      "poster": "images/video-04-2-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "images/photo-16.jpg",
+      "type": "photo",
+      "title": "The bonfire roars",
+      "description": "The bonfire blazing in its brick ring under purple party lights, friends standing round it.",
+      "chapter": "masti",
+      "time": "Oct 13, 2024, 7:27 PM",
+      "w": 2000,
+      "h": 1125,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "images/photo-17.jpg",
+      "type": "photo",
+      "title": "Sparks into the dark",
+      "description": "Later, the fire throws sparks up into the night sky over the farm.",
+      "chapter": "masti",
+      "time": "Oct 13, 2024, 9:29 PM",
+      "w": 1125,
+      "h": 2000,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-10.mp4",
+      "type": "video",
+      "title": "The circle by the fire",
+      "description": "Everyone pulled up chairs around the fire and the tables, the night still warm.",
+      "chapter": "masti",
+      "time": "Oct 13, 2024, 10:49 PM",
+      "poster": "images/video-10-poster.jpg",
+      "w": 1280,
+      "h": 720,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-05.mp4",
+      "type": "video",
+      "title": "Dancing in the firelight",
+      "description": "A friend breaks into a dance in the orange glow by the bonfire.",
+      "chapter": "madness",
+      "time": "Oct 13, 2024, 7:14 PM",
+      "poster": "images/video-05-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-09-1.mp4",
+      "type": "video",
+      "title": "Dance floor on the grass (part 1 of 4)",
+      "description": "The music takes over and the buddies dance on the lawn, arms up, nobody holding back.",
+      "chapter": "madness",
+      "time": "Oct 13, 2024, 9:15 PM",
+      "poster": "images/video-09-1-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-09-2.mp4",
+      "type": "video",
+      "title": "Dance floor on the grass (part 2 of 4)",
+      "description": "The music takes over and the buddies dance on the lawn, arms up, nobody holding back.",
+      "chapter": "madness",
+      "time": "Oct 13, 2024, 9:15 PM",
+      "poster": "images/video-09-2-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-09-3.mp4",
+      "type": "video",
+      "title": "Dance floor on the grass (part 3 of 4)",
+      "description": "The music takes over and the buddies dance on the lawn, arms up, nobody holding back.",
+      "chapter": "madness",
+      "time": "Oct 13, 2024, 9:15 PM",
+      "poster": "images/video-09-3-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    },
+    {
+      "file": "videos/video-09-4.mp4",
+      "type": "video",
+      "title": "Dance floor on the grass (part 4 of 4)",
+      "description": "The music takes over and the buddies dance on the lawn, arms up, nobody holding back.",
+      "chapter": "madness",
+      "time": "Oct 13, 2024, 9:15 PM",
+      "poster": "images/video-09-4-poster.jpg",
+      "w": 720,
+      "h": 1280,
+      "location": "Shankar's farm, near KRS, Mandya district"
+    }
+  ]
+}
