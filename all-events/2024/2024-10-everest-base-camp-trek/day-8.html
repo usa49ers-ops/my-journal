@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+  Everest Base Camp Trek, October 2024 · "Altitude Log"
+  Concept: a trekker's altitude log under Himalayan prayer flags. A strip of five-colour
+  prayer-flag bunting (blue, white, red, green, yellow) runs across the top with the day line.
+  The hub (index.html) draws the whole trip as an altitude profile, Kathmandu to Base Camp and
+  home again, one gold marker per day. Every day has its own page (day-minus-1.html, day-0.html …
+  day-18.html). A day with up to 100 photos is one page: the story, then every stop in order
+  (numbered, each with an altimeter badge from the photos' GPS) and a sticky strip that jumps
+  between stops. A bigger day opens on an overview of stop cards, and each stop is a sub-page
+  (day-N.html#<stop>) with a prev / next pager. Stops carry a trail guide with a Wikimedia
+  picture, round trail stickers, a newspaper box on days with news, and photos two to a row.
+  Every header ends in a snowy ridge with Everest's pyramid. A cartoon yak (drawn here) is the
+  trail mascot. Display type in Anton, text in Source Serif 4. Shared code: everest.css +
+  everest.js; all text comes from event.json.
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Everest Base Camp Trek</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="everest.css">
+</head>
+<body data-section="d8">
+<div id="app"></div>
+<script src="../../../journal.js"></script>
+<script src="../../../assets/event-kit.js"></script>
+<script src="everest.js"></script>
+<script src="../../../assets/autoscroll.js"></script>
+<script src="../../../assets/home-button.js"></script>
+</body>
+</html>
