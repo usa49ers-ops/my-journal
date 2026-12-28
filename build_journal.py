@@ -385,6 +385,8 @@ def build(verbose: bool = True) -> dict:
             **({"sections": [{**s, **({"home": base + s["home"]} if s.get("home") else {})}
                              for s in ev["sections"]]} if ev.get("sections") else {}),
             **({"closing": ev["closing"]} if ev.get("closing") else {}),
+            # optional hub-page data for multi-page events (map, route, cartoon, guide)
+            **({"hub": ev["hub"]} if ev.get("hub") else {}),
         })
 
     events.sort(key=lambda e: e["date_range"]["start"] or "0000", reverse=True)
