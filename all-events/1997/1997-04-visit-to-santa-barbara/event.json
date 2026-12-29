@@ -26,9 +26,9 @@
     "1990s",
     "old photos"
   ],
-  "cover": "images/photo-02.jpg",
+  "cover": "https://lh3.googleusercontent.com/d/13FXLgURJ72hsaNhCRtCVM5dFAuLyUuRW=s2000#/images/photo-02.jpg",
   "cover_focus": "50% 30%",
-  "hero": "images/photo-02.jpg",
+  "hero": "https://lh3.googleusercontent.com/d/13FXLgURJ72hsaNhCRtCVM5dFAuLyUuRW=s2000#/images/photo-02.jpg",
   "page": "index.html",
   "closing": "Sun on State Street, and a story for life.",
   "chapters": [
@@ -200,7 +200,7 @@
   ],
   "media": [
     {
-      "file": "images/photo-01.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Dm8-hxl9fRdaUxF4fToeXYnQJO3-fNm5=s2000#/images/photo-01.jpg",
       "type": "photo",
       "title": "Sunshine on State Street",
       "description": "The friend in the white polo and sunglasses on the red-brick sidewalk of State Street, white stucco and green awnings behind him.",
@@ -211,7 +211,7 @@
       "location": "State Street, Santa Barbara"
     },
     {
-      "file": "images/photo-02.jpg",
+      "file": "https://lh3.googleusercontent.com/d/13FXLgURJ72hsaNhCRtCVM5dFAuLyUuRW=s2000#/images/photo-02.jpg",
       "type": "photo",
       "title": "Antique sale",
       "description": "Subhash in a black shirt and sunglasses in front of the State St Antique Mall (passers-by blurred).",
@@ -222,7 +222,7 @@
       "location": "State Street, Santa Barbara"
     },
     {
-      "file": "images/photo-03.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1b0L9hUw8kzrxGu6vx-ak0lSfelRiH9UC=s2000#/images/photo-03.jpg",
       "type": "photo",
       "title": "Palms and arcades",
       "description": "The friend in the plaid shirt at a crossing, with palm trees, stucco arcades and Saturday shoppers down State Street.",
@@ -233,7 +233,7 @@
       "location": "State Street, Santa Barbara"
     },
     {
-      "file": "images/photo-04.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1oB3Q03l_CyNhonye-w86tV1scr2CQbmy=s2000#/images/photo-04.jpg",
       "type": "photo",
       "title": "Street corner",
       "description": "A friend in a denim shirt leans on a lamp post at a busy crossing, with flags strung across the street (a passer-by blurred).",
@@ -244,7 +244,7 @@
       "location": "State Street, Santa Barbara"
     },
     {
-      "file": "images/photo-05.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1K6hel3LVta2F2gqrqAn_h_0dm1_mLmc8=s2000#/images/photo-05.jpg",
       "type": "photo",
       "title": "A moment later",
       "description": "The same corner a few seconds on, as shoppers stroll past (faces blurred).",
@@ -255,7 +255,7 @@
       "location": "State Street, Santa Barbara"
     },
     {
-      "file": "images/photo-06.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1pU_IrDb1nuhmWykJYGX77r-dMErKYW9j=s2000#/images/photo-06.jpg",
       "type": "photo",
       "title": "At the mall",
       "description": "Two friends at a railing in a downtown shopping arcade, a third friend leaning in from the side.",
@@ -266,7 +266,7 @@
       "location": "Santa Barbara, California"
     },
     {
-      "file": "images/photo-07.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1K5oQot2QQFI7dNbEfH8sg2IqBnwI__sk=s2000#/images/photo-07.jpg",
       "type": "photo",
       "title": "Patio time",
       "description": "Subhash and a friend take it easy on a patio full of potted plants and climbing vines.",
@@ -277,7 +277,7 @@
       "location": "Santa Barbara, California"
     },
     {
-      "file": "images/photo-08.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1OZnsUMavwTtXLtfGsR2xCGcU6kHDwsKe=s2000#/images/photo-08.jpg",
       "type": "photo",
       "title": "O'Malley's",
       "description": "The Irish pub on State Street, its doors thrown open and the crowd inside cheering at the camera.",
@@ -288,7 +288,7 @@
       "location": "O'Malley's, State Street, Santa Barbara"
     },
     {
-      "file": "images/photo-09.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1-CJgmr2IBNuFexv9yoJDP77KK_-2RTi1=s2000#/images/photo-09.jpg",
       "type": "photo",
       "title": "Night out",
       "description": "Subhash in a black jacket with the friend in the plaid shirt and two new friends from the pub.",
@@ -299,7 +299,7 @@
       "location": "O'Malley's, State Street, Santa Barbara"
     },
     {
-      "file": "images/photo-10.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1fB1yGHLt9Ys_96k56SjPX4VOxsGqF0sl=s2000#/images/photo-10.jpg",
       "type": "photo",
       "title": "The party crowd",
       "description": "The pub crowd mugging for the camera (faces blurred).",
@@ -310,7 +310,7 @@
       "location": "O'Malley's, State Street, Santa Barbara"
     },
     {
-      "file": "images/photo-11.jpg",
+      "file": "https://lh3.googleusercontent.com/d/16BaZU-x7Sz_HcX78WYX_C0-Iof2es4bm=s2000#/images/photo-11.jpg",
       "type": "photo",
       "title": "Dancing on the bar",
       "description": "A bartender dances along the bar top at O'Malley's (her face and the beer signs blurred).",
@@ -321,7 +321,7 @@
       "location": "O'Malley's, State Street, Santa Barbara"
     },
     {
-      "file": "images/photo-12.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1RN3_uJhy7EA63DDXmR0vjjk6xjHUBBea=s2000#/images/photo-12.jpg",
       "type": "photo",
       "title": "Up on the bar",
       "description": "More dancing on the bar while the crowd below cheers (faces and beer signs blurred).",

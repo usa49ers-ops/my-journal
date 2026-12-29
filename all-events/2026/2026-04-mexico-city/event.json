@@ -24,9 +24,9 @@
     "museums",
     "markets"
   ],
-  "cover": "images/photo-20.jpg",
+  "cover": "https://lh3.googleusercontent.com/d/1NQDN3UeFupL-Qnf1XniTv_36NBS-NZHT=s2000#/images/photo-20.jpg",
   "cover_focus": "50% 70%",
-  "hero": "images/photo-12.jpg",
+  "hero": "https://lh3.googleusercontent.com/d/1xhK2Oao_IA0A4BEliAJk9oahChgBPMa6=s2000#/images/photo-12.jpg",
   "page": "index.html",
   "closing": "Next time, three months",
   "chapters": [
@@ -36,7 +36,7 @@
       "card": "El Globo",
       "time": "Monday, April 27",
       "text": "The best part of the trip. We were on the field before dawn, off the ground with the sun, and floating over the Sun and Moon pyramids minutes later. At the highest point the phone's GPS read about 1,880 feet above the field.",
-      "face": "images/photo-12.jpg"
+      "face": "https://lh3.googleusercontent.com/d/1xhK2Oao_IA0A4BEliAJk9oahChgBPMa6=s2000#/images/photo-12.jpg"
     },
     {
       "id": "piramides",
@@ -44,7 +44,7 @@
       "card": "La Pirámide",
       "time": "Monday, April 27",
       "text": "The same pyramids a few hours later, this time from below.",
-      "face": "images/photo-22.jpg"
+      "face": "https://lh3.googleusercontent.com/d/1cVywByiPxy6Jog2hTeAxFxWWK7Fa7E1g=s2000#/images/photo-22.jpg"
     },
     {
       "id": "centro",
@@ -52,7 +52,7 @@
       "card": "El Centro",
       "time": "April 22–23",
       "text": "We landed to a giant World Cup ball and walked straight into the historic center.",
-      "face": "images/photo-40.jpg"
+      "face": "https://lh3.googleusercontent.com/d/1484Cdwp6nWqyOk3p4SprCOtR3S36itf4=s2000#/images/photo-40.jpg"
     },
     {
       "id": "museo",
@@ -60,7 +60,7 @@
       "card": "El Museo",
       "time": "Friday, April 24",
       "text": "One of the astonishing museums. We came for a visit and stayed all afternoon.",
-      "face": "images/photo-47.jpg"
+      "face": "https://lh3.googleusercontent.com/d/1M4fhJ8hhyK1u-6J4d0jddtgINyFxZTD2=s2000#/images/photo-47.jpg"
     },
     {
       "id": "parque",
@@ -68,7 +68,7 @@
       "card": "El Parque",
       "time": "April 24, 25 and 28",
       "text": "The big green heart of the city: a lake, a castle and dogs everywhere.",
-      "face": "images/photo-50.jpg"
+      "face": "https://lh3.googleusercontent.com/d/1Enr9iE4H2bAOFieiQa5OVWN9H5GfAEDz=s2000#/images/photo-50.jpg"
     },
     {
       "id": "trajinera",
@@ -76,7 +76,7 @@
       "card": "La Trajinera",
       "time": "Saturday, April 25",
       "text": "Painted boats, long poles and canals full of color.",
-      "face": "images/photo-65.jpg"
+      "face": "https://lh3.googleusercontent.com/d/1ALsizoGEhgBS8Y6CH8_LfqErgpc5t3ps=s2000#/images/photo-65.jpg"
     },
     {
       "id": "frida",
@@ -84,7 +84,7 @@
       "card": "La Frida",
       "time": "Tuesday, April 28",
       "text": "Frida's home, the blue house. We had already met her paintings at the Museum of Modern Art, and after the visit we wandered the markets nearby.",
-      "face": "images/photo-73.jpg"
+      "face": "https://lh3.googleusercontent.com/d/1TfEgacEQ8tY3jHPb6M_Yap3Y5ymn3Feg=s2000#/images/photo-73.jpg"
     },
     {
       "id": "murales",
@@ -92,7 +92,7 @@
       "card": "Los Murales",
       "time": "April 26 and 29",
       "text": "The old Aztec capital underfoot, and Mexico's history painted across its walls.",
-      "face": "images/photo-84.jpg"
+      "face": "https://lh3.googleusercontent.com/d/1v5DsPAjmKIxoJabYbqmsDsPh0H-3O-mm=s2000#/images/photo-84.jpg"
     },
     {
       "id": "mercado",
@@ -100,7 +100,7 @@
       "card": "El Mercado",
       "time": "April 26 to 29",
       "text": "Colorful streets where something is always being sold, danced or painted.",
-      "face": "images/photo-91.jpg"
+      "face": "https://lh3.googleusercontent.com/d/1tIx-5Uvu433s2RJl9e0XFvkEIwmubk4j=s2000#/images/photo-91.jpg"
     },
     {
       "id": "comida",
@@ -108,12 +108,12 @@
       "card": "La Comida",
       "time": "All week",
       "text": "Plenty of fruit and great food, from breakfast to the last taco.",
-      "face": "images/photo-100.jpg"
+      "face": "https://lh3.googleusercontent.com/d/1lBP7f27HfMCZvo23nW3BeIaP1ae8NJYP=s2000#/images/photo-100.jpg"
     }
   ],
   "media": [
     {
-      "file": "images/photo-01.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1HBm7EhCtoHYrCW5GWX18DW6geRCahzcY=s2000#/images/photo-01.jpg",
       "type": "photo",
       "title": "Love is in the air",
       "description": "Practicing in the basket before the real thing.",
@@ -124,7 +124,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-02.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1fKJH9GfNtVR6Zp2iHli0G2P-GDXlfZDN=s2000#/images/photo-02.jpg",
       "type": "photo",
       "title": "Dressed for the sky",
       "description": "The two of us, as our balloon starts to fill.",
@@ -135,7 +135,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-03.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Spwa7mRVpwfkRCmKm0Ji8AiJP019HXec=s2000#/images/photo-03.jpg",
       "type": "photo",
       "title": "First light",
       "description": "The first balloon wakes up at the edge of the field.",
@@ -146,7 +146,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-04.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1kdwG774ehyjPyS4zjcC9YcScJUqrnsIW=s2000#/images/photo-04.jpg",
       "type": "photo",
       "title": "Filling up",
       "description": "Balloon after balloon rolls out on the grass.",
@@ -157,7 +157,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-05.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1YtzARbccqAY-hTucQtbIrX88yumJKu65=s2000#/images/photo-05.jpg",
       "type": "photo",
       "title": "Nearly standing",
       "description": "A pile of color, almost ready to lift.",
@@ -172,7 +172,7 @@
       "type": "video",
       "title": "Up with the sun",
       "description": "The ground lets go just as the sun clears the hills.",
-      "poster": "images/video-01-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1DU9_mkWtycPVlPxJ-wElWzipWWtuTlUC=s2000#/images/video-01-poster.jpg",
       "chapter": "globo",
       "location": "Teotihuacán, Mexico",
       "time": "Apr 27, 6:19 AM",
@@ -184,7 +184,7 @@
       "type": "video",
       "title": "Over the rooftops",
       "description": "Drifting over the town, with the Sun pyramid on the horizon.",
-      "poster": "images/video-02-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1wcMzsYlD_ZIG1P35Ex_r7a4wU6VrFXjy=s2000#/images/video-02-poster.jpg",
       "chapter": "globo",
       "location": "Teotihuacán, Mexico",
       "time": "Apr 27, 6:22 AM",
@@ -192,7 +192,7 @@
       "h": 1920
     },
     {
-      "file": "images/photo-06.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1vIAQkw5W6XDhYGr6pmaSI4I6eMp5yPYD=s2000#/images/photo-06.jpg",
       "type": "photo",
       "title": "Sunrise",
       "description": "The sun, the balloons and nothing else.",
@@ -203,7 +203,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-07.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1wvCJjNJ_IKJrURwIZQ5nloopljZmt2C2=s2000#/images/photo-07.jpg",
       "type": "photo",
       "title": "Heading for the pyramids",
       "description": "A line of balloons over the Pyramid of the Sun.",
@@ -214,7 +214,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-08.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1kU5WUxnPrFZ6LeDKG87KFKlTkyrQd_26=s2000#/images/photo-08.jpg",
       "type": "photo",
       "title": "Pyramid of the Sun",
       "description": "Face to face with it, from the air.",
@@ -225,7 +225,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-09.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1eQ0dg-9Uc-RbOxRqfBimlEj2Zs5QZWcu=s2000#/images/photo-09.jpg",
       "type": "photo",
       "title": "Pyramid of the Moon",
       "description": "The Moon pyramid and the plaza at its feet.",
@@ -236,7 +236,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-10.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1-y4SqG0bwyEx8cFzJxVtGLwXTvr_vzRG=s2000#/images/photo-10.jpg",
       "type": "photo",
       "title": "Along the Avenue",
       "description": "The Avenue of the Dead, stretched out below.",
@@ -247,7 +247,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-11.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1VKEWofiHSryWx5u_Fivpd_hoz__SaKSn=s2000#/images/photo-11.jpg",
       "type": "photo",
       "title": "The whole ancient city",
       "description": "Temples, plazas and two balloons keeping us company.",
@@ -258,7 +258,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-12.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1xhK2Oao_IA0A4BEliAJk9oahChgBPMa6=s2000#/images/photo-12.jpg",
       "type": "photo",
       "title": "Neighbors",
       "description": "Two balloons at eye level.",
@@ -269,7 +269,7 @@
       "h": 2400
     },
     {
-      "file": "images/photo-13.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ihbo82sxGrOZLooXSTNizAnrlrRC61p4=s2000#/images/photo-13.jpg",
       "type": "photo",
       "title": "The happy one",
       "description": "Even the balloon was smiling.",
@@ -280,7 +280,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-14.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1GJqxO80KeQ3t3vESO1Y_jqRvGyUYHWmq=s2000#/images/photo-14.jpg",
       "type": "photo",
       "title": "A long way down",
       "description": "The town becomes a map.",
@@ -295,7 +295,7 @@
       "type": "video",
       "title": "The best view of the trip",
       "description": "The pyramids below, and balloons at every height.",
-      "poster": "images/video-03-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/11RC15XQ-_8DLTmbCEcDclIYjimzvyBEh=s2000#/images/video-03-poster.jpg",
       "chapter": "globo",
       "location": "Teotihuacán, Mexico",
       "time": "Apr 27, 6:38 AM",
@@ -303,7 +303,7 @@
       "h": 1920
     },
     {
-      "file": "images/photo-15.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1JIojl9A-A39T2YLsdpEOpku5FGdhJm1t=s2000#/images/photo-15.jpg",
       "type": "photo",
       "title": "A sky full of balloons",
       "description": "We stopped counting.",
@@ -314,7 +314,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-16.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1j7gWbXQgJU6mj1Aksu8EP-VFyfpEO6FW=s2000#/images/photo-16.jpg",
       "type": "photo",
       "title": "Up here together",
       "description": "Hats on, collars up.",
@@ -325,7 +325,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-17.jpg",
+      "file": "https://lh3.googleusercontent.com/d/14yDKKJxXDwRLPOMpTwc9Zx8zuYc9Ltz9=s2000#/images/photo-17.jpg",
       "type": "photo",
       "title": "One more from the basket",
       "description": "The morning sun, and someone else's balloon behind us.",
@@ -336,7 +336,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-18.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1tqdwgvwEjXcu5zHFm7BsQEkkb_k4G_JV=s2000#/images/photo-18.jpg",
       "type": "photo",
       "title": "Back on the ground",
       "description": "Our shadows, and a patchwork giant.",
@@ -347,7 +347,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-19.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1iBNIZ6ttYpA00VddGtLfiPM7qMNX7U5v=s2000#/images/photo-19.jpg",
       "type": "photo",
       "title": "Landing in a tree?",
       "description": "Not quite. It is coming down just behind it.",
@@ -358,7 +358,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-20.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1NQDN3UeFupL-Qnf1XniTv_36NBS-NZHT=s2000#/images/photo-20.jpg",
       "type": "photo",
       "title": "We did it",
       "description": "Both feet on the ground, still smiling.",
@@ -369,7 +369,7 @@
       "h": 1350
     },
     {
-      "file": "images/photo-21.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ROcbB2r-GM246PIugexJan-1SzADbvEc=s2000#/images/photo-21.jpg",
       "type": "photo",
       "title": "A seat with a view",
       "description": "The Avenue of the Dead runs out behind us to the Sun pyramid.",
@@ -380,7 +380,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-22.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1cVywByiPxy6Jog2hTeAxFxWWK7Fa7E1g=s2000#/images/photo-22.jpg",
       "type": "photo",
       "title": "Pyramid of the Sun",
       "description": "The one we had floated past at sunrise.",
@@ -391,7 +391,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-23.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1wvHFqApvnvnoZW77J3_A31ReMO6YQLaA=s2000#/images/photo-23.jpg",
       "type": "photo",
       "title": "Pyramid of the Moon",
       "description": "Good hat, good stairs, strong sun.",
@@ -402,7 +402,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-24.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1TgMiGk-BCWcNl_CFQupwYIz_o--RrDXE=s2000#/images/photo-24.jpg",
       "type": "photo",
       "title": "Sun and shades",
       "description": "The Moon pyramid over our shoulders.",
@@ -413,7 +413,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-25.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1fpXtt1qCLwEe9ordnGqLe_HDvxAhJ7Ed=s2000#/images/photo-25.jpg",
       "type": "photo",
       "title": "Upside down",
       "description": "One way to celebrate the climb.",
@@ -424,7 +424,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-26.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1wML1ck6gzjfDGfptSQA87hwgydZtpf4Z=s2000#/images/photo-26.jpg",
       "type": "photo",
       "title": "In black and white",
       "description": "The whole Avenue, from the Moon to the Sun.",
@@ -435,7 +435,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-27.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1JczMLW1hH8O-nunFmEUFMeiQS8o2aa-h=s2000#/images/photo-27.jpg",
       "type": "photo",
       "title": "Last look",
       "description": "Pyramid of the Moon, with no one in the way.",
@@ -446,7 +446,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-28.jpg",
+      "file": "https://lh3.googleusercontent.com/d/15KZRC4Fo8fdRZjJCJ61qiHddbvfKMTZL=s2000#/images/photo-28.jpg",
       "type": "photo",
       "title": "A local",
       "description": "A horned lizard, keeping very still.",
@@ -457,7 +457,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-29.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1VL45lEuKgF60hbhx8iv0d3RgWKghNflR=s2000#/images/photo-29.jpg",
       "type": "photo",
       "title": "The Avenue of the Dead",
       "description": "Two thousand years old, and still the main street.",
@@ -468,7 +468,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-30.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1uma298oUtE0Q9GRbVilbr8IF3SDbwphm=s2000#/images/photo-30.jpg",
       "type": "photo",
       "title": "On the stones",
       "description": "The Sun pyramid and the hills beyond.",
@@ -479,7 +479,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-31.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1nheRdyYa4uRyResxqnBv8kH4y0X1r9CF=s2000#/images/photo-31.jpg",
       "type": "photo",
       "title": "Welcome to Mexico",
       "description": "A giant World Cup ball, waiting for us on arrival night.",
@@ -490,7 +490,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-32.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1WTyJkT55ON601YmjKoFkxGezFVcYhSRZ=s2000#/images/photo-32.jpg",
       "type": "photo",
       "title": "Into the Zócalo",
       "description": "The flag and the cathedral at the end of the street.",
@@ -501,7 +501,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-33.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Xcyn-hJDd6goZeu50wrzdheTSw30bjih=s2000#/images/photo-33.jpg",
       "type": "photo",
       "title": "Gold to the ceiling",
       "description": "An altar in the Metropolitan Cathedral.",
@@ -512,7 +512,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-34.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Pvdv7uYMN5snWCXuWJyzRJlbJDBJY1lG=s2000#/images/photo-34.jpg",
       "type": "photo",
       "title": "Inside the cathedral",
       "description": "A quiet stop, out of the sun.",
@@ -523,7 +523,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-35.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1wyfxnaZ0OI8pF3Dd0nst37PF30S9yohg=s2000#/images/photo-35.jpg",
       "type": "photo",
       "title": "Shade on the square",
       "description": "Craft stalls under a big old tree.",
@@ -534,7 +534,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-36.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1afY36emVyMUTWGLzult_y7cgGYNWjJzA=s2000#/images/photo-36.jpg",
       "type": "photo",
       "title": "The big flag",
       "description": "The flag over the Zócalo.",
@@ -545,7 +545,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-37.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1kPooK2zU0mHY7Zs25xXKaglS9uM4k2NI=s2000#/images/photo-37.jpg",
       "type": "photo",
       "title": "Feathered serpent",
       "description": "A stone serpent head at the Templo Mayor.",
@@ -556,7 +556,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-38.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ZDT-YYZzGTsPQJ9ef6vzcQYtW5D3gOFc=s2000#/images/photo-38.jpg",
       "type": "photo",
       "title": "Pink walls, pink umbrellas",
       "description": "A busy café spilling out onto the street.",
@@ -567,7 +567,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-39.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1wwMsE9RJOUkeIUZycGCiVq4dNu941Iv2=s2000#/images/photo-39.jpg",
       "type": "photo",
       "title": "El Caballito",
       "description": "The bronze horseman in front of the National Museum of Art.",
@@ -578,7 +578,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-40.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1484Cdwp6nWqyOk3p4SprCOtR3S36itf4=s2000#/images/photo-40.jpg",
       "type": "photo",
       "title": "House of Tiles",
       "description": "Casa de los Azulejos, covered in blue and white.",
@@ -589,7 +589,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-41.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1m3QU3I4N-Tp2AIDSn1B-DAFVthdj3Rrz=s2000#/images/photo-41.jpg",
       "type": "photo",
       "title": "Us and the tiles",
       "description": "Our favorite wall in the city.",
@@ -600,7 +600,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-42.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1D998ey2U-t9YIoG6uQlu2FhdQrO1LcKU=s2000#/images/photo-42.jpg",
       "type": "photo",
       "title": "Angel of Independence",
       "description": "The golden angel on Paseo de la Reforma.",
@@ -611,7 +611,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-43.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Ay4AI1zpfeev4LuIGHP0NPO3gmYRgA9K=s2000#/images/photo-43.jpg",
       "type": "photo",
       "title": "Arriving",
       "description": "The long walk to the entrance.",
@@ -622,7 +622,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-44.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1vdTFlI9t_pCJgAUvIUT-zW6iqIELlDgp=s2000#/images/photo-44.jpg",
       "type": "photo",
       "title": "The umbrella",
       "description": "One column holds up the roof, and water falls around it.",
@@ -633,7 +633,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-45.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1LASqAyTtml7xis6Ev9QOzYOxhiNmai6U=s2000#/images/photo-45.jpg",
       "type": "photo",
       "title": "Caught in the spray",
       "description": "A break in the courtyard.",
@@ -644,7 +644,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-46.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1E4TNkELlSVwj1q394LB241aHlTOzXFLc=s2000#/images/photo-46.jpg",
       "type": "photo",
       "title": "Standing tall",
       "description": "A stone figure with a face that follows you.",
@@ -655,7 +655,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-47.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1M4fhJ8hhyK1u-6J4d0jddtgINyFxZTD2=s2000#/images/photo-47.jpg",
       "type": "photo",
       "title": "The Sun Stone",
       "description": "The most famous stone in Mexico, and us.",
@@ -666,7 +666,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-48.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1M-5C6KttUgyJyOy_PCeS2StVjuO16oPd=s2000#/images/photo-48.jpg",
       "type": "photo",
       "title": "Papel picado",
       "description": "Pink, yellow and orange cut-outs, with a dress to match.",
@@ -677,7 +677,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-49.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1lYSbjh5Yyz1jGdT79nHU9w7kJRY-nvUo=s2000#/images/photo-49.jpg",
       "type": "photo",
       "title": "The old city in miniature",
       "description": "A model of the temples of Tenochtitlan.",
@@ -688,7 +688,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-50.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Enr9iE4H2bAOFieiQa5OVWN9H5GfAEDz=s2000#/images/photo-50.jpg",
       "type": "photo",
       "title": "The rain god's gate",
       "description": "Tlaloc guards the way into the park.",
@@ -699,7 +699,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-51.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1jkofAweMBX625MRlGmlS6P3MZTW_2ypp=s2000#/images/photo-51.jpg",
       "type": "photo",
       "title": "Through the gate",
       "description": "Hat, backpack, ready.",
@@ -710,7 +710,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-52.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ug3UAqoLwFHsX4TmsKmQ47gob1B0U4Xn=s2000#/images/photo-52.jpg",
       "type": "photo",
       "title": "Altar a la Patria",
       "description": "Late sun on the white columns.",
@@ -721,7 +721,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-53.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1A1zX3wDmqp8i2AyS6V99a-gJCv3J_6ar=s2000#/images/photo-53.jpg",
       "type": "photo",
       "title": "Gandhi station",
       "description": "A bus stop called Gandhi, a long way from home.",
@@ -732,7 +732,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-54.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1y_euMOlY3-CJBK6GRGsyUHgfPnoyuKbI=s2000#/images/photo-54.jpg",
       "type": "photo",
       "title": "CDMX",
       "description": "The two of us between the letters.",
@@ -743,7 +743,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-55.jpg",
+      "file": "https://lh3.googleusercontent.com/d/17RQzyM_9ExMtqNhNaOvpj-1OzFaP86zN=s2000#/images/photo-55.jpg",
       "type": "photo",
       "title": "The lake at dusk",
       "description": "Towers on one side, trees on the other.",
@@ -754,7 +754,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-56.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Uua4oe7bZijZNDpy8w-bCGlil7RWXLdP=s2000#/images/photo-56.jpg",
       "type": "photo",
       "title": "Under the trees",
       "description": "A long shady path through the park.",
@@ -765,7 +765,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-57.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1wbFGLPcno2EC2b7PHV2DJwVM-0wLSyxU=s2000#/images/photo-57.jpg",
       "type": "photo",
       "title": "Saturday afternoon",
       "description": "Everyone out, nobody in a hurry.",
@@ -780,7 +780,7 @@
       "type": "video",
       "title": "Siesta",
       "description": "The most relaxed resident of Mexico City.",
-      "poster": "images/video-06-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1UY_Icf8vxqkvo0bz1YeePFVXKG4N1kho=s2000#/images/video-06-poster.jpg",
       "chapter": "parque",
       "location": "Chapultepec, Mexico City",
       "time": "Apr 25, 5:12 PM",
@@ -788,7 +788,7 @@
       "h": 1080
     },
     {
-      "file": "images/photo-58.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1jN0qYeoA0LwboImIxRtgDg0jxiNrKKad=s2000#/images/photo-58.jpg",
       "type": "photo",
       "title": "Beagles on parade",
       "description": "A whole crowd of beagles, out for a walk.",
@@ -799,7 +799,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-59.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1rRF_YWbgZ33bOtWauNXJ1GFnPX3HdQf9=s2000#/images/photo-59.jpg",
       "type": "photo",
       "title": "New friend",
       "description": "A puppy with very good manners.",
@@ -810,7 +810,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-60.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1-Ac8Am9_miIuzJWSVx2dNMXlvxKplkxs=s2000#/images/photo-60.jpg",
       "type": "photo",
       "title": "Chapultepec Castle",
       "description": "A real castle, up on the hill.",
@@ -821,7 +821,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-61.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1lGKKj17gbCE_12GJ7dMzQ1WoPQDV9LNb=s2000#/images/photo-61.jpg",
       "type": "photo",
       "title": "From the balcony",
       "description": "The city over our shoulders.",
@@ -832,7 +832,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-62.jpg",
+      "file": "https://lh3.googleusercontent.com/d/18JO5M0c_AfJy6PMnNmSKtcrULdmEH2Jp=s2000#/images/photo-62.jpg",
       "type": "photo",
       "title": "Windy up here",
       "description": "The best smile of the day.",
@@ -843,7 +843,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-63.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Adj0XA9rZWa11JKHjLsSysK7Ff03i90J=s2000#/images/photo-63.jpg",
       "type": "photo",
       "title": "Forest and skyline",
       "description": "All that green, right up to the towers.",
@@ -854,7 +854,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-64.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1oL6CEceLoDvlo_fMNeo4K__oTIGmsJwX=s2000#/images/photo-64.jpg",
       "type": "photo",
       "title": "Stone and bougainvillea",
       "description": "A grand old monument in the trees.",
@@ -865,7 +865,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-65.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ALsizoGEhgBS8Y6CH8_LfqErgpc5t3ps=s2000#/images/photo-65.jpg",
       "type": "photo",
       "title": "México Lindo",
       "description": "Every boat has a painted arch and a name.",
@@ -876,7 +876,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-66.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1k5x6QeluPY1dB1Yd3W6QNSqOmaq_PXYn=s2000#/images/photo-66.jpg",
       "type": "photo",
       "title": "Front row seats",
       "description": "Two happy passengers.",
@@ -891,7 +891,7 @@
       "type": "video",
       "title": "Floating shop",
       "description": "Hats and toys, delivered by boat.",
-      "poster": "images/video-04-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1vaYnCMg0eVZHJH9LAdugzUUZxhgq0JAb=s2000#/images/video-04-poster.jpg",
       "chapter": "trajinera",
       "location": "Xochimilco, Mexico City",
       "time": "Apr 25, 12:44 PM",
@@ -899,7 +899,7 @@
       "h": 1920
     },
     {
-      "file": "images/photo-67.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1IWYz8muC9kxwz-YnitTxxI54KD47UDNq=s2000#/images/photo-67.jpg",
       "type": "photo",
       "title": "On the pole",
       "description": "The whole boat moves by one long pole.",
@@ -910,7 +910,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-68.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1N-K1Df0ADucGvLV20rQJPYjmE7OzhX8j=s2000#/images/photo-68.jpg",
       "type": "photo",
       "title": "Flowers on the water",
       "description": "Flower crowns and bright cloth, one boat over.",
@@ -925,7 +925,7 @@
       "type": "video",
       "title": "Boat traffic",
       "description": "Close enough to wave.",
-      "poster": "images/video-05-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/14XLLgK-6TANcUl6bN6ZjXPpDh9FJVLPT=s2000#/images/video-05-poster.jpg",
       "chapter": "trajinera",
       "location": "Xochimilco, Mexico City",
       "time": "Apr 25, 1:04 PM",
@@ -933,7 +933,7 @@
       "h": 1080
     },
     {
-      "file": "images/photo-69.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1K2iQ69j_eE7TvnS65T1oyYTCNlZQQ9PO=s2000#/images/photo-69.jpg",
       "type": "photo",
       "title": "Captain's smile",
       "description": "Trees on both banks, boats all around.",
@@ -944,7 +944,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-70.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1o8-B9sVGW38W9XHuFTSprIfLfHFa86RY=s2000#/images/photo-70.jpg",
       "type": "photo",
       "title": "Rush hour",
       "description": "Every color of boat, heading home.",
@@ -955,7 +955,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-71.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1QtdzJdqY4zMzXqLJx4YV5pSQpAlsyYg_=s2000#/images/photo-71.jpg",
       "type": "photo",
       "title": "Good company",
       "description": "A selfie with someone we met on the trip.",
@@ -966,7 +966,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-72.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1iWEIWfdpYPEln9ZGFky4GTxo8G_5A6Pb=s2000#/images/photo-72.jpg",
       "type": "photo",
       "title": "In Frida's garden",
       "description": "Cobalt walls, cactus and shade.",
@@ -977,7 +977,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-73.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1TfEgacEQ8tY3jHPb6M_Yap3Y5ymn3Feg=s2000#/images/photo-73.jpg",
       "type": "photo",
       "title": "Frida, by Frida",
       "description": "A self-portrait at the Museum of Modern Art.",
@@ -988,7 +988,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-74.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1OhuR2Sgy2yIWuOdamIA5me7DqhvHRSsT=s2000#/images/photo-74.jpg",
       "type": "photo",
       "title": "Frida and the doll",
       "description": "Another of hers, in a gold frame.",
@@ -999,7 +999,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-75.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1LWNx6aa_37yaulZp3kmck9wHxBkwEDL5=s2000#/images/photo-75.jpg",
       "type": "photo",
       "title": "Mix and match",
       "description": "A painted Frida in three stacked panels.",
@@ -1010,7 +1010,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-76.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1RLzedbxsUOFOvgfkg3x059lUqA2-IL5z=s2000#/images/photo-76.jpg",
       "type": "photo",
       "title": "That look",
       "description": "A photograph of Frida beside a stone figure.",
@@ -1021,7 +1021,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-77.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1MjRh-Vhl78ZcwdNh2kFcCTXbKCruYweU=s2000#/images/photo-77.jpg",
       "type": "photo",
       "title": "Little Frida",
       "description": "Her life story, starting with the girl in the white dress.",
@@ -1032,7 +1032,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-78.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1G_ZVvR1HYrRvviGIJG1PNdEzUpA1xPTD=s2000#/images/photo-78.jpg",
       "type": "photo",
       "title": "Two cities in one",
       "description": "Aztec stone in front, the cathedral behind.",
@@ -1043,7 +1043,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-79.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1w8Wb3cc2YRBs85KJOytyieczdqHz3hem=s2000#/images/photo-79.jpg",
       "type": "photo",
       "title": "Coyolxauhqui",
       "description": "The Aztec moon goddess, painted in bright colors.",
@@ -1054,7 +1054,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-80.jpg",
+      "file": "https://lh3.googleusercontent.com/d/16pzssIWCZ1GBuxoq3pzFLfMTul4s3Xx5=s2000#/images/photo-80.jpg",
       "type": "photo",
       "title": "Tenochtitlan",
       "description": "The eagle and the cactus, at a show about the city's beginnings.",
@@ -1065,7 +1065,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-81.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1buxN-CsbjnAkvmcilH3HVgBU9IqcsG_0=s2000#/images/photo-81.jpg",
       "type": "photo",
       "title": "Eagle wings",
       "description": "Same wall, better hat.",
@@ -1076,7 +1076,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-82.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1qrWcheEP0OdTLAI2Ma9KOurPMXEDU4bQ=s2000#/images/photo-82.jpg",
       "type": "photo",
       "title": "Tall friend",
       "description": "A giant skull in a football shirt.",
@@ -1087,7 +1087,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-83.jpg",
+      "file": "https://lh3.googleusercontent.com/d/19mlSaU3YbJN6FsLfNgn8lleEtIihxse3=s2000#/images/photo-83.jpg",
       "type": "photo",
       "title": "A seat on the stairs",
       "description": "A mural for a ceiling.",
@@ -1098,7 +1098,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-84.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1v5DsPAjmKIxoJabYbqmsDsPh0H-3O-mm=s2000#/images/photo-84.jpg",
       "type": "photo",
       "title": "Skull in green",
       "description": "Feathers, petals and an Aztec face on the shirt.",
@@ -1109,7 +1109,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-85.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1uga-wIk_v4KjDaWgO05mTs97CQ6v6M3R=s2000#/images/photo-85.jpg",
       "type": "photo",
       "title": "At the National Palace",
       "description": "Diego Rivera's great staircase mural behind.",
@@ -1120,7 +1120,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-86.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1rvbK6qnKdPPUZ_BS-ghsYm1szYr5KhFx=s2000#/images/photo-86.jpg",
       "type": "photo",
       "title": "Frida in the mural",
       "description": "Look for her: Rivera painted Frida into the history of Mexico.",
@@ -1131,7 +1131,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-87.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1tX0roK78LnkMqwlG9U4ygHlbkG45TxIg=s2000#/images/photo-87.jpg",
       "type": "photo",
       "title": "Our guide",
       "description": "Every figure up there has a story.",
@@ -1142,7 +1142,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-88.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1SkTfsYbbtqDXOe7CLNZMlGdZM63T3JrM=s2000#/images/photo-88.jpg",
       "type": "photo",
       "title": "Painted by Rivera",
       "description": "A pot, a stream and two curious animals.",
@@ -1153,7 +1153,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-89.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1pFvzL2Uv8Y0dmpUv3wYyEvUbRmaNofME=s2000#/images/photo-89.jpg",
       "type": "photo",
       "title": "Painted to the ceiling",
       "description": "A picture of a library with murals on every wall.",
@@ -1164,7 +1164,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-90.jpg",
+      "file": "https://lh3.googleusercontent.com/d/17SuQN3QxOrgxLbZ9lmVDq680sNH5USvH=s2000#/images/photo-90.jpg",
       "type": "photo",
       "title": "Market street",
       "description": "Red awnings as far as you can see.",
@@ -1179,7 +1179,7 @@
       "type": "video",
       "title": "The lucky little bird",
       "description": "A tiny yellow bird picks your fortune.",
-      "poster": "images/video-07-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1VLtVWcWvQUvPDVfwxxWkv-maXRj3gvOH=s2000#/images/video-07-poster.jpg",
       "chapter": "mercado",
       "location": "Mexico City, Mexico",
       "time": "Apr 26, 7:10 PM",
@@ -1191,7 +1191,7 @@
       "type": "video",
       "title": "Painting an alebrije",
       "description": "One careful scale at a time.",
-      "poster": "images/video-10-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1c8RJxghVCF83l7ohM2tJne6K5rGwgay8=s2000#/images/video-10-poster.jpg",
       "chapter": "mercado",
       "location": "Mexico City, Mexico",
       "time": "Apr 28, 6:15 PM",
@@ -1203,7 +1203,7 @@
       "type": "video",
       "title": "The shopkeeper",
       "description": "Asleep on the job, and open to petting.",
-      "poster": "images/video-08-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1kp1WEYcfWB6dNowGTtAuxb6XpjmNdeNX=s2000#/images/video-08-poster.jpg",
       "chapter": "mercado",
       "location": "Mexico City, Mexico",
       "time": "Apr 28, 5:17 PM",
@@ -1215,7 +1215,7 @@
       "type": "video",
       "title": "Dancing in the plaza",
       "description": "Couples dancing in the last of the sun.",
-      "poster": "images/video-09-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1sNfMwfLM-Uw_YiOpcCktmf8KsCMcudIv=s2000#/images/video-09-poster.jpg",
       "chapter": "mercado",
       "location": "Mexico City, Mexico",
       "time": "Apr 28, 6:07 PM",
@@ -1223,7 +1223,7 @@
       "h": 1080
     },
     {
-      "file": "images/photo-91.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1tIx-5Uvu433s2RJl9e0XFvkEIwmubk4j=s2000#/images/photo-91.jpg",
       "type": "photo",
       "title": "The one that came home",
       "description": "A hand-painted cow, safely unpacked.",
@@ -1238,14 +1238,14 @@
       "type": "video",
       "title": "Souvenirs for everyone",
       "description": "Snoopy, Pikachu, Mario, Bart and the World Cup.",
-      "poster": "images/video-11-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1D3NowxOWpCOWKA8jkgOzGX_Di-0T0tVx=s2000#/images/video-11-poster.jpg",
       "chapter": "mercado",
       "location": "Mexico City, Mexico",
       "w": 1080,
       "h": 1920
     },
     {
-      "file": "images/photo-92.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1bFGq4HLTb8QrI-34MSJv9qiagalsoOrS=s2000#/images/photo-92.jpg",
       "type": "photo",
       "title": "Breakfast",
       "description": "Mango, avocado and a blue corn tortilla.",
@@ -1256,7 +1256,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-93.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1z0aoW8rZUA-IOsQx8NXCFl1bnNpRp9TT=s2000#/images/photo-93.jpg",
       "type": "photo",
       "title": "Mango and mamey",
       "description": "From the fruit stand to the table.",
@@ -1267,7 +1267,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-94.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1LcH0kbNBeJR1AGvP7AlcVRIcimaq9bRj=s2000#/images/photo-94.jpg",
       "type": "photo",
       "title": "Inside the mamey",
       "description": "One big glossy seed.",
@@ -1278,7 +1278,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-95.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1MDaSIIQHtRKr1xPk2RvLwtiRf4dgXmL8=s2000#/images/photo-95.jpg",
       "type": "photo",
       "title": "Served in clay",
       "description": "A cold drink in a heavy clay mug.",
@@ -1289,7 +1289,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-96.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1mMXf7vwdH5SIcHjOUfvnry22EI_dO_FW=s2000#/images/photo-96.jpg",
       "type": "photo",
       "title": "A squeeze of lime",
       "description": "Tacos and a tostada, the right way.",
@@ -1300,7 +1300,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-97.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1sUFCgMG4XyvnPX3oqYZtSspITUVC0DTb=s2000#/images/photo-97.jpg",
       "type": "photo",
       "title": "Marquesita number one",
       "description": "Crispy, rolled, and as long as a forearm.",
@@ -1311,7 +1311,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-98.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1_he9LD4Zw7C0zuHALEPWwOFGlaTMqHUQ=s2000#/images/photo-98.jpg",
       "type": "photo",
       "title": "Marquesita number two",
       "description": "Worth the late night.",
@@ -1326,7 +1326,7 @@
       "type": "video",
       "title": "The marquesita stand",
       "description": "The sign asks: what is a marquesita? We found out.",
-      "poster": "images/video-12-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1xuatpzyYdG_uQvzx528Z7k_9bW0-7AkX=s2000#/images/video-12-poster.jpg",
       "chapter": "comida",
       "location": "Mexico City, Mexico",
       "time": "Apr 23, 9:15 PM",
@@ -1334,7 +1334,7 @@
       "h": 1920
     },
     {
-      "file": "images/photo-99.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1My-Jy6Wckg-AAgoQ28soV6NmC8m2nFsS=s2000#/images/photo-99.jpg",
       "type": "photo",
       "title": "Pastelería Ideal",
       "description": "Pick up a tray and try to be sensible.",
@@ -1345,7 +1345,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-100.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1lBP7f27HfMCZvo23nW3BeIaP1ae8NJYP=s2000#/images/photo-100.jpg",
       "type": "photo",
       "title": "Pink stripes",
       "description": "Rows of soft little cakes.",
@@ -1356,7 +1356,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-101.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1VcQHiOW-iIqsXYaIjeUfIWnaKmBcR3AT=s2000#/images/photo-101.jpg",
       "type": "photo",
       "title": "Too many choices",
       "description": "Shelf after shelf of sweets.",
@@ -1367,7 +1367,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-102.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1rcAm5xM5IepWlLU1hHU4ypm6xq-V3moN=s2000#/images/photo-102.jpg",
       "type": "photo",
       "title": "Dinner and a match",
       "description": "Football on the screens and chips on the table.",
@@ -1378,7 +1378,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-103.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1FeZpoSoDxB7IuZtHUsiUj8uHpYeD8coB=s2000#/images/photo-103.jpg",
       "type": "photo",
       "title": "Worth the line",
       "description": "The crowd outside Taquería Orinoco.",
@@ -1389,7 +1389,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-104.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1N5LDe9b-_Esb5dWWk1buN02UXipxncYd=s2000#/images/photo-104.jpg",
       "type": "photo",
       "title": "Coffee break",
       "description": "A big blue cup, and one tired traveler.",

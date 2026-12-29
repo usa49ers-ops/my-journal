@@ -29,9 +29,9 @@
     "neil",
     "neha"
   ],
-  "cover": "images/photo-02.jpg",
+  "cover": "https://lh3.googleusercontent.com/d/14n4DrX8Od0IDr98caczgDmXmlN5SbRoh=s2000#/images/photo-02.jpg",
   "cover_focus": "50% 18%",
-  "hero": "images/photo-01.jpg",
+  "hero": "https://lh3.googleusercontent.com/d/1lgijqpEvIRB0fTVTzFW3LBpHuqKCl6gQ=s2000#/images/photo-01.jpg",
   "page": "index.html",
   "closing": "Grateful for all of you.",
   "chapters": [
@@ -56,7 +56,7 @@
   ],
   "media": [
     {
-      "file": "images/photo-01.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1lgijqpEvIRB0fTVTzFW3LBpHuqKCl6gQ=s2000#/images/photo-01.jpg",
       "type": "photo",
       "title": "The four of us",
       "description": "Vishnu, Anitha, me and Sohan in front of the Christmas tree.",
@@ -66,7 +66,7 @@
       "h": 2000
     },
     {
-      "file": "images/photo-02.jpg",
+      "file": "https://lh3.googleusercontent.com/d/14n4DrX8Od0IDr98caczgDmXmlN5SbRoh=s2000#/images/photo-02.jpg",
       "type": "photo",
       "title": "Neil and Neha join in",
       "description": "Vishnu, Neil, Anitha, me, Sohan and Neha in front of the Christmas tree.",
@@ -76,7 +76,7 @@
       "h": 2000
     },
     {
-      "file": "images/photo-03.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1nXyuSP2tm6S_Y9EHd_wW6otg9jiKS30W=s2000#/images/photo-03.jpg",
       "type": "photo",
       "title": "Around the fire pit",
       "description": "The men pull their chairs around the fire pit, with the fireplace going behind them.",
@@ -86,7 +86,7 @@
       "h": 934
     },
     {
-      "file": "images/photo-04.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1QTD74bWdbxGywhez9_MdCZnU3Kb0l3Dk=s2000#/images/photo-04.jpg",
       "type": "photo",
       "title": "Two dads in the middle",
       "description": "Ambika and Bindu on the left, then Bindu's dad and Pankaj's dad in the middle, and Pankaj and Vishal on the right, by the tree.",
@@ -96,7 +96,7 @@
       "h": 934
     },
     {
-      "file": "images/photo-05.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1zKbSnc84DFCwTOBofbKepbi3VsWgqR0Z=s2000#/images/photo-05.jpg",
       "type": "photo",
       "title": "Pankaj and Bindu",
       "description": "Pankaj and Bindu by the tree: she in teal and black, he in a tan suede jacket.",
@@ -106,7 +106,7 @@
       "h": 2000
     },
     {
-      "file": "images/photo-06.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1M9hsubrBGJ8WNRb5U26eSxRJC_pXu3J_=s2000#/images/photo-06.jpg",
       "type": "photo",
       "title": "A family of four",
       "description": "Pankaj, Bindu, Ambika and Vishal by the Christmas tree.",
@@ -116,7 +116,7 @@
       "h": 2000
     },
     {
-      "file": "images/photo-07.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ug-d6lRNFdFo1l_RB0133wczxNVIDpbw=s2000#/images/photo-07.jpg",
       "type": "photo",
       "title": "The spread",
       "description": "Trays of curry, rice and vegetables down the kitchen island, with poinsettias and roses.",
@@ -126,7 +126,7 @@
       "h": 2000
     },
     {
-      "file": "images/photo-08.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1j--Li9XXNm3Y4DUKLvuAxIY8eGdqolJg=s2000#/images/photo-08.jpg",
       "type": "photo",
       "title": "Happy Thanksgiving!",
       "description": "A chocolate cake that says it all, beside a vase of orange roses.",
@@ -136,7 +136,7 @@
       "h": 1973
     },
     {
-      "file": "images/photo-09.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1PiG07f8ij00UUbhxICEpfU9C1Dy9VdOM=s2000#/images/photo-09.jpg",
       "type": "photo",
       "title": "Pies for dessert",
       "description": "The cake with a pumpkin pie, a pecan pie, a white sheet cake and coffee.",

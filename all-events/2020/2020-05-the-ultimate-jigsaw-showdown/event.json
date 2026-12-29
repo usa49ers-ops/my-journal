@@ -22,9 +22,9 @@
     "puzzle mania",
     "2020"
   ],
-  "cover": "images/photo-09.jpg",
+  "cover": "https://lh3.googleusercontent.com/d/1y--gbViANSrW7Exv-43aKKknKjmWAHXw=s2000#/images/photo-09.jpg",
   "cover_focus": "50% 50%",
-  "hero": "images/photo-09.jpg",
+  "hero": "https://lh3.googleusercontent.com/d/1y--gbViANSrW7Exv-43aKKknKjmWAHXw=s2000#/images/photo-09.jpg",
   "page": "index.html",
   "closing": "Piece of cake? Think again!",
   "chapters": [
@@ -61,7 +61,7 @@
   ],
   "media": [
     {
-      "file": "images/photo-01.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Jh9igfY2NL73hqBFNfEx5SjQGmHlNAjd=s2000#/images/photo-01.jpg",
       "type": "photo",
       "title": "The challenge arrives",
       "description": "A 1000-piece coral reef puzzle, box open on the table, pencils still lying around.",
@@ -72,7 +72,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-02.jpg",
+      "file": "https://lh3.googleusercontent.com/d/16j_fkTCuUBcaSwI4t7iq-Dmu4axj7uZ9=s2000#/images/photo-02.jpg",
       "type": "photo",
       "title": "A thousand pieces",
       "description": "Pieces everywhere on the white board, the first fish starting to appear.",
@@ -83,7 +83,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-03.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ALh82iL5XkIzp_5qIUTqp3fza0btwMKt=s2000#/images/photo-03.jpg",
       "type": "photo",
       "title": "Day two",
       "description": "The border is done and the reef is filling in from the edges.",
@@ -94,7 +94,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-04.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ohwo57PAt0BLIaUoR_nXucRi2rswsAQt=s2000#/images/photo-04.jpg",
       "type": "photo",
       "title": "Early-bird session",
       "description": "A 6:40 AM check-in: the coral and the big fish take shape.",
@@ -105,7 +105,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-05.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1qFgEEp2YMMdgWEpTIXvIKdwNTR0uixsf=s2000#/images/photo-05.jpg",
       "type": "photo",
       "title": "Closing the gaps",
       "description": "Most of the reef in place, the last loose pieces sorted below.",
@@ -122,7 +122,7 @@
       "description": "A morning pan over the reef: only a few white holes left.",
       "chapter": "reef",
       "time": "May 13, 7:24 AM",
-      "poster": "images/video-01-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1saLBWW5GMqnV745GIGy6rcT7EbRoE-w0=s2000#/images/video-01-poster.jpg",
       "w": 720,
       "h": 1280,
       "location": "Home, San Diego, CA"
@@ -134,13 +134,13 @@
       "description": "Hands from both sides of the table pressing in the last pieces.",
       "chapter": "reef",
       "time": "May 13, 12:43 PM",
-      "poster": "images/video-02-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1B70JCCgAtJEiM7mv2t5VOniMhoE8KL7i=s2000#/images/video-02-poster.jpg",
       "w": 1280,
       "h": 720,
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-06.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1e2r3-2eUKpB4_zhJRqz_-cw3saj80rJX=s2000#/images/photo-06.jpg",
       "type": "photo",
       "title": "Teamwork at the table",
       "description": "Two puzzlers working the final corner at the dining table.",
@@ -151,7 +151,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-07.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1qmeCHXcIPCaMsTGOX7fEI2OM3sqvd629=s2000#/images/photo-07.jpg",
       "type": "photo",
       "title": "Done!",
       "description": "A big smile behind the finished reef.",
@@ -162,7 +162,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-08.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1DyXwD1I8nJLGevsSbLDOldYCI-fQGba_=s2000#/images/photo-08.jpg",
       "type": "photo",
       "title": "Victory selfie",
       "description": "A proud selfie with the young champion over the finished puzzle.",
@@ -173,7 +173,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-09.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1y--gbViANSrW7Exv-43aKKknKjmWAHXw=s2000#/images/photo-09.jpg",
       "type": "photo",
       "title": "1000 out of 1000",
       "description": "The complete coral reef: every fish, every coral, every piece.",
@@ -201,7 +201,7 @@
       "description": "A slow close-up pan across the finished reef, piece by piece.",
       "chapter": "reef",
       "time": "May 13, 12:58 PM",
-      "poster": "images/video-03-1-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1lFeJ7xOSWInbfOptWxQ_LzMw8GF18xv9=s2000#/images/video-03-1-poster.jpg",
       "w": 720,
       "h": 1280,
       "location": "Home, San Diego, CA"
@@ -213,13 +213,13 @@
       "description": "The rest of the pan: fans of coral and the little striped fish.",
       "chapter": "reef",
       "time": "May 13, 12:59 PM",
-      "poster": "images/video-03-2-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1XuNFDcWZI7JM3stMGj1ajrDYMS4uyD62=s2000#/images/video-03-2-poster.jpg",
       "w": 720,
       "h": 1280,
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-11.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1OeObPCUMEMUaxw-6H33rsRzZc5QlZ3IX=s2000#/images/photo-11.jpg",
       "type": "photo",
       "title": "Into the canyon",
       "description": "Zion National Park: the canyon walls rising out of the white board.",
@@ -236,13 +236,13 @@
       "description": "A look at the Zion puzzle, a pile of dark pieces still waiting at the side.",
       "chapter": "zion",
       "time": "May 19, 3:41 PM",
-      "poster": "images/video-04-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1CtB44_YtHlFEnlwUNJ5BcNDdeR05yG9k=s2000#/images/video-04-poster.jpg",
       "w": 1280,
       "h": 720,
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-12.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Yu72QwkhCw99PE_BFyVhYbzltv4MW6mP=s2000#/images/photo-12.jpg",
       "type": "photo",
       "title": "Holes in the canyon",
       "description": "Nearly there, with a trail of gaps running through the rocks.",
@@ -253,7 +253,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-13.jpg",
+      "file": "https://lh3.googleusercontent.com/d/10n69MfF_ac9vw_sm0Bv-LY7oqlJUAjML=s2000#/images/photo-13.jpg",
       "type": "photo",
       "title": "The missing piece",
       "description": "One last empty spot in the whole canyon. Where is it?",
@@ -264,7 +264,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-14.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1tqwMAmF7e3sai1FciEZ8DnQeoVKnF1YA=s2000#/images/photo-14.jpg",
       "type": "photo",
       "title": "Found it",
       "description": "The finished Zion canyon, the river glowing in the narrows.",
@@ -275,7 +275,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-15.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1kDJXc0pBnMW15ZI0aPr18pC0WmoxNjTX=s2000#/images/photo-15.jpg",
       "type": "photo",
       "title": "Summoning the wizard",
       "description": "The wizard appears first, with the planets still scattered in pieces.",
@@ -286,7 +286,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-16.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1JnjFs2waahrXgLGOhQSUNuG-qBmz2QCN=s2000#/images/photo-16.jpg",
       "type": "photo",
       "title": "The picture to beat",
       "description": "The wizard on the box: stars, planets and a crystal ball.",
@@ -303,13 +303,13 @@
       "description": "Two puzzlers on the floor holding up pieces and finishing the wizard.",
       "chapter": "wizard",
       "time": "May 23, 4:18 PM",
-      "poster": "images/video-05-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1srek0nO8rbqPz_L_72nreo_oadtFwIqI=s2000#/images/video-05-poster.jpg",
       "w": 1280,
       "h": 720,
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-17.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1J9rTFcAresycwzCYTQ9dL-P1cKk2lTIH=s2000#/images/photo-17.jpg",
       "type": "photo",
       "title": "Spell complete",
       "description": "The finished wizard, the galaxy swirling behind him.",
@@ -320,7 +320,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-18.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1hcGTwwpfu9fxmdOTuGziF4dTrjlZZKyg=s2000#/images/photo-18.jpg",
       "type": "photo",
       "title": "Long and thin",
       "description": "A panoramic canyon puzzle: half built, orange pieces spread out to the side.",
@@ -331,7 +331,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-19.jpg",
+      "file": "https://lh3.googleusercontent.com/d/14a_L0AsRAtSY_VjdwSg991ChmS4Iqwjk=s2000#/images/photo-19.jpg",
       "type": "photo",
       "title": "Junior puzzler",
       "description": "A young helper on the floor beside the finished panorama.",
@@ -342,7 +342,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-20.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1WoDEl7Q3oZ-T0tNRDSuyoTVxoHqHUmlh=s2000#/images/photo-20.jpg",
       "type": "photo",
       "title": "Panorama complete",
       "description": "The whole canyon with its flowers and birds, the box in front.",
@@ -353,7 +353,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-21.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1bOuFuIqdkjJ4iFVPiU6maO9JW19V-_b-=s2000#/images/photo-21.jpg",
       "type": "photo",
       "title": "Over 3 feet wide",
       "description": "The next challenge: Pyramids of Giza, a 750-piece panoramic puzzle.",
@@ -364,7 +364,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-22.jpg",
+      "file": "https://lh3.googleusercontent.com/d/12R4ESU6NOgfjrydJ1EH9BaCjzSsSUFoS=s2000#/images/photo-22.jpg",
       "type": "photo",
       "title": "Sky first",
       "description": "The tray of pieces and the first rows of blue sky.",
@@ -375,7 +375,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-23.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1_MsNu2PzXPLQn4tAE_xf9ApftPlF6QO9=s2000#/images/photo-23.jpg",
       "type": "photo",
       "title": "Building the pyramids",
       "description": "The pyramids climbing up the board that evening.",
@@ -392,7 +392,7 @@
       "description": "The pyramids nearly done, the last sky pieces lined up in neat rows.",
       "chapter": "giza",
       "time": "Jun 5, 6:15 PM",
-      "poster": "images/video-06-1-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1e-L340oocRNc8v65pP4bqygac0K84Fit=s2000#/images/video-06-1-poster.jpg",
       "w": 720,
       "h": 1280,
       "location": "Home, San Diego, CA"
@@ -404,7 +404,7 @@
       "description": "Rows of pale-blue pieces waiting their turn.",
       "chapter": "giza",
       "time": "Jun 5, 6:15 PM",
-      "poster": "images/video-06-2-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1Xc1AxNxE5h60u8p-R5_wzekCvyxgCCB0=s2000#/images/video-06-2-poster.jpg",
       "w": 720,
       "h": 1280,
       "location": "Home, San Diego, CA"
@@ -416,7 +416,7 @@
       "description": "Along the board to the box, Pyramids of Giza, Egypt.",
       "chapter": "giza",
       "time": "Jun 5, 6:16 PM",
-      "poster": "images/video-06-3-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/18VC1NaQj5txPyuU2KYA05oA9LJHgfQ_6=s2000#/images/video-06-3-poster.jpg",
       "w": 720,
       "h": 1280,
       "location": "Home, San Diego, CA"

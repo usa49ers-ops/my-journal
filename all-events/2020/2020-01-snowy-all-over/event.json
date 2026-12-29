@@ -22,9 +22,9 @@
     "2020",
     "san diego"
   ],
-  "cover": "images/photo-02.jpg",
+  "cover": "https://lh3.googleusercontent.com/d/16LyLY_nz6PsxQCzkM_VOOVGcWIO4wm8x=s2000#/images/photo-02.jpg",
   "cover_focus": "50% 40%",
-  "hero": "images/photo-23.jpg",
+  "hero": "https://lh3.googleusercontent.com/d/1BnZxkUmUy8Dx4AkRauRnWkB72Phb9_AC=s2000#/images/photo-23.jpg",
   "page": "index.html",
   "closing": "Snowy, all over our hearts.",
   "chapters": [
@@ -73,7 +73,7 @@
   ],
   "media": [
     {
-      "file": "images/photo-01.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1_AAfl9gyYhIw7zblZf1v3UJgHI7z25rE=s2000#/images/photo-01.jpg",
       "type": "photo",
       "title": "Protected by Snowy",
       "description": "Snowy on guard by the front walk, next to the security sign. My home is protected by Snowy.",
@@ -84,7 +84,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-02.jpg",
+      "file": "https://lh3.googleusercontent.com/d/16LyLY_nz6PsxQCzkM_VOOVGcWIO4wm8x=s2000#/images/photo-02.jpg",
       "type": "photo",
       "title": "Watching the street",
       "description": "On the front lawn in his black harness, eyes on the neighborhood.",
@@ -95,7 +95,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-03.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1pPaHf4qOcfayGNK333NdkSxEchrBuJSv=s2000#/images/photo-03.jpg",
       "type": "photo",
       "title": "Porch patrol",
       "description": "Lying by the front door, keeping an eye on who comes up the path.",
@@ -112,7 +112,7 @@
       "description": "On the evening walk Snowy spots a white tiger statue across the street, and he will not back down.",
       "chapter": "guard",
       "time": "Apr 25, 5:55 PM",
-      "poster": "images/video-01-1-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1HBtpGT3xReZMxdq15-krWUBt7U7bK6OX=s2000#/images/video-01-1-poster.jpg",
       "w": 720,
       "h": 1280,
       "location": "San Diego, CA"
@@ -124,13 +124,13 @@
       "description": "Still staring. The tiger blinks first (it doesn't, but Snowy thinks so).",
       "chapter": "guard",
       "time": "Apr 25, 5:56 PM",
-      "poster": "images/video-01-2-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1jKG6iBWgdj5HflJDc-EGEu02YR4zI4NF=s2000#/images/video-01-2-poster.jpg",
       "w": 720,
       "h": 1280,
       "location": "San Diego, CA"
     },
     {
-      "file": "images/photo-04.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1DYI9mf5thGSISmBEllx7T7xd3SszdHRr=s2000#/images/photo-04.jpg",
       "type": "photo",
       "title": "Sentry under the banana tree",
       "description": "Sitting by the side steps under the big banana leaves, standing watch.",
@@ -141,7 +141,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-05.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1En85pwx1za-3zu0m2h4f3Bvrt0hfSReS=s2000#/images/photo-05.jpg",
       "type": "photo",
       "title": "Tongue out at Coronado",
       "description": "A big happy grin on the grass by the bay, New Year's Day.",
@@ -152,7 +152,7 @@
       "location": "Coronado Ferry Landing, Coronado, CA"
     },
     {
-      "file": "images/photo-06.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1wPHm-BOaW2E2RjuGGU5UGh8gWp3PSydM=s2000#/images/photo-06.jpg",
       "type": "photo",
       "title": "Lounging in the sun",
       "description": "Flopped on the grass, tongue out, the happiest dog in Coronado.",
@@ -163,7 +163,7 @@
       "location": "Coronado Ferry Landing, Coronado, CA"
     },
     {
-      "file": "images/photo-07.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1YaqkKDPHv8hc7fCxzANjZkWccKGY7GFa=s2000#/images/photo-07.jpg",
       "type": "photo",
       "title": "Family photo at Coronado",
       "description": "Sohan holding Snowy, with Vishnu and the family, the San Diego skyline across the bay.",
@@ -174,7 +174,7 @@
       "location": "Coronado Ferry Landing, Coronado, CA"
     },
     {
-      "file": "images/photo-08.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1qhPaXYE-F9jYGx-yL1yc-D3ZgLu811mb=s2000#/images/photo-08.jpg",
       "type": "photo",
       "title": "Stop and smell the flowers",
       "description": "Nose in the bright pink ice plant blossoms by the house.",
@@ -185,7 +185,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-09.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1twGOnJaNUYr2BhmaRCmugZc35ouIHpip=s2000#/images/photo-09.jpg",
       "type": "photo",
       "title": "Toy thief",
       "description": "Sitting in the toy bin with his stuffed chicken. Mine, all mine.",
@@ -196,7 +196,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-10.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1cbPHjDOs6oA7NXGkrIJIUa0926s1lLmU=s2000#/images/photo-10.jpg",
       "type": "photo",
       "title": "Pretty in pink",
       "description": "A splash of pink on top of his head, looking very pleased about it.",
@@ -213,13 +213,13 @@
       "description": "Blue and pink hair dye going on, Snowy calm on the bed through the whole makeover.",
       "chapter": "punk",
       "time": "Mar 16, 8:41 PM",
-      "poster": "images/video-02-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1T8IJYbv_cqkmzqBzl1jedTsxABccUb7B=s2000#/images/video-02-poster.jpg",
       "w": 720,
       "h": 1280,
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-11.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ipGIX4v2ZjQqbWTcoTHXwZBvrvs3rsR9=s2000#/images/photo-11.jpg",
       "type": "photo",
       "title": "The pink mohawk",
       "description": "Full punk-rock Snowy with a hot-pink mohawk.",
@@ -236,13 +236,13 @@
       "description": "Showing off the pink mohawk on the couch and asking for a scratch.",
       "chapter": "punk",
       "time": "May 28, 8:43 PM",
-      "poster": "images/video-03-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1N4pnyqG3WC3EN_Tz3cabQF-IH2EpTNFY=s2000#/images/video-03-poster.jpg",
       "w": 720,
       "h": 1280,
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-12.jpg",
+      "file": "https://lh3.googleusercontent.com/d/19BuBw70QVNwxTiSGi1i9R4Wd9VSD1VCe=s2000#/images/photo-12.jpg",
       "type": "photo",
       "title": "The look",
       "description": "Lying on the wood floor with that look. Is it treat time yet?",
@@ -259,7 +259,7 @@
       "description": "Licking a popsicle, one careful lick at a time.",
       "chapter": "foodie",
       "time": "Jun 6, 9:18 PM",
-      "poster": "images/video-04-1-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1Kwuuz8MztvkrIB7HyHWVHFZCPMvifnsg=s2000#/images/video-04-1-poster.jpg",
       "w": 720,
       "h": 1280,
       "location": "Home, San Diego, CA"
@@ -271,13 +271,13 @@
       "description": "Down to the stick, and still not giving up.",
       "chapter": "foodie",
       "time": "Jun 6, 9:18 PM",
-      "poster": "images/video-04-2-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/11xNygMKYYwIOKXJq-QI8sgEGSKh5eFtB=s2000#/images/video-04-2-poster.jpg",
       "w": 720,
       "h": 1280,
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-13.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1gJbdtJIZ-Lupa-yQUkIYw9XJJnXRRv4t=s2000#/images/photo-13.jpg",
       "type": "photo",
       "title": "Down the dirt road",
       "description": "Trotting ahead on the leash down a dusty trail.",
@@ -288,7 +288,7 @@
       "location": "San Diego, CA"
     },
     {
-      "file": "images/photo-14.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1cWnmNqqROzsOuX-ifPBCNu3smedzC4mK=s2000#/images/photo-14.jpg",
       "type": "photo",
       "title": "The evening trail",
       "description": "A small white dog on a long green path at dusk.",
@@ -299,7 +299,7 @@
       "location": "San Diego, CA"
     },
     {
-      "file": "images/photo-15.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1910mvGL23j-eyaRpY6iC9LBFvpJ4TCJC=s2000#/images/photo-15.jpg",
       "type": "photo",
       "title": "Up a tree",
       "description": "Standing in the fork of a big tree, looking down at the camera.",
@@ -310,7 +310,7 @@
       "location": "San Diego, CA"
     },
     {
-      "file": "images/photo-16.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1CUj7wkMuDVOIjCF0jCUlRYEx8snvxlR1=s2000#/images/photo-16.jpg",
       "type": "photo",
       "title": "At the park",
       "description": "Out on the big lawn at the park, at sunset.",
@@ -321,7 +321,7 @@
       "location": "San Diego, CA"
     },
     {
-      "file": "images/photo-17.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1vKiVqHkAxAw0xxUanZcbbwhGOIEm5spT=s2000#/images/photo-17.jpg",
       "type": "photo",
       "title": "Sofa sprawl",
       "description": "Stretched out on the black leather sofa, done for the day.",
@@ -332,7 +332,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-18.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1NHJbubeQ3cfHEbEduDNjNN43K3v1Txmx=s2000#/images/photo-18.jpg",
       "type": "photo",
       "title": "Lap nap",
       "description": "Fast asleep, chin on an arm.",
@@ -343,7 +343,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-19.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1NxPWC-E9MIVensrgyyBuz0iF4Uplspzz=s2000#/images/photo-19.jpg",
       "type": "photo",
       "title": "Sunbeam",
       "description": "Flat out on the wood floor in a patch of warm sun.",
@@ -354,7 +354,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-20.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1TI1zJTA6zXBErOtapohvyEgn3k810w5B=s2000#/images/photo-20.jpg",
       "type": "photo",
       "title": "Nap buddies",
       "description": "Snowy and me napping together on the patio couch.",
@@ -365,7 +365,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-21.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Y3k9cgSxoapbY13HJUeDSxNMykecVV0z=s2000#/images/photo-21.jpg",
       "type": "photo",
       "title": "Lazy morning",
       "description": "Curled up on the bed, not quite ready to get up.",
@@ -376,7 +376,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-22.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1E7cAQGBuzJEf7CqKgWQjHfcbPT3Pc8K9=s2000#/images/photo-22.jpg",
       "type": "photo",
       "title": "Night flop",
       "description": "Belly down on the carpet, legs out, goodnight.",
@@ -387,7 +387,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-23.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1BnZxkUmUy8Dx4AkRauRnWkB72Phb9_AC=s2000#/images/photo-23.jpg",
       "type": "photo",
       "title": "The portrait",
       "description": "Posing on the bed for a proper camera, a portrait by Vishnu.",
@@ -398,7 +398,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-24.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1YFzoKVdEwRCTCHwOexs2gODi8Z8qO6an=s2000#/images/photo-24.jpg",
       "type": "photo",
       "title": "Over the shoulder",
       "description": "A glance back from the sofa: yes, you may take my picture.",

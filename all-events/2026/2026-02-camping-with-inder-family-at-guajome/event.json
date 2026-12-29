@@ -23,9 +23,9 @@
     "uncle",
     "jani"
   ],
-  "cover": "images/photo-07.jpg",
+  "cover": "https://lh3.googleusercontent.com/d/1R8EvP0tBJfqn4OypYEIish5Ku34csVaY=s2000#/images/photo-07.jpg",
   "cover_focus": "50% 70%",
-  "hero": "images/photo-01.jpg",
+  "hero": "https://lh3.googleusercontent.com/d/11NyW8qZQEHGYj4OGNzmzLwrFlpZThvKK=s2000#/images/photo-01.jpg",
   "page": "index.html",
   "closing": "Same campfire, next time?",
   "chapters": [
@@ -50,7 +50,7 @@
   ],
   "media": [
     {
-      "file": "images/photo-01.jpg",
+      "file": "https://lh3.googleusercontent.com/d/11NyW8qZQEHGYj4OGNzmzLwrFlpZThvKK=s2000#/images/photo-01.jpg",
       "type": "photo",
       "title": "Sunset on the trail",
       "description": "A dirt path winding down into the park under an orange and lavender sky.",
@@ -64,7 +64,7 @@
       "type": "video",
       "title": "The kitchen crew",
       "description": "Two cheerful cooks at the picnic table, working by headlamp.",
-      "poster": "images/video-01-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1rt2YbxMEsOyjoiInxPc0UzC9VmLBOMvb=s2000#/images/video-01-poster.jpg",
       "chapter": "pasta",
       "time": "Feb 7, 6:29 PM",
       "w": 1080,
@@ -75,14 +75,14 @@
       "type": "video",
       "title": "What is in the pan",
       "description": "Red and yellow peppers and zucchini, stirred over the camp stove.",
-      "poster": "images/video-02-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1ZIKac4xxwKzS97fzwTWYFqxbzrz3pWvc=s2000#/images/video-02-poster.jpg",
       "chapter": "pasta",
       "time": "Feb 7, 6:29 PM",
       "w": 1080,
       "h": 1920
     },
     {
-      "file": "images/photo-02.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1n8TKLWUCJ2_LE6L5wWSqURBkFP9qQgoT=s2000#/images/photo-02.jpg",
       "type": "photo",
       "title": "Getting the fire going",
       "description": "Smoke drifting through the trees as the first coals catch.",
@@ -92,7 +92,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-03.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1NYopsBNvvoS9gOkmYpm-rHHj3zm3TkeR=s2000#/images/photo-03.jpg",
       "type": "photo",
       "title": "Camp at night",
       "description": "Lanterns on the table and everyone settling in around the fire ring.",
@@ -102,7 +102,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-04.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1nurY0pjxbwemEzVc-TWyCEWgqLIVwA1Q=s2000#/images/photo-04.jpg",
       "type": "photo",
       "title": "Pull up a chair",
       "description": "Plates in hand and sticks in the coals.",
@@ -112,7 +112,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-05.jpg",
+      "file": "https://lh3.googleusercontent.com/d/18jSRND9dhQN7KT7gc6SM4c1V7psZJgRk=s2000#/images/photo-05.jpg",
       "type": "photo",
       "title": "Now that is a fire",
       "description": "The flames leap up and light every face, Uncle's included.",
@@ -122,7 +122,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-06.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1oL0DOe1Dn3zkVWF3tji0lU4EhEP5vbqV=s2000#/images/photo-06.jpg",
       "type": "photo",
       "title": "Under the old tree",
       "description": "A campfire portrait beneath the branches.",
@@ -132,7 +132,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-07.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1R8EvP0tBJfqn4OypYEIish5Ku34csVaY=s2000#/images/photo-07.jpg",
       "type": "photo",
       "title": "The whole camp",
       "description": "The gang around the fire, Jani among them, with a warm drink for one.",

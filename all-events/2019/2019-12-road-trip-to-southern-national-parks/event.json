@@ -72,9 +72,9 @@
     "ocotillo",
     "new year's eve"
   ],
-  "cover": "images/photo-17.jpg",
+  "cover": "https://lh3.googleusercontent.com/d/16bt7ik8nVDjrzWOAJBT60pud_e0ESaLJ=s2000#/images/photo-17.jpg",
   "cover_focus": "50% 50%",
-  "hero": "images/photo-13.jpg",
+  "hero": "https://lh3.googleusercontent.com/d/1JDF79NzTxdMCXs6GqyK6mVItz9LJcrrV=s2000#/images/photo-13.jpg",
   "page": "index.html",
   "closing": "2,898.8 miles. Home, sweet home.",
   "chapters": [
@@ -339,7 +339,7 @@
       "description": "From the hand-drawn route map and packing night to Saguaro and on to Chiricahua.",
       "chapter": "film",
       "time": "Dec 21–31, 2019",
-      "poster": "images/video-34-1-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1Tn6Tk48mBLhiG68XvJKFqNmWkmH0u0Ej=s2000#/images/video-34-1-poster.jpg",
       "w": 848,
       "h": 480,
       "location": "San Diego, CA to Arizona, West Texas and New Mexico, and back"
@@ -351,13 +351,13 @@
       "description": "Picks up at Chiricahua and keeps rolling down the road.",
       "chapter": "film",
       "time": "Dec 21–31, 2019",
-      "poster": "images/video-34-2-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1Exw4AnWLQAVvuegPpx7SptGBcd158Gk4=s2000#/images/video-34-2-poster.jpg",
       "w": 848,
       "h": 480,
       "location": "San Diego, CA to Arizona, West Texas and New Mexico, and back"
     },
     {
-      "file": "images/photo-01.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1IbKw-sC4NRvCD5Vw_XMTjfU49zIq-rY3=s2000#/images/photo-01.jpg",
       "type": "photo",
       "title": "Packing the roof box",
       "description": "The night before: the roof box open on the garage floor, the cooler, the snacks, and Sharu, our helper.",
@@ -374,13 +374,13 @@
       "description": "Sharu helps fill the roof box and the bins for the road.",
       "chapter": "prep",
       "time": "Dec 21, 7:02 PM",
-      "poster": "images/video-01-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1rz1Z9jKGiyET4zsteUy19UQHBe6pE41p=s2000#/images/video-01-poster.jpg",
       "w": 720,
       "h": 1280,
       "location": "San Diego, CA"
     },
     {
-      "file": "images/photo-02.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1-7AuaLfwyTCYW1qlYtST0cKL-pLGZ9Jm=s2000#/images/photo-02.jpg",
       "type": "photo",
       "title": "Ready to roll",
       "description": "Me with the loaded car and the roof box, on an early stop in El Centro.",
@@ -391,7 +391,7 @@
       "location": "El Centro, CA"
     },
     {
-      "file": "images/photo-03.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1g-XsAH9eJYjSGxbca4OIQm68f3WjWgEV=s2000#/images/photo-03.jpg",
       "type": "photo",
       "title": "Halfway there",
       "description": "Shades on, at a stop in Gila Bend, Arizona.",
@@ -402,7 +402,7 @@
       "location": "Gila Bend, AZ"
     },
     {
-      "file": "images/photo-04.jpg",
+      "file": "https://lh3.googleusercontent.com/d/13i6QafGEU2ynE5oCoNtjLi-7zVSjteMU=s2000#/images/photo-04.jpg",
       "type": "photo",
       "title": "First sight",
       "description": "Hills covered in saguaros as we drove in.",
@@ -413,7 +413,7 @@
       "location": "Saguaro National Park (west), Tucson, AZ"
     },
     {
-      "file": "images/photo-05.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1rjhz0-jzAKoSpGy6oYSWF-IjYnLZaiyP=s2000#/images/photo-05.jpg",
       "type": "photo",
       "title": "Mom's Christmas Cookies",
       "description": "A stone near the visitor center with a Christmas cookie recipe carved into it.",
@@ -424,7 +424,7 @@
       "location": "Saguaro National Park (west), Tucson, AZ"
     },
     {
-      "file": "images/photo-06.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1bFYCZVHDQs979d5F2wTxFa0w_LjURcpF=s2000#/images/photo-06.jpg",
       "type": "photo",
       "title": "What to do with prickly pear",
       "description": "The visitor center slide show: how to make prickly pear juice.",
@@ -446,7 +446,7 @@
       "location": "Saguaro National Park (west), Tucson, AZ"
     },
     {
-      "file": "images/photo-08.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1IEErREWDL2le4ur1oeRvXt1o61s7MD-P=s2000#/images/photo-08.jpg",
       "type": "photo",
       "title": "Three tall ones",
       "description": "Three saguaros side by side.",
@@ -457,7 +457,7 @@
       "location": "Saguaro National Park (west), Tucson, AZ"
     },
     {
-      "file": "images/photo-09.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1FUlRxtp1xkF8iDTBjRPQ0JlkzboMswRT=s2000#/images/photo-09.jpg",
       "type": "photo",
       "title": "Arms up",
       "description": "Saguaros with their arms in the air.",
@@ -468,7 +468,7 @@
       "location": "Saguaro National Park (west), Tucson, AZ"
     },
     {
-      "file": "images/photo-10.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1T9lWCxkPBU4Q8bQtAfiIY8EXp-bsgWpZ=s2000#/images/photo-10.jpg",
       "type": "photo",
       "title": "Taller than the trees",
       "description": "One saguaro standing over the desert scrub.",
@@ -479,7 +479,7 @@
       "location": "Saguaro National Park (west), Tucson, AZ"
     },
     {
-      "file": "images/photo-11.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1EbViK7zAnMP0AgvTuxVPrPR4JflxT-Gw=s2000#/images/photo-11.jpg",
       "type": "photo",
       "title": "Me and the Tucson Mountains",
       "description": "Me in front of the hills, with saguaros all over them.",
@@ -490,7 +490,7 @@
       "location": "Saguaro National Park (west), Tucson, AZ"
     },
     {
-      "file": "images/photo-12.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ddJV9PsXt_Yv9SSzevM4y9yWProiNONA=s2000#/images/photo-12.jpg",
       "type": "photo",
       "title": "Evening on the trail",
       "description": "The sun behind the clouds, and saguaros along the path.",
@@ -501,7 +501,7 @@
       "location": "Saguaro National Park (west), Tucson, AZ"
     },
     {
-      "file": "images/photo-13.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1JDF79NzTxdMCXs6GqyK6mVItz9LJcrrV=s2000#/images/photo-13.jpg",
       "type": "photo",
       "title": "Vishnu and Sohan",
       "description": "The boys on the trail among the saguaros.",
@@ -512,7 +512,7 @@
       "location": "Saguaro National Park (west), Tucson, AZ"
     },
     {
-      "file": "images/photo-14.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1FqviTC7cRHJCRI2LKLtZFj-dKbgU5r7D=s2000#/images/photo-14.jpg",
       "type": "photo",
       "title": "Look how tall",
       "description": "Me beside a saguaro many times my height.",
@@ -523,7 +523,7 @@
       "location": "Saguaro National Park (west), Tucson, AZ"
     },
     {
-      "file": "images/photo-15.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1rPo_JWQ2RNMTqdyyfKuG5Cf1r_LzI6mp=s2000#/images/photo-15.jpg",
       "type": "photo",
       "title": "A forest of cactus",
       "description": "Saguaros on every slope as the light goes.",
@@ -534,7 +534,7 @@
       "location": "Saguaro National Park (west), Tucson, AZ"
     },
     {
-      "file": "images/photo-16.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1qzIWSgfn49Co26tpTnDh5EYjdmiBiNYZ=s2000#/images/photo-16.jpg",
       "type": "photo",
       "title": "The valley below",
       "description": "Saguaros all the way to the mountains.",
@@ -545,7 +545,7 @@
       "location": "Saguaro National Park (west), Tucson, AZ"
     },
     {
-      "file": "images/photo-17.jpg",
+      "file": "https://lh3.googleusercontent.com/d/16bt7ik8nVDjrzWOAJBT60pud_e0ESaLJ=s2000#/images/photo-17.jpg",
       "type": "photo",
       "title": "Our ride",
       "description": "The car and its sticker-covered roof box, parked among the saguaros.",
@@ -567,7 +567,7 @@
       "location": "Saguaro National Park (west), Tucson, AZ"
     },
     {
-      "file": "images/photo-19.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Hm3sXqbKnAydHzeKvRlom2XGeIMJ3iwv=s2000#/images/photo-19.jpg",
       "type": "photo",
       "title": "Last light",
       "description": "Saguaro silhouettes against the evening sky.",
@@ -578,7 +578,7 @@
       "location": "Saguaro National Park (west), Tucson, AZ"
     },
     {
-      "file": "images/photo-20.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1hbXOOXLZkuD_064UdLhVD4SyXXw9mSXR=s2000#/images/photo-20.jpg",
       "type": "photo",
       "title": "Looking up",
       "description": "Sohan and Vishnu looking up at a saguaro with tangled arms.",
@@ -589,7 +589,7 @@
       "location": "Saguaro National Park (west), Tucson, AZ"
     },
     {
-      "file": "images/photo-21.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1UokC9f0hHRroE-h0fzfwaIZprD9lb1iX=s2000#/images/photo-21.jpg",
       "type": "photo",
       "title": "In its arms",
       "description": "Standing inside a saguaro's curling arms.",
@@ -600,7 +600,7 @@
       "location": "Saguaro National Park (west), Tucson, AZ"
     },
     {
-      "file": "images/photo-23.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1HT5Dy1ugaX6joZxFZXMsaz0yiDFebKGQ=s2000#/images/photo-23.jpg",
       "type": "photo",
       "title": "Saguaro, east side",
       "description": "The boys out on the trail on the east side of Saguaro.",
@@ -611,7 +611,7 @@
       "location": "Saguaro National Park (east), Tucson, AZ"
     },
     {
-      "file": "images/photo-24.jpg",
+      "file": "https://lh3.googleusercontent.com/d/10taDTtEpmYcwwVc_hMWaJorf58-NUSGF=s2000#/images/photo-24.jpg",
       "type": "photo",
       "title": "Walking past a giant",
       "description": "The boys walk past a tall saguaro.",
@@ -622,7 +622,7 @@
       "location": "Saguaro National Park (east), Tucson, AZ"
     },
     {
-      "file": "images/photo-25.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1eDsZmPxTfRAyHMjzHgIKAIRXd72Er6Yc=s2000#/images/photo-25.jpg",
       "type": "photo",
       "title": "The three of us",
       "description": "The two boys and me under a many-armed saguaro.",
@@ -633,7 +633,7 @@
       "location": "Saguaro National Park (east), Tucson, AZ"
     },
     {
-      "file": "images/photo-26.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1rxJfhmselD2tfP6eo5-DEh6T9LhoZOsa=s2000#/images/photo-26.jpg",
       "type": "photo",
       "title": "Me on the trail",
       "description": "Me with my red backpack on, and saguaros behind me.",
@@ -644,7 +644,7 @@
       "location": "Saguaro National Park (east), Tucson, AZ"
     },
     {
-      "file": "images/photo-27.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1xU5_knuzDraTVSXgi7go27ds57MhZaZY=s2000#/images/photo-27.jpg",
       "type": "photo",
       "title": "Back on the road",
       "description": "Leaving Saguaro along the winding park road.",
@@ -655,7 +655,7 @@
       "location": "Saguaro National Park (east), Tucson, AZ"
     },
     {
-      "file": "images/photo-28.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1kKDqXxoSZeor5npg7WuinUZ46C3Ht97t=s2000#/images/photo-28.jpg",
       "type": "photo",
       "title": "This way to Chiricahua",
       "description": "The sign for Chiricahua National Monument, as it was called then.",
@@ -672,7 +672,7 @@
       "description": "Up the canyon road into Chiricahua, past cliffs of stacked rock.",
       "chapter": "tochiri",
       "time": "Dec 23, 4:44 PM",
-      "poster": "images/video-02-1-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1Fl5DeksXDxfSUNeYlUQRUi3koljB5Be_=s2000#/images/video-02-1-poster.jpg",
       "w": 1080,
       "h": 1920,
       "location": "Chiricahua National Park, AZ"
@@ -684,13 +684,13 @@
       "description": "Still climbing, through the oaks and pines.",
       "chapter": "tochiri",
       "time": "Dec 23, 4:45 PM",
-      "poster": "images/video-02-2-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/12gk2tYAxRBFf9Ff_swQAz4JInUoVeStt=s2000#/images/video-02-2-poster.jpg",
       "w": 1080,
       "h": 1920,
       "location": "Chiricahua National Park, AZ"
     },
     {
-      "file": "images/photo-29.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1vKsSsT8GIym8NeApOXzVqG72BpDR3b_v=s2000#/images/photo-29.jpg",
       "type": "photo",
       "title": "A wonderland of rocks",
       "description": "Thousands of rock spires below us.",
@@ -701,7 +701,7 @@
       "location": "Chiricahua National Park, AZ"
     },
     {
-      "file": "images/photo-30.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1nRldTw_an33ogIQTyPYVz4Pb6EPrGFHo=s2000#/images/photo-30.jpg",
       "type": "photo",
       "title": "Side by side",
       "description": "Two lichen-covered rock towers next to each other.",
@@ -712,7 +712,7 @@
       "location": "Chiricahua National Park, AZ"
     },
     {
-      "file": "images/photo-31.jpg",
+      "file": "https://lh3.googleusercontent.com/d/10_eXi757md138VNvWFvKxPuwkd5Mp6YY=s2000#/images/photo-31.jpg",
       "type": "photo",
       "title": "Through the gap",
       "description": "Standing in a narrow gap between two rocks.",
@@ -729,13 +729,13 @@
       "description": "A slow look around the overlook, with rock spires everywhere.",
       "chapter": "chiricahua",
       "time": "Dec 23, 5:06 PM",
-      "poster": "images/video-03-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1hbDE_MqlP6TBiEMiEh-90EBAQrXdJbki=s2000#/images/video-03-poster.jpg",
       "w": 1080,
       "h": 1920,
       "location": "Chiricahua National Park, AZ"
     },
     {
-      "file": "images/photo-32.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1_Sa7CFnvCYTz2RBgGdwgmDOaZvX6FnSo=s2000#/images/photo-32.jpg",
       "type": "photo",
       "title": "The boys at the top",
       "description": "Vishnu and Sohan at the overlook, with the spires behind them.",
@@ -746,7 +746,7 @@
       "location": "Chiricahua National Park, AZ"
     },
     {
-      "file": "images/photo-33.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1YShG5cKNoVWDSfhVWFRd31l2_jBE4FWe=s2000#/images/photo-33.jpg",
       "type": "photo",
       "title": "Balanced rocks",
       "description": "Stones stacked on stones, as if someone had placed them.",
@@ -757,7 +757,7 @@
       "location": "Chiricahua National Park, AZ"
     },
     {
-      "file": "images/photo-34.jpg",
+      "file": "https://lh3.googleusercontent.com/d/18xhPpP7lrXN4KL40P6gB6aHc2r7h378P=s2000#/images/photo-34.jpg",
       "type": "photo",
       "title": "Panorama",
       "description": "The whole valley of spires, from one end to the other.",
@@ -768,7 +768,7 @@
       "location": "Chiricahua National Park, AZ"
     },
     {
-      "file": "images/photo-35.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1F-cHi_5JonCBhPzj2huwOXxkezreERyz=s2000#/images/photo-35.jpg",
       "type": "photo",
       "title": "On the edge",
       "description": "Standing on a rock ledge above the spires.",
@@ -779,7 +779,7 @@
       "location": "Chiricahua National Park, AZ"
     },
     {
-      "file": "images/photo-36.jpg",
+      "file": "https://lh3.googleusercontent.com/d/15WCXGTNJ0FxFVT4-9WkJYwvMBQVh9zdj=s2000#/images/photo-36.jpg",
       "type": "photo",
       "title": "Spires to the horizon",
       "description": "Rock columns as far as we could see.",
@@ -790,7 +790,7 @@
       "location": "Chiricahua National Park, AZ"
     },
     {
-      "file": "images/photo-37.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1bxcFgxKyJqWJ9wHy0tPjTVl-0kOxI9Bm=s2000#/images/photo-37.jpg",
       "type": "photo",
       "title": "Two towers",
       "description": "Two rock towers against the evening sky.",
@@ -801,7 +801,7 @@
       "location": "Chiricahua National Park, AZ"
     },
     {
-      "file": "images/photo-38.jpg",
+      "file": "https://lh3.googleusercontent.com/d/12kCASqCBVAKSWpoEOhZ30wVyh1kzSh7a=s2000#/images/photo-38.jpg",
       "type": "photo",
       "title": "Spires and pines",
       "description": "Pines growing between the spires.",
@@ -812,7 +812,7 @@
       "location": "Chiricahua National Park, AZ"
     },
     {
-      "file": "images/photo-39.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1rcZuKVxVJLMEtYNZWak0CRmVe0UAjJC8=s2000#/images/photo-39.jpg",
       "type": "photo",
       "title": "Last look",
       "description": "The spires as the light turns blue.",
@@ -823,7 +823,7 @@
       "location": "Chiricahua National Park, AZ"
     },
     {
-      "file": "images/photo-40.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1igfPymXGOFMWbzfmikvhHu76vbw00pUL=s2000#/images/photo-40.jpg",
       "type": "photo",
       "title": "Heading down",
       "description": "Driving back down through the trees at dusk.",
@@ -840,13 +840,13 @@
       "description": "The road out, under a blue evening sky.",
       "chapter": "chiricahua",
       "time": "Dec 23, 5:39 PM",
-      "poster": "images/video-04-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1WFKYPmPJMIuruVhezFZ0xgthRq6WvxzV=s2000#/images/video-04-poster.jpg",
       "w": 1080,
       "h": 1920,
       "location": "Chiricahua National Park, AZ"
     },
     {
-      "file": "images/photo-41.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1zVGBj4FFIfjyFM4Rp8ONKrbcTdUSxdHP=s2000#/images/photo-41.jpg",
       "type": "photo",
       "title": "Can in hand",
       "description": "Me with a can of spray paint, ready to leave our mark on the mountain.",
@@ -863,7 +863,7 @@
       "description": "Our letters go on in blue, among everyone else's colors.",
       "chapter": "paint",
       "time": "Dec 24, 1:24 PM",
-      "poster": "images/video-05-1-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1ebKOkALhjd8n_U_-BIX5ZKVdLk2_MYHp=s2000#/images/video-05-1-poster.jpg",
       "w": 1080,
       "h": 1920,
       "location": "Near Sierra Blanca, TX"
@@ -875,7 +875,7 @@
       "description": "A look around the painted mountainside, rock by rock.",
       "chapter": "paint",
       "time": "Dec 24, 1:24 PM",
-      "poster": "images/video-05-2-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1ej5fQbu8ROl3SrKn56hO6uD2xB7JDY_-=s2000#/images/video-05-2-poster.jpg",
       "w": 1080,
       "h": 1920,
       "location": "Near Sierra Blanca, TX"
@@ -892,7 +892,7 @@
       "location": "Near Sierra Blanca, TX"
     },
     {
-      "file": "images/photo-43.jpg",
+      "file": "https://lh3.googleusercontent.com/d/17QPzBNqQA7Spz3bHMgdy4hr0cqD6Czfy=s2000#/images/photo-43.jpg",
       "type": "photo",
       "title": "Paint the Rock Mountain",
       "description": "Painted rocks and prickly pear all the way up the hill.",
@@ -903,7 +903,7 @@
       "location": "Near Sierra Blanca, TX"
     },
     {
-      "file": "images/photo-44.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1hFwJe7GXPR4fIm__zW0GVg3_2crlII1B=s2000#/images/photo-44.jpg",
       "type": "photo",
       "title": "Big sky country",
       "description": "The Texas plains under a wide gray sky.",
@@ -914,7 +914,7 @@
       "location": "West Texas, on the way to Big Bend"
     },
     {
-      "file": "images/photo-45.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1wC81IRa8Gv0FIlBDgrvubCCjIzZQLEbf=s2000#/images/photo-45.jpg",
       "type": "photo",
       "title": "The sky catches fire",
       "description": "Sunset over the Texas plain land: orange, pink and blue.",
@@ -925,7 +925,7 @@
       "location": "West Texas, on the way to Big Bend"
     },
     {
-      "file": "images/photo-46.jpg",
+      "file": "https://lh3.googleusercontent.com/d/12aLyg6ZVanF-KuK2fIa_1OjVlHc7aUmD=s2000#/images/photo-46.jpg",
       "type": "photo",
       "title": "Still burning",
       "description": "The same sky a few seconds later, over a pointed peak.",
@@ -936,7 +936,7 @@
       "location": "West Texas, on the way to Big Bend"
     },
     {
-      "file": "images/photo-47.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1avc_NT8NC6atuivuylmRl--_657-P_t9=s2000#/images/photo-47.jpg",
       "type": "photo",
       "title": "Pulled over",
       "description": "The car and the roof box on the roadside in the last light.",
@@ -947,7 +947,7 @@
       "location": "West Texas, on the way to Big Bend"
     },
     {
-      "file": "images/photo-48.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1r_fcuWXQlJQYdhxoLVVse9vtD-aJobgW=s2000#/images/photo-48.jpg",
       "type": "photo",
       "title": "Worth a stop",
       "description": "Standing by the road, taking it all in.",
@@ -958,7 +958,7 @@
       "location": "West Texas, on the way to Big Bend"
     },
     {
-      "file": "images/photo-49.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1lPD3HQEUIKiSc5MMldTqXm5K3IRjf0FM=s2000#/images/photo-49.jpg",
       "type": "photo",
       "title": "Watching it go",
       "description": "Watching the sun go down behind the hills.",
@@ -969,7 +969,7 @@
       "location": "West Texas, on the way to Big Bend"
     },
     {
-      "file": "images/photo-50.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1OI04cFMvBytWPzapI3X_UARcJocYea2E=s2000#/images/photo-50.jpg",
       "type": "photo",
       "title": "Silhouette",
       "description": "A silhouette against the orange sky.",
@@ -980,7 +980,7 @@
       "location": "West Texas, on the way to Big Bend"
     },
     {
-      "file": "images/photo-51.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1krBaasiDnxan7Y-bc9SI1chd6_87RTOP=s2000#/images/photo-51.jpg",
       "type": "photo",
       "title": "Skipping into the sunset",
       "description": "A big throw out into the desert.",
@@ -997,7 +997,7 @@
       "description": "Throwing a stone toward the sunset.",
       "chapter": "plains",
       "time": "Dec 24, 6:13 PM",
-      "poster": "images/video-06-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1zjqu4flrnJophDOj6gvfDgabQkD9dDYZ=s2000#/images/video-06-poster.jpg",
       "w": 1920,
       "h": 1080,
       "location": "West Texas, on the way to Big Bend"
@@ -1009,7 +1009,7 @@
       "description": "A slow pan across the sunset over the plain.",
       "chapter": "plains",
       "time": "Dec 24, 6:14 PM",
-      "poster": "images/video-07-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1I2upcMCrD7Heq2XDHHIPENzq5vdok5EU=s2000#/images/video-07-poster.jpg",
       "w": 1920,
       "h": 1080,
       "location": "West Texas, on the way to Big Bend"
@@ -1021,13 +1021,13 @@
       "description": "The camp table by lantern light.",
       "chapter": "aframe",
       "time": "Dec 24, 7:44 PM",
-      "poster": "images/video-08-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1wsHicN65o403tJP0rcVxjWClCGpfe_HS=s2000#/images/video-08-poster.jpg",
       "w": 1080,
       "h": 1920,
       "location": "A-frame campsite near Big Bend, TX"
     },
     {
-      "file": "images/photo-52.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1RzXwyo0oTPgf_eg79s3w-b8iutD_lyWX=s2000#/images/photo-52.jpg",
       "type": "photo",
       "title": "Home for the night",
       "description": "Our A-frame cabin, lit up from inside.",
@@ -1038,7 +1038,7 @@
       "location": "A-frame campsite near Big Bend, TX"
     },
     {
-      "file": "images/photo-53.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1YgCW2KypqCT9MtK1fnjm1TmArgKzrbLR=s2000#/images/photo-53.jpg",
       "type": "photo",
       "title": "Around the fire ring",
       "description": "Chairs around the fire ring, in the flashlight beam.",
@@ -1049,7 +1049,7 @@
       "location": "A-frame campsite near Big Bend, TX"
     },
     {
-      "file": "images/photo-54.jpg",
+      "file": "https://lh3.googleusercontent.com/d/15UgjchxMC-XvpkUOmVcFx40JVejDfZHq=s2000#/images/photo-54.jpg",
       "type": "photo",
       "title": "Inside the A-frame",
       "description": "Sleeping bags out, and the boys settling in for the night.",
@@ -1060,7 +1060,7 @@
       "location": "A-frame campsite near Big Bend, TX"
     },
     {
-      "file": "images/photo-55.jpg",
+      "file": "https://lh3.googleusercontent.com/d/13ibb9cL3fXgeKs6aa2xOJriYmlG419Lt=s2000#/images/photo-55.jpg",
       "type": "photo",
       "title": "Morning at the A-frame",
       "description": "Our cabin in the first light.",
@@ -1071,7 +1071,7 @@
       "location": "A-frame campsite near Big Bend, TX"
     },
     {
-      "file": "images/photo-56.jpg",
+      "file": "https://lh3.googleusercontent.com/d/18u0N2ofSP4fv7jsCy7ddyqkUwjEqtLid=s2000#/images/photo-56.jpg",
       "type": "photo",
       "title": "Sunrise",
       "description": "The sun comes up between the hills, beside the picnic table.",
@@ -1082,7 +1082,7 @@
       "location": "A-frame campsite near Big Bend, TX"
     },
     {
-      "file": "images/photo-57.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1cCPS_UcaMzLgy012olnBsP3rVNiE6UZ0=s2000#/images/photo-57.jpg",
       "type": "photo",
       "title": "Camp in the desert",
       "description": "The A-frame and the car, with the mountains behind.",
@@ -1093,7 +1093,7 @@
       "location": "A-frame campsite near Big Bend, TX"
     },
     {
-      "file": "images/photo-58.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1rCaOlokSt9wDNDvM0JMFpA9mg78cWRxL=s2000#/images/photo-58.jpg",
       "type": "photo",
       "title": "Texas cold",
       "description": "Bundled up in a jacket and hat against the morning cold.",
@@ -1104,7 +1104,7 @@
       "location": "A-frame campsite near Big Bend, TX"
     },
     {
-      "file": "images/photo-59.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1nxE_B5LZB_DH4U_QWZkcQX_IfKw2ntdD=s2000#/images/photo-59.jpg",
       "type": "photo",
       "title": "Long shadows",
       "description": "Standing in the open desert in the low sun.",
@@ -1115,7 +1115,7 @@
       "location": "A-frame campsite near Big Bend, TX"
     },
     {
-      "file": "images/photo-60.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Ce2J9jt6w9yEBEhfISA8BNgbD4JspsO0=s2000#/images/photo-60.jpg",
       "type": "photo",
       "title": "Warming up",
       "description": "Wrapped up in the doorway of the A-frame.",
@@ -1126,7 +1126,7 @@
       "location": "A-frame campsite near Big Bend, TX"
     },
     {
-      "file": "images/photo-61.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1zHNSyLoSzSD8EeSxX2W-nP0iLiBaiPWr=s2000#/images/photo-61.jpg",
       "type": "photo",
       "title": "Out front",
       "description": "In front of the A-frame, the sun just up.",
@@ -1137,7 +1137,7 @@
       "location": "A-frame campsite near Big Bend, TX"
     },
     {
-      "file": "images/photo-62.jpg",
+      "file": "https://lh3.googleusercontent.com/d/11Xz0iKMTgyTxDfMZ4NXXksZKJiMm78SY=s2000#/images/photo-62.jpg",
       "type": "photo",
       "title": "The view from camp",
       "description": "The desert and the mountains, all the way around.",
@@ -1148,7 +1148,7 @@
       "location": "A-frame campsite near Big Bend, TX"
     },
     {
-      "file": "images/photo-63.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1BRyqahBqSo5ZjIQqAlkPQcAWMJOub2LO=s2000#/images/photo-63.jpg",
       "type": "photo",
       "title": "Packing up",
       "description": "The A-frame, with the sleeping bags still inside.",
@@ -1159,7 +1159,7 @@
       "location": "A-frame campsite near Big Bend, TX"
     },
     {
-      "file": "images/photo-64.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1B2J4B6LUMeBztV2Ps9_XH_aiZAiGsFg8=s2000#/images/photo-64.jpg",
       "type": "photo",
       "title": "Sleeping bags",
       "description": "Our sleeping bags and gear, inside the cabin.",
@@ -1170,7 +1170,7 @@
       "location": "A-frame campsite near Big Bend, TX"
     },
     {
-      "file": "images/photo-65.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1c0MGFIq8d7pVZ_3Ch36AUx0iw0F4HwEO=s2000#/images/photo-65.jpg",
       "type": "photo",
       "title": "A decent breakfast",
       "description": "Croissants and coffee on the camp stove, out at the picnic table.",
@@ -1192,7 +1192,7 @@
       "location": "A-frame campsite near Big Bend, TX"
     },
     {
-      "file": "images/photo-67.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1CWST5Qe0xicZhs0SU5_OMBFU79p0L0ei=s2000#/images/photo-67.jpg",
       "type": "photo",
       "title": "The three of us",
       "description": "The boys and me in front of the A-frame before we left.",
@@ -1203,7 +1203,7 @@
       "location": "A-frame campsite near Big Bend, TX"
     },
     {
-      "file": "images/photo-68.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1vl_mbvJMhuFo9N6ml4stUolIxvSGoKyX=s2000#/images/photo-68.jpg",
       "type": "photo",
       "title": "One more pose",
       "description": "Striking a pose in the morning sun.",
@@ -1214,7 +1214,7 @@
       "location": "A-frame campsite near Big Bend, TX"
     },
     {
-      "file": "images/photo-69.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1hXYH-OZ8qww5lXiz1mctMlX4ONkNUfBw=s2000#/images/photo-69.jpg",
       "type": "photo",
       "title": "Willie's bus",
       "description": "An old bus with a giant portrait of Willie Nelson painted on its side.",
@@ -1225,7 +1225,7 @@
       "location": "A-frame campsite near Big Bend, TX"
     },
     {
-      "file": "images/photo-70.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1UTQdJMdNvUNJuoWmQFbFP4jd8NFpfrIy=s2000#/images/photo-70.jpg",
       "type": "photo",
       "title": "Me and Willie",
       "description": "Me with the portrait of Willie Nelson.",
@@ -1247,7 +1247,7 @@
       "location": "A-frame campsite near Big Bend, TX"
     },
     {
-      "file": "images/photo-72.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1i31Ui6l58rA-EqksMV1TqNZ2Roo_5Lvo=s2000#/images/photo-72.jpg",
       "type": "photo",
       "title": "His two dogs",
       "description": "The fan's dogs came over to say hello.",
@@ -1258,7 +1258,7 @@
       "location": "A-frame campsite near Big Bend, TX"
     },
     {
-      "file": "images/photo-73.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1CgxlZuq01jAQ_dDpti2Uq8U0RflI_oQ-=s2000#/images/photo-73.jpg",
       "type": "photo",
       "title": "Welcome to Big Bend",
       "description": "The big mural at the visitor center: a sunset over the Rio Grande.",
@@ -1269,7 +1269,7 @@
       "location": "Panther Junction, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-74.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1PYnTL1VyER6YA_7HMjhNsnfxiRN5CcyO=s2000#/images/photo-74.jpg",
       "type": "photo",
       "title": "Up into the Chisos",
       "description": "A giant block of rock above the Chisos Basin.",
@@ -1280,7 +1280,7 @@
       "location": "Chisos Basin, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-75.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1gcOz3Tu4KV5jY1VVPgT4qTJDsp0_Frks=s2000#/images/photo-75.jpg",
       "type": "photo",
       "title": "Vishnu and me",
       "description": "A selfie in the Chisos Basin, with the peaks behind us.",
@@ -1291,7 +1291,7 @@
       "location": "Chisos Basin, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-76.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1pAVyczT1azDEOEsHTlreZ3oZzt5tHu0n=s2000#/images/photo-76.jpg",
       "type": "photo",
       "title": "The Chisos Basin",
       "description": "Green and gold grass, all the way to the mountains.",
@@ -1302,7 +1302,7 @@
       "location": "Chisos Basin, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-77.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1e5QY9SryUgofCbXeF8PnHZvxkuMqNEX-=s2000#/images/photo-77.jpg",
       "type": "photo",
       "title": "Ready to hike",
       "description": "Me, backpack on, in the middle of the Basin.",
@@ -1313,7 +1313,7 @@
       "location": "Chisos Basin, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-78.jpg",
+      "file": "https://lh3.googleusercontent.com/d/17e3LmnBooNDqsW4bh1fXgerxCB_cSEkt=s2000#/images/photo-78.jpg",
       "type": "photo",
       "title": "Sohan and me",
       "description": "Sohan and me, with the gap of the Window behind us.",
@@ -1324,7 +1324,7 @@
       "location": "Chisos Basin, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-79.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Qw3WQFmyYAL8altDXuJlqTNhSQIAdzkK=s2000#/images/photo-79.jpg",
       "type": "photo",
       "title": "The Window",
       "description": "The famous V in the mountains. That's where the trail goes.",
@@ -1335,7 +1335,7 @@
       "location": "Chisos Basin, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-80.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1PCUaw13nE_bQwT699Rf3w7f2DJTflCer=s2000#/images/photo-80.jpg",
       "type": "photo",
       "title": "Window Trail",
       "description": "The sign at the trailhead.",
@@ -1346,7 +1346,7 @@
       "location": "Window Trail, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-81.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1c_bhb8MpVUfP8n2dQOiko-Y6axTgUbE3=s2000#/images/photo-81.jpg",
       "type": "photo",
       "title": "Off we go",
       "description": "Me at the start of the trail.",
@@ -1357,7 +1357,7 @@
       "location": "Window Trail, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-82.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1D_JMgMxYBtZ6WpCQwKOmbdtxDBjyXo53=s2000#/images/photo-82.jpg",
       "type": "photo",
       "title": "Vishnu at the start",
       "description": "Vishnu in his hoodie and sunglasses.",
@@ -1368,7 +1368,7 @@
       "location": "Window Trail, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-83.jpg",
+      "file": "https://lh3.googleusercontent.com/d/10sip4XE-alMbzHEiRHiP4QK8xKbS8IAN=s2000#/images/photo-83.jpg",
       "type": "photo",
       "title": "Sohan at the start",
       "description": "Sohan, ready to go.",
@@ -1379,7 +1379,7 @@
       "location": "Window Trail, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-84.jpg",
+      "file": "https://lh3.googleusercontent.com/d/17a6b_Hp1OiYWaZ3naGDp6AkpcbTCs2aQ=s2000#/images/photo-84.jpg",
       "type": "photo",
       "title": "A bench in the shade",
       "description": "Sohan, Vishnu and me take a break under the trees.",
@@ -1390,7 +1390,7 @@
       "location": "Window Trail, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-85.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1WJKki_K8cr7nTYhbwUlxYxlFiQXv6h18=s2000#/images/photo-85.jpg",
       "type": "photo",
       "title": "Down the canyon",
       "description": "Me on the trail, between the canyon walls.",
@@ -1401,7 +1401,7 @@
       "location": "Window Trail, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-86.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1mWS9Mhaix8Q-jtb1qsMkTxBOLg3rLESC=s2000#/images/photo-86.jpg",
       "type": "photo",
       "title": "The boys up ahead",
       "description": "Sohan and Vishnu on the trail.",
@@ -1412,7 +1412,7 @@
       "location": "Window Trail, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-87.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1rU3La0NGVFshCI3VXOJ1hZeOF5H1Zn92=s2000#/images/photo-87.jpg",
       "type": "photo",
       "title": "Chakri break",
       "description": "Snack time on the trail: a bag of chakri (murukku).",
@@ -1423,7 +1423,7 @@
       "location": "Window Trail, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-88.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1BaUFuoU4JchJM_Pdn7w_kt08ANxxbkf9=s2000#/images/photo-88.jpg",
       "type": "photo",
       "title": "Chakri for everyone",
       "description": "Me with the chakri, and the boys right behind.",
@@ -1434,7 +1434,7 @@
       "location": "Window Trail, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-89.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1zmPSv_wfMjcCaU2JHw-0YlDIKFQjaLn4=s2000#/images/photo-89.jpg",
       "type": "photo",
       "title": "A seat on the rocks",
       "description": "Me, taking a rest in the canyon.",
@@ -1445,7 +1445,7 @@
       "location": "Window Trail, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-90.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1s8RTZP4aU7yi0JVXc0MoRqA9xKe5XfpO=s2000#/images/photo-90.jpg",
       "type": "photo",
       "title": "The boys catch up",
       "description": "Sohan and Vishnu coming down the trail behind me.",
@@ -1456,7 +1456,7 @@
       "location": "Window Trail, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-91.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1q9uuKRKOBZA2_gLHhfMEg_O3eWwS0AtV=s2000#/images/photo-91.jpg",
       "type": "photo",
       "title": "Water in the canyon",
       "description": "A little creek, and stone steps cut into the rock.",
@@ -1478,7 +1478,7 @@
       "location": "Window Trail, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-93.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1JNOz3jgMVR3P7bkW2L_d3XXyZ1SRo3Pc=s2000#/images/photo-93.jpg",
       "type": "photo",
       "title": "The three of us",
       "description": "Sohan, Vishnu and me on the rocks near the Window.",
@@ -1511,7 +1511,7 @@
       "location": "Window Trail, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-96.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1FsGB3attCdguYr-aTzvU2Yt3gy10IOhH=s2000#/images/photo-96.jpg",
       "type": "photo",
       "title": "Almost there",
       "description": "Big boulders, and a slice of sky ahead.",
@@ -1522,7 +1522,7 @@
       "location": "Window Trail, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-97.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1jFCusMqbj8nHQGeuIG3zqiBnC3EGrJvl=s2000#/images/photo-97.jpg",
       "type": "photo",
       "title": "At the Window",
       "description": "Me on the left, Sohan and Vishnu on the right, at the narrow gap where the water pours off.",
@@ -1533,7 +1533,7 @@
       "location": "Window Trail, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-98.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1FAB5UifHJKh6vMN7nO0znSZ1tJ-l-CZJ=s2000#/images/photo-98.jpg",
       "type": "photo",
       "title": "Standing at the edge",
       "description": "Just past us, a long drop and the whole desert.",
@@ -1544,7 +1544,7 @@
       "location": "Window Trail, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-99.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1jl-gkV3GSp-g_LSB8chhx08ld9r6PhOb=s2000#/images/photo-99.jpg",
       "type": "photo",
       "title": "A pose at the pour-off",
       "description": "Feet on the slickrock, walls on both sides.",
@@ -1555,7 +1555,7 @@
       "location": "Window Trail, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-100.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1CQFwy0dSohcohWeCOj-TI8KIH96_8nK_=s2000#/images/photo-100.jpg",
       "type": "photo",
       "title": "All three at the Window",
       "description": "The three of us, at the end of the trail.",
@@ -1566,7 +1566,7 @@
       "location": "Window Trail, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-101.jpg",
+      "file": "https://lh3.googleusercontent.com/d/13ANijAz-5AxnMq9tOAcH3-PS5JDm2-8P=s2000#/images/photo-101.jpg",
       "type": "photo",
       "title": "Worth every step",
       "description": "A happy selfie on the way back up.",
@@ -1588,7 +1588,7 @@
       "location": "Window Trail, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-103.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1xKnimZyjYzVdgOg2X10Wa1mNDT5dG9JD=s2000#/images/photo-103.jpg",
       "type": "photo",
       "title": "The Window from the Basin",
       "description": "Late afternoon light through the gap.",
@@ -1599,7 +1599,7 @@
       "location": "Chisos Basin, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-104.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1D-deKDfXhsM1w9fHUd6p6j0TIQCBw2wD=s2000#/images/photo-104.jpg",
       "type": "photo",
       "title": "One last look",
       "description": "The sky turns gold behind the Window.",
@@ -1610,7 +1610,7 @@
       "location": "Chisos Basin, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-105.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Leto4l8Sm906j9Vo7poJBhYNLHETPtJH=s2000#/images/photo-105.jpg",
       "type": "photo",
       "title": "Wait, is that Victor?",
       "description": "In the Chisos Basin parking lot, Vishnu ran into his buddy Victor. Nobody planned this.",
@@ -1621,7 +1621,7 @@
       "location": "Chisos Basin, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-106.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1M5VlKj_IfzjSKCIr-T7rQqv8ja_gz3EW=s2000#/images/photo-106.jpg",
       "type": "photo",
       "title": "Vishnu and Victor",
       "description": "Vishnu and his buddy Victor: an unexpected encounter, all the way out in Big Bend.",
@@ -1632,7 +1632,7 @@
       "location": "Chisos Basin, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-107.jpg",
+      "file": "https://lh3.googleusercontent.com/d/142YmjerzK86KQgwjTU3xww_UEKFiNJcn=s2000#/images/photo-107.jpg",
       "type": "photo",
       "title": "Sunset on the way south",
       "description": "We pulled over on the drive to the southern part of the park.",
@@ -1643,7 +1643,7 @@
       "location": "On the road to Rio Grande Village, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-108.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1IF285FznGFyMiV6V4Fgl0CnPhvWBPXf9=s2000#/images/photo-108.jpg",
       "type": "photo",
       "title": "Beanie on",
       "description": "A cold evening, and a big smile.",
@@ -1654,7 +1654,7 @@
       "location": "On the road to Rio Grande Village, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-109.jpg",
+      "file": "https://lh3.googleusercontent.com/d/17tvqvMXO0hHSFlOutsUfmPt-FncPNmJ_=s2000#/images/photo-109.jpg",
       "type": "photo",
       "title": "Camp kitchen",
       "description": "Dinner on the camp stove by lantern light.",
@@ -1665,7 +1665,7 @@
       "location": "Rio Grande Village, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-110.jpg",
+      "file": "https://lh3.googleusercontent.com/d/13sidUSZFVx0JprSIiiYhmEkBzr082uRu=s2000#/images/photo-110.jpg",
       "type": "photo",
       "title": "Dinner is served",
       "description": "Headlamps, the lantern and a hot dinner at the campsite.",
@@ -1676,7 +1676,7 @@
       "location": "Rio Grande Village, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-111.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1tRGh5O8vp-6qXvzes28JR0ewrcF6VWjX=s2000#/images/photo-111.jpg",
       "type": "photo",
       "title": "Rio Grande Village Nature Trail",
       "description": "A night walk: 0.75 miles round trip, over the beaver ponds and up a small hill.",
@@ -1687,7 +1687,7 @@
       "location": "Rio Grande Village, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-112.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1UPZLRo_d5VHmo672gggkfN1xgQY5C9Fj=s2000#/images/photo-112.jpg",
       "type": "photo",
       "title": "Walking in the dark",
       "description": "Two of us on the nature trail by flashlight.",
@@ -1698,7 +1698,7 @@
       "location": "Rio Grande Village, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-113.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ltjWKE-II-_zZ-ipSXXpFbKnvaPQ14Id=s2000#/images/photo-113.jpg",
       "type": "photo",
       "title": "Up before the sun",
       "description": "Up early, and the sky was already on fire.",
@@ -1709,7 +1709,7 @@
       "location": "Hot Springs, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-114.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1qDS2OJQfTSkKSPpkNKcKtvNpVTtyUPQ7=s2000#/images/photo-114.jpg",
       "type": "photo",
       "title": "Sunrise on the Rio Grande",
       "description": "A beautiful sunrise sky over the river, with Mexico on the other side.",
@@ -1720,7 +1720,7 @@
       "location": "Hot Springs, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-115.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1eTmwlbCgIjEMMdb9tkp42H9xX6er66Pz=s2000#/images/photo-115.jpg",
       "type": "photo",
       "title": "Orange and violet",
       "description": "The colors changed every minute.",
@@ -1731,7 +1731,7 @@
       "location": "Hot Springs, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-116.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1C8_mgP28g4FOhL6cDDb_jPZOldhDxeM_=s2000#/images/photo-116.jpg",
       "type": "photo",
       "title": "The hot spring",
       "description": "An early morning soak in the old stone tub, right next to the Rio Grande.",
@@ -1742,7 +1742,7 @@
       "location": "Hot Springs, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-117.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1hUqlQzuLbjZpE5T3wlDTPaEEItmcKGWG=s2000#/images/photo-117.jpg",
       "type": "photo",
       "title": "Along the river",
       "description": "A walk along the river under the limestone cliffs.",
@@ -1753,7 +1753,7 @@
       "location": "Hot Springs, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-118.jpg",
+      "file": "https://lh3.googleusercontent.com/d/10dcQR6GR2RYvjb3lWqWQqo8zphIa01pQ=s2000#/images/photo-118.jpg",
       "type": "photo",
       "title": "Layers of rock",
       "description": "Stripes of limestone, a dry wash and nobody else around.",
@@ -1764,7 +1764,7 @@
       "location": "Hot Springs, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-119.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1P1B-eFahT0ZWm6GRMMPiQ1pengRimcCI=s2000#/images/photo-119.jpg",
       "type": "photo",
       "title": "Rock hopping",
       "description": "Exploring the ledges by the water.",
@@ -1775,7 +1775,7 @@
       "location": "Hot Springs, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-120.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1pKEhqL_lsNtJRyxpxmbDXEjUEBNRdT3I=s2000#/images/photo-120.jpg",
       "type": "photo",
       "title": "Where the creek meets the river",
       "description": "A quiet bend in the canyon.",
@@ -1786,7 +1786,7 @@
       "location": "Hot Springs, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-121.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1eNHX8zgPRM5wYlaYCxBGiAyJHSEPoaxP=s2000#/images/photo-121.jpg",
       "type": "photo",
       "title": "Planning the day",
       "description": "The Rio Grande Village area map: hot springs done, what next?",
@@ -1797,7 +1797,7 @@
       "location": "Rio Grande Village, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-122.jpg",
+      "file": "https://lh3.googleusercontent.com/d/19Jg5krRGArdTYUXFbVZ5Bmtvox9zTieE=s2000#/images/photo-122.jpg",
       "type": "photo",
       "title": "Our tent",
       "description": "Home for the night by the Rio Grande.",
@@ -1814,7 +1814,7 @@
       "description": "On the way to the Grapevine Hills, a coyote walked right up the road.",
       "chapter": "balanced",
       "time": "Dec 26, 12:43 PM",
-      "poster": "images/video-09-1-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1Bu3XI2vEwKAtPEbTLPZCoNGTehbv3Ct-=s2000#/images/video-09-1-poster.jpg",
       "w": 1920,
       "h": 1080,
       "location": "Grapevine Hills Road, Big Bend National Park, TX"
@@ -1826,7 +1826,7 @@
       "description": "It stopped and looked right at us.",
       "chapter": "balanced",
       "time": "Dec 26, 12:43 PM",
-      "poster": "images/video-09-2-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1WBluML00eKo3Au6IStmSxAUaxLXvBVwn=s2000#/images/video-09-2-poster.jpg",
       "w": 1920,
       "h": 1080,
       "location": "Grapevine Hills Road, Big Bend National Park, TX"
@@ -1844,7 +1844,7 @@
       "location": "Grapevine Hills Road, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-123.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1YdJmFBV-IkkQf-MTmlVo0isDDMYIEdfT=s2000#/images/photo-123.jpg",
       "type": "photo",
       "title": "Balanced Rock",
       "description": "A giant boulder wedged between two others. Nobody knows how it stays up.",
@@ -1855,7 +1855,7 @@
       "location": "Balanced Rock, Grapevine Hills, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-124.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1mAiaeJlkW8jM3hZMslYxD_zEiD4yNtaG=s2000#/images/photo-124.jpg",
       "type": "photo",
       "title": "Vishnu under the rock",
       "description": "Vishnu takes a seat right under Balanced Rock.",
@@ -1866,7 +1866,7 @@
       "location": "Balanced Rock, Grapevine Hills, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-125.jpg",
+      "file": "https://lh3.googleusercontent.com/d/16K_2HPQ1Neg3LO3exFru9XAlImpoYYoN=s2000#/images/photo-125.jpg",
       "type": "photo",
       "title": "The window under the boulder",
       "description": "Sky through the gap, and the desert beyond.",
@@ -1877,7 +1877,7 @@
       "location": "Balanced Rock, Grapevine Hills, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-126.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1d8VaanvxFtfJr6M0CCpW5upoDeXpssSc=s2000#/images/photo-126.jpg",
       "type": "photo",
       "title": "A frame of rock",
       "description": "A hole in the boulders, like a window.",
@@ -1888,7 +1888,7 @@
       "location": "Balanced Rock, Grapevine Hills, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-127.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Ns_W1J8wWpYGRUJvWtQXRwzj48zJvdT2=s2000#/images/photo-127.jpg",
       "type": "photo",
       "title": "Stacked boulders",
       "description": "The Grapevine Hills are piles of round rocks, as far as you can see.",
@@ -1905,13 +1905,13 @@
       "description": "Down the gravel road through the desert.",
       "chapter": "balanced",
       "time": "Dec 26, 1:11 PM",
-      "poster": "images/video-10-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/14lwWAkIjjdq6ts2lxuOLsgcCg1AxNdZM=s2000#/images/video-10-poster.jpg",
       "w": 1920,
       "h": 1080,
       "location": "Grapevine Hills Road, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-128.jpg",
+      "file": "https://lh3.googleusercontent.com/d/13U51OHfzs0T1UFeSEvOKFOZssAglGXdS=s2000#/images/photo-128.jpg",
       "type": "photo",
       "title": "Vishnu and Sohan",
       "description": "Walking back out of the Grapevine Hills.",
@@ -1922,7 +1922,7 @@
       "location": "Balanced Rock, Grapevine Hills, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-129.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Hwkj372Kl7kSrqR0SfLs2OOqUbGFjGNf=s2000#/images/photo-129.jpg",
       "type": "photo",
       "title": "A sea of boulders",
       "description": "Golden rocks everywhere.",
@@ -1933,7 +1933,7 @@
       "location": "Balanced Rock, Grapevine Hills, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-130.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1csVtUqECm9zhzcyg8W0w9GWR0-Wh2oDk=s2000#/images/photo-130.jpg",
       "type": "photo",
       "title": "Wide open",
       "description": "Boulders, mountains and a big sky.",
@@ -1944,7 +1944,7 @@
       "location": "Balanced Rock, Grapevine Hills, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-131.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ntOLU3gZTKBVGyBy-eV-274zJmJdbloE=s2000#/images/photo-131.jpg",
       "type": "photo",
       "title": "One more look",
       "description": "Balanced Rock from below.",
@@ -1955,7 +1955,7 @@
       "location": "Balanced Rock, Grapevine Hills, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-132.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1fZxNX1K0viC1Ynq9B9O02i2DKyTbMCTd=s2000#/images/photo-132.jpg",
       "type": "photo",
       "title": "The road west",
       "description": "Driving toward the cliffs of Santa Elena Canyon.",
@@ -1977,7 +1977,7 @@
       "location": "Santa Elena Canyon, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-134.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1WGPhJrW7Styp_ynQPVn2tNpcXP00CZvp=s2000#/images/photo-134.jpg",
       "type": "photo",
       "title": "The mouth of the canyon",
       "description": "Two huge walls: Texas on one side, Mexico on the other.",
@@ -1988,7 +1988,7 @@
       "location": "Santa Elena Canyon, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-135.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1DCY3bcx0xhv1mnUciBO41362KRLRDwoR=s2000#/images/photo-135.jpg",
       "type": "photo",
       "title": "On the riverbank",
       "description": "A wide sandbar on the way in.",
@@ -1999,7 +1999,7 @@
       "location": "Santa Elena Canyon, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-136.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1w0uqABiE-hqeRoAbMGyMp-vPegFGXH_t=s2000#/images/photo-136.jpg",
       "type": "photo",
       "title": "Inside Santa Elena",
       "description": "Cliffs straight up from the Rio Grande.",
@@ -2010,7 +2010,7 @@
       "location": "Santa Elena Canyon, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-137.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ixlU76Fl3eOo26DhHMnxDajpmDJc_6zw=s2000#/images/photo-137.jpg",
       "type": "photo",
       "title": "Straight up",
       "description": "The canyon walls, 1,500 feet high.",
@@ -2038,13 +2038,13 @@
       "description": "The Rio Grande, flat and quiet, between the canyon walls.",
       "chapter": "santaelena",
       "time": "Dec 26, 5:45 PM",
-      "poster": "images/video-11-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1o5aheP0Qawk67H6ROth0YaOCJl5HFFhI=s2000#/images/video-11-poster.jpg",
       "w": 720,
       "h": 1280,
       "location": "Santa Elena Canyon, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-139.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1tvjtQd9No8FSBGhRMV-dmYVMK08-07yQ=s2000#/images/photo-139.jpg",
       "type": "photo",
       "title": "The river goes on",
       "description": "The Rio Grande heads out of the canyon as the sky turns pink.",
@@ -2055,7 +2055,7 @@
       "location": "Santa Elena Canyon, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-140.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1iw9TAga4IBE2hoCRhlrhElV-P8i5USws=s2000#/images/photo-140.jpg",
       "type": "photo",
       "title": "Evening panorama",
       "description": "The whole view from the canyon mouth.",
@@ -2066,7 +2066,7 @@
       "location": "Santa Elena Canyon, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-141.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1jDNzY-KrLXtjQzDkyxI_f8_ZvsW52pE-=s2000#/images/photo-141.jpg",
       "type": "photo",
       "title": "Pink sky, white rock",
       "description": "The light was soft at the end of the day.",
@@ -2077,7 +2077,7 @@
       "location": "Santa Elena Canyon, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-142.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ZXzP7y4Dl8Y_sCsTD4a6v90hgrZkjgTj=s2000#/images/photo-142.jpg",
       "type": "photo",
       "title": "The cliffs at dusk",
       "description": "Looking back at Santa Elena from the river.",
@@ -2088,7 +2088,7 @@
       "location": "Santa Elena Canyon, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-143.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1bMoeYR9gNcZLm2AGUldgwAVjRuD3vtLi=s2000#/images/photo-143.jpg",
       "type": "photo",
       "title": "Last light",
       "description": "The river and the cliffs, one last time.",
@@ -2099,7 +2099,7 @@
       "location": "Santa Elena Canyon, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-144.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1YrRgLKBIvRfGUOFQoFIgBMe_gZfXG-9g=s2000#/images/photo-144.jpg",
       "type": "photo",
       "title": "Early again",
       "description": "The cottonwoods at camp, and a pink sky.",
@@ -2110,7 +2110,7 @@
       "location": "Rio Grande Village, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-145.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1rd3BzdDbr9HCDWLsPMUPCj5Xp2UPl3S5=s2000#/images/photo-145.jpg",
       "type": "photo",
       "title": "The tent at dawn",
       "description": "Still cold, still dark under the trees.",
@@ -2121,7 +2121,7 @@
       "location": "Rio Grande Village, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-146.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1LaBCXO-3oMUjzX2Z9DpInnjEV4utqA-g=s2000#/images/photo-146.jpg",
       "type": "photo",
       "title": "Sunrise on the river",
       "description": "Another beautiful sunrise sky, this time doubled in the Rio Grande.",
@@ -2132,7 +2132,7 @@
       "location": "Rio Grande Village, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-147.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1UiPUDEauk4eZ5Vn6mYS_BtpGBShetukJ=s2000#/images/photo-147.jpg",
       "type": "photo",
       "title": "Fire on the water",
       "description": "The river turned orange.",
@@ -2143,7 +2143,7 @@
       "location": "Rio Grande Village, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-148.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ckhxQrIkjYmFj4rrYD7beG2P3zkFA9I7=s2000#/images/photo-148.jpg",
       "type": "photo",
       "title": "Morning at camp",
       "description": "Cottonwood trees and clouds on the mountains.",
@@ -2154,7 +2154,7 @@
       "location": "Rio Grande Village, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-149.jpg",
+      "file": "https://lh3.googleusercontent.com/d/16c_MbpCmpeB3RwR68Hm6mD56XsH1wLOJ=s2000#/images/photo-149.jpg",
       "type": "photo",
       "title": "Packing up",
       "description": "The car and the roof box, ready to go again.",
@@ -2165,7 +2165,7 @@
       "location": "Rio Grande Village, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-150.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1GHwS3kZT-L9_u1XwRnH5phJKgo5jY_29=s2000#/images/photo-150.jpg",
       "type": "photo",
       "title": "Cold morning, warm smile",
       "description": "Beanie and jacket on.",
@@ -2182,13 +2182,13 @@
       "description": "Leaving camp: the road through the rock tunnel near Rio Grande Village.",
       "chapter": "sunrise2",
       "time": "Dec 27, morning",
-      "poster": "images/video-12-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1ksk06b8v8ccUpUvNoNmlp-vPLj1YEl9E=s2000#/images/video-12-poster.jpg",
       "w": 1280,
       "h": 720,
       "location": "Rio Grande Village, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-151.jpg",
+      "file": "https://lh3.googleusercontent.com/d/12bqyO5sGOe6ScLLe1ehRwjVOqRoEYcLD=s2000#/images/photo-151.jpg",
       "type": "photo",
       "title": "The morning hike",
       "description": "After breakfast, Vishnu and me at the start of the trail.",
@@ -2199,7 +2199,7 @@
       "location": "Near Persimmon Gap, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-152.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1pBIBkka9qnjlKy5uOhmEiC2xA48zWGWH=s2000#/images/photo-152.jpg",
       "type": "photo",
       "title": "Into the desert",
       "description": "Walking out across the flats.",
@@ -2232,7 +2232,7 @@
       "location": "Near Persimmon Gap, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-155.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1RFy6501Gcv-6cxpg7Zt2iYXV5M4kuNRR=s2000#/images/photo-155.jpg",
       "type": "photo",
       "title": "Stepping up",
       "description": "Me on the rocks in the wash.",
@@ -2243,7 +2243,7 @@
       "location": "Near Persimmon Gap, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-156.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1GYrOrunaRwvTmtt-4PJWd4oaRtSGbpEX=s2000#/images/photo-156.jpg",
       "type": "photo",
       "title": "Middle of nowhere",
       "description": "Just us, the scrub and the sky.",
@@ -2254,7 +2254,7 @@
       "location": "Near Persimmon Gap, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-157.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1RXTK2RT_zmlYK0kNCcuWvfLGgEprgaxm=s2000#/images/photo-157.jpg",
       "type": "photo",
       "title": "Vishnu in the rocks",
       "description": "Vishnu in a hollow in the limestone.",
@@ -2265,7 +2265,7 @@
       "location": "Near Persimmon Gap, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-158.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1u9lTif8R1DfTHw1qobflTnU1pMjklr5U=s2000#/images/photo-158.jpg",
       "type": "photo",
       "title": "Taking a break",
       "description": "Vishnu sits down on the ledge.",
@@ -2276,7 +2276,7 @@
       "location": "Near Persimmon Gap, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-159.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1VjGnj9Zmu710xoKIFQyI6ZN9LhqFRtDu=s2000#/images/photo-159.jpg",
       "type": "photo",
       "title": "Time to eat",
       "description": "Sohan and Vishnu, ready for breakfast.",
@@ -2287,7 +2287,7 @@
       "location": "Near Persimmon Gap, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-160.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1YW_BRsN9E0DBQPQHqFed5dUzET8brFSy=s2000#/images/photo-160.jpg",
       "type": "photo",
       "title": "Uppama with cashews",
       "description": "Breakfast in the middle of nowhere: Indian uppama with cashews, straight out of the pot.",
@@ -2298,7 +2298,7 @@
       "location": "Near Persimmon Gap, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-161.jpg",
+      "file": "https://lh3.googleusercontent.com/d/13UaY9SWofzZs16hbhZIdlfKsyxH1y0gm=s2000#/images/photo-161.jpg",
       "type": "photo",
       "title": "A plate for everyone",
       "description": "Uppama on the rocks, with the boys resting behind.",
@@ -2309,7 +2309,7 @@
       "location": "Near Persimmon Gap, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-162.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1XO_6wc7SZMIej5LnFq2-tL3lk2p3Af_Z=s2000#/images/photo-162.jpg",
       "type": "photo",
       "title": "Back on the trail",
       "description": "Full, and moving again.",
@@ -2320,7 +2320,7 @@
       "location": "Near Persimmon Gap, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-163.jpg",
+      "file": "https://lh3.googleusercontent.com/d/127jT1hbLwM_cxCXISfs_DS570ESc0nca=s2000#/images/photo-163.jpg",
       "type": "photo",
       "title": "Three of us",
       "description": "Me, Sohan and Vishnu by the prickly pear.",
@@ -2331,7 +2331,7 @@
       "location": "Near Persimmon Gap, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-164.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1LugCp8SOxpUIyRvb3XCq5FI9a59piz6-=s2000#/images/photo-164.jpg",
       "type": "photo",
       "title": "A selfie by the canyon",
       "description": "Me up front, the boys behind.",
@@ -2342,7 +2342,7 @@
       "location": "Near Persimmon Gap, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-165.jpg",
+      "file": "https://lh3.googleusercontent.com/d/199e2LvNqX0Ye45se5gNCUpT0250lzIKu=s2000#/images/photo-165.jpg",
       "type": "photo",
       "title": "At the canyon",
       "description": "Me, Vishnu and Sohan above the rock ledges.",
@@ -2375,7 +2375,7 @@
       "location": "Near Persimmon Gap, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-168.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1OWqAuR4obXYUj6Qqi_JeM4pDuJJH9YsL=s2000#/images/photo-168.jpg",
       "type": "photo",
       "title": "Wide open desert",
       "description": "The flats and the mountains, on the way out.",
@@ -2386,7 +2386,7 @@
       "location": "Near Persimmon Gap, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-169.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1c7TGMv1s9oKsdTk_i5vkybiaks2rXuw2=s2000#/images/photo-169.jpg",
       "type": "photo",
       "title": "Where next?",
       "description": "The regional map. No fixed destination, remember?",
@@ -2397,7 +2397,7 @@
       "location": "Persimmon Gap, Big Bend National Park, TX"
     },
     {
-      "file": "images/photo-170.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1tW81gloLAVpltxYa_GGOfS3gpLd1B70o=s2000#/images/photo-170.jpg",
       "type": "photo",
       "title": "A small-town diner",
       "description": "Fairy lights, old photos on the walls and an OPEN sign in the window.",
@@ -2408,7 +2408,7 @@
       "location": "On the way to New Mexico"
     },
     {
-      "file": "images/photo-171.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1lqnsseiL3bG8UQ3ai0fI5-VdRffSKYxi=s2000#/images/photo-171.jpg",
       "type": "photo",
       "title": "Off the trail, into a booth",
       "description": "Me at the table, after two days of camp food.",
@@ -2419,7 +2419,7 @@
       "location": "On the way to New Mexico"
     },
     {
-      "file": "images/photo-172.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1gWFqO0xkNNI-2B0z5OukCS5GR-vQ47ek=s2000#/images/photo-172.jpg",
       "type": "photo",
       "title": "Lucky Bull Grill",
       "description": "Dinner in Carlsbad, New Mexico, under a grass-roof sign.",
@@ -2430,7 +2430,7 @@
       "location": "Carlsbad, NM"
     },
     {
-      "file": "images/photo-173.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1dPxKlGqr-ZiWW48AvZuyWska6x4Kq-jc=s2000#/images/photo-173.jpg",
       "type": "photo",
       "title": "Me, Vishnu and Sohan",
       "description": "Made it to New Mexico.",
@@ -2441,7 +2441,7 @@
       "location": "Carlsbad, NM"
     },
     {
-      "file": "images/photo-174.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1jrdj9ENWRq5B2tZdDDcz5LYiwJT4uQSP=s2000#/images/photo-174.jpg",
       "type": "photo",
       "title": "Carlsbad Caverns",
       "description": "The national park sign, and our shadows in the morning sun.",
@@ -2452,7 +2452,7 @@
       "location": "Carlsbad Caverns National Park, NM"
     },
     {
-      "file": "images/photo-175.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1_Kh8d2dwDPJrm_bvjxBAWn2sQFrpSX2Y=s2000#/images/photo-175.jpg",
       "type": "photo",
       "title": "Down to the entrance",
       "description": "The amphitheater steps lead down to the cave's natural entrance.",
@@ -2469,7 +2469,7 @@
       "description": "Down the amphitheater steps and the switchbacks to the natural entrance.",
       "chapter": "carlsbad",
       "time": "Dec 28, 9:41 AM",
-      "poster": "images/video-13-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1Bb7sl5aZ0rrJECE4l0o8BXk6QhQWIGR2=s2000#/images/video-13-poster.jpg",
       "w": 1280,
       "h": 720,
       "location": "Carlsbad Caverns National Park, NM"
@@ -2486,7 +2486,7 @@
       "location": "Carlsbad Caverns National Park, NM"
     },
     {
-      "file": "images/photo-177.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1kAqhlnpVXMtKHqhUOEDAHI9Vpb6Fi6h-=s2000#/images/photo-177.jpg",
       "type": "photo",
       "title": "The mouth of the cave",
       "description": "A huge dark opening in the limestone.",
@@ -2497,7 +2497,7 @@
       "location": "Carlsbad Caverns National Park, NM"
     },
     {
-      "file": "images/photo-178.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1g3iGR_sD_2F_GKDPN2nGgf7QZR7yjhLJ=s2000#/images/photo-178.jpg",
       "type": "photo",
       "title": "Looking back up",
       "description": "A last look at the blue sky from inside the entrance.",
@@ -2508,7 +2508,7 @@
       "location": "Carlsbad Caverns National Park, NM"
     },
     {
-      "file": "images/photo-179.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1l2ZgA2PeRkAHlqybSrOokGFyb6kkFrzr=s2000#/images/photo-179.jpg",
       "type": "photo",
       "title": "Into the dark",
       "description": "The path drops into the cave.",
@@ -2519,7 +2519,7 @@
       "location": "Carlsbad Caverns National Park, NM"
     },
     {
-      "file": "images/photo-180.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1HHLCLtA80RQ7TBA82WP4W0jjYh810X2M=s2000#/images/photo-180.jpg",
       "type": "photo",
       "title": "Deeper down",
       "description": "The trail winds between walls of rock.",
@@ -2530,7 +2530,7 @@
       "location": "Carlsbad Caverns National Park, NM"
     },
     {
-      "file": "images/photo-181.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1zpSvyBLcg05bDnfEDKrWo6XWDQITu5ck=s2000#/images/photo-181.jpg",
       "type": "photo",
       "title": "Lit from below",
       "description": "Soft lights show the shapes of the cave.",
@@ -2541,7 +2541,7 @@
       "location": "Carlsbad Caverns National Park, NM"
     },
     {
-      "file": "images/photo-182.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Y5AVqR8NiROjhZc8gWdkrim04VfLB6M1=s2000#/images/photo-182.jpg",
       "type": "photo",
       "title": "Dripstone",
       "description": "Curtains of stone along the path.",
@@ -2552,7 +2552,7 @@
       "location": "Carlsbad Caverns National Park, NM"
     },
     {
-      "file": "images/photo-183.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1nPfdmmCUHuBqg5faS1Ax_UM-hfhhjKo7=s2000#/images/photo-183.jpg",
       "type": "photo",
       "title": "Looking down",
       "description": "Rock and shadows far below the trail.",
@@ -2563,7 +2563,7 @@
       "location": "Carlsbad Caverns National Park, NM"
     },
     {
-      "file": "images/photo-184.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ddTFyGJYOdLaX-08J9btj8lIzaSXLsYV=s2000#/images/photo-184.jpg",
       "type": "photo",
       "title": "Headlamp on",
       "description": "Me, deep underground.",
@@ -2574,7 +2574,7 @@
       "location": "Carlsbad Caverns National Park, NM"
     },
     {
-      "file": "images/photo-185.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Rf8UR6hfaNLyKnwLMTcUiwHio6WmFk_I=s2000#/images/photo-185.jpg",
       "type": "photo",
       "title": "A snack bar underground",
       "description": "The underground rest area, 750 feet below the desert.",
@@ -2585,7 +2585,7 @@
       "location": "Carlsbad Caverns National Park, NM"
     },
     {
-      "file": "images/photo-186.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Ij7ROUF82MNe9d_Ir9OsC-OtpWYE6Ou0=s2000#/images/photo-186.jpg",
       "type": "photo",
       "title": "A stalagmite",
       "description": "Built up one drip at a time.",
@@ -2596,7 +2596,7 @@
       "location": "Carlsbad Caverns National Park, NM"
     },
     {
-      "file": "images/photo-187.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Mwk6_Jgizd3Fzcn-VeqcSKU3SFLChd33=s2000#/images/photo-187.jpg",
       "type": "photo",
       "title": "The Big Room",
       "description": "Stalactites hang from the ceiling like icicles.",
@@ -2607,7 +2607,7 @@
       "location": "Carlsbad Caverns National Park, NM"
     },
     {
-      "file": "images/photo-188.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1c5pE_X_WPWSiXsoGj1-sEpumgz4Y7v-F=s2000#/images/photo-188.jpg",
       "type": "photo",
       "title": "Columns and chandeliers",
       "description": "The biggest cave room in North America.",
@@ -2624,7 +2624,7 @@
       "description": "Rock walls, pines and mountains, under a cloudy sky.",
       "chapter": "gclimb",
       "time": "Dec 29",
-      "poster": "images/video-14-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1d6IBYkSpNGEJpi3e1f1HGPHaLjP6mPt2=s2000#/images/video-14-poster.jpg",
       "w": 1280,
       "h": 720,
       "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
@@ -2636,7 +2636,7 @@
       "description": "Climbing up through the pines, and the snow starts.",
       "chapter": "gclimb",
       "time": "Dec 29",
-      "poster": "images/video-15-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1RjedmMIxmOResR-bvRZYF8v67G5vrwkJ=s2000#/images/video-15-poster.jpg",
       "w": 720,
       "h": 1280,
       "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
@@ -2648,13 +2648,13 @@
       "description": "Frost on every bush.",
       "chapter": "gclimb",
       "time": "Dec 29",
-      "poster": "images/video-16-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1bHDzoo-7TpNtZENUzCwGdf_M7FoLdg5y=s2000#/images/video-16-poster.jpg",
       "w": 720,
       "h": 1280,
       "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
     },
     {
-      "file": "images/photo-189.jpg",
+      "file": "https://lh3.googleusercontent.com/d/15cXAvhgccgwpKy-7vGFwtk4CAtDn9Dyv=s2000#/images/photo-189.jpg",
       "type": "photo",
       "title": "A break in the snow",
       "description": "Two of us, bundled up, catching our breath on a rock.",
@@ -2665,7 +2665,7 @@
       "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
     },
     {
-      "file": "images/photo-190.jpg",
+      "file": "https://lh3.googleusercontent.com/d/13gS7U9SSHWBdBeKSNAQM00xiTGzpUpG_=s2000#/images/photo-190.jpg",
       "type": "photo",
       "title": "A frozen pine",
       "description": "Snow on the branches, sky above.",
@@ -2676,7 +2676,7 @@
       "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
     },
     {
-      "file": "images/photo-191.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1mz8I_MvIJN_LN4rIQiorQwlMWPhngGdz=s2000#/images/photo-191.jpg",
       "type": "photo",
       "title": "Me, frozen and happy",
       "description": "Hat, hood, and a big grin. It was –25°F.",
@@ -2687,7 +2687,7 @@
       "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
     },
     {
-      "file": "images/photo-192.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1-k-tNiXJTFECZTsh9_5oqwXaHlikY7DR=s2000#/images/photo-192.jpg",
       "type": "photo",
       "title": "Slippery everywhere",
       "description": "The trail along the edge, covered in snow and ice.",
@@ -2698,7 +2698,7 @@
       "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
     },
     {
-      "file": "images/photo-193.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1NdlxQGoJik1asTFgqc92tjLqVVdGzOjB=s2000#/images/photo-193.jpg",
       "type": "photo",
       "title": "Cliffs and clouds",
       "description": "The canyon walls below the trail.",
@@ -2709,7 +2709,7 @@
       "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
     },
     {
-      "file": "images/photo-194.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1gyRr4dD01Fzt0K58MXhMTue76YpPIw6p=s2000#/images/photo-194.jpg",
       "type": "photo",
       "title": "Switchbacks",
       "description": "The trail winds down the mountain behind us.",
@@ -2720,7 +2720,7 @@
       "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
     },
     {
-      "file": "images/photo-195.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1I9ImQoVf11KszidD2H54uPfOThDejxVr=s2000#/images/photo-195.jpg",
       "type": "photo",
       "title": "Step by step",
       "description": "Poles out, one careful step at a time.",
@@ -2731,7 +2731,7 @@
       "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
     },
     {
-      "file": "images/photo-196.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1VnPOc0bFrosgujrt7PGZxf_2U7k5XbfJ=s2000#/images/photo-196.jpg",
       "type": "photo",
       "title": "Frost on the ridge",
       "description": "The canyon wall, the desert and the snow, all in one look.",
@@ -2742,7 +2742,7 @@
       "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
     },
     {
-      "file": "images/photo-197.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1l2maiCYcCV6RNXaoCF1X6PhTYUOpyxAr=s2000#/images/photo-197.jpg",
       "type": "photo",
       "title": "Iced-over bushes",
       "description": "Everything near the top was white with frost.",
@@ -2753,7 +2753,7 @@
       "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
     },
     {
-      "file": "images/photo-198.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1EJY6o99V9FLa4mpfOBZtmLcI07-TL4LH=s2000#/images/photo-198.jpg",
       "type": "photo",
       "title": "Over the edge",
       "description": "Frosted rocks, and the desert far below.",
@@ -2764,7 +2764,7 @@
       "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
     },
     {
-      "file": "images/photo-199.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ku5cZRJ8QTYW9nJueAmiPlfIMy-_LmAL=s2000#/images/photo-199.jpg",
       "type": "photo",
       "title": "Clouds at eye level",
       "description": "We were nearly as high as the clouds.",
@@ -2775,7 +2775,7 @@
       "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
     },
     {
-      "file": "images/photo-200.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1pnIGCj-MSUXGIFJIhjeLjN881_kSCUf7=s2000#/images/photo-200.jpg",
       "type": "photo",
       "title": "A rest on the rocks",
       "description": "Two of us, taking a break in the cold.",
@@ -2797,7 +2797,7 @@
       "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
     },
     {
-      "file": "images/photo-202.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1jJhNSkwUrqqzNKJbvhrw5BOHPchMtg8y=s2000#/images/photo-202.jpg",
       "type": "photo",
       "title": "Me, iced up",
       "description": "Sunglasses on, face covered.",
@@ -2814,13 +2814,13 @@
       "description": "A slow look around the frosted ridge.",
       "chapter": "gice",
       "time": "Dec 29",
-      "poster": "images/video-17-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1wmEsDgTasVBLPuJNpoLSv-uBXHhnS8iT=s2000#/images/video-17-poster.jpg",
       "w": 720,
       "h": 1280,
       "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
     },
     {
-      "file": "images/photo-203.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1KmctG2EOBVSiaKAFhEUUhL2fwGULv4eJ=s2000#/images/photo-203.jpg",
       "type": "photo",
       "title": "Frozen trees",
       "description": "Snow-white pines, and one of us in the corner.",
@@ -2831,7 +2831,7 @@
       "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
     },
     {
-      "file": "images/photo-204.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1je59bdoRDGspbIYFZK2NFh8hxI_fI-9C=s2000#/images/photo-204.jpg",
       "type": "photo",
       "title": "The last scramble",
       "description": "Over the snowy rocks toward the top.",
@@ -2842,7 +2842,7 @@
       "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
     },
     {
-      "file": "images/photo-205.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1LMZNAz2JA5-ai_ARX1-vxsdH-34772bi=s2000#/images/photo-205.jpg",
       "type": "photo",
       "title": "Almost there",
       "description": "Blue sky at last, and the desert to the horizon.",
@@ -2859,7 +2859,7 @@
       "description": "Frosted bushes and a huge view.",
       "chapter": "gpeak",
       "time": "Dec 29",
-      "poster": "images/video-18-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1Tpcr2ZHzcGBfT6GCkXNHThN0v2bQvM6y=s2000#/images/video-18-poster.jpg",
       "w": 720,
       "h": 1280,
       "location": "Guadalupe Peak, Guadalupe Mountains National Park, TX"
@@ -2871,13 +2871,13 @@
       "description": "All the way around the summit, from the pyramid to the desert and back.",
       "chapter": "gpeak",
       "time": "Dec 29",
-      "poster": "images/video-19-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/13sbZOU11R3B3sjlyBZns0677epdPNqSV=s2000#/images/video-19-poster.jpg",
       "w": 720,
       "h": 1280,
       "location": "Guadalupe Peak, Guadalupe Mountains National Park, TX"
     },
     {
-      "file": "images/photo-206.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1kcJOYNI5jutwM4wyS31gzGIN-HO_to4R=s2000#/images/photo-206.jpg",
       "type": "photo",
       "title": "We made it",
       "description": "Me at the top of Guadalupe Peak.",
@@ -2888,7 +2888,7 @@
       "location": "Guadalupe Peak, Guadalupe Mountains National Park, TX"
     },
     {
-      "file": "images/photo-207.jpg",
+      "file": "https://lh3.googleusercontent.com/d/109xqLgzFiWd3jcOhIXnUIXfRrz3K-dev=s2000#/images/photo-207.jpg",
       "type": "photo",
       "title": "The summit pyramid",
       "description": "The steel pyramid on top of Guadalupe Peak, the highest point in Texas.",
@@ -2899,7 +2899,7 @@
       "location": "Guadalupe Peak, Guadalupe Mountains National Park, TX"
     },
     {
-      "file": "images/photo-208.jpg",
+      "file": "https://lh3.googleusercontent.com/d/14fU6jaAEUzzJ0O7R6w8P1sEdl7PMzFWq=s2000#/images/photo-208.jpg",
       "type": "photo",
       "title": "Frozen bush",
       "description": "Ice on every twig.",
@@ -2910,7 +2910,7 @@
       "location": "Guadalupe Peak, Guadalupe Mountains National Park, TX"
     },
     {
-      "file": "images/photo-209.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Zf6OVNkgwDwzb_-JUMbw-QgLUImZjPlA=s2000#/images/photo-209.jpg",
       "type": "photo",
       "title": "The view from the top",
       "description": "Snowy cliffs, and the desert beyond.",
@@ -2921,7 +2921,7 @@
       "location": "Guadalupe Peak, Guadalupe Mountains National Park, TX"
     },
     {
-      "file": "images/photo-210.jpg",
+      "file": "https://lh3.googleusercontent.com/d/19XHWpfWTrb96ewjHqXJefJ0GDpHL2955=s2000#/images/photo-210.jpg",
       "type": "photo",
       "title": "Three of us at the top",
       "description": "All three of us by the pyramid, at the top of Texas.",
@@ -2932,7 +2932,7 @@
       "location": "Guadalupe Peak, Guadalupe Mountains National Park, TX"
     },
     {
-      "file": "images/photo-211.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1b5l2eSpbf5fYHwuTc7kSX3oJuJzizGCE=s2000#/images/photo-211.jpg",
       "type": "photo",
       "title": "Taking it in",
       "description": "On the summit rocks, in the snow.",
@@ -2943,7 +2943,7 @@
       "location": "Guadalupe Peak, Guadalupe Mountains National Park, TX"
     },
     {
-      "file": "images/photo-212.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1axcbylSsQ9cpmODfRCjbBq16gG-q3jPz=s2000#/images/photo-212.jpg",
       "type": "photo",
       "title": "Looking out",
       "description": "Miles and miles of desert below us.",
@@ -2954,7 +2954,7 @@
       "location": "Guadalupe Peak, Guadalupe Mountains National Park, TX"
     },
     {
-      "file": "images/photo-213.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1cv2FztLxXxgrO-AINaq-zS62WdxRrriD=s2000#/images/photo-213.jpg",
       "type": "photo",
       "title": "The slippery way down",
       "description": "Poles out, careful on the ice.",
@@ -2971,7 +2971,7 @@
       "description": "Snow, pines and a slippery trail.",
       "chapter": "gdown",
       "time": "Dec 29",
-      "poster": "images/video-20-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1fJVTO93tYiBnzJBplgntOK9IfjwAfCgP=s2000#/images/video-20-poster.jpg",
       "w": 720,
       "h": 1280,
       "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
@@ -2983,7 +2983,7 @@
       "description": "Even our drink turned to ice.",
       "chapter": "gdown",
       "time": "Dec 29",
-      "poster": "images/video-21-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1gYOjIeOdLQn_djoL0VDjajMT3fwVBWu6=s2000#/images/video-21-poster.jpg",
       "w": 1280,
       "h": 720,
       "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
@@ -3000,7 +3000,7 @@
       "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
     },
     {
-      "file": "images/photo-215.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1kXYR_5YfJPIxh_CpMbneUQpIokAOa5Jm=s2000#/images/photo-215.jpg",
       "type": "photo",
       "title": "Pine Springs",
       "description": "The visitor center at the bottom.",
@@ -3011,7 +3011,7 @@
       "location": "Pine Springs, Guadalupe Mountains National Park, TX"
     },
     {
-      "file": "images/photo-216.jpg",
+      "file": "https://lh3.googleusercontent.com/d/18dmOvMuX7j8NpG1I91shSN-jmmHpcPg-=s2000#/images/photo-216.jpg",
       "type": "photo",
       "title": "Where we were",
       "description": "The peak in the afternoon sun. We were up there a few hours ago.",
@@ -3022,7 +3022,7 @@
       "location": "Pine Springs, Guadalupe Mountains National Park, TX"
     },
     {
-      "file": "images/photo-217.jpg",
+      "file": "https://lh3.googleusercontent.com/d/14YIQZoVOMeRiBqbmdTzgTjvLj0qphKt7=s2000#/images/photo-217.jpg",
       "type": "photo",
       "title": "White Sands",
       "description": "Next stop: the visitor center at White Sands, New Mexico.",
@@ -3033,7 +3033,7 @@
       "location": "White Sands Visitor Center, White Sands National Park, NM"
     },
     {
-      "file": "images/photo-218.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Nn0tAQw50C-v9i6hvACYEZiulUfXqLhS=s2000#/images/photo-218.jpg",
       "type": "photo",
       "title": "John Muir",
       "description": "“I only went out for a walk, and finally concluded to stay out till sundown.”",
@@ -3044,7 +3044,7 @@
       "location": "White Sands Visitor Center, White Sands National Park, NM"
     },
     {
-      "file": "images/photo-219.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Y02m61-ND_PYgrTJT-Dl0r9Qq_fZt99F=s2000#/images/photo-219.jpg",
       "type": "photo",
       "title": "Filling up",
       "description": "Vishnu fills the water bottles.",
@@ -3055,7 +3055,7 @@
       "location": "White Sands Visitor Center, White Sands National Park, NM"
     },
     {
-      "file": "images/photo-220.jpg",
+      "file": "https://lh3.googleusercontent.com/d/18umSQK0sKg5fOpUInWGzwQwcW0JUparI=s2000#/images/photo-220.jpg",
       "type": "photo",
       "title": "Sled ready",
       "description": "A yellow sled for the dunes.",
@@ -3066,7 +3066,7 @@
       "location": "White Sands Visitor Center, White Sands National Park, NM"
     },
     {
-      "file": "images/photo-221.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1wQ1cLQZOk1s-ollT3fGKmmIL13cY-3no=s2000#/images/photo-221.jpg",
       "type": "photo",
       "title": "Sunny and cold",
       "description": "Me, ready for the sand.",
@@ -3077,7 +3077,7 @@
       "location": "White Sands Visitor Center, White Sands National Park, NM"
     },
     {
-      "file": "images/photo-222.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1jxR3iqHAaRGIyjPo2K5hFflg2qCmjHsZ=s2000#/images/photo-222.jpg",
       "type": "photo",
       "title": "Into the dunes",
       "description": "Sohan, me and Vishnu, driving in.",
@@ -3094,13 +3094,13 @@
       "description": "The road turns white: sand on both sides, as far as you can see.",
       "chapter": "dunes",
       "time": "Dec 30",
-      "poster": "images/video-28-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1A9-iQn802625SbAb-QZg5RTdVtlczbJO=s2000#/images/video-28-poster.jpg",
       "w": 1280,
       "h": 720,
       "location": "White Sands National Park, NM"
     },
     {
-      "file": "images/photo-223.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1NeIj541dVKE1NFhaYD5eUODZVk1GxDRM=s2000#/images/photo-223.jpg",
       "type": "photo",
       "title": "Sand everywhere",
       "description": "Me on the white sand.",
@@ -3111,7 +3111,7 @@
       "location": "White Sands National Park, NM"
     },
     {
-      "file": "images/photo-224.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1yF2w3gRUzuRfzmoUUbtjEQp_iqOISYjE=s2000#/images/photo-224.jpg",
       "type": "photo",
       "title": "Like snow, but sand",
       "description": "White dunes and a blue sky.",
@@ -3122,7 +3122,7 @@
       "location": "White Sands National Park, NM"
     },
     {
-      "file": "images/photo-225.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1S64npFmPiMFziTHvBKyaJhDNwXlSfpUK=s2000#/images/photo-225.jpg",
       "type": "photo",
       "title": "Out on the dunes",
       "description": "The boys walking over the sand.",
@@ -3133,7 +3133,7 @@
       "location": "White Sands National Park, NM"
     },
     {
-      "file": "images/photo-226.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1isbHPzE9T5Oy9sSwemooUYDPwMWSOI-b=s2000#/images/photo-226.jpg",
       "type": "photo",
       "title": "Dunes and mountains",
       "description": "Sand ... sand ... sand everywhere.",
@@ -3150,7 +3150,7 @@
       "description": "A slow look across the dunes.",
       "chapter": "dunes",
       "time": "Dec 30",
-      "poster": "images/video-30-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1AsHkrq7mm5dqQrqpCKDnr7EZR6D0TcA7=s2000#/images/video-30-poster.jpg",
       "w": 1280,
       "h": 720,
       "location": "White Sands National Park, NM"
@@ -3178,7 +3178,7 @@
       "location": "White Sands National Park, NM"
     },
     {
-      "file": "images/photo-229.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1l-a-fsiZ6X-lZHNOfw1IwNkGOJLZBTB_=s2000#/images/photo-229.jpg",
       "type": "photo",
       "title": "A yucca",
       "description": "One plant on the white sand.",
@@ -3200,7 +3200,7 @@
       "location": "White Sands National Park, NM"
     },
     {
-      "file": "images/photo-231.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1wXnMwr8Wpa-uGN3f83Ybfx51ZsaBieR7=s2000#/images/photo-231.jpg",
       "type": "photo",
       "title": "Sitting on a dune",
       "description": "Me, sunglasses on, enjoying the view.",
@@ -3211,7 +3211,7 @@
       "location": "White Sands National Park, NM"
     },
     {
-      "file": "images/photo-232.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1uLtv2CO05wc6GY-AkiBkbnwURDDDBME-=s2000#/images/photo-232.jpg",
       "type": "photo",
       "title": "The flats",
       "description": "Grass and a trail at the edge of the dunes.",
@@ -3222,7 +3222,7 @@
       "location": "White Sands National Park, NM"
     },
     {
-      "file": "images/photo-233.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1yeX_LAK0GCXG2wQfHjZQwu2ibGSvYD8D=s2000#/images/photo-233.jpg",
       "type": "photo",
       "title": "A face in the sand wall",
       "description": "Someone carved a face into the packed sand.",
@@ -3233,7 +3233,7 @@
       "location": "White Sands National Park, NM"
     },
     {
-      "file": "images/photo-234.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ebqL0BYj72cJREGUabtQzzd32SscGjxr=s2000#/images/photo-234.jpg",
       "type": "photo",
       "title": "Little stacks",
       "description": "Tiny cairns of packed sand.",
@@ -3250,7 +3250,7 @@
       "description": "Kicking up the white sand.",
       "chapter": "dunes",
       "time": "Dec 30, 11:33 AM",
-      "poster": "images/video-22-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1uvmJd5HVl2cp71W6w3P1w73-f-iCEiGS=s2000#/images/video-22-poster.jpg",
       "w": 1920,
       "h": 1080,
       "location": "White Sands National Park, NM"
@@ -3262,7 +3262,7 @@
       "description": "Throwing sand into the air.",
       "chapter": "dunes",
       "time": "Dec 30, 11:34 AM",
-      "poster": "images/video-23-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1vOj7P7Qt4pPuUsJHeq4dGdep82ciQ7f4=s2000#/images/video-23-poster.jpg",
       "w": 1920,
       "h": 1080,
       "location": "White Sands National Park, NM"
@@ -3274,7 +3274,7 @@
       "description": "A run on the dune.",
       "chapter": "dunes",
       "time": "Dec 30, 11:36 AM",
-      "poster": "images/video-24-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1fb5HzR35j7Lx5t3aLw_QD0W0AKJRYMng=s2000#/images/video-24-poster.jpg",
       "w": 1920,
       "h": 1080,
       "location": "White Sands National Park, NM"
@@ -3286,7 +3286,7 @@
       "description": "Down the dune.",
       "chapter": "dunes",
       "time": "Dec 30, 11:36 AM",
-      "poster": "images/video-25-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1ZVfC9nDzIyX-n9uQzBZOk2eybpmINppY=s2000#/images/video-25-poster.jpg",
       "w": 1920,
       "h": 1080,
       "location": "White Sands National Park, NM"
@@ -3298,13 +3298,13 @@
       "description": "A quick slide down the slope.",
       "chapter": "dunes",
       "time": "Dec 30",
-      "poster": "images/video-29-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1ETWMMKMVncHVWh1YVcsi5D2H7v_f4gh-=s2000#/images/video-29-poster.jpg",
       "w": 720,
       "h": 1280,
       "location": "White Sands National Park, NM"
     },
     {
-      "file": "images/photo-235.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1XmU72VbLRSB_IH1lMk63qipLAThrKlhj=s2000#/images/photo-235.jpg",
       "type": "photo",
       "title": "Our car and the roof box",
       "description": "Parked by the dunes.",
@@ -3315,7 +3315,7 @@
       "location": "White Sands National Park, NM"
     },
     {
-      "file": "images/photo-236.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1YcHaOS460qfzYatwzD2TvJJNr6_lNbOc=s2000#/images/photo-236.jpg",
       "type": "photo",
       "title": "Sand angel",
       "description": "Vishnu, arms out, on the warm sand.",
@@ -3326,7 +3326,7 @@
       "location": "White Sands National Park, NM"
     },
     {
-      "file": "images/photo-237.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1QMUnVBfHifYKNKZNNDS0paxOY0mCbHxX=s2000#/images/photo-237.jpg",
       "type": "photo",
       "title": "Barefoot on the dune",
       "description": "Shoes off, sliding down.",
@@ -3337,7 +3337,7 @@
       "location": "White Sands National Park, NM"
     },
     {
-      "file": "images/photo-238.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1aO4mlDOIcKCLH1hjrJb_jBIxUJGcc1es=s2000#/images/photo-238.jpg",
       "type": "photo",
       "title": "Up the dune",
       "description": "Climbing back up with the sleds.",
@@ -3348,7 +3348,7 @@
       "location": "White Sands National Park, NM"
     },
     {
-      "file": "images/photo-239.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1cM-Vtjs70fyaewQvOup65V1lR0p3b33z=s2000#/images/photo-239.jpg",
       "type": "photo",
       "title": "Carving our names",
       "description": "Writing on the packed sand wall.",
@@ -3359,7 +3359,7 @@
       "location": "White Sands National Park, NM"
     },
     {
-      "file": "images/photo-240.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1jFbl12bkBNM_8Mm_P8fmMfHNDj_whpWp=s2000#/images/photo-240.jpg",
       "type": "photo",
       "title": "A happy face",
       "description": "Drawn in the sand.",
@@ -3370,7 +3370,7 @@
       "location": "White Sands National Park, NM"
     },
     {
-      "file": "images/photo-241.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1y9ipmhvaZXfSvr55Ni4tr9ZOqZOj1uqY=s2000#/images/photo-241.jpg",
       "type": "photo",
       "title": "Sleds in hand",
       "description": "Heading to the next dune.",
@@ -3381,7 +3381,7 @@
       "location": "White Sands National Park, NM"
     },
     {
-      "file": "images/photo-242.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1bd6FAs5pe6nG2bJfIj7H8M2p15rWwVIZ=s2000#/images/photo-242.jpg",
       "type": "photo",
       "title": "Vishnu and Sohan",
       "description": "With the orange sled, and the mountains behind.",
@@ -3392,7 +3392,7 @@
       "location": "White Sands National Park, NM"
     },
     {
-      "file": "images/photo-243.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1YR60MRRb3m-Lu5Kh76VxRQyRCitwTEvA=s2000#/images/photo-243.jpg",
       "type": "photo",
       "title": "Brothers",
       "description": "Vishnu and Sohan in the sun.",
@@ -3409,7 +3409,7 @@
       "description": "Straight down the dune on the orange sled.",
       "chapter": "sled",
       "time": "Dec 30",
-      "poster": "images/video-26-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1j4tty0mdRGSaM2uLNe9XpDEoo5r91kwa=s2000#/images/video-26-poster.jpg",
       "w": 720,
       "h": 1280,
       "location": "White Sands National Park, NM"
@@ -3421,7 +3421,7 @@
       "description": "Down the dune together.",
       "chapter": "sled",
       "time": "Dec 30",
-      "poster": "images/video-31-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/18qysynC-lZcJfV-25ZgnHgTvR_N1_MrA=s2000#/images/video-31-poster.jpg",
       "w": 720,
       "h": 1280,
       "location": "White Sands National Park, NM"
@@ -3433,13 +3433,13 @@
       "description": "Wind ripples on the white sand.",
       "chapter": "sled",
       "time": "Dec 30",
-      "poster": "images/video-27-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1cgZO3CtDNdN6uEJxiTjjyUDFqxm_LA92=s2000#/images/video-27-poster.jpg",
       "w": 1080,
       "h": 1920,
       "location": "White Sands National Park, NM"
     },
     {
-      "file": "images/photo-244.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1HCddX_an2uX1xxVLMmYjIUuh-pF2GRkG=s2000#/images/photo-244.jpg",
       "type": "photo",
       "title": "A picnic shelter",
       "description": "Shade in the middle of the dunes.",
@@ -3450,7 +3450,7 @@
       "location": "White Sands National Park, NM"
     },
     {
-      "file": "images/photo-245.jpg",
+      "file": "https://lh3.googleusercontent.com/d/11y6lRSWIzdDfVbrnoHfCBdLujL4UbvUE=s2000#/images/photo-245.jpg",
       "type": "photo",
       "title": "One more run",
       "description": "On top of the dune, sled under his feet.",
@@ -3461,7 +3461,7 @@
       "location": "White Sands National Park, NM"
     },
     {
-      "file": "images/photo-246.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1pUvhNH7nQwSsAqTaMUr9UJBj4qfFEQLy=s2000#/images/photo-246.jpg",
       "type": "photo",
       "title": "Farm country",
       "description": "Fields, a canal and an irrigation line, back in California.",
@@ -3483,7 +3483,7 @@
       "location": "Driving back to California"
     },
     {
-      "file": "images/photo-248.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1m_bzuPG0h6dl4nJDWYWs-XVM_FMmZVSy=s2000#/images/photo-248.jpg",
       "type": "photo",
       "title": "Hay stack",
       "description": "A block of hay bales in the middle of a field.",
@@ -3494,7 +3494,7 @@
       "location": "Driving back to California"
     },
     {
-      "file": "images/photo-249.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1GueTDV2qyqKQ8kWkiQF_IE-FRvWLjR54=s2000#/images/photo-249.jpg",
       "type": "photo",
       "title": "One more stop",
       "description": "The car and the roof box, one of the last stops.",
@@ -3505,7 +3505,7 @@
       "location": "Driving back to California"
     },
     {
-      "file": "images/photo-250.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1BCrZL3St9lRc9VsvLM7Zl8-VZ7cWUr0H=s2000#/images/photo-250.jpg",
       "type": "photo",
       "title": "Wind turbines",
       "description": "Rows of turbines near Ocotillo, almost home.",
@@ -3516,7 +3516,7 @@
       "location": "Ocotillo, CA"
     },
     {
-      "file": "images/photo-251.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1w4Aq6Vc2Bp0cJhBKsYfUPbtd7iUjZ0WS=s2000#/images/photo-251.jpg",
       "type": "photo",
       "title": "Big blue sky",
       "description": "One tall turbine against the desert sky.",
@@ -3527,7 +3527,7 @@
       "location": "Ocotillo, CA"
     },
     {
-      "file": "images/photo-252.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1-UBHYcb4DpuYPN7NzECsCRKf71MtcA7H=s2000#/images/photo-252.jpg",
       "type": "photo",
       "title": "Home, sweet home",
       "description": "The Christmas lights were still up.",
@@ -3544,13 +3544,13 @@
       "description": "The garage opens, and Snowy comes running.",
       "chapter": "home",
       "time": "Dec 31, 5:14 PM",
-      "poster": "images/video-32-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/124R2jaeh2GRrZX6UgkMBZIkzy12uqlqH=s2000#/images/video-32-poster.jpg",
       "w": 1280,
       "h": 720,
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-253.jpg",
+      "file": "https://lh3.googleusercontent.com/d/137zbD8sTIDIKGqt6tJdCbFzqdluCyQS6=s2000#/images/photo-253.jpg",
       "type": "photo",
       "title": "2,898.8 miles",
       "description": "The trip meter, back in the driveway.",
@@ -3561,7 +3561,7 @@
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-254.jpg",
+      "file": "https://lh3.googleusercontent.com/d/18TfkRm3TjI0BVFNFRbQFi6xln_dt2wwq=s2000#/images/photo-254.jpg",
       "type": "photo",
       "title": "Snowy and the little guy",
       "description": "Snowy was lonely without us. Here he is with a tiny figure on the floor.",
@@ -3578,13 +3578,13 @@
       "description": "Snowy checks out the little figure on the floor.",
       "chapter": "home",
       "time": "Dec 31",
-      "poster": "images/video-33-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1VBug-ecRm_KF8TuCPfgmO14XogrFAAko=s2000#/images/video-33-poster.jpg",
       "w": 1280,
       "h": 720,
       "location": "Home, San Diego, CA"
     },
     {
-      "file": "images/photo-22.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1YOMt24c1fAVuM8_coBcqsebqHszTROOh=s2000#/images/photo-22.jpg",
       "type": "photo",
       "title": "Saguaro at sunset",
       "description": "Saguaros against a fiery sky: the picture of what we came for.",
@@ -3595,7 +3595,7 @@
       "location": "Saguaro National Park (west), Tucson, AZ"
     },
     {
-      "file": "images/saguaro-sticker.png",
+      "file": "https://lh3.googleusercontent.com/d/1vXd-rCEIovpDgRKumacBUMSTKYqDstF6=s2000#/images/saguaro-sticker.png",
       "type": "photo",
       "title": "Our Saguaro sticker",
       "description": "The Saguaro National Park sticker: one more for the roof box.",

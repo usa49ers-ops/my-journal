@@ -19,8 +19,8 @@
     "trail",
     "day hike"
   ],
-  "cover": "images/photo-03.jpg",
-  "hero": "images/photo-04.jpg",
+  "cover": "https://lh3.googleusercontent.com/d/1P2s2pTBJJQjcGlviJUA6QLMyeIBkRmcK=s2000#/images/photo-03.jpg",
+  "hero": "https://lh3.googleusercontent.com/d/1DyoIyb9h96GKgIjDtb62ehjeyhuaOca-=s2000#/images/photo-04.jpg",
   "page": "index.html",
   "closing": "Thanks for the company on the trail, Arun. Which peak is next?",
   "chapters": [
@@ -51,7 +51,7 @@
   ],
   "media": [
     {
-      "file": "images/photo-01.jpg",
+      "file": "https://lh3.googleusercontent.com/d/126A8pJaQHsuX26ictjKTWDw4POH3phP7=s2000#/images/photo-01.jpg",
       "type": "photo",
       "title": "Ready at the trailhead",
       "description": "Subhash and Arun at the stone wall at the start of the trail, packs on, early-morning light on the ridge behind.",
@@ -61,7 +61,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-02.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ssmc30D9R1mtYgnku0cDOQ0wd9EHgg3D=s2000#/images/photo-02.jpg",
       "type": "photo",
       "title": "Made it to the top",
       "description": "A summit selfie by the broadcast towers on Mt. Wilson, blue sky and pines all around.",
@@ -71,7 +71,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-03.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1P2s2pTBJJQjcGlviJUA6QLMyeIBkRmcK=s2000#/images/photo-03.jpg",
       "type": "photo",
       "title": "Above the clouds of LA",
       "description": "Subhash and Arun with the whole Los Angeles basin spread out below and the sun streaming through the clouds.",
@@ -81,7 +81,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-04.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1DyoIyb9h96GKgIjDtb62ehjeyhuaOca-=s2000#/images/photo-04.jpg",
       "type": "photo",
       "title": "The view that made the climb worth it",
       "description": "Red sunglasses, straw hat and the trail winding down the ridge to the city far below.",
@@ -91,7 +91,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-05.jpg",
+      "file": "https://lh3.googleusercontent.com/d/18Fzm2npGG3AimkRCSdwLmF8opflIUESr=s2000#/images/photo-05.jpg",
       "type": "photo",
       "title": "Back at the bottom",
       "description": "Tired legs and big smiles back at the parking lot after a long day on the mountain.",
@@ -105,7 +105,7 @@
       "type": "video",
       "title": "Live: ready at the trailhead",
       "description": "A few seconds of the same moment, in motion.",
-      "poster": "images/video-01-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1cUH3LPPDMuSC5T-3fLz8F6_ZkA2X4rLV=s2000#/images/video-01-poster.jpg",
       "chapter": "live",
       "time": "7:10 AM",
       "w": 1280,
@@ -116,7 +116,7 @@
       "type": "video",
       "title": "Live: made it to the top",
       "description": "A few seconds of the same moment, in motion.",
-      "poster": "images/video-02-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1RWy9WMeIeHyAHydDGvR0GrdvN6ZktoTE=s2000#/images/video-02-poster.jpg",
       "chapter": "live",
       "time": "12:38 PM",
       "w": 1280,
@@ -127,7 +127,7 @@
       "type": "video",
       "title": "Live: above the clouds of LA",
       "description": "A few seconds of the same moment, in motion.",
-      "poster": "images/video-03-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1HVca_yQmLYJD_IY1aRX4lsTUy7RGuWK4=s2000#/images/video-03-poster.jpg",
       "chapter": "live",
       "time": "1:16 PM",
       "w": 1280,
@@ -138,7 +138,7 @@
       "type": "video",
       "title": "Live: the view that made the climb worth it",
       "description": "A few seconds of the same moment, in motion.",
-      "poster": "images/video-04-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1Lcq4tz-_Pi6vuRv0NK3xgp9a7JG8Mik6=s2000#/images/video-04-poster.jpg",
       "chapter": "live",
       "time": "1:17 PM",
       "w": 1280,
@@ -149,7 +149,7 @@
       "type": "video",
       "title": "Live: back at the bottom",
       "description": "A few seconds of the same moment, in motion.",
-      "poster": "images/video-05-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1iSYiPcRo6yLojGjijP69WZSllDamk0m8=s2000#/images/video-05-poster.jpg",
       "chapter": "live",
       "time": "4:59 PM",
       "w": 1280,

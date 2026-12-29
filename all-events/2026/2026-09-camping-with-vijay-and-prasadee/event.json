@@ -23,8 +23,8 @@
     "weekend getaway",
     "vijay balakrishna"
   ],
-  "cover": "images/photo-04.jpg",
-  "hero": "images/photo-03.jpg",
+  "cover": "https://lh3.googleusercontent.com/d/1ZNwlzsEXK6eECpIb3KvPqCI-mlclFbxg=s2000#/images/photo-04.jpg",
+  "hero": "https://lh3.googleusercontent.com/d/1lHl_hUteRlAMrDd2Kyx0dRjYMlWK0EEN=s2000#/images/photo-03.jpg",
   "page": "index.html",
   "closing": "Thanks for a great weekend, Vijay and Prasadee. Same campsite next year?",
   "chapters": [
@@ -43,7 +43,7 @@
   ],
   "media": [
     {
-      "file": "images/photo-01.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1nY1oR6Dc2hG4A-zsp9Gczv_epr_9Uo0p=s2000#/images/photo-01.jpg",
       "type": "photo",
       "title": "Unloading at the campsite",
       "description": "Sun hats on and the tailgate open: the morning starts with unpacking the gear from the truck.",
@@ -53,7 +53,7 @@
       "h": 899
     },
     {
-      "file": "images/photo-02.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1PlqeQeCachJLaNkmWTUztUG1Qz2HEdl3=s2000#/images/photo-02.jpg",
       "type": "photo",
       "title": "Hammock with a view of the tent",
       "description": "Camp is up: the green tent pitched under the trees and a shaded hammock ready for lazy afternoons.",
@@ -63,7 +63,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-03.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1lHl_hUteRlAMrDd2Kyx0dRjYMlWK0EEN=s2000#/images/photo-03.jpg",
       "type": "photo",
       "title": "Picnic table under the oaks",
       "description": "Vijay and Prasadee taking a break at the picnic table in the shade, with the dry grass and distant hills stretching out behind.",
@@ -73,7 +73,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-04.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ZNwlzsEXK6eECpIb3KvPqCI-mlclFbxg=s2000#/images/photo-04.jpg",
       "type": "photo",
       "title": "Out in the golden hills",
       "description": "Vijay and Prasadee, daypacks on, walking through the oak-dotted hills of Ramona under an overcast sky.",

@@ -36,9 +36,9 @@
     "vadi",
     "old photos"
   ],
-  "cover": "images/photo-04.jpg",
+  "cover": "https://lh3.googleusercontent.com/d/1ibHz9MG9IBIvz5t1ZlawpIRS97kKSeA0=s2000#/images/photo-04.jpg",
   "cover_focus": "50% 45%",
-  "hero": "images/photo-03.jpg",
+  "hero": "https://lh3.googleusercontent.com/d/1qFBW538hu4ibTIAwalb92KHAgzxMTlwR=s2000#/images/photo-03.jpg",
   "page": "index.html",
   "closing": "Lots of hard work, and lots of fun.",
   "chapters": [
@@ -63,7 +63,7 @@
   ],
   "media": [
     {
-      "file": "images/photo-01.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ssNHia4HPtwhC-UPMYWaFjPMoAAt3s8N=s2000#/images/photo-01.jpg",
       "type": "photo",
       "title": "Something's funny",
       "description": "The team crowded around a terminal, Lata Mohan among them, everyone laughing at whatever is on the screen.",
@@ -74,7 +74,7 @@
       "location": "India"
     },
     {
-      "file": "images/photo-02.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1wDXOyqZCI5G8exHT21BME6iNhouhJfUb=s2000#/images/photo-02.jpg",
       "type": "photo",
       "title": "At the keyboard",
       "description": "Typing away while Lata Mohan and another colleague look over my shoulder, with more terminals behind.",
@@ -85,7 +85,7 @@
       "location": "India"
     },
     {
-      "file": "images/photo-03.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1qFBW538hu4ibTIAwalb92KHAgzxMTlwR=s2000#/images/photo-03.jpg",
       "type": "photo",
       "title": "The machine room",
       "description": "Five of us in the computer room, with racks of magnetic tape reels and a beige PC.",
@@ -96,7 +96,7 @@
       "location": "India"
     },
     {
-      "file": "images/photo-04.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ibHz9MG9IBIvz5t1ZlawpIRS97kKSeA0=s2000#/images/photo-04.jpg",
       "type": "photo",
       "title": "Ice cream party",
       "description": "The whole team, Lata Mohan among them, at an ice cream parlour, sundaes all round under the \"Try N Buy Special\" sign.",
@@ -107,7 +107,7 @@
       "location": "India"
     },
     {
-      "file": "images/photo-05.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1PpiRq4q_Ysa0hpQagyiouAOBHlQhDE8m=s2000#/images/photo-05.jpg",
       "type": "photo",
       "title": "Clowning around",
       "description": "More of the gang at the parlour, Lata Mohan included, a few hands thrown up for the camera.",
@@ -118,7 +118,7 @@
       "location": "India"
     },
     {
-      "file": "images/photo-06.jpg",
+      "file": "https://lh3.googleusercontent.com/d/16NUwxAY9BTiBl3aoNUYz_GrBeQmCipO_=s2000#/images/photo-06.jpg",
       "type": "photo",
       "title": "The street gang",
       "description": "Eight of us on the street, one perched on a scooter, a fruit stall at the edge.",
@@ -129,7 +129,7 @@
       "location": "India"
     },
     {
-      "file": "images/photo-07.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1DHfHPmm-bEkjTsfKWSEcFbBG8hgngKCs=s2000#/images/photo-07.jpg",
       "type": "photo",
       "title": "With Viswanath sir in Chennai",
       "description": "Me with Viswanath sir, one of the founders, outside a Konica photo shop in Chennai.",
@@ -140,7 +140,7 @@
       "location": "Chennai, India"
     },
     {
-      "file": "images/photo-08.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1mS27s02nKj4lQyUsBSU00-vwFxJyqbU1=s2000#/images/photo-08.jpg",
       "type": "photo",
       "title": "A party in Indore",
       "description": "At a party in Indore with Raghunandan Gosavi and Nisha Khare, plates full.",
@@ -151,7 +151,7 @@
       "location": "Indore, India"
     },
     {
-      "file": "images/photo-09.jpg",
+      "file": "https://lh3.googleusercontent.com/d/15OHfstSkGwvFKFm5mqGAERNEKH3JbwO_=s2000#/images/photo-09.jpg",
       "type": "photo",
       "title": "Kalyani",
       "description": "Kalyani's passport photo, kept in my album. My favourite co-worker: new to the company and easy to get along with.",

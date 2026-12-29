@@ -24,9 +24,9 @@
     "neelam rajesh",
     "divya vikas"
   ],
-  "cover": "images/photo-11.jpg",
+  "cover": "https://lh3.googleusercontent.com/d/1uOxzTnJ90p4sQlgIHkZepoLmqxjRGWCF=s2000#/images/photo-11.jpg",
   "cover_focus": "50% 35%",
-  "hero": "images/photo-11.jpg",
+  "hero": "https://lh3.googleusercontent.com/d/1uOxzTnJ90p4sQlgIHkZepoLmqxjRGWCF=s2000#/images/photo-11.jpg",
   "page": "index.html",
   "closing": "Happy Diwali.",
   "chapters": [
@@ -51,7 +51,7 @@
   ],
   "media": [
     {
-      "file": "images/photo-01.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Z1hTVX8hnlw7-qEtPosVnptIwRaVBJKU=s2000#/images/photo-01.jpg",
       "type": "photo",
       "title": "Ready for Lakshmi",
       "description": "The puja table: two little Lakshmi idols, a coconut on the kalash, fruit, and trays of sweets and savories.",
@@ -61,7 +61,7 @@
       "h": 1500
     },
     {
-      "file": "images/photo-02.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1qGPnotqXr0HMsBmaTcGJsWNEY6l0CODc=s2000#/images/photo-02.jpg",
       "type": "photo",
       "title": "Peacock blue, twice",
       "description": "A couple in matching peacock blue under the tinsel: Neelam Rajesh in her saree, and a silk kurta to match.",
@@ -71,7 +71,7 @@
       "h": 1325
     },
     {
-      "file": "images/photo-03.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1rBwPJF3m0qPGRWV5a61W7kdekbRiS8xv=s2000#/images/photo-03.jpg",
       "type": "photo",
       "title": "Sky-blue silk",
       "description": "A smiling couple, she in a sky-blue saree with a gold border.",
@@ -81,7 +81,7 @@
       "h": 2000
     },
     {
-      "file": "images/photo-04.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1jogvHHE_ho7I9U3cmIQFuOUMM3JJna0J=s2000#/images/photo-04.jpg",
       "type": "photo",
       "title": "Red and gold",
       "description": "A couple by the fireplace, she in a red silk saree woven with gold.",
@@ -91,7 +91,7 @@
       "h": 1325
     },
     {
-      "file": "images/photo-05.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ygJraVvh0bDtGqfrwqSpIZIKXbGX7Qhk=s2000#/images/photo-05.jpg",
       "type": "photo",
       "title": "The whole saree",
       "description": "The same couple, with all of the red and gold in view.",
@@ -101,7 +101,7 @@
       "h": 2000
     },
     {
-      "file": "images/photo-06.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1X6W67UpzYcRhmK2EZiIhnxfFHlk9A4jk=s2000#/images/photo-06.jpg",
       "type": "photo",
       "title": "Three smiles",
       "description": "Neelam Rajesh, in her peacock-blue saree, joins them.",
@@ -111,7 +111,7 @@
       "h": 1325
     },
     {
-      "file": "images/photo-07.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1NXhPGsAJ0fsjcZNq6ewZ3IoO2jtLZN-d=s2000#/images/photo-07.jpg",
       "type": "photo",
       "title": "First sparklers",
       "description": "Manish by the stone wall with a friend in bright yellow, both holding sparklers.",
@@ -121,7 +121,7 @@
       "h": 2000
     },
     {
-      "file": "images/photo-08.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1pA5PLPHTVxS7_tfOJCfE7hGj8mBnXASq=s2000#/images/photo-08.jpg",
       "type": "photo",
       "title": "Sparks fly",
       "description": "The couple in red and gold light theirs.",
@@ -131,7 +131,7 @@
       "h": 2000
     },
     {
-      "file": "images/photo-09.jpg",
+      "file": "https://lh3.googleusercontent.com/d/19-RhJPbeLkziAVhGnJbrmWrlB0Ge3T-V=s2000#/images/photo-09.jpg",
       "type": "photo",
       "title": "Writing with light",
       "description": "Sparklers waving, barefoot on the tiles.",
@@ -141,7 +141,7 @@
       "h": 2000
     },
     {
-      "file": "images/photo-10.jpg",
+      "file": "https://lh3.googleusercontent.com/d/11OvV236LwlYml3WSugmyClr3tdgbPX_b=s2000#/images/photo-10.jpg",
       "type": "photo",
       "title": "Laughing at the sparks",
       "description": "Still going, and still laughing.",
@@ -151,7 +151,7 @@
       "h": 2000
     },
     {
-      "file": "images/photo-11.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1uOxzTnJ90p4sQlgIHkZepoLmqxjRGWCF=s2000#/images/photo-11.jpg",
       "type": "photo",
       "title": "All the sparklers together",
       "description": "Eight friends in their brightest sarees, Neelam Rajesh and Divya Vikas among them, touch sparklers together over a little potted plant.",

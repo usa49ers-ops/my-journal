@@ -31,8 +31,8 @@
     "live music",
     "fire pit"
   ],
-  "cover": "images/photo-02.jpg",
-  "hero": "images/photo-01.jpg",
+  "cover": "https://lh3.googleusercontent.com/d/1RfWyM-zEBitA7RreIkEctcNAMBHgzJqC=s2000#/images/photo-02.jpg",
+  "hero": "https://lh3.googleusercontent.com/d/1HPPOjZGm4mTbCKPUT_tf01g_vNM9twvB=s2000#/images/photo-01.jpg",
   "page": "index.html",
   "closing": "A lot to learn and a lot of new friends. Thank you, LCPO, from the US to the UK.",
   "chapters": [
@@ -62,20 +62,175 @@
     }
   ],
   "media": [
-    { "file": "images/photo-09.jpg", "type": "photo", "title": "My team", "description": "Left to right: Subhash, Tabby, Carol Lee, Corina and Peter, at dusk by the bay.", "chapter": "myteam", "w": 2400, "h": 1800,
-      "people": [ { "name": "Subhash", "x": 10.4, "y": 35.6 }, { "name": "Tabby", "x": 31.2, "y": 43.8 }, { "name": "Carol Lee", "x": 42.6, "y": 41.8 }, { "name": "Corina", "x": 60.2, "y": 35.4 }, { "name": "Peter", "x": 76.6, "y": 25.2 } ] },
-    { "file": "images/photo-10.jpg", "type": "photo", "title": "Squeeze in", "description": "My team again, shoulder to shoulder. I'm the one in the hat.", "chapter": "myteam", "collage": false, "w": 386, "h": 240 },
-    { "file": "images/photo-01.jpg", "type": "photo", "title": "Party on the sand", "description": "The LCPO team gathering under umbrellas and balloon lights on the beach.", "chapter": "beach", "time": "Oct 14, 6:02 PM", "w": 1600, "h": 900 },
-    { "file": "videos/video-02.mp4", "type": "video", "title": "Sunset on the beach", "description": "A slow look around the beach party as the sky turns orange.", "poster": "images/video-02-poster.jpg", "chapter": "beach", "time": "Oct 14, sunset", "w": 1920, "h": 1080 },
-    { "file": "images/photo-02.jpg", "type": "photo", "title": "Band at sunset", "description": "A three-piece band playing on a small stage with the Pacific glowing behind them.", "chapter": "beach", "time": "Oct 14, 6:46 PM", "w": 1600, "h": 900 },
-    { "file": "images/photo-03.jpg", "type": "photo", "title": "New friends", "description": "A sunset selfie with two colleagues at the beach party.", "chapter": "beach", "time": "Oct 14, 6:46 PM", "w": 1600, "h": 900 },
-    { "file": "videos/video-03.mp4", "type": "video", "title": "Hello from the team", "description": "Colleagues waving hello as the party gets going at dusk.", "poster": "images/video-03-poster.jpg", "chapter": "beach", "time": "Oct 14, dusk", "w": 1920, "h": 1080 },
-    { "file": "images/photo-05.jpg", "type": "photo", "title": "Golden hour", "description": "Standing on the sand with a sweater over the shoulders, heaters and balloon lights behind.", "chapter": "beach", "time": "Oct 14, sunset", "w": 1098, "h": 1600 },
-    { "file": "images/photo-04.jpg", "type": "photo", "title": "By the fire pit", "description": "Warming up by the fire in a 49ers hoodie.", "chapter": "night", "time": "Oct 14, 7:22 PM", "w": 900, "h": 1600 },
-    { "file": "images/photo-06.jpg", "type": "photo", "title": "Beach lounge at night", "description": "Tents, tables and string lights out on the sand after dark.", "chapter": "night", "time": "Oct 14, 7:58 PM", "w": 1600, "h": 900 },
-    { "file": "images/photo-07.jpg", "type": "photo", "title": "Welcome sign", "description": "The Legal, Compliance and Policy welcome sign, lit up among the palms.", "chapter": "night", "time": "Oct 14, 7:59 PM", "w": 900, "h": 1600 },
-    { "file": "videos/video-04.mp4", "type": "video", "title": "Live band", "description": "The band playing on the beach after dark.", "poster": "images/video-04-poster.jpg", "chapter": "night", "time": "Oct 14, night", "w": 1920, "h": 1080 },
-    { "file": "images/photo-08.jpg", "type": "photo", "title": "The whole LCPO team", "description": "The beach-day group photo of the whole team, up on the big screen.", "chapter": "team", "time": "Oct 15, 3:48 PM", "w": 1600, "h": 900 },
-    { "file": "videos/video-01.mp4", "type": "video", "title": "Across the bay", "description": "Calm blue water and the San Diego skyline from Coronado.", "poster": "images/video-01-poster.jpg", "chapter": "team", "time": "Coronado", "w": 1920, "h": 1080 }
+    {
+      "file": "https://lh3.googleusercontent.com/d/1WliwiVkDjvIHIOscHlIVvPNGACvVhcUM=s2000#/images/photo-09.jpg",
+      "type": "photo",
+      "title": "My team",
+      "description": "Left to right: Subhash, Tabby, Carol Lee, Corina and Peter, at dusk by the bay.",
+      "chapter": "myteam",
+      "w": 2400,
+      "h": 1800,
+      "people": [
+        {
+          "name": "Subhash",
+          "x": 10.4,
+          "y": 35.6
+        },
+        {
+          "name": "Tabby",
+          "x": 31.2,
+          "y": 43.8
+        },
+        {
+          "name": "Carol Lee",
+          "x": 42.6,
+          "y": 41.8
+        },
+        {
+          "name": "Corina",
+          "x": 60.2,
+          "y": 35.4
+        },
+        {
+          "name": "Peter",
+          "x": 76.6,
+          "y": 25.2
+        }
+      ]
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1bufZCethgrF9MHC-pY7RKgJdXYb8orWI=s2000#/images/photo-10.jpg",
+      "type": "photo",
+      "title": "Squeeze in",
+      "description": "My team again, shoulder to shoulder. I'm the one in the hat.",
+      "chapter": "myteam",
+      "collage": false,
+      "w": 386,
+      "h": 240
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1HPPOjZGm4mTbCKPUT_tf01g_vNM9twvB=s2000#/images/photo-01.jpg",
+      "type": "photo",
+      "title": "Party on the sand",
+      "description": "The LCPO team gathering under umbrellas and balloon lights on the beach.",
+      "chapter": "beach",
+      "time": "Oct 14, 6:02 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "videos/video-02.mp4",
+      "type": "video",
+      "title": "Sunset on the beach",
+      "description": "A slow look around the beach party as the sky turns orange.",
+      "poster": "https://lh3.googleusercontent.com/d/1HrYq43LTjo0WnUkITP4PylYHD16gMndz=s2000#/images/video-02-poster.jpg",
+      "chapter": "beach",
+      "time": "Oct 14, sunset",
+      "w": 1920,
+      "h": 1080
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1RfWyM-zEBitA7RreIkEctcNAMBHgzJqC=s2000#/images/photo-02.jpg",
+      "type": "photo",
+      "title": "Band at sunset",
+      "description": "A three-piece band playing on a small stage with the Pacific glowing behind them.",
+      "chapter": "beach",
+      "time": "Oct 14, 6:46 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1qtm4fX56jA-wEkXsS3VTKDYA0gYpiFit=s2000#/images/photo-03.jpg",
+      "type": "photo",
+      "title": "New friends",
+      "description": "A sunset selfie with two colleagues at the beach party.",
+      "chapter": "beach",
+      "time": "Oct 14, 6:46 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "videos/video-03.mp4",
+      "type": "video",
+      "title": "Hello from the team",
+      "description": "Colleagues waving hello as the party gets going at dusk.",
+      "poster": "https://lh3.googleusercontent.com/d/17vG7lhaHswVbVW56UWLuEsXx7kP5VDAX=s2000#/images/video-03-poster.jpg",
+      "chapter": "beach",
+      "time": "Oct 14, dusk",
+      "w": 1920,
+      "h": 1080
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/17_0deKtebR68qWpappAx-zBfRn0i_MFc=s2000#/images/photo-05.jpg",
+      "type": "photo",
+      "title": "Golden hour",
+      "description": "Standing on the sand with a sweater over the shoulders, heaters and balloon lights behind.",
+      "chapter": "beach",
+      "time": "Oct 14, sunset",
+      "w": 1098,
+      "h": 1600
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1L7WsXosm_jJsjhahfiuMr5PVv3GA0Egv=s2000#/images/photo-04.jpg",
+      "type": "photo",
+      "title": "By the fire pit",
+      "description": "Warming up by the fire in a 49ers hoodie.",
+      "chapter": "night",
+      "time": "Oct 14, 7:22 PM",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1ZyjjNOqUXigI-72Y2a9l6MW-X-_H_57a=s2000#/images/photo-06.jpg",
+      "type": "photo",
+      "title": "Beach lounge at night",
+      "description": "Tents, tables and string lights out on the sand after dark.",
+      "chapter": "night",
+      "time": "Oct 14, 7:58 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/17oWfKRfJYqEbiNuJLjl_9rknHsCIMM07=s2000#/images/photo-07.jpg",
+      "type": "photo",
+      "title": "Welcome sign",
+      "description": "The Legal, Compliance and Policy welcome sign, lit up among the palms.",
+      "chapter": "night",
+      "time": "Oct 14, 7:59 PM",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "videos/video-04.mp4",
+      "type": "video",
+      "title": "Live band",
+      "description": "The band playing on the beach after dark.",
+      "poster": "https://lh3.googleusercontent.com/d/1HtqyYcblw8JvRYKusoHgurSNBe8A5S_O=s2000#/images/video-04-poster.jpg",
+      "chapter": "night",
+      "time": "Oct 14, night",
+      "w": 1920,
+      "h": 1080
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/11e5hWtLuY5gDGFTae2w4iaE6Cnly4lKn=s2000#/images/photo-08.jpg",
+      "type": "photo",
+      "title": "The whole LCPO team",
+      "description": "The beach-day group photo of the whole team, up on the big screen.",
+      "chapter": "team",
+      "time": "Oct 15, 3:48 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "videos/video-01.mp4",
+      "type": "video",
+      "title": "Across the bay",
+      "description": "Calm blue water and the San Diego skyline from Coronado.",
+      "poster": "https://lh3.googleusercontent.com/d/10J76Qjm92mGVauw0vxpl7JaS_54kEj7I=s2000#/images/video-01-poster.jpg",
+      "chapter": "team",
+      "time": "Coronado",
+      "w": 1920,
+      "h": 1080
+    }
   ]
 }

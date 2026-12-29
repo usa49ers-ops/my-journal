@@ -22,9 +22,9 @@
     "walk",
     "temple"
   ],
-  "cover": "images/photo-04.jpg",
+  "cover": "https://lh3.googleusercontent.com/d/1Tj8I0LF3qxzTo78RsKORX9KPdOznzeK3=s2000#/images/photo-04.jpg",
   "cover_focus": "50% 60%",
-  "hero": "images/photo-02.jpg",
+  "hero": "https://lh3.googleusercontent.com/d/1URtT7j5VGywg6RGcryi1BGbPTotbuxH3=s2000#/images/photo-02.jpg",
   "page": "index.html",
   "closing": "Vetrivel Muruganukku Arohara!",
   "chapters": [
@@ -49,7 +49,7 @@
   ],
   "media": [
     {
-      "file": "images/photo-01.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1sdOQFy4JDjFzFp7HAzoxvpWZqsMOiaQA=s2000#/images/photo-01.jpg",
       "type": "photo",
       "title": "This way to the temple",
       "description": "An orange temple sign with three arrows, for anyone on foot.",
@@ -60,7 +60,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-02.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1URtT7j5VGywg6RGcryi1BGbPTotbuxH3=s2000#/images/photo-02.jpg",
       "type": "photo",
       "title": "Shiva Murugan Temple",
       "description": "The painted temple tower and golden shrines against a clear January sky.",
@@ -75,7 +75,7 @@
       "type": "video",
       "title": "A walk past the temple",
       "description": "A slow look along the carved walls, the tower and the golden dome.",
-      "poster": "images/video-01-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1LwqEuwCR9TZEwcmVmzypxZqdH7KVtol-=s2000#/images/video-01-poster.jpg",
       "chapter": "temple",
       "time": "Jan 24, 10:46 AM",
       "location": "Shiva Murugan Temple, Concord, CA",
@@ -83,7 +83,7 @@
       "h": 1920
     },
     {
-      "file": "images/photo-03.jpg",
+      "file": "https://lh3.googleusercontent.com/d/11SvdqySlXU-7CvgBEhE0qL0gCRuM8pGg=s2000#/images/photo-03.jpg",
       "type": "photo",
       "title": "Lord Murugan",
       "description": "The shrine with its doors open: Lord Murugan in garlands of red, orange, purple and yellow.",
@@ -94,7 +94,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-04.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Tj8I0LF3qxzTo78RsKORX9KPdOznzeK3=s2000#/images/photo-04.jpg",
       "type": "photo",
       "title": "I made it here",
       "description": "A selfie across the street from the temple.",
@@ -109,7 +109,7 @@
       "type": "video",
       "title": "Here come the walkers",
       "description": "Group after group coming down the shaded path.",
-      "poster": "images/video-02-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1cv1X_8FyZ1R8FNNtkEZmRvN9noTe0ykY=s2000#/images/video-02-poster.jpg",
       "chapter": "trail",
       "time": "Jan 24, 11:46 AM",
       "location": "Walnut Creek, CA",
@@ -117,7 +117,7 @@
       "h": 1920
     },
     {
-      "file": "images/photo-05.jpg",
+      "file": "https://lh3.googleusercontent.com/d/145GZnJI00VsAVuKaFDiSuZ1SohHTgSSD=s2000#/images/photo-05.jpg",
       "type": "photo",
       "title": "As far as you can see",
       "description": "Walkers stretching all the way to the hills, beside new green grass.",
@@ -128,7 +128,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-06.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1wtXAkQGWhua6702t5ZJRl4Tpj9328sH5=s2000#/images/photo-06.jpg",
       "type": "photo",
       "title": "9.2 miles done",
       "description": "A Thaipoosam Walk sign: 9.2 miles done, 11.7 miles to go, and lunch in 5.3.",
@@ -139,7 +139,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-07.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1852uuYq5obPvBw2-lo6IYeOmtdLSwwwx=s2000#/images/photo-07.jpg",
       "type": "photo",
       "title": "Smiles in the sunshine",
       "description": "Raji, in the pink jacket, and others lining up for a group photo by the tents.",
@@ -150,7 +150,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-08.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1pzLFNoHArhlaTQ4n7MH5AxSqDNQB-9Ak=s2000#/images/photo-08.jpg",
       "type": "photo",
       "title": "With Raji",
       "description": "A happy selfie with Raji at the service counter.",

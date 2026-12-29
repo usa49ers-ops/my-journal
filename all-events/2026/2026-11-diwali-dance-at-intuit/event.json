@@ -24,7 +24,7 @@
   ],
   "cover": "images/photo-06.jpg",
   "cover_focus": "50% 58%",
-  "hero": "images/photo-05.jpg",
+  "hero": "https://lh3.googleusercontent.com/d/1ujr64XEjBHlOwDoPL_ildr_nzHCGG-yO=s2000#/images/photo-05.jpg",
   "page": "index.html",
   "closing": "Sticks down. Happy Diwali!",
   "chapters": [
@@ -49,7 +49,7 @@
   ],
   "media": [
     {
-      "file": "images/photo-01.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1hTsAy05G1v8YwDGm-a-TVjroSYEGh8Wo=s2000#/images/photo-01.jpg",
       "type": "photo",
       "title": "Strike a pose",
       "description": "Practice in the gym between the exercise balls and the weights. I am the one at the back, asking what comes next.",
@@ -59,7 +59,7 @@
       "h": 1800
     },
     {
-      "file": "images/photo-02.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1X-ScIBNZZvFCAhWpQUc-6BoyPId6y6HS=s2000#/images/photo-02.jpg",
       "type": "photo",
       "title": "Round and round",
       "description": "Sticks down in the middle, hands free, and the yellow skirts already flying.",
@@ -69,7 +69,7 @@
       "h": 1350
     },
     {
-      "file": "images/photo-03.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1DFmVSa9_R_ee8ZYDuu3UIJtBj4X1WVe1=s2000#/images/photo-03.jpg",
       "type": "photo",
       "title": "Sticks low",
       "description": "Everyone turns, sticks down by the side. I am in the red kurta and white cap.",
@@ -79,7 +79,7 @@
       "h": 1350
     },
     {
-      "file": "images/photo-04.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1RwjNClz4JGJ8ZdnQuhnn4vGkX-IJoIIV=s2000#/images/photo-04.jpg",
       "type": "photo",
       "title": "Step and swing",
       "description": "A big step forward and the sticks come up.",
@@ -89,7 +89,7 @@
       "h": 1350
     },
     {
-      "file": "images/photo-05.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ujr64XEjBHlOwDoPL_ildr_nzHCGG-yO=s2000#/images/photo-05.jpg",
       "type": "photo",
       "title": "Sticks high",
       "description": "All ten of us with our arms up.",

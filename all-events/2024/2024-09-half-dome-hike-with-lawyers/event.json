@@ -24,9 +24,9 @@
     "nevada fall",
     "day hike"
   ],
-  "cover": "images/photo-18.jpg",
+  "cover": "https://lh3.googleusercontent.com/d/1T8ANLgox8rxPwvH_pV6tChTKYh17jQ45=s2000#/images/photo-18.jpg",
   "cover_focus": "50% 45%",
-  "hero": "images/photo-18.jpg",
+  "hero": "https://lh3.googleusercontent.com/d/1T8ANLgox8rxPwvH_pV6tChTKYh17jQ45=s2000#/images/photo-18.jpg",
   "page": "index.html",
   "closing": "Case closed.",
   "chapters": [
@@ -63,7 +63,7 @@
   ],
   "media": [
     {
-      "file": "images/photo-01.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1jOS91hjaDCymfMr8NjIO6iWLw0y4U4NA=s2000#/images/photo-01.jpg",
       "type": "photo",
       "title": "Still in the shade",
       "description": "Looking back down the canyon, with the sun just reaching the far wall.",
@@ -74,7 +74,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-02.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1hXp-ImKByHFGXLF65d2ucNRJG1UqFcy-=s2000#/images/photo-02.jpg",
       "type": "photo",
       "title": "Nevada Fall",
       "description": "The second big waterfall on the way up.",
@@ -85,11 +85,11 @@
       "h": 1600
     },
     {
-      "file": "videos/video-01.mp4",
+      "file": "https://drive.google.com/file/d/187cyaQ2F7aXwZGgKFrYD2gQKNddCLJIG/preview#/videos/video-01.mp4",
       "type": "video",
       "title": "There it is",
       "description": "The first good look at the dome, from the forest.",
-      "poster": "images/video-01-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1aawqh4GBoanweWxUVbVgMFhaeoCnGmho=s2000#/images/video-01-poster.jpg",
       "chapter": "approach",
       "time": "10:38 AM",
       "ft": 6980,
@@ -97,7 +97,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-03.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1vBmj2hdSFDek33p6CE7HkX3QH2LwRcyd=s2000#/images/photo-03.jpg",
       "type": "photo",
       "title": "Getting closer",
       "description": "Half Dome over my shoulder.",
@@ -108,7 +108,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-04.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Z_SnOnuzrd8I21vW57zhcw9jFXNxNX7a=s2000#/images/photo-04.jpg",
       "type": "photo",
       "title": "Four on the trail",
       "description": "Me and my new lawyer friends, with Clouds Rest behind us.",
@@ -117,7 +117,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-05.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1h36d5ApqHhpESMgrPwt1towyM3xpk4HQ=s2000#/images/photo-05.jpg",
       "type": "photo",
       "title": "Clouds Rest",
       "description": "Bare granite and blue sky across the valley.",
@@ -128,7 +128,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-06.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1zFDT8ygg5qepmUVCsixP9g6amwCdRnGe=s2000#/images/photo-06.jpg",
       "type": "photo",
       "title": "The high country",
       "description": "The Sierra peaks, off in the distance.",
@@ -139,7 +139,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-07.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1N63RwuNNsQO55krZNpVfAA5bBEZSHe3J=s2000#/images/photo-07.jpg",
       "type": "photo",
       "title": "That is where we are going",
       "description": "The thin line up the rock is people.",
@@ -150,7 +150,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-08.jpg",
+      "file": "https://lh3.googleusercontent.com/d/17LjFzJfdXQwhBsleiKhihwvKPrwfB2Vd=s2000#/images/photo-08.jpg",
       "type": "photo",
       "title": "Ready",
       "description": "Last flat ground for a while.",
@@ -161,7 +161,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-09.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1qX523k3WruPNC4YJIJtGRIdmQQYYZJkk=s2000#/images/photo-09.jpg",
       "type": "photo",
       "title": "Arms up",
       "description": "They will be needed shortly.",
@@ -172,7 +172,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-10.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1yJaZkvEirAMLZ8HNwKPd8spOzUUTt7Qv=s2000#/images/photo-10.jpg",
       "type": "photo",
       "title": "Gloves in hand",
       "description": "The cables are steel, so the gloves matter.",
@@ -183,7 +183,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-11.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1c0DCLLTDwqTwDZBcx3iDi6czhZr1d-au=s2000#/images/photo-11.jpg",
       "type": "photo",
       "title": "Hands on hips",
       "description": "Pretending to be calm.",
@@ -194,7 +194,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-12.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1f7TeS3S-wQAQxauF3uXM-7K-QSoHNd70=s2000#/images/photo-12.jpg",
       "type": "photo",
       "title": "Where the cables start",
       "description": "Two steel cables, straight up.",
@@ -203,11 +203,11 @@
       "h": 1600
     },
     {
-      "file": "videos/video-02-1.mp4",
+      "file": "https://drive.google.com/file/d/11sUzINQLq4bomAyd4ucCdxB9VrlSDrmp/preview#/videos/video-02-1.mp4",
       "type": "video",
       "title": "On the cables (part 1 of 3)",
       "description": "One wooden plank at a time.",
-      "poster": "images/video-02-1-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1GnscRtBdK5YIhLruf_TmbuJg69iFtqaN=s2000#/images/video-02-1-poster.jpg",
       "chapter": "cables",
       "time": "12:59 PM",
       "ft": 8427,
@@ -215,11 +215,11 @@
       "h": 1600
     },
     {
-      "file": "videos/video-02-2.mp4",
+      "file": "https://drive.google.com/file/d/1GnYyOadnmhnbWFMxcXMh_BMqldX51oGY/preview#/videos/video-02-2.mp4",
       "type": "video",
       "title": "On the cables (part 2 of 3)",
       "description": "A look around at the view, then back to the rock.",
-      "poster": "images/video-02-2-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1LoO4Ct1pmDQMpaJC9vBFT7w23t93k3zd=s2000#/images/video-02-2-poster.jpg",
       "chapter": "cables",
       "time": "12:59 PM",
       "ft": 8427,
@@ -227,11 +227,11 @@
       "h": 1600
     },
     {
-      "file": "videos/video-02-3.mp4",
+      "file": "https://drive.google.com/file/d/1bzix2afoOmPHsQvbja2DJEogrQTBzde_/preview#/videos/video-02-3.mp4",
       "type": "video",
       "title": "On the cables (part 3 of 3)",
       "description": "Hands in the air, with the whole rock still above.",
-      "poster": "images/video-02-3-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/17aS5E0Qq2pnnsCeRw8M7RICdC8ue3bIQ=s2000#/images/video-02-3-poster.jpg",
       "chapter": "cables",
       "time": "12:59 PM",
       "ft": 8427,
@@ -239,7 +239,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-13.jpg",
+      "file": "https://lh3.googleusercontent.com/d/12EeeyUGAMWS-HNAVSneYNf10_uZRNutD=s2000#/images/photo-13.jpg",
       "type": "photo",
       "title": "Looking up",
       "description": "Posts, planks and a lot of sky.",
@@ -248,7 +248,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-14.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1raIqkD09raImJfDTceYGngDZZF05X2Q9=s2000#/images/photo-14.jpg",
       "type": "photo",
       "title": "Steel and granite",
       "description": "All you have to hold on to.",
@@ -257,7 +257,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-15.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1CJmJwJp6GYx042GHKtveU0gB_xuhfcOc=s2000#/images/photo-15.jpg",
       "type": "photo",
       "title": "Resting spot",
       "description": "A quick selfie on the slope.",
@@ -268,7 +268,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-16.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1rZrbxNuS31V13-tm1BMm-S1-HTuIlwUP=s2000#/images/photo-16.jpg",
       "type": "photo",
       "title": "Still smiling",
       "description": "With the next climber right above me.",
@@ -279,7 +279,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-17.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1xsDjrwAcb5NbxEdMOJL7MNR_q8mP_6_x=s2000#/images/photo-17.jpg",
       "type": "photo",
       "title": "Looking down",
       "description": "The way back, seen from the cables.",
@@ -288,7 +288,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-18.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1T8ANLgox8rxPwvH_pV6tChTKYh17jQ45=s2000#/images/photo-18.jpg",
       "type": "photo",
       "title": "We made it",
       "description": "The whole team on top of Half Dome. My T-shirt says “Talk data to me.”",
@@ -297,7 +297,7 @@
       "h": 1382
     },
     {
-      "file": "images/photo-19.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1kKM_ubuRjFf7S30pBDlGwgJrRHZvVA67=s2000#/images/photo-19.jpg",
       "type": "photo",
       "title": "Tree pose",
       "description": "Me, on one leg, a very long way above the valley.",
@@ -306,7 +306,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-20.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1g6fE-oE2HvPbX4cuPrawoLmpUDAjWGpd=s2000#/images/photo-20.jpg",
       "type": "photo",
       "title": "Victory",
       "description": "One of my lawyer friends, resting his case.",
@@ -317,7 +317,7 @@
       "h": 1350
     },
     {
-      "file": "images/photo-21.jpg",
+      "file": "https://lh3.googleusercontent.com/d/13x6T7nZJoDHB_Yo7JKjAzmTtKNZQNz6v=s2000#/images/photo-21.jpg",
       "type": "photo",
       "title": "The edge",
       "description": "A row of hikers along the top of the cliff.",
@@ -328,7 +328,7 @@
       "h": 1350
     },
     {
-      "file": "images/photo-22.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1RLOwrEfky5JhgRCFK70bTXSeSbKNGz3V=s2000#/images/photo-22.jpg",
       "type": "photo",
       "title": "Holding it",
       "description": "Same pose, same rock.",
@@ -337,7 +337,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-23.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1PJsX1ReDXVFf8GBIjpuUk41rA7H0U2_3=s2000#/images/photo-23.jpg",
       "type": "photo",
       "title": "The drop",
       "description": "How far down it goes.",
@@ -346,7 +346,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-24.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1y9MfBvJfO86HLk7D-P0cnmHkH1HGkW1u=s2000#/images/photo-24.jpg",
       "type": "photo",
       "title": "The Visor",
       "description": "The ledge that sticks out over the valley.",
@@ -355,7 +355,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-25.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1UqOVSrp6NLEM24xLaN5nSJ6Ao1TgCjpN=s2000#/images/photo-25.jpg",
       "type": "photo",
       "title": "Handstand",
       "description": "Someone went one better than my tree pose.",
@@ -364,7 +364,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-26.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1JJWfukYeO4Yn1sWeLJwddE3i-ySrDkIH=s2000#/images/photo-26.jpg",
       "type": "photo",
       "title": "Yosemite Valley",
       "description": "The whole valley, from the top.",
@@ -375,7 +375,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-27.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1yTZRA3megamrxVK902fjP-rwtj0xE2eV=s2000#/images/photo-27.jpg",
       "type": "photo",
       "title": "A well-earned seat",
       "description": "Boots on granite, taking it in.",
@@ -386,7 +386,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-28.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1QyC3SGjvSJ7c3XtCzn91wAbuz68m6Zlj=s2000#/images/photo-28.jpg",
       "type": "photo",
       "title": "Quiet corner",
       "description": "Plenty of room up here.",
@@ -397,7 +397,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-29.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1DtCxrtwO-rKcdwFEBxK7TAivKk1BmyUm=s2000#/images/photo-29.jpg",
       "type": "photo",
       "title": "Lunch with a view",
       "description": "Yellow rice and a wooden spoon.",
@@ -408,7 +408,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-30.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1uwbQ6bQQlfXjCZf3crUOdpBSVXCl7Bbw=s2000#/images/photo-30.jpg",
       "type": "photo",
       "title": "Two of the three",
       "description": "My lawyer friends at the top.",
@@ -417,7 +417,7 @@
       "h": 1200
     },
     {
-      "file": "images/photo-31.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1YLXgkwJMFx7TVot6Xpqq20uWLURsCOM8=s2000#/images/photo-31.jpg",
       "type": "photo",
       "title": "Back to the cables",
       "description": "Two of the team, about to start down.",
@@ -428,7 +428,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-32.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1M5v6jQsZpKWWdqrCAoJC0HpK0pDVb7Q2=s2000#/images/photo-32.jpg",
       "type": "photo",
       "title": "Mount Starr King",
       "description": "A pointed dome, all on its own.",
@@ -439,7 +439,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-33.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Z7aG7KPkdF1tbkmzqG8f5XrWAMgUEfKN=s2000#/images/photo-33.jpg",
       "type": "photo",
       "title": "Late light",
       "description": "The river slides over smooth granite above Vernal Fall.",
@@ -450,7 +450,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-34.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Uh9w0NLIakPsJ0Kk1saPuLL46nIu_2ra=s2000#/images/photo-34.jpg",
       "type": "photo",
       "title": "The footbridge",
       "description": "Nearly done, and still walking tall.",

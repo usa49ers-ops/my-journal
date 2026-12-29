@@ -23,9 +23,9 @@
     "stanford",
     "brown"
   ],
-  "cover": "images/photo-06.jpg",
+  "cover": "https://lh3.googleusercontent.com/d/1gTKm28zZFkmP09xbQ5wS5FnjBtHhBS24=s2000#/images/photo-06.jpg",
   "cover_focus": "50% 40%",
-  "hero": "images/photo-05.jpg",
+  "hero": "https://lh3.googleusercontent.com/d/1-k1YxvCTVnBCxwtEqrgqk7Hm9vuYqIq1=s2000#/images/photo-05.jpg",
   "page": "index.html",
   "closing": "Proud mentor. Bright futures.",
   "chapters": [
@@ -62,7 +62,7 @@
   ],
   "media": [
     {
-      "file": "images/photo-01.jpg",
+      "file": "https://lh3.googleusercontent.com/d/19Ibkk67prH_H6XUAZ6zJUwXwKPq68W_B=s2000#/images/photo-01.jpg",
       "type": "photo",
       "title": "Mapping the idea",
       "description": "Whiteboard notes from a planning session: the app flow, a data dictionary, personas and analytics.",
@@ -73,7 +73,7 @@
       "location": "San Diego, CA"
     },
     {
-      "file": "images/photo-02.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1S6vNwuq94HM4HYWKjNc2nEm63nr9YtEk=s2000#/images/photo-02.jpg",
       "type": "photo",
       "title": "At the whiteboard",
       "description": "Walking the team through the plan on the big screen.",
@@ -84,7 +84,7 @@
       "location": "San Diego, CA"
     },
     {
-      "file": "images/photo-03.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1sE7I3daAdyrwQR9BoNvQzSWrjNWwVvfo=s2000#/images/photo-03.jpg",
       "type": "photo",
       "title": "Around the table",
       "description": "The team at work around the conference table, laptops open.",
@@ -95,7 +95,7 @@
       "location": "San Diego, CA"
     },
     {
-      "file": "images/photo-04.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1dMoi5b5c2kSh8iO6TAxEcJ0y3LfJzd-J=s2000#/images/photo-04.jpg",
       "type": "photo",
       "title": "Heads down",
       "description": "Building the business plan, one section at a time.",
@@ -106,7 +106,7 @@
       "location": "San Diego, CA"
     },
     {
-      "file": "images/photo-05.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1-k1YxvCTVnBCxwtEqrgqk7Hm9vuYqIq1=s2000#/images/photo-05.jpg",
       "type": "photo",
       "title": "Suited up",
       "description": "The young entrepreneurs dressed for pitch day.",
@@ -117,7 +117,7 @@
       "location": "UC San Diego, La Jolla, CA"
     },
     {
-      "file": "images/photo-06.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1gTKm28zZFkmP09xbQ5wS5FnjBtHhBS24=s2000#/images/photo-06.jpg",
       "type": "photo",
       "title": "Team photo",
       "description": "Six of the team outside the venue, ready to pitch.",
@@ -128,7 +128,7 @@
       "location": "UC San Diego, La Jolla, CA"
     },
     {
-      "file": "images/photo-07.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1biBao_p0xMX3q_CiiERSDM8n60nU4lOH=s2000#/images/photo-07.jpg",
       "type": "photo",
       "title": "Gathering outside",
       "description": "Teams, mentors and families gathering on the steps before the session.",
@@ -145,13 +145,13 @@
       "description": "A team on stage pitching AutoFixx: the problem, how it works and the business behind it.",
       "chapter": "pitch",
       "time": "Feb 8, 2:01 PM",
-      "poster": "images/video-01-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/19wThAawJhAgEaYVBhDUuEH2z5UCrIChr=s2000#/images/video-01-poster.jpg",
       "w": 1280,
       "h": 720,
       "location": "UC San Diego, La Jolla, CA"
     },
     {
-      "file": "images/photo-08.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1YkUb1C8vyYEMCsEv1rS3TZszHNgaeLOR=s2000#/images/photo-08.jpg",
       "type": "photo",
       "title": "Workshop day",
       "description": "A full room of young entrepreneurs at a presentation workshop.",
@@ -162,7 +162,7 @@
       "location": "UC San Diego, La Jolla, CA"
     },
     {
-      "file": "images/photo-09.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1v7bs5Td8Abbt42nQg9xl8gzE3DSlZkER=s2000#/images/photo-09.jpg",
       "type": "photo",
       "title": "Visual, vocal, verbal",
       "description": "The slide on impact: how much of a message comes from what people see and hear, not just the words.",
@@ -173,7 +173,7 @@
       "location": "UC San Diego, La Jolla, CA"
     },
     {
-      "file": "images/photo-10.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1NadmU1vvReUHeoGcXVzsK3IM0pNOyJyy=s2000#/images/photo-10.jpg",
       "type": "photo",
       "title": "My notes",
       "description": "Six points per slide, six words per sentence. Attitude plus knowledge equals skills.",
@@ -184,7 +184,7 @@
       "location": "San Diego, CA"
     },
     {
-      "file": "images/photo-11.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1pC4BE3avvIHUFXcPeIeXVd8n4aC1K7jg=s2000#/images/photo-11.jpg",
       "type": "photo",
       "title": "The supportive sandwich",
       "description": "The feedback form for TYE teammates: what worked, what could help, then encouragement.",
@@ -195,7 +195,7 @@
       "location": "San Diego, CA"
     },
     {
-      "file": "images/photo-12.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1czmnbYuMWxBp9ks3SqEFUk0s4QQipj7y=s2000#/images/photo-12.jpg",
       "type": "photo",
       "title": "Finals, outdoors",
       "description": "The finals moved outdoors: a stage with balloons set up in a parking lot.",
@@ -212,13 +212,13 @@
       "description": "The program on stage at the finals.",
       "chapter": "finals",
       "time": "Jun 27, 7:26 PM",
-      "poster": "images/video-02-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1OR22_P-J_Y4UaT5-6KHQUjwZFzpWZwyn=s2000#/images/video-02-poster.jpg",
       "w": 720,
       "h": 1280,
       "location": "Carlsbad, CA"
     },
     {
-      "file": "images/photo-13.jpg",
+      "file": "https://lh3.googleusercontent.com/d/10S5ehKl36WE59pqnp-QpOAbCZ_i0GHjZ=s2000#/images/photo-13.jpg",
       "type": "photo",
       "title": "Stage at sunset",
       "description": "Blue, white and gold balloons around the stage as the evening goes on.",
@@ -235,7 +235,7 @@
       "description": "The young entrepreneurs line up on stage in leis.",
       "chapter": "finals",
       "time": "Jun 27, 7:52 PM",
-      "poster": "images/video-03-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1r7CCQNSbVfYkpHulfYaxOTlK-rc_8iLQ=s2000#/images/video-03-poster.jpg",
       "w": 720,
       "h": 1280,
       "location": "Carlsbad, CA"
@@ -247,7 +247,7 @@
       "description": "Teams on stage for the results.",
       "chapter": "finals",
       "time": "Jun 27, 7:53 PM",
-      "poster": "images/video-04-1-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1KBRzILI6WqoJOGiE1PUyvLr14YUoSvJ-=s2000#/images/video-04-1-poster.jpg",
       "w": 720,
       "h": 1280,
       "location": "Carlsbad, CA"
@@ -259,13 +259,13 @@
       "description": "Applause on stage as the evening wraps up.",
       "chapter": "finals",
       "time": "Jun 27, 7:53 PM",
-      "poster": "images/video-04-2-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/19FcPD-xnx1qXLliq5O58w1GjxwtufoOe=s2000#/images/video-04-2-poster.jpg",
       "w": 720,
       "h": 1280,
       "location": "Carlsbad, CA"
     },
     {
-      "file": "images/photo-14.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1WCEL9RirrOVBo4P6l0w2ixSIr6q4FL5s=s2000#/images/photo-14.jpg",
       "type": "photo",
       "title": "Trophy time",
       "description": "Sandeep Verma and I present a trophy to one of the young entrepreneurs, masks on.",
@@ -276,7 +276,7 @@
       "location": "San Diego, CA"
     },
     {
-      "file": "images/photo-15.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1NDeZ78YQBjgH8ZMLKeFPwqYi-bdoj-Bi=s2000#/images/photo-15.jpg",
       "type": "photo",
       "title": "Well earned",
       "description": "A young entrepreneur with her trophy.",
@@ -287,7 +287,7 @@
       "location": "San Diego, CA"
     },
     {
-      "file": "images/photo-16.jpg",
+      "file": "https://lh3.googleusercontent.com/d/19705vT4ojg7OetP1SlWT9JcXP2eocqST=s2000#/images/photo-16.jpg",
       "type": "photo",
       "title": "A book from Sandeep",
       "description": "Program leader Sandeep Verma presenting me with a book.",
@@ -298,7 +298,7 @@
       "location": "San Diego, CA"
     },
     {
-      "file": "images/photo-17.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1noqK5k78qYcKf8wxkWEwYimr1TCNEJb-=s2000#/images/photo-17.jpg",
       "type": "photo",
       "title": "The mentors",
       "description": "Mentors and the program team holding their books, with Sandeep Verma on the left.",

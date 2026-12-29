@@ -25,8 +25,8 @@
     "dance floor",
     "string lights"
   ],
-  "cover": "images/photo-07.jpg",
-  "hero": "images/photo-20.jpg",
+  "cover": "https://lh3.googleusercontent.com/d/1wRFDPakdKkFlZz6c6SePsqjMKtXc0C2V=s2000#/images/photo-07.jpg",
+  "hero": "https://lh3.googleusercontent.com/d/1Xs9JdAv_21r6Hb4akfWMUM59rYCOcdGW=s2000#/images/photo-20.jpg",
   "page": "index.html",
   "chapters": [
     {
@@ -62,7 +62,7 @@
   ],
   "media": [
     {
-      "file": "images/photo-01.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1pe8iDAw5v88ocx-jlXTlUiYf8SPU8TRf=s2000#/images/photo-01.jpg",
       "type": "photo",
       "title": "Before the guests arrive",
       "description": "The priest waves hello from the mandap, the altar set with fruit, flowers, a brass lamp and gift baskets wrapped in red.",
@@ -72,7 +72,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-02.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Ryw0ZQoBCW6lKsa4oUdcuq8FrzOj1-iU=s2000#/images/photo-02.jpg",
       "type": "photo",
       "title": "Front-row seats",
       "description": "A sunglasses selfie in the orchard under a market umbrella, while the violinist warms up behind us.",
@@ -82,7 +82,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-03.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1_z5xMn9dsLvwjOBYas2bsELX6JEMJoZ0=s2000#/images/photo-03.jpg",
       "type": "photo",
       "title": "Waiting for the bride",
       "description": "Three of us settled into our chairs, everyone looking toward the aisle as the ceremony is about to begin.",
@@ -92,7 +92,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-04.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1nKSg66-Y8A6KUxQrW1LFKenUOzMRBSLX=s2000#/images/photo-04.jpg",
       "type": "photo",
       "title": "Under the mandap",
       "description": "The couple, garlanded, beneath the white drapes, with family gathered close and a hand pointing toward the crowd.",
@@ -102,7 +102,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-05.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1zwXbNXprOmsYIgCpkl31LlZxwomKi0tF=s2000#/images/photo-05.jpg",
       "type": "photo",
       "title": "Suited up",
       "description": "A sunny selfie in the shade of the umbrellas with a sharp black suit beside the pink linen.",
@@ -112,7 +112,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-06.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1iP7fmN6y3WSW6BpOGN67xmBE50KQ5OIs=s2000#/images/photo-06.jpg",
       "type": "photo",
       "title": "Strings in the orchard",
       "description": "The violinist plays on the patio as guests in saris, kurtas and summer dresses drift in.",
@@ -122,7 +122,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-07.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1wRFDPakdKkFlZz6c6SePsqjMKtXc0C2V=s2000#/images/photo-07.jpg",
       "type": "photo",
       "title": "Down the aisle",
       "description": "Posing on the petal-strewn path with the mandap, paper parasols and rows of crossback chairs behind.",
@@ -132,7 +132,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-08.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Kz4bA6nPRnfjMlGLGQNtBFSLVcQzpEK6=s2000#/images/photo-08.jpg",
       "type": "photo",
       "title": "Pink and linen",
       "description": "A full-length portrait on the aisle: a pink sari, pink linen and white trousers.",
@@ -142,7 +142,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-09.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1yATgk53-F0ZNt76GPzSugxHG9dS1HM9C=s2000#/images/photo-09.jpg",
       "type": "photo",
       "title": "Parasol and big skies",
       "description": "The mandap framed by clouds and a white paper parasol, the perfect wedding backdrop.",
@@ -152,7 +152,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-10.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Zr2MFdqRpW3cbApoR5ALJa2AmMNGEyEX=s2000#/images/photo-10.jpg",
       "type": "photo",
       "title": "Cocktail hour begins",
       "description": "Catching up under the pavilion over small plates, a gift bag in hand.",
@@ -162,7 +162,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-11.jpg",
+      "file": "https://lh3.googleusercontent.com/d/189KMtbgyrtSBuKhn827JSmQBRcWVSxSc=s2000#/images/photo-11.jpg",
       "type": "photo",
       "title": "On the terrace",
       "description": "Three friends talking on the stone patio, plates in hand, the orchard hedges all around.",
@@ -172,7 +172,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-12.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1fzCjMMd-sC8Qp0lpkfJAKzyopYsqtDOA=s2000#/images/photo-12.jpg",
       "type": "photo",
       "title": "Three saris and a smile",
       "description": "Pattern, pink and peacock teal, side by side at the edge of the garden.",
@@ -182,7 +182,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-13.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1j_KYBlxwyewwmbXWEgzH7en0yTfTn_Z3=s2000#/images/photo-13.jpg",
       "type": "photo",
       "title": "Old friends",
       "description": "A Nehru-collar jacket and a grey fedora in front of the citrus trees.",
@@ -192,7 +192,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-14.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1uITd6Bj1UwxyKaBz3-ZgWc9ZNZGDq36g=s2000#/images/photo-14.jpg",
       "type": "photo",
       "title": "Squeeze in",
       "description": "A three-way selfie full of grins before the sun starts to drop.",
@@ -202,7 +202,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-16.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1i4rZ-fM4tfX5wXDljWQBN28FToGaH4xI=s2000#/images/photo-16.jpg",
       "type": "photo",
       "title": "Garden ledge",
       "description": "A quiet moment on the stone wall: fedora, black jacket and a cool drink in the evening light.",
@@ -212,7 +212,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-17.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1TdpuAGHookfEqgOZQQrCRB_5eODsG3kV=s2000#/images/photo-17.jpg",
       "type": "photo",
       "title": "The view from the rail",
       "description": "Two cousins at the railing, a drink and a phone in hand, the hills glowing behind.",
@@ -222,7 +222,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-18.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1vD8U9TM1LQ1XQJAq2Iz8lUodL3dvY2jA=s2000#/images/photo-18.jpg",
       "type": "photo",
       "title": "Sunset trio",
       "description": "A coral lehenga, a skinny tie and a black suit against a sky turning gold.",
@@ -232,7 +232,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-19.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1wS9KuxI59cJ_vUEOdSfWN3xMJTA8syD_=s2000#/images/photo-19.jpg",
       "type": "photo",
       "title": "Golden hour",
       "description": "Arm in arm at the rail as the clouds light up over the valley.",
@@ -242,7 +242,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-20.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Xs9JdAv_21r6Hb4akfWMUM59rYCOcdGW=s2000#/images/photo-20.jpg",
       "type": "photo",
       "title": "The whole crew",
       "description": "Four of us lined up along the railing, one leg kicked back, with the mountains and the sunset behind.",
@@ -252,7 +252,7 @@
       "h": 1200
     },
     {
-      "file": "images/photo-15.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1X402j9OdFkcUx-XuySqqVM_LqCeTSVhR=s2000#/images/photo-15.jpg",
       "type": "photo",
       "title": "Dancing under the lights",
       "description": "The bride, now in a flowing white gown, dances on the checkered floor as guests watch from their tables.",
@@ -266,7 +266,7 @@
       "type": "video",
       "title": "Dance floor, full swing",
       "description": "The party moves to the checkered floor and everyone joins in under the string lights.",
-      "poster": "images/video-01-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1yEQ3hrjUZjqhogQXWHlTs47VORMEERHq=s2000#/images/video-01-poster.jpg",
       "chapter": "dance",
       "time": "Night",
       "w": 200,

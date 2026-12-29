@@ -20,9 +20,9 @@
     "ocean",
     "day hike"
   ],
-  "cover": "images/photo-03.jpg",
+  "cover": "https://lh3.googleusercontent.com/d/1FMRLfHpTAoIbjSnVWJp60s8jrEP3RQ0L=s2000#/images/photo-03.jpg",
   "cover_focus": "50% 48%",
-  "hero": "images/photo-01.jpg",
+  "hero": "https://lh3.googleusercontent.com/d/1Nu4nA3FkttVR2aXrFco5CF3ezJrTH-GC=s2000#/images/photo-01.jpg",
   "page": "index.html",
   "closing": "Same trail, more data next time?",
   "chapters": [
@@ -41,7 +41,7 @@
   ],
   "media": [
     {
-      "file": "images/photo-01.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Nu4nA3FkttVR2aXrFco5CF3ezJrTH-GC=s2000#/images/photo-01.jpg",
       "type": "photo",
       "title": "Blue on blue",
       "description": "Sky over ocean from the overlook, with the sandstone cliffs behind.",
@@ -51,7 +51,7 @@
       "h": 1575
     },
     {
-      "file": "images/photo-02.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1QPyQvc9tq3tFLb6CYM0ARcVpW_cTXl_r=s2000#/images/photo-02.jpg",
       "type": "photo",
       "title": "Closer to the cliffs",
       "description": "White cap, red shirt and a very easy smile.",
@@ -61,7 +61,7 @@
       "h": 1125
     },
     {
-      "file": "images/photo-03.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1FMRLfHpTAoIbjSnVWJp60s8jrEP3RQ0L=s2000#/images/photo-03.jpg",
       "type": "photo",
       "title": "The whole team",
       "description": "Twenty-two hikers together by the beach.",

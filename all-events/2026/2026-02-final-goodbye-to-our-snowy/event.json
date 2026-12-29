@@ -21,9 +21,9 @@
     "kelly",
     "jim"
   ],
-  "cover": "images/photo-01.jpg",
+  "cover": "https://lh3.googleusercontent.com/d/1LSogeKBHUYTLzl76A0OgpeyjqEb_dcU3=s2000#/images/photo-01.jpg",
   "cover_focus": "50% 48%",
-  "hero": "images/photo-01.jpg",
+  "hero": "https://lh3.googleusercontent.com/d/1LSogeKBHUYTLzl76A0OgpeyjqEb_dcU3=s2000#/images/photo-01.jpg",
   "page": "index.html",
   "closing": "Goodbye, Snowy. You are loved, always.",
   "chapters": [
@@ -48,7 +48,7 @@
   ],
   "media": [
     {
-      "file": "images/photo-01.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1LSogeKBHUYTLzl76A0OgpeyjqEb_dcU3=s2000#/images/photo-01.jpg",
       "type": "photo",
       "title": "Snowy",
       "description": "Snowy looking up, white and fluffy, with dark eyes and a black collar.",
@@ -58,7 +58,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-02.jpg",
+      "file": "https://lh3.googleusercontent.com/d/17dVryjWpP9HM5a1nPfvujcg830D9b773=s2000#/images/photo-02.jpg",
       "type": "photo",
       "title": "Kelly's gentle hand",
       "description": "Kelly kneeling down to pet Snowy at home.",
@@ -69,7 +69,7 @@
       "collage": false
     },
     {
-      "file": "images/photo-03.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Liho7mdkACkEW3cgwa1sPQh7BrxbSt9y=s2000#/images/photo-03.jpg",
       "type": "photo",
       "title": "Jim and Snowy on the sofa",
       "description": "Snowy on the sofa beside Jim.",
@@ -80,7 +80,7 @@
       "collage": false
     },
     {
-      "file": "images/photo-04.jpg",
+      "file": "https://lh3.googleusercontent.com/d/10BzJioVw0cDBHeHoJUjJEpY1rJbAuXF4=s2000#/images/photo-04.jpg",
       "type": "photo",
       "title": "Kelly and Jim, company in the morning",
       "description": "Kelly and Jim sitting with Snowy on the sofa.",
@@ -91,7 +91,7 @@
       "collage": false
     },
     {
-      "file": "images/photo-05.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1vUIkksLGJdHl0Gi_6TGNKxqK56CDzWbE=s2000#/images/photo-05.jpg",
       "type": "photo",
       "title": "Snowy, we miss you",
       "description": "A printed photo card of Snowy that reads: Snowy, We miss you.",
@@ -102,7 +102,7 @@
       "collage": false
     },
     {
-      "file": "images/photo-06.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1C9rd64K6iVuuhoVn5nNIxjTYXoddQ0-_=s2000#/images/photo-06.jpg",
       "type": "photo",
       "title": "A stone for Snowy",
       "description": "A bone-shaped stone with Snowy's photo and colored glass, in the garden.",
@@ -117,14 +117,14 @@
       "type": "video",
       "title": "A treat in the yard",
       "description": "Snowy standing on the garden chair, enjoying a treat from a loving hand.",
-      "poster": "images/video-01-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1PFsedcrceEYZwPL9PX7536DT637QIu-x=s2000#/images/video-01-poster.jpg",
       "chapter": "day",
       "time": "Feb 13, 3:57 PM",
       "w": 1080,
       "h": 1920
     },
     {
-      "file": "images/photo-07.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1wb_6VWdKJCBHSoO45WT7R2XG7PFLdXeZ=s2000#/images/photo-07.jpg",
       "type": "photo",
       "title": "In my arms",
       "description": "Subhash holding Snowy in the backyard.",
@@ -135,7 +135,7 @@
       "collage": false
     },
     {
-      "file": "images/photo-08.jpg",
+      "file": "https://lh3.googleusercontent.com/d/14eqYdA9hqy4ksNxAvIld0z_7T8-MiXCP=s2000#/images/photo-08.jpg",
       "type": "photo",
       "title": "Held close",
       "description": "Snowy held close in both arms.",
@@ -146,7 +146,7 @@
       "collage": false
     },
     {
-      "file": "images/photo-09.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1_kw64exhgn6RCUDmxJdowI3ioRio9EiQ=s2000#/images/photo-09.jpg",
       "type": "photo",
       "title": "On his blanket",
       "description": "Snowy lying on a paw-print blanket in the backyard.",
@@ -157,7 +157,7 @@
       "collage": false
     },
     {
-      "file": "images/photo-10.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1GxS690xrjp-ecRrLINF5iWKu1WmjuSLv=s2000#/images/photo-10.jpg",
       "type": "photo",
       "title": "Evening",
       "description": "Snowy's stone beside yellow flowers as the light goes.",
@@ -168,7 +168,7 @@
       "collage": false
     },
     {
-      "file": "images/photo-11.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1BMxj8392FxsAt9TwoLRHbDSMXgvfniQD=s2000#/images/photo-11.jpg",
       "type": "photo",
       "title": "Paw prints",
       "description": "The paw-print blanket, folded.",
@@ -179,7 +179,7 @@
       "collage": false
     },
     {
-      "file": "images/photo-12.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1c2TijoUMFDtm5yf2Mz-lf0XsCqgZ1exE=s2000#/images/photo-12.jpg",
       "type": "photo",
       "title": "Learning to heal",
       "description": "A book about healing after losing a pet.",
@@ -190,7 +190,7 @@
       "collage": false
     },
     {
-      "file": "images/photo-13.jpg",
+      "file": "https://lh3.googleusercontent.com/d/18l_HZ0ybeKoQ5Omf9r_S7atiJn7mBuNU=s2000#/images/photo-13.jpg",
       "type": "photo",
       "title": "His place in the garden",
       "description": "Snowy's stone on fresh earth, with a round paw-print keepsake.",
@@ -201,7 +201,7 @@
       "collage": false
     },
     {
-      "file": "images/photo-14.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1nkhi_xdcJBneIkIVjXiq-C_1iD_HC01f=s2000#/images/photo-14.jpg",
       "type": "photo",
       "title": "Snowy's stone",
       "description": "The stone with his name, his photo and his paw prints.",
@@ -212,7 +212,7 @@
       "collage": false
     },
     {
-      "file": "images/photo-15.jpg",
+      "file": "https://lh3.googleusercontent.com/d/19ELquY_booCSmacSXMoYRM2kgSqz5l3a=s2000#/images/photo-15.jpg",
       "type": "photo",
       "title": "A tree for Snowy",
       "description": "A young tree planted behind Snowy's stone.",

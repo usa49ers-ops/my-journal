@@ -27,9 +27,9 @@
     "graduation portraits",
     "victor"
   ],
-  "cover": "images/photo-03.jpg",
+  "cover": "https://lh3.googleusercontent.com/d/1twlLXizHipiWLNB0Y2rxocmSkaZjdIah=s2000#/images/photo-03.jpg",
   "cover_focus": "50% 25%",
-  "hero": "images/photo-05.jpg",
+  "hero": "https://lh3.googleusercontent.com/d/1GvqKlKSWQwJgOdh78eeH6iNvU50cbcnX=s2000#/images/photo-05.jpg",
   "page": "index.html",
   "closing": "Congratulations, Vishnu! On to the next adventure.",
   "chapters": [
@@ -64,7 +64,7 @@
       "type": "video",
       "title": "Waiting for the ceremony (part 1 of 2)",
       "description": "The crowd settling in on the field in front of the UC San Diego stages.",
-      "poster": "images/video-01-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1ahqffeE9E-wO73bVGE1Bg9RJzB0W3nxa=s2000#/images/video-01-poster.jpg",
       "chapter": "stands",
       "time": "Jun 12, 10:13 AM",
       "w": 1920,
@@ -75,14 +75,14 @@
       "type": "video",
       "title": "Waiting for the ceremony (part 2 of 2)",
       "description": "The crowd settling in on the field in front of the UC San Diego stages.",
-      "poster": "images/video-02-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1XJD9qCDnMTJahDfc-SYOhbfzfVNUNIP_=s2000#/images/video-02-poster.jpg",
       "chapter": "stands",
       "time": "Jun 12, 10:13 AM",
       "w": 1920,
       "h": 1080
     },
     {
-      "file": "images/photo-01.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1aZqzpIjovBtxHBTOPbUrnwIDcidHBb0x=s2000#/images/photo-01.jpg",
       "type": "photo",
       "title": "Class of 2026",
       "description": "Subhash and Anitha in the stands under a bright blue sky, with a Class of 2026 button and a blue-and-gold lei.",
@@ -92,7 +92,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-02.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1r7GOlxXCpABBEwyPYYYlsD_X6LeFUsK6=s2000#/images/photo-02.jpg",
       "type": "photo",
       "title": "On the big screen",
       "description": "Vishnu Subhash, MS, Materials Science and Engineering, on the UC San Diego Commencement 2026 screen.",
@@ -102,7 +102,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-03.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1twlLXizHipiWLNB0Y2rxocmSkaZjdIah=s2000#/images/photo-03.jpg",
       "type": "photo",
       "title": "With Anitha",
       "description": "Vishnu in his gown and UC San Diego stole, holding a yellow rose, with Anitha.",
@@ -112,7 +112,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-06.jpg",
+      "file": "https://lh3.googleusercontent.com/d/10YUhI-QW88vrUZknr1fO3-IQj05UO94U=s2000#/images/photo-06.jpg",
       "type": "photo",
       "title": "With the graduates",
       "description": "Vishnu, far right, lined up with fellow graduates, Victor among them, with flowers, roses and a teddy bear.",
@@ -122,7 +122,7 @@
       "h": 1200
     },
     {
-      "file": "images/photo-07.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1D7uFTP0jKt6Ue5J-5_avXKaPOLP-82xJ=s2000#/images/photo-07.jpg",
       "type": "photo",
       "title": "Too cool for school",
       "description": "Sunglasses on, yellow rose in hand.",
@@ -132,7 +132,7 @@
       "h": 1800
     },
     {
-      "file": "images/photo-08.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1_QTM493qnbCGRwL2Xx8hKbDIWoHt73zC=s2000#/images/photo-08.jpg",
       "type": "photo",
       "title": "Class of 2026",
       "description": "The stole, the lei and the smile.",
@@ -142,7 +142,7 @@
       "h": 1800
     },
     {
-      "file": "images/photo-09.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1js1egEYkICu5HopLWVKhpjFX_glW2_nJ=s2000#/images/photo-09.jpg",
       "type": "photo",
       "title": "Done and done",
       "description": "A hand sign for the camera.",
@@ -152,7 +152,7 @@
       "h": 1800
     },
     {
-      "file": "images/photo-10.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ef7b1QvN0N4J7EuTvAuLPkJ-zpxciVwa=s2000#/images/photo-10.jpg",
       "type": "photo",
       "title": "Caps on",
       "description": "Vishnu and Victor, with a bouquet and a teddy bear.",
@@ -162,7 +162,7 @@
       "h": 1800
     },
     {
-      "file": "images/photo-04.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ZDvsnSgxtxOlVNjZsi4aQaNPHRT-TtNc=s2000#/images/photo-04.jpg",
       "type": "photo",
       "title": "The final walk",
       "description": "Vishnu walking across the lawn after the ceremony.",
@@ -172,7 +172,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-05.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1GvqKlKSWQwJgOdh78eeH6iNvU50cbcnX=s2000#/images/photo-05.jpg",
       "type": "photo",
       "title": "Congrats, Grads",
       "description": "Vishnu in front of the Congrats Grads backdrop.",
@@ -182,7 +182,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-11.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1b7myqbfcfIJT2OSJEfoEttgeeiDbpZvU=s2000#/images/photo-11.jpg",
       "type": "photo",
       "title": "The three of us",
       "description": "Anitha, Vishnu and Subhash in front of the Congrats Grads wall.",
@@ -192,7 +192,7 @@
       "h": 1200
     },
     {
-      "file": "images/photo-12.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1-AHhJHGYRP7x2yQwTwm8e4yzxaMhGynl=s2000#/images/photo-12.jpg",
       "type": "photo",
       "title": "Good company",
       "description": "Vishnu with one of his cheering crowd.",
@@ -202,7 +202,7 @@
       "h": 1200
     },
     {
-      "file": "images/photo-13.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1gW1G9_m4tcwAZPRFq_TD6XuM24uFOJEl=s2000#/images/photo-13.jpg",
       "type": "photo",
       "title": "Mocha reports for duty",
       "description": "The photo assistant, ready on her mark.",
@@ -212,7 +212,7 @@
       "h": 1800
     },
     {
-      "file": "images/photo-14.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1vmNTX45JflAm_V6CLB74b1alW4LKM8oP=s2000#/images/photo-14.jpg",
       "type": "photo",
       "title": "Special delivery",
       "description": "Vishnu carrying Mocha across the street.",
@@ -222,7 +222,7 @@
       "h": 1800
     },
     {
-      "file": "images/photo-15.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1XjfMG9f9g1EdP0M71n8VfHsgn2NNXOBF=s2000#/images/photo-15.jpg",
       "type": "photo",
       "title": "Deep in thought",
       "description": "Vishnu in front of Geisel Library, with Mocha supervising from the grass.",
@@ -232,7 +232,7 @@
       "h": 1800
     },
     {
-      "file": "images/photo-16.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1HHCrqo7TkbqFeVLEZm6OKP49fu8S31lc=s2000#/images/photo-16.jpg",
       "type": "photo",
       "title": "Class of 2026 portrait",
       "description": "White shirt, blue and gold stole, and Geisel Library behind.",
@@ -242,7 +242,7 @@
       "h": 1800
     },
     {
-      "file": "images/photo-17.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1kN_kV3Xei3kAiufwgRMQg4Jkc5kamXtC=s2000#/images/photo-17.jpg",
       "type": "photo",
       "title": "Break time",
       "description": "Mocha lying in the clover.",
@@ -252,7 +252,7 @@
       "h": 1800
     },
     {
-      "file": "images/photo-18.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1aCqe3R44vQXEkWN5LImTdU5i5nsQxavC=s2000#/images/photo-18.jpg",
       "type": "photo",
       "title": "Free at last",
       "description": "Arms wide open on the lawn.",
@@ -262,7 +262,7 @@
       "h": 1800
     },
     {
-      "file": "images/photo-19.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1FOnkpOvKqJaK2IYGKEx4qtRB7rgdbdfb=s2000#/images/photo-19.jpg",
       "type": "photo",
       "title": "Look who sneaked in",
       "description": "Same pose, with Mocha sitting between his feet.",
@@ -272,7 +272,7 @@
       "h": 1800
     },
     {
-      "file": "images/photo-20.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ssNsbOR5DDAE7o30F64GbjTGO-BhGggP=s2000#/images/photo-20.jpg",
       "type": "photo",
       "title": "On top of the world",
       "description": "Up high, with the tilted Fallen Star house on the roof behind him.",
@@ -282,7 +282,7 @@
       "h": 1800
     },
     {
-      "file": "images/photo-21.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1NFKMEiEjTTAkzjjfn2b1eKX8PC-8_o9m=s2000#/images/photo-21.jpg",
       "type": "photo",
       "title": "Puppy cuddles",
       "description": "Vishnu and Mocha on a garden bench.",
@@ -292,7 +292,7 @@
       "h": 1800
     },
     {
-      "file": "images/photo-22.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1oFFnOV4N-S3nwrMEesEBaATXyHEmZZK9=s2000#/images/photo-22.jpg",
       "type": "photo",
       "title": "The two bosses",
       "description": "One with sunglasses, one with fur.",
@@ -302,7 +302,7 @@
       "h": 1800
     },
     {
-      "file": "images/photo-23.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1pEZY3syKlqfQhUttGvPb5i7RzcGaaQQr=s2000#/images/photo-23.jpg",
       "type": "photo",
       "title": "The Lion King moment",
       "description": "Mocha held high for the whole campus to see.",
@@ -312,7 +312,7 @@
       "h": 1800
     },
     {
-      "file": "images/photo-24.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1cC7ony0Rhpcxbzo7VZwBHcjt2Cj4sndM=s2000#/images/photo-24.jpg",
       "type": "photo",
       "title": "Under the library",
       "description": "Standing under the great concrete wings of Geisel.",
@@ -322,7 +322,7 @@
       "h": 1800
     },
     {
-      "file": "images/photo-25.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1WO7GLiD_-RvaqK0SJaQbxLiF6pK-qsKZ=s2000#/images/photo-25.jpg",
       "type": "photo",
       "title": "A quiet thank you",
       "description": "Hands together at the library entrance.",
@@ -332,7 +332,7 @@
       "h": 1800
     },
     {
-      "file": "images/photo-26.jpg",
+      "file": "https://lh3.googleusercontent.com/d/18CZLsfCfHRC6ojLSJnldHwnlAw-FOnrS=s2000#/images/photo-26.jpg",
       "type": "photo",
       "title": "Cap and gown again",
       "description": "One more time in full dress.",
@@ -342,7 +342,7 @@
       "h": 1800
     },
     {
-      "file": "images/photo-27.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1h2MFtg-WpizjDE23ygPVlp0yQLcBPcVj=s2000#/images/photo-27.jpg",
       "type": "photo",
       "title": "Graduate and puppy",
       "description": "Vishnu in cap and gown, with Mocha in his arms.",

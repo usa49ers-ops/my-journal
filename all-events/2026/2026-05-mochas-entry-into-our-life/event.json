@@ -26,9 +26,9 @@
     "road trip",
     "san diego"
   ],
-  "cover": "images/photo-02.jpg",
+  "cover": "https://lh3.googleusercontent.com/d/1bmBDqXwHXvvJfK9LYu-Bc78Z0oIpCXZn=s2000#/images/photo-02.jpg",
   "cover_focus": "50% 5%",
-  "hero": "images/photo-06.jpg",
+  "hero": "https://lh3.googleusercontent.com/d/1zE32YxuKfODe_019UPmV5sKUTDJZOafd=s2000#/images/photo-06.jpg",
   "page": "index.html",
   "closing": "Welcome home, Mocha. Our bundle of joy (and trouble).",
   "chapters": [
@@ -53,7 +53,7 @@
   ],
   "media": [
     {
-      "file": "images/photo-01.jpg",
+      "file": "https://lh3.googleusercontent.com/d/17dhwtZE5n9e0LhNpbYYgjoC_R_kVXQBq=s2000#/images/photo-01.jpg",
       "type": "photo",
       "title": "Ready to ride",
       "description": "Mocha curled up in the back of the car on a soft blanket.",
@@ -63,7 +63,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-02.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1bmBDqXwHXvvJfK9LYu-Bc78Z0oIpCXZn=s2000#/images/photo-02.jpg",
       "type": "photo",
       "title": "Gotcha!",
       "description": "Subhash holding Mocha for the very first time.",
@@ -73,7 +73,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-03.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1NlIlWq6P7-3soiCMLTrdNYu2epjVS5zx=s2000#/images/photo-03.jpg",
       "type": "photo",
       "title": "Bundle of joy",
       "description": "A big smile and a wriggly puppy in the parking lot.",
@@ -83,7 +83,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-04.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1n4a7tQH8ui-NJxwBXyfBTYh6xv9nSKnH=s2000#/images/photo-04.jpg",
       "type": "photo",
       "title": "Sniffing everything",
       "description": "Mocha nose-down, investigating the pavement.",
@@ -93,7 +93,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-05.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1oCO7wVUFTWokYByIwH4ZVrRNBZEFKr88=s2000#/images/photo-05.jpg",
       "type": "photo",
       "title": "Little explorer",
       "description": "Tail up, off to explore the parking lot.",
@@ -103,7 +103,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-06.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1zE32YxuKfODe_019UPmV5sKUTDJZOafd=s2000#/images/photo-06.jpg",
       "type": "photo",
       "title": "Hello, world",
       "description": "Mocha sitting pretty with her tongue out: black coat, white chest and white paws.",
@@ -113,7 +113,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-07.jpg",
+      "file": "https://lh3.googleusercontent.com/d/145unvXkeD6za4_G-0OT6OAUmtA3fGDTm=s2000#/images/photo-07.jpg",
       "type": "photo",
       "title": "Love at first sight",
       "description": "A passer-by who fell in love with Mocha the moment she saw her.",
@@ -123,7 +123,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-08.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1BTRBhyIBxmu2KSrJShHQEIqvB4k2O4fc=s2000#/images/photo-08.jpg",
       "type": "photo",
       "title": "Belly rubs",
       "description": "Mocha being pampered on the lawn.",
@@ -138,7 +138,7 @@
       "type": "video",
       "title": "Playtime on the lawn (part 1 of 2)",
       "description": "Rolling around on the grass with Mocha.",
-      "poster": "images/video-01-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1153CgKwWui-KslGGsuTk1-C2lq4KWGUJ=s2000#/images/video-01-poster.jpg",
       "chapter": "pampered",
       "time": "May 31, 1:50 PM",
       "w": 1080,
@@ -150,7 +150,7 @@
       "type": "video",
       "title": "Playtime on the lawn (part 2 of 2)",
       "description": "Rolling around on the grass with Mocha.",
-      "poster": "images/video-02-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1w6c6jYIgGU0tf4fs2oziv3JT7BXNXiOI=s2000#/images/video-02-poster.jpg",
       "chapter": "pampered",
       "time": "May 31, 1:50 PM",
       "w": 1080,
@@ -158,7 +158,7 @@
       "location": "Pleasanton, CA"
     },
     {
-      "file": "images/photo-09.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1kW0gN6qjBQwWJ6JnqP8t8WVGd5D38uDt=s2000#/images/photo-09.jpg",
       "type": "photo",
       "title": "Neha and Neil with Mocha",
       "description": "Mocha snuggled up with Neha and Neil.",
@@ -173,7 +173,7 @@
       "type": "video",
       "title": "Zoomies (part 1 of 2)",
       "description": "Mocha bounding across the grass on her leash.",
-      "poster": "images/video-03-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1ZJCr-zVeAcbv5cVJi4sdJXUqACpAIiKl=s2000#/images/video-03-poster.jpg",
       "chapter": "friend",
       "time": "May 31, 5:40 PM",
       "w": 1080,
@@ -185,7 +185,7 @@
       "type": "video",
       "title": "Zoomies (part 2 of 2)",
       "description": "Mocha bounding across the grass on her leash.",
-      "poster": "images/video-04-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1aqcQ-Yzk7TTolWGJsQKswwyCriE2553h=s2000#/images/video-04-poster.jpg",
       "chapter": "friend",
       "time": "May 31, 5:40 PM",
       "w": 1080,
@@ -193,7 +193,7 @@
       "location": "On the road to San Diego"
     },
     {
-      "file": "images/photo-10.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1aO7-y8sGJkML_QqsS247ebI-JRKjU2oA=s2000#/images/photo-10.jpg",
       "type": "photo",
       "title": "Taking a break",
       "description": "Mocha flopped on the grass, still on her leash.",
@@ -208,7 +208,7 @@
       "type": "video",
       "title": "Anitha and a fluffy new friend",
       "description": "Anitha walking the white fluffy pup on the grass.",
-      "poster": "images/video-05-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1xuo9W5URG623vlI4MjO-mkJofLvT889Q=s2000#/images/video-05-poster.jpg",
       "chapter": "friend",
       "time": "May 31, 5:46 PM",
       "w": 1080,
@@ -216,7 +216,7 @@
       "location": "On the road to San Diego"
     },
     {
-      "file": "images/photo-11.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1wpNAB55bn8o_ns_5qFoXeNyyVtapI2HO=s2000#/images/photo-11.jpg",
       "type": "photo",
       "title": "Two pups",
       "description": "Anitha with Mocha and the white fluffy pup on the lawn.",
@@ -227,7 +227,7 @@
       "location": "On the road to San Diego"
     },
     {
-      "file": "images/photo-12.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Ob2Q7uCdHblS1cVXEDXShwVR6xNoYbqX=s2000#/images/photo-12.jpg",
       "type": "photo",
       "title": "Follow the leader",
       "description": "Mocha trotting after her new friend.",

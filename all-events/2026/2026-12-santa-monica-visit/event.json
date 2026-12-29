@@ -20,8 +20,8 @@
     "caricature",
     "seafood"
   ],
-  "cover": "images/photo-06.jpg",
-  "hero": "images/photo-06.jpg",
+  "cover": "https://lh3.googleusercontent.com/d/1DoU8PjkfyPdlwXdkwWz4_a2ZwCLh1YAp=s2000#/images/photo-06.jpg",
+  "hero": "https://lh3.googleusercontent.com/d/1DoU8PjkfyPdlwXdkwWz4_a2ZwCLh1YAp=s2000#/images/photo-06.jpg",
   "page": "index.html",
   "closing": "Happy anniversary! Here's to many more evenings on the pier together.",
   "chapters": [
@@ -46,7 +46,7 @@
   ],
   "media": [
     {
-      "file": "images/photo-01.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1WlGV7d6eanILGaM5n-zILfyn3bMfLGBC=s2000#/images/photo-01.jpg",
       "type": "photo",
       "title": "Sunshine and palm trees",
       "description": "A bright December afternoon, mirrored sunglasses on and the palms lining the road behind.",
@@ -56,7 +56,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-02.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Z59eHsqd9BX-IRqfCiz1JPdksVblPyPH=s2000#/images/photo-02.jpg",
       "type": "photo",
       "title": "Lunch at Santa Monica Seafood",
       "description": "A family selfie outside the seafood market and café, under a perfect blue sky.",
@@ -66,7 +66,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-05.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1qsoDHJ3_WvL8n-au9q0uJ2YcLB39JjIm=s2000#/images/photo-05.jpg",
       "type": "photo",
       "title": "An anniversary keepsake",
       "description": "The finished-in-progress portrait on the easel, a souvenir of the evening to take home.",
@@ -76,7 +76,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-03.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ajdRsIRcXTEEwXQN4SggGM7dVBBrlzVt=s2000#/images/photo-03.jpg",
       "type": "photo",
       "title": "Sitting for a portrait",
       "description": "As night falls, the two of us pose under an umbrella on the pier while a street artist sketches our caricature.",
@@ -86,7 +86,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-04.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1OTov-yuMLfxV0ZwastbX-XWWJQVz2fm0=s2000#/images/photo-04.jpg",
       "type": "photo",
       "title": "The sketch takes shape",
       "description": "The artist's pencil catching our smiles, with his earlier portraits propped up beside the easel.",
@@ -96,7 +96,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-06.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1DoU8PjkfyPdlwXdkwWz4_a2ZwCLh1YAp=s2000#/images/photo-06.jpg",
       "type": "photo",
       "title": "Under the Ferris wheel lights",
       "description": "Bundled up in beanies and puffer jackets, with the glowing Pacific Park Ferris wheel behind us.",

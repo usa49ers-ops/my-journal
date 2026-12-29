@@ -32,9 +32,9 @@
     "shankar",
     "uncle"
   ],
-  "cover": "images/photo-05.jpg",
+  "cover": "https://lh3.googleusercontent.com/d/1DgSzyOfI0eALiorVLC7HpSHLTauCR0hf=s2000#/images/photo-05.jpg",
   "cover_focus": "50% 25%",
-  "hero": "images/photo-11.jpg",
+  "hero": "https://lh3.googleusercontent.com/d/1HLYbMd3jWiowYTDyvJmfaBOc95tmJyES=s2000#/images/photo-11.jpg",
   "page": "index.html",
   "closing": "Happy New Year 2026!",
   "chapters": [
@@ -65,7 +65,7 @@
   ],
   "media": [
     {
-      "file": "images/photo-01.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1imLTQtu8C8okj3NQw66Xpw5_JNQCTyb5=s2000#/images/photo-01.jpg",
       "type": "photo",
       "title": "Dessert first",
       "description": "A tall tower of cream puffs among rows of little cakes and pastries.",
@@ -75,7 +75,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-02.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1DuOHkV-1Nt6_PImE3fQYGrma8k86bdG6=s2000#/images/photo-02.jpg",
       "type": "photo",
       "title": "Where do I start?",
       "description": "Subhash beside the long dessert tables at the entrance.",
@@ -89,14 +89,14 @@
       "type": "video",
       "title": "Lights over the lawn",
       "description": "Beams of light sweeping over the crowd in front of the stage.",
-      "poster": "images/video-01-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1hJsuz3NqiW-2-ILp9GbjPUTzYZtA7miA=s2000#/images/video-01-poster.jpg",
       "chapter": "arrive",
       "time": "Dec 31, 8:53 PM",
       "w": 720,
       "h": 1280
     },
     {
-      "file": "images/photo-03.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1f6SyFRE2svJi_7RaCtbLzBpJ1s6Wa2WZ=s2000#/images/photo-03.jpg",
       "type": "photo",
       "title": "Our table",
       "description": "Friends around a high table, Raju and Shankar among them, as the lights turn everything orange.",
@@ -110,7 +110,7 @@
       "type": "video",
       "title": "Cheers",
       "description": "Friends around the table, Raju among them, smiling and waving at the camera.",
-      "poster": "images/video-02-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1rN29k1Fot_VJEyqJHNRvFNwvElUhU5Uv=s2000#/images/video-02-poster.jpg",
       "chapter": "arrive",
       "time": "Dec 31, 9:02 PM",
       "w": 1280,
@@ -121,7 +121,7 @@
       "type": "video",
       "title": "Hands up",
       "description": "Friends dancing, and the whole lawn dancing behind them.",
-      "poster": "images/video-03-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/14fLiZY70meNT2oPZ5NmzOp4563aZo3Zu=s2000#/images/video-03-poster.jpg",
       "chapter": "show",
       "time": "Dec 31, 9:36 PM",
       "w": 1280,
@@ -132,14 +132,14 @@
       "type": "video",
       "title": "Live on stage",
       "description": "The singer working the crowd in front of a wall of light.",
-      "poster": "images/video-04-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1DQl4TkSMz6RLvarZwuWefiUM3Bel-N98=s2000#/images/video-04-poster.jpg",
       "chapter": "show",
       "time": "Dec 31, 9:55 PM",
       "w": 720,
       "h": 1280
     },
     {
-      "file": "images/photo-04.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1LzIc6_dbBwN3mXUMe7lfsycSLHe6zTcA=s2000#/images/photo-04.jpg",
       "type": "photo",
       "title": "Center stage",
       "description": "The singer in a sequined gown against magenta and blue rings.",
@@ -153,7 +153,7 @@
       "type": "video",
       "title": "Sparklers and sequins",
       "description": "Sparklers go off and the singer dances in front of the DJ.",
-      "poster": "images/video-05-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1i8MTM-hUyec4oRPr07MZ8fQvlXU6OHJv=s2000#/images/video-05-poster.jpg",
       "chapter": "show",
       "time": "Dec 31, 9:58 PM",
       "w": 720,
@@ -164,14 +164,14 @@
       "type": "video",
       "title": "The DJ takes over",
       "description": "The DJ at the decks with spinning rings of light behind him.",
-      "poster": "images/video-06-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1495ECZZHV-CcRyy5AXBYhz5r7ibBUKaE=s2000#/images/video-06-poster.jpg",
       "chapter": "show",
       "time": "Dec 31, 10:01 PM",
       "w": 720,
       "h": 1280
     },
     {
-      "file": "images/photo-05.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1DgSzyOfI0eALiorVLC7HpSHLTauCR0hf=s2000#/images/photo-05.jpg",
       "type": "photo",
       "title": "Three of us",
       "description": "Subhash with Raju and a friend, arms around each other.",
@@ -181,7 +181,7 @@
       "h": 1032
     },
     {
-      "file": "images/photo-06.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1LL-O0SfSN____j7SGQrRes9T5Y8u0STj=s2000#/images/photo-06.jpg",
       "type": "photo",
       "title": "Old friends",
       "description": "Subhash and a friend under the palms.",
@@ -191,7 +191,7 @@
       "h": 1163
     },
     {
-      "file": "images/photo-07.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1jGMIUM1rFC233PaLNtrL8sf7h1esmyL9=s2000#/images/photo-07.jpg",
       "type": "photo",
       "title": "One hour to go",
       "description": "Amar and a friend clapping along under red light and palm trees.",
@@ -205,7 +205,7 @@
       "type": "video",
       "title": "Happy New Year!",
       "description": "The stage erupts just after midnight, with every phone and every hand in the air.",
-      "poster": "images/video-07-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1a_6_dzq_FMZBrwJGe1zolJ_c1G-26BXJ=s2000#/images/video-07-poster.jpg",
       "chapter": "midnight",
       "time": "Jan 1, 12:00 AM",
       "w": 1280,
@@ -216,14 +216,14 @@
       "type": "video",
       "title": "First dance of 2026",
       "description": "The crowd dancing in changing colors two minutes into the new year.",
-      "poster": "images/video-08-poster.jpg",
+      "poster": "https://lh3.googleusercontent.com/d/1u6DPkOsG04rB-nyFY_5pGJtgCHy4O7lG=s2000#/images/video-08-poster.jpg",
       "chapter": "midnight",
       "time": "Jan 1, 12:02 AM",
       "w": 1280,
       "h": 720
     },
     {
-      "file": "images/photo-08.jpg",
+      "file": "https://lh3.googleusercontent.com/d/10n0DUztqVYrsVNpknVs3FynLEpZBkR5y=s2000#/images/photo-08.jpg",
       "type": "photo",
       "title": "Front row",
       "description": "Friends right by the stage, with the drummer and DJs behind them.",
@@ -233,7 +233,7 @@
       "h": 900
     },
     {
-      "file": "images/photo-09.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1LCrpEZCmts3QuDS67zii_fdExoVzLqvX=s2000#/images/photo-09.jpg",
       "type": "photo",
       "title": "At the decks",
       "description": "A performer in black sequins gives a thumbs up behind the New Year DJ booth.",
@@ -243,7 +243,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-10.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1Vzn7PUimczCGbTKAVnMcnqpBEQRtkwk3=s2000#/images/photo-10.jpg",
       "type": "photo",
       "title": "Masks on",
       "description": "Two friends fooling around, one wearing a feathered gold mask.",
@@ -253,7 +253,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-11.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1HLYbMd3jWiowYTDyvJmfaBOc95tmJyES=s2000#/images/photo-11.jpg",
       "type": "photo",
       "title": "Carnival",
       "description": "Subhash on the red carpet under the purple Carnival arch.",
@@ -263,7 +263,7 @@
       "h": 1600
     },
     {
-      "file": "images/photo-12.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1ePiZw7sbDJHhRpKptiTRONPTI5b8Z0Yu=s2000#/images/photo-12.jpg",
       "type": "photo",
       "title": "Midnight at home",
       "description": "Three of the family, Sohan among them, in front of gold streamers and a Happy New Year banner.",
@@ -274,7 +274,7 @@
       "location": "San Diego, CA"
     },
     {
-      "file": "images/photo-13.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1nCe-I4F6F0BY0StBI7sLIdkb6eHNhIqg=s2000#/images/photo-13.jpg",
       "type": "photo",
       "title": "All together",
       "description": "The family, Sohan and Uncle included, under the Happy New Year banner.",
@@ -285,7 +285,7 @@
       "location": "San Diego, CA"
     },
     {
-      "file": "images/photo-14.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1iNW0Ig-Wy7KwRVfeN3_MdFSj8Wf3OXma=s2000#/images/photo-14.jpg",
       "type": "photo",
       "title": "A New Year cuddle",
       "description": "A happy armful of fluffy white dog in a red sweater.",
