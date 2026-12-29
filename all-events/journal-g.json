@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T11:38:23",
+  "generated": "2026-12-29T13:52:04",
   "media_source": "local",
   "profile": {
     "name": "Subhash",
@@ -8,11 +8,11 @@
     "photo": "profile/subhash.jpg",
     "collage": [
       {
-        "file": "https://lh3.googleusercontent.com/d/1sA7p0JggRLJ2zjHYBq07zqnjD5FN3ixS=s2000#/images/photo-22.jpg",
-        "title": "By the lagoon",
+        "file": "https://lh3.googleusercontent.com/d/1ctm2bEgdQ1JB-A5ySYMFjdlE3Tz9TN0i=s2000#/images/photo-26.jpg",
+        "title": "Riding the bronze",
         "subtitle": "New Year in San Diego 1997 · Jan 1997",
         "w": 2000,
-        "h": 1370,
+        "h": 1364,
         "focus": [
           0.5,
           0.4
@@ -20,40 +20,16 @@
         "event": "1997-01-new-year-in-san-diego"
       },
       {
-        "file": "https://lh3.googleusercontent.com/d/1b5qfsXon6putMQFTSqlkGy7z3GSTFcfn=s2000#/images/photo-38.jpg",
-        "title": "Tailgate time",
-        "subtitle": "Reno with Salinas Friends · Jan 1997",
-        "w": 2000,
-        "h": 1347,
+        "file": "https://lh3.googleusercontent.com/d/1X-ScIBNZZvFCAhWpQUc-6BoyPId6y6HS=s2000#/images/photo-02.jpg",
+        "title": "Round and round",
+        "subtitle": "Diwali Dance at Intuit · Nov 2026",
+        "w": 2400,
+        "h": 1350,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "1997-01-reno-with-salinas-friends"
-      },
-      {
-        "file": "https://lh3.googleusercontent.com/d/1JkGqqpRBqr70pFkfBqMxLmYLKd-vjLFo=s2000#/images/photo-05.jpg",
-        "title": "Two fans in a backpack",
-        "subtitle": "2020 Big Game Championship Run at Mission Bay · Feb 2020",
-        "w": 1500,
-        "h": 2000,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2020-02-big-game-championship-run-at-mission-bay"
-      },
-      {
-        "file": "https://lh3.googleusercontent.com/d/1Xs9JdAv_21r6Hb4akfWMUM59rYCOcdGW=s2000#/images/photo-20.jpg",
-        "title": "The whole crew",
-        "subtitle": "Maya Rao's Wedding · Aug 2026",
-        "w": 1600,
-        "h": 1200,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-08-maya-rao-wedding"
+        "event": "2026-11-diwali-dance-at-intuit"
       },
       {
         "file": "https://lh3.googleusercontent.com/d/1BTkpES4UEMmyrHyeuXyxOqB5mzk_liIq=w2000",
@@ -68,40 +44,64 @@
         "event": "2025-12-new-year-2026-g"
       },
       {
-        "file": "https://lh3.googleusercontent.com/d/1PpiRq4q_Ysa0hpQagyiouAOBHlQhDE8m=s2000#/images/photo-05.jpg",
-        "title": "Clowning around",
-        "subtitle": "Life at Alpha Systems · Jan 1991",
-        "w": 2000,
-        "h": 1433,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "1991-01-life-at-alpha-systems"
-      },
-      {
-        "file": "https://lh3.googleusercontent.com/d/1EJre8Q9xwRp5oc6aKTuOY3TZpv6RDRR7=s2000#/images/photo-156.jpg",
-        "title": "The serving line",
-        "subtitle": "My Wedding Day · Dec 1997",
-        "w": 2000,
-        "h": 1415,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "1997-12-my-wedding-day"
-      },
-      {
-        "file": "https://lh3.googleusercontent.com/d/1ujr64XEjBHlOwDoPL_ildr_nzHCGG-yO=s2000#/images/photo-05.jpg",
-        "title": "Sticks high",
-        "subtitle": "Diwali Dance at Intuit · Nov 2026",
+        "file": "https://lh3.googleusercontent.com/d/13x6T7nZJoDHB_Yo7JKjAzmTtKNZQNz6v=s2000#/images/photo-21.jpg",
+        "title": "The edge",
+        "subtitle": "Half Dome Hike with Lawyers · Sep 2024",
         "w": 2400,
         "h": 1350,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2026-11-diwali-dance-at-intuit"
+        "event": "2024-09-half-dome-hike-with-lawyers"
+      },
+      {
+        "file": "https://lh3.googleusercontent.com/d/1n8TKLWUCJ2_LE6L5wWSqURBkFP9qQgoT=s2000#/images/photo-02.jpg",
+        "title": "Getting the fire going",
+        "subtitle": "Camping with the Inder Family at Guajome Regional Park · Feb 2026",
+        "w": 900,
+        "h": 1600,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-02-camping-with-inder-family-at-guajome"
+      },
+      {
+        "file": "https://lh3.googleusercontent.com/d/1u1C5itJhWdekScF9s5u8lgOAuQx6pIbA=s2000#/images/photo-11.jpg",
+        "title": "Dinner under the string lights",
+        "subtitle": "Subhash's 58th Birthday · Nov 2026",
+        "w": 0,
+        "h": 0,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-11-subhash-58th-birthday"
+      },
+      {
+        "file": "https://lh3.googleusercontent.com/d/17mohhz8kazqbk_ppn6nahFssM4G36J6l=s2000#/images/photo-04.jpg",
+        "title": "Laughing through it",
+        "subtitle": "Naresh's Granddaughter's Naming Ceremony · Jan 2026",
+        "w": 900,
+        "h": 1600,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-01-nareshs-granddaughters-naming-ceremony"
+      },
+      {
+        "file": "https://lh3.googleusercontent.com/d/1wbFGLPcno2EC2b7PHV2DJwVM-0wLSyxU=s2000#/images/photo-57.jpg",
+        "title": "Saturday afternoon",
+        "subtitle": "Mexico City · Apr 2026",
+        "w": 1600,
+        "h": 900,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-04-mexico-city"
       }
     ]
   },
@@ -194,9 +194,14 @@
     "Dolma La",
     "Everest",
     "Everest Base Camp",
+    "Gadisar Lake",
     "Hawa Mahal",
     "India",
+    "Indian Army",
     "Jaipur",
+    "Jaisalmer",
+    "Jaisalmer Fort",
+    "Jaisalmer War Museum",
     "Kailash",
     "Kala Patthar",
     "Kanyakumari",
@@ -221,12 +226,14 @@
     "Rameswaram",
     "Saga",
     "Sagarmatha National Park",
+    "Sam Sand Dunes",
     "Shiva",
     "Southern India temples",
     "Taj Mahal",
     "Tamil Nadu",
     "Tengboche",
     "Thamel",
+    "Thar Desert",
     "Thiruvalluvar Statue",
     "Tibet",
     "Tihar",
@@ -82382,12 +82389,12 @@
       "id": "2022-12-india-trip-25th-anniversary",
       "name": "India Trip for Our 25th Wedding Anniversary",
       "folder": "all-events/2022/2022-12-india-trip-25th-anniversary/",
-      "description": "Twenty-five years married, and a family road trip to celebrate: the boys picked up at Delhi airport, the Taj Mahal at sunrise, the Chand Baori stepwell, Jaipur's palaces, a film shoot with elephants at Amber Fort, and the rat temple at Deshnoke on the way to Bikaner.",
-      "story": "For our 25th wedding anniversary we went on a road trip through North India and Rajasthan, five stops in four days.\n\nWe picked up the kids, Sohan and Vishnu, at Delhi airport, stopped at Anitha's cousin's place, and drove to Agra to see the Taj Mahal at sunrise with Kaushal. On the way to Jaipur we stopped at Abhaneri's Chand Baori, a stepwell with thousands of steps going down to the water: the traditional way to build a lake in Rajasthan.\n\nIn Jaipur we saw all the key sights and ate well at Laxmi Misthan Bhandar. Our hotel was right next to the vegetable market, and at City Palace and Amber Fort we walked straight into a Malayalam film shoot with elephants and Tamannaah Bhatia. Then on to Bikaner via the rat temple at Deshnoke, where Subhash got sick and slept the day away.",
-      "location": "Delhi → Agra → Abhaneri → Jaipur → Deshnoke → Bikaner, India",
+      "description": "Twenty-five years married, and a family road trip to celebrate: the boys picked up at Delhi airport, the Taj Mahal at sunrise, the Chand Baori stepwell, Jaipur's palaces, a film shoot with elephants at Amber Fort, the rat temple at Deshnoke, and in Jaisalmer a desert camp, the golden fort and the War Museum.",
+      "story": "For our 25th wedding anniversary we went on a road trip through North India and Rajasthan, six stops in a week.\n\nWe picked up the kids, Sohan and Vishnu, at Delhi airport, stopped at Anitha's cousin's place, and drove to Agra to see the Taj Mahal at sunrise with Kaushal. On the way to Jaipur we stopped at Abhaneri's Chand Baori, a stepwell with thousands of steps going down to the water: the traditional way to build a lake in Rajasthan.\n\nIn Jaipur we saw all the key sights and ate well at Laxmi Misthan Bhandar. Our hotel was right next to the vegetable market, and at City Palace and Amber Fort we walked straight into a Malayalam film shoot with elephants and Tamannaah Bhatia. Then on to Bikaner via the rat temple at Deshnoke, where Subhash got sick and slept the day away.\n\nWe carried on to Jaisalmer and stayed in a desert camp on the Sam dunes: camels and a folk dance at sunset, a show around the fire at night, and an early-morning tour of the dunes. Later we visited the colourful Jaisalmer Fort, and the highlight was the Indian Army's Jaisalmer War Museum.",
+      "location": "Delhi → Agra → Abhaneri → Jaipur → Deshnoke → Bikaner → Jaisalmer, India",
       "date_range": {
         "start": "2022-12-12",
-        "end": "2022-12-15"
+        "end": "2022-12-18"
       },
       "type": "Travel",
       "categories": [
@@ -82411,13 +82418,20 @@
         "Hawa Mahal",
         "Deshnoke",
         "Karni Mata",
-        "Bikaner"
+        "Bikaner",
+        "Jaisalmer",
+        "Thar Desert",
+        "Sam Sand Dunes",
+        "Jaisalmer Fort",
+        "Gadisar Lake",
+        "Jaisalmer War Museum",
+        "Indian Army"
       ],
       "cover": "https://lh3.googleusercontent.com/d/1bbrkGhZDv56rOuAUqEJ5UhonP-fZcnk8=s2000#/images/photo-023.jpg",
       "cover_focus": "50% 40%",
       "page": "all-events/2022/2022-12-india-trip-25th-anniversary/index.html",
-      "photo_count": 129,
-      "video_count": 7,
+      "photo_count": 220,
+      "video_count": 28,
       "media": [
         {
           "file": "https://lh3.googleusercontent.com/d/1sGd06aEX2o9fkKR2cgbjTSPQxFqOnMD2=s2000#/images/photo-001.jpg",
@@ -83923,6 +83937,1259 @@
           "w": 1125,
           "h": 2000,
           "location": "Karni Mata Temple, Deshnoke"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1yi8QLY1r3FiKeXokX6mxRquuadVpTO8T=s2000#/images/photo-131.jpg",
+          "type": "photo",
+          "title": "A shave in Bikaner",
+          "description": "A barber at work on a shave and trim in a Bikaner salon, in the evening.",
+          "chapter": "bikmorning",
+          "time": "15 Dec · 6:14 pm",
+          "w": 1500,
+          "h": 2000,
+          "location": "Bikaner"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/12djIA_iKxwUo8SrLSAgT2zY4A_mpAvjH=s2000#/images/photo-132.jpg",
+          "type": "photo",
+          "title": "Bikaji for the road",
+          "description": "Packets of Bikaji Bikaneri bhujia and nut cracker: you can't leave Bikaner without them.",
+          "chapter": "bikmorning",
+          "time": "16 Dec · 10:17 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Bikaner"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1byZoO5kQXj8gU-s7dqPQG0cycyU1I1Uu=s2000#/images/photo-133.jpg",
+          "type": "photo",
+          "title": "Lalgarh Palace",
+          "description": "Lalgarh Palace in red sandstone, seen from the road in the morning sun.",
+          "chapter": "bikmorning",
+          "time": "16 Dec · 10:56 am",
+          "w": 2000,
+          "h": 1125,
+          "location": "Bikaner"
+        },
+        {
+          "file": "https://drive.google.com/file/d/1_6UpYTfcSfSqBZaQWiz8HZRLhnDAIMam/preview#/videos/video-04.mp4",
+          "type": "video",
+          "title": "Camel cart at Lalgarh",
+          "description": "A camel cart clops past Lalgarh Palace in Bikaner.",
+          "chapter": "bikmorning",
+          "time": "16 Dec · 10:57 am",
+          "w": 720,
+          "h": 1280,
+          "poster": "https://lh3.googleusercontent.com/d/1ORgm5N-GSNXsH5zM2f2IujMdl4zTXk4z=s2000#/images/video-04-poster.jpg",
+          "location": "Lalgarh Palace, Bikaner"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/11qaJpR6Yy05P_kM_3UTvo8YutZTASzeO=s2000#/images/photo-134.jpg",
+          "type": "photo",
+          "title": "Arriving in Jaisalmer",
+          "description": "Jaisalmer in the afternoon glare: a small chhatri in the middle of the road.",
+          "chapter": "arrive",
+          "time": "16 Dec · 3:58 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/160DOyEj4IQS6q_wOkyXJWhZUUoizvB87=s2000#/images/photo-135.jpg",
+          "type": "photo",
+          "title": "The camp on the sand",
+          "description": "The long row of tents at our desert camp near Sam, with the shadows getting long.",
+          "chapter": "arrive",
+          "time": "16 Dec · 4:54 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/15mdZXX0FqqSLdcdzGlbzF1oP2EkgolNP=s2000#/images/photo-136.jpg",
+          "type": "photo",
+          "title": "Camels on the dune",
+          "description": "Camel riders heading up the dune in the evening light.",
+          "chapter": "dunes",
+          "time": "16 Dec · 5:29 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Sam Sand Dunes, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/12q_n_Kb6Wl3QD_vgLyOyMQBH891P5Jfm=s2000#/images/photo-137.jpg",
+          "type": "photo",
+          "title": "Sun over the Thar",
+          "description": "The sun lowering over the dunes and their tyre tracks.",
+          "chapter": "dunes",
+          "time": "16 Dec · 5:31 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Sam Sand Dunes, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1EA-mt4125fUWvyWJqI3QatIyi_flJntr=s2000#/images/photo-138.jpg",
+          "type": "photo",
+          "title": "Anitha and Sohan on the sand",
+          "description": "Anitha and Sohan with his backpack, walking out onto the dune.",
+          "chapter": "dunes",
+          "time": "16 Dec · 5:31 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Sam Sand Dunes, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1HW570seQt5k4TYUddKV0MhHXGZyQQSyq=s2000#/images/photo-139.jpg",
+          "type": "photo",
+          "title": "Waiting camel",
+          "description": "A camel kneeling in its red saddle cloth, waiting for riders.",
+          "chapter": "dunes",
+          "time": "16 Dec · 5:32 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Sam Sand Dunes, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1ffXKcDm_CSI-BcpeH8hb3IOvgAAQmmmn=s2000#/images/photo-140.jpg",
+          "type": "photo",
+          "title": "Anitha and Sohan on a camel",
+          "description": "Anitha and Sohan up on a camel in its red and gold saddle.",
+          "chapter": "dunes",
+          "time": "16 Dec · 5:38 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Sam Sand Dunes, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1TwhX6ScB2O3I1QmYnUbSzfoBAG27xN1n=s2000#/images/photo-141.jpg",
+          "type": "photo",
+          "title": "Subhash and Vishnu on a camel",
+          "description": "Subhash, in his hat with arms out, and Vishnu on their camel.",
+          "chapter": "dunes",
+          "time": "16 Dec · 5:38 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Sam Sand Dunes, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1EzDOH3dc4HsCcu-GkCr5u9AgI9LeX4vQ=s2000#/images/photo-142.jpg",
+          "type": "photo",
+          "title": "Two camels, four riders",
+          "description": "Anitha and Sohan on one camel, Subhash and Vishnu on the other.",
+          "chapter": "dunes",
+          "time": "16 Dec · 5:38 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Sam Sand Dunes, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1lZxVvrxeywqa4SrCq9lwqHidzvPyQqaC=s2000#/images/photo-143.jpg",
+          "type": "photo",
+          "title": "Sunset caravan",
+          "description": "Camels in silhouette on the ridge as the sun drops.",
+          "chapter": "dunes",
+          "time": "16 Dec · 5:40 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Sam Sand Dunes, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1ORRbUcjVa-gKOpUW0vwXDsYsc2xcP2ic=s2000#/images/photo-144.jpg",
+          "type": "photo",
+          "title": "Sohan's photo from the saddle",
+          "description": "Anitha and Sohan on their camel, Sohan taking a photo from up top.",
+          "chapter": "dunes",
+          "time": "16 Dec · 5:40 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Sam Sand Dunes, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1UR4R5DasNQzqTrBWwjGrI1E2CQqcgM2R=s2000#/images/photo-145.jpg",
+          "type": "photo",
+          "title": "Up the dune",
+          "description": "Our two camels side by side on the crest of the dune.",
+          "chapter": "dunes",
+          "time": "16 Dec · 5:45 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Sam Sand Dunes, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1-LT6GrZ8TUkMblSQqfU66DxBwMZcq8yc=s2000#/images/photo-146.jpg",
+          "type": "photo",
+          "title": "Footprints to the sun",
+          "description": "Camels heading toward the setting sun over a field of footprints.",
+          "chapter": "dunes",
+          "time": "16 Dec · 5:49 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Sam Sand Dunes, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1byX6Uj7QmgT6ZWlTXH4VuaJgjJMTTxTX=s2000#/images/photo-147.jpg",
+          "type": "photo",
+          "title": "Camel ride across the sand",
+          "description": "Anitha and Sohan, Subhash and Vishnu riding across the rippled sand.",
+          "chapter": "dunes",
+          "time": "16 Dec · 5:51 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Sam Sand Dunes, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1nWH5V93i8J2c6FT7eYjPhfakyQY-kWmu=s2000#/images/photo-148.jpg",
+          "type": "photo",
+          "title": "Back down the dune",
+          "description": "The camels walking back down in the last light.",
+          "chapter": "dunes",
+          "time": "16 Dec · 5:54 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Sam Sand Dunes, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1CsAkZl2_vMyFAZ88MzbuMCXAOa3vBXx1=s2000#/images/photo-149.jpg",
+          "type": "photo",
+          "title": "Last of the sun",
+          "description": "The sun touching the horizon over the scrub of the Thar.",
+          "chapter": "dunes",
+          "time": "16 Dec · 5:56 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Sam Sand Dunes, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1l5SDlY-CNt-2vP1FjTvrd8-MlMV5dmdQ=s2000#/images/photo-150.jpg",
+          "type": "photo",
+          "title": "Sohan on the dune",
+          "description": "Sohan with his camera on the dune.",
+          "chapter": "dunes",
+          "time": "16 Dec · 5:56 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Sam Sand Dunes, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1-4PQmKAo998CnDL1rLq0vlMFEi6fCx-a=s2000#/images/photo-151.jpg",
+          "type": "photo",
+          "title": "All four with our camel",
+          "description": "Subhash, Anitha, Vishnu and Sohan with our camel at sunset on the Sam dunes.",
+          "chapter": "dunes",
+          "time": "16 Dec · 5:58 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Sam Sand Dunes, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/12mv6hHIYUuW1i9voIpCFNX1C2CuYvYGn=s2000#/images/photo-152.jpg",
+          "type": "photo",
+          "title": "Dancer on the dune",
+          "description": "A Rajasthani dancer in a green skirt and red veil, with a singer and a drummer on the sand.",
+          "chapter": "dance",
+          "time": "16 Dec · 6:00 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Sam Sand Dunes, Jaisalmer"
+        },
+        {
+          "file": "https://drive.google.com/file/d/1M_b7WKUWEOR0B07xGbLPLVYFbtSdt1DE/preview#/videos/video-05-1.mp4",
+          "type": "video",
+          "title": "Song and dance on the dune (part 1 of 4)",
+          "description": "A singer and a drummer sit on the sand while a dancer in green and red dances at sunset.",
+          "chapter": "dance",
+          "time": "16 Dec · 6:00 pm",
+          "w": 1280,
+          "h": 720,
+          "poster": "https://lh3.googleusercontent.com/d/11mfe0GYZjqMqpypLxiW-7C6tEP8xvQ_9=s2000#/images/video-05-1-poster.jpg",
+          "location": "Sam Sand Dunes, Jaisalmer"
+        },
+        {
+          "file": "https://drive.google.com/file/d/1Le3dMYMNGIb82yXuSmxAAMJgxq1ZSkat/preview#/videos/video-05-2.mp4",
+          "type": "video",
+          "title": "Song and dance on the dune (part 2 of 4)",
+          "description": "The song goes on as the sun touches the horizon.",
+          "chapter": "dance",
+          "time": "16 Dec · 6:00 pm",
+          "w": 1280,
+          "h": 720,
+          "poster": "https://lh3.googleusercontent.com/d/14BW0m4MabMmtMLS_AQ14NTamQAnSyDON=s2000#/images/video-05-2-poster.jpg",
+          "location": "Sam Sand Dunes, Jaisalmer"
+        },
+        {
+          "file": "https://drive.google.com/file/d/1w6RLn-Vdi290-VPXqZzPnKyR3MmszGop/preview#/videos/video-05-3.mp4",
+          "type": "video",
+          "title": "Song and dance on the dune (part 3 of 4)",
+          "description": "The dancer spins on the crest of the dune.",
+          "chapter": "dance",
+          "time": "16 Dec · 6:00 pm",
+          "w": 1280,
+          "h": 720,
+          "poster": "https://lh3.googleusercontent.com/d/11Mwi2QNQsIKk_buuZterS80PSmAWa2lR=s2000#/images/video-05-3-poster.jpg",
+          "location": "Sam Sand Dunes, Jaisalmer"
+        },
+        {
+          "file": "https://drive.google.com/file/d/15PycbvpzL1mPY1KBAH_5WNSsSTk2yH9d/preview#/videos/video-05-4.mp4",
+          "type": "video",
+          "title": "Song and dance on the dune (part 4 of 4)",
+          "description": "The last verse of the song.",
+          "chapter": "dance",
+          "time": "16 Dec · 6:01 pm",
+          "w": 1280,
+          "h": 720,
+          "poster": "https://lh3.googleusercontent.com/d/1ZTXt_R-MdXqNl9vpH7od-RsNtoiwPbaD=s2000#/images/video-05-4-poster.jpg",
+          "location": "Sam Sand Dunes, Jaisalmer"
+        },
+        {
+          "file": "https://drive.google.com/file/d/1-x4jOA_tfGnOUJydjYwx8RbqvEkonvX5/preview#/videos/video-06-1.mp4",
+          "type": "video",
+          "title": "Dancing into the sunset (part 1 of 2)",
+          "description": "The dancer close up, arms out against the evening sky.",
+          "chapter": "dance",
+          "time": "16 Dec · 6:01 pm",
+          "w": 1280,
+          "h": 720,
+          "poster": "https://lh3.googleusercontent.com/d/1wffV8db7No-49sKFpoi0ARZzsc6UlgmO=s2000#/images/video-06-1-poster.jpg",
+          "location": "Sam Sand Dunes, Jaisalmer"
+        },
+        {
+          "file": "https://drive.google.com/file/d/1BTkD3hJM0A0px4xDNSY_tgzrbu4hwdUt/preview#/videos/video-06-2.mp4",
+          "type": "video",
+          "title": "Dancing into the sunset (part 2 of 2)",
+          "description": "The dance carries on as the light fades.",
+          "chapter": "dance",
+          "time": "16 Dec · 6:02 pm",
+          "w": 1280,
+          "h": 720,
+          "poster": "https://lh3.googleusercontent.com/d/1Kuj4o3sapzhZ96d3DgreoicifTZ1wdXo=s2000#/images/video-06-2-poster.jpg",
+          "location": "Sam Sand Dunes, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1WnXDNqer6fqROUZs8BQAcI8YfvMeCSJa=s2000#/images/photo-153.jpg",
+          "type": "photo",
+          "title": "Jeep at dusk",
+          "description": "A jeep with its lights on heading back across the dunes.",
+          "chapter": "night",
+          "time": "16 Dec · 6:19 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Desert camp on the Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1clmaapuOSJM6-mI9nOYAvtSWMq22Vsqf=s2000#/images/photo-154.jpg",
+          "type": "photo",
+          "title": "Anitha at the Seven Palms gate",
+          "description": "Anitha with a costumed performer at the lit-up camp entrance.",
+          "chapter": "night",
+          "time": "16 Dec · 6:54 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Desert camp on the Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/108P6OzNvKu6jrMAZVKpfbz4XTNwo8vWU=s2000#/images/photo-155.jpg",
+          "type": "photo",
+          "title": "The camp show",
+          "description": "A dancer spinning in the arena at the camp, with a small girl dancing along.",
+          "chapter": "night",
+          "time": "16 Dec · 8:06 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Desert camp on the Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://drive.google.com/file/d/18UOdzlEjGkrpR6OmRsScfc-HLIEPnXQn/preview#/videos/video-07-1.mp4",
+          "type": "video",
+          "title": "The camp show (part 1 of 5)",
+          "description": "A dancer in a yellow turban performs in the camp arena under the stars.",
+          "chapter": "night",
+          "time": "16 Dec · 8:11 pm",
+          "w": 1280,
+          "h": 720,
+          "poster": "https://lh3.googleusercontent.com/d/177I-cuSiN9SatozaZf-8OHuT4TPeoSLA=s2000#/images/video-07-1-poster.jpg",
+          "location": "Desert camp on the Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://drive.google.com/file/d/1SXfANyvrsuwC5z0nHXR90Id9J1Ym0dpK/preview#/videos/video-07-2.mp4",
+          "type": "video",
+          "title": "The camp show (part 2 of 5)",
+          "description": "The show continues in the round.",
+          "chapter": "night",
+          "time": "16 Dec · 8:11 pm",
+          "w": 1280,
+          "h": 720,
+          "poster": "https://lh3.googleusercontent.com/d/1velsp-sSas6tm5nhzW08rnkC19sdzRgP=s2000#/images/video-07-2-poster.jpg",
+          "location": "Desert camp on the Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://drive.google.com/file/d/1kAcFhkSjAJC1t1tugD3KgAPu7jDzOnzp/preview#/videos/video-07-3.mp4",
+          "type": "video",
+          "title": "The camp show (part 3 of 5)",
+          "description": "More dancing in the arena.",
+          "chapter": "night",
+          "time": "16 Dec · 8:12 pm",
+          "w": 1280,
+          "h": 720,
+          "poster": "https://lh3.googleusercontent.com/d/15x4L_x-d5sgE5ZJXJBu8HJK6xQX7Vu8w=s2000#/images/video-07-3-poster.jpg",
+          "location": "Desert camp on the Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://drive.google.com/file/d/1VbLroAn4FfHnIHeRPRU5T9Vn6zZgnrN8/preview#/videos/video-07-4.mp4",
+          "type": "video",
+          "title": "The camp show (part 4 of 5)",
+          "description": "The dancing goes on under the stars.",
+          "chapter": "night",
+          "time": "16 Dec · 8:12 pm",
+          "w": 1280,
+          "h": 720,
+          "poster": "https://lh3.googleusercontent.com/d/11KfctDtYtVBFzXPGcpmsV2h_z_bpy0EU=s2000#/images/video-07-4-poster.jpg",
+          "location": "Desert camp on the Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://drive.google.com/file/d/1bjjm-hRkwzSpausgBJ7x_1R8SY0h1z-m/preview#/videos/video-07-5.mp4",
+          "type": "video",
+          "title": "The camp show (part 5 of 5)",
+          "description": "The end of the show.",
+          "chapter": "night",
+          "time": "16 Dec · 8:13 pm",
+          "w": 1280,
+          "h": 720,
+          "poster": "https://lh3.googleusercontent.com/d/1Xi3XltBB3Wa-YxokP4cHrILZT9jalHSj=s2000#/images/video-07-5-poster.jpg",
+          "location": "Desert camp on the Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://drive.google.com/file/d/1odYvYRX3W77k57MGneVHNXqO0DMc1Igr/preview#/videos/video-08.mp4",
+          "type": "video",
+          "title": "Round the bonfire",
+          "description": "Warming up around the bonfire at the camp after the show.",
+          "chapter": "night",
+          "time": "16 Dec · 8:44 pm",
+          "w": 1280,
+          "h": 720,
+          "poster": "https://lh3.googleusercontent.com/d/1-VuRWvHueGIysaJSMPTznFz8FHhwa2GZ=s2000#/images/video-08-poster.jpg",
+          "location": "Desert camp on the Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1joR-j3_iSikStHZj0ReecMGH25Ewt8_i=s2000#/images/photo-156.jpg",
+          "type": "photo",
+          "title": "Anitha and Vishnu by the jeeps",
+          "description": "Anitha and Vishnu on the sand beside the jeeps, before sunrise.",
+          "chapter": "sunrise2",
+          "time": "17 Dec · 7:24 am",
+          "w": 2000,
+          "h": 1125,
+          "location": "Dunes near Lakhmanon Ki Basti, Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1IOCkHXv4o3SYhHJ5aLKBkKFB5L4BXT18=s2000#/images/photo-157.jpg",
+          "type": "photo",
+          "title": "Anitha and Vishnu at dawn",
+          "description": "Anitha and Vishnu on the dune with the sky turning orange.",
+          "chapter": "sunrise2",
+          "time": "17 Dec · 7:27 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Dunes near Lakhmanon Ki Basti, Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/17FYxDJhHvxtVFSB1eJpP2KhsB72MjZaA=s2000#/images/photo-158.jpg",
+          "type": "photo",
+          "title": "Camel at its breakfast",
+          "description": "A camel with its bowl on the sand in the morning.",
+          "chapter": "sunrise2",
+          "time": "17 Dec · 7:28 am",
+          "w": 2000,
+          "h": 1125,
+          "location": "Dunes near Lakhmanon Ki Basti, Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1tn4ZASZ1_ufzd32LKKKIErdnkgTZBPZl=s2000#/images/photo-159.jpg",
+          "type": "photo",
+          "title": "Sohan at sunrise",
+          "description": "Sohan walking over the dune with his camera.",
+          "chapter": "sunrise2",
+          "time": "17 Dec · 7:30 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Dunes near Lakhmanon Ki Basti, Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1W4DkgPITwEQ6XY2RudX7HgtB0CWna3vS=s2000#/images/photo-160.jpg",
+          "type": "photo",
+          "title": "Camel on the crest",
+          "description": "A camel standing on the top of the dune.",
+          "chapter": "sunrise2",
+          "time": "17 Dec · 7:31 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Dunes near Lakhmanon Ki Basti, Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1q7Mu9y8kDBdj3KoRRSomIQkVNayMf8vD=s2000#/images/photo-161.jpg",
+          "type": "photo",
+          "title": "Camel cart",
+          "description": "A camel kneeling beside its cart and saddle cloth, waiting for the day's riders.",
+          "chapter": "sunrise2",
+          "time": "17 Dec · 7:31 am",
+          "w": 2000,
+          "h": 1125,
+          "location": "Dunes near Lakhmanon Ki Basti, Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/17C92TSDyL024LqvkFAP47CdStTelpKhi=s2000#/images/photo-162.jpg",
+          "type": "photo",
+          "title": "The sun comes up",
+          "description": "The sun rising out of the desert scrub.",
+          "chapter": "sunrise2",
+          "time": "17 Dec · 7:32 am",
+          "w": 2000,
+          "h": 1125,
+          "location": "Dunes near Lakhmanon Ki Basti, Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1VAbzvYqIrHRCilK6tjAOWPaH4pJW5zRB=s2000#/images/photo-163.jpg",
+          "type": "photo",
+          "title": "Chai stall in the dunes",
+          "description": "A thatched chai and snack stall with the jeeps parked beside it.",
+          "chapter": "sunrise2",
+          "time": "17 Dec · 7:34 am",
+          "w": 2000,
+          "h": 1125,
+          "location": "Dunes near Lakhmanon Ki Basti, Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1Jl0g5Uy3ajaAR04AxzV5DBz2_bdVBtky=s2000#/images/photo-164.jpg",
+          "type": "photo",
+          "title": "Orange morning",
+          "description": "The sun just clear of the horizon in an orange sky.",
+          "chapter": "sunrise2",
+          "time": "17 Dec · 7:35 am",
+          "w": 2000,
+          "h": 1125,
+          "location": "Dunes near Lakhmanon Ki Basti, Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1FUwd4JEyYCo_dZSVyOe0b-FNjaIhZ_uu=s2000#/images/photo-165.jpg",
+          "type": "photo",
+          "title": "Camels kneeling",
+          "description": "Two camels kneeling in their bright saddles, with the crowds on the far dune.",
+          "chapter": "sunrise2",
+          "time": "17 Dec · 7:37 am",
+          "w": 2000,
+          "h": 1125,
+          "location": "Dunes near Lakhmanon Ki Basti, Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1n4I3XRSV9xKpBCvXgchmEvViX5ZbCkWv=s2000#/images/photo-166.jpg",
+          "type": "photo",
+          "title": "Shama Desert Camp jeep",
+          "description": "A jeep from Shama Desert Camp parked on the sand.",
+          "chapter": "sunrise2",
+          "time": "17 Dec · 7:39 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Dunes near Lakhmanon Ki Basti, Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1iKNuiQQYrE-34V42BQE1YxbALQmcfLMw=s2000#/images/photo-167.jpg",
+          "type": "photo",
+          "title": "Saddled and ready",
+          "description": "A camel lying down in its red and green saddle.",
+          "chapter": "sunrise2",
+          "time": "17 Dec · 7:40 am",
+          "w": 2000,
+          "h": 1125,
+          "location": "Dunes near Lakhmanon Ki Basti, Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://drive.google.com/file/d/1VR2s3lujFd_ais1_4SolqqDKfIPVyp4o/preview#/videos/video-09.mp4",
+          "type": "video",
+          "title": "Camel at sunrise",
+          "description": "A camel resting on the dune in its saddle as the sun comes up.",
+          "chapter": "sunrise2",
+          "time": "17 Dec · 7:40 am",
+          "w": 720,
+          "h": 1280,
+          "poster": "https://lh3.googleusercontent.com/d/1-lXR71WxfH6BJ63cSy_EJyzU5eHj15YC=s2000#/images/video-09-poster.jpg",
+          "location": "Dunes on the Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://drive.google.com/file/d/14Li1X-lIPzI0arkoGjsnop1gybrHFNOh/preview#/videos/video-10.mp4",
+          "type": "video",
+          "title": "Desert musician",
+          "description": "A musician in a white turban plays a tune held to his lips on the morning sand.",
+          "chapter": "sunrise2",
+          "time": "17 Dec · 7:51 am",
+          "w": 720,
+          "h": 1280,
+          "poster": "https://lh3.googleusercontent.com/d/1n72jSYE6bpi3G31T2Tv4Mf5KS7Iz9E9j=s2000#/images/video-10-poster.jpg",
+          "location": "Dunes on the Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1ml_NMYNFbu3n2tZ5FxdyNGfafNg7KDT7=s2000#/images/photo-168.jpg",
+          "type": "photo",
+          "title": "Camel stand",
+          "description": "Camels and riders gathering at the foot of the dunes.",
+          "chapter": "sunrise2",
+          "time": "17 Dec · 7:55 am",
+          "w": 2000,
+          "h": 1125,
+          "location": "Dunes near Lakhmanon Ki Basti, Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1WpCLucWfCTSUr1lMAoXlJle8wbMdDC29=s2000#/images/photo-169.jpg",
+          "type": "photo",
+          "title": "Rider in a shawl",
+          "description": "A rider wrapped in a shawl on a camel in red saddle cloths.",
+          "chapter": "sunrise2",
+          "time": "17 Dec · 7:56 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Dunes near Lakhmanon Ki Basti, Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1ZjQgPlk8BZ47MT_qk6eILH47XtKPdsuQ=s2000#/images/photo-170.jpg",
+          "type": "photo",
+          "title": "Dune dog",
+          "description": "A dog curled up on the cool morning sand.",
+          "chapter": "sunrise2",
+          "time": "17 Dec · 7:58 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Dunes near Lakhmanon Ki Basti, Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1AKqyzGUiyfPdTXWW4bUiyGKPx2_fALtK=s2000#/images/photo-171.jpg",
+          "type": "photo",
+          "title": "Climbing the dune",
+          "description": "Visitors walking up the tracked dune to the jeeps at the top.",
+          "chapter": "sunrise2",
+          "time": "17 Dec · 8:00 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Dunes near Lakhmanon Ki Basti, Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1CJmuwoQBiTz0lNwC-W5K8iNanNL4_t5q=s2000#/images/photo-172.jpg",
+          "type": "photo",
+          "title": "One more camel",
+          "description": "A camel resting on its own on the empty dune.",
+          "chapter": "sunrise2",
+          "time": "17 Dec · 8:04 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Dunes near Lakhmanon Ki Basti, Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1QUHuGIeS5sHT6e0jCZMicyONFEIEL5eB=s2000#/images/photo-173.jpg",
+          "type": "photo",
+          "title": "Anitha on a charpai",
+          "description": "Anitha sitting on a rope charpai in the morning sun.",
+          "chapter": "sunrise2",
+          "time": "17 Dec · 8:05 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Dunes near Lakhmanon Ki Basti, Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1c-9f9FgFif-9U1xnhvwNsHdgQ3udkJh2=s2000#/images/photo-174.jpg",
+          "type": "photo",
+          "title": "Subhash at the tent",
+          "description": "Subhash at the scalloped entrance of our tent.",
+          "chapter": "campam",
+          "time": "17 Dec · 9:31 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Desert camp on the Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1WqJ5d7-DzHZCvUyezkp7nF-OeXaxavaH=s2000#/images/photo-175.jpg",
+          "type": "photo",
+          "title": "Subhash at the camp",
+          "description": "Subhash in his hat and jacket between the tents.",
+          "chapter": "campam",
+          "time": "17 Dec · 9:32 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Desert camp on the Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/18beenlqNYDFL3XAaexRQ9WNzCOJuxNPz=s2000#/images/photo-176.jpg",
+          "type": "photo",
+          "title": "Seven Palms",
+          "description": "The camp's gate with the Seven Palms sign, as we load up the cars.",
+          "chapter": "campam",
+          "time": "17 Dec · 9:35 am",
+          "w": 2000,
+          "h": 1125,
+          "location": "Desert camp on the Sam road, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1n_2X_DfGZ7BVeJeU8D_ipNeq20W2CVfe=s2000#/images/photo-177.jpg",
+          "type": "photo",
+          "title": "Vishnu and Subhash in a tuk-tuk",
+          "description": "Vishnu and Subhash on the back seat of a tuk-tuk into town.",
+          "chapter": "fort",
+          "time": "17 Dec · 10:59 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Jaisalmer Fort"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1rt0UIdbjXnls0O4jA4wSF9E5_BGn2Eyg=s2000#/images/photo-178.jpg",
+          "type": "photo",
+          "title": "Anitha in the tuk-tuk",
+          "description": "Anitha riding in the tuk-tuk.",
+          "chapter": "fort",
+          "time": "17 Dec · 10:59 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Jaisalmer Fort"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1p2_cnDlbVjeAkdYwab209GmE_jrKpL41=s2000#/images/photo-179.jpg",
+          "type": "photo",
+          "title": "Jaisalmer Fort walls",
+          "description": "The sandstone walls and round bastions of the fort above the parking lot.",
+          "chapter": "fort",
+          "time": "17 Dec · 11:01 am",
+          "w": 2000,
+          "h": 1125,
+          "location": "Jaisalmer Fort"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1NzsirIXrgRMpmXlF7lEFlWCSG_NiJVw5=s2000#/images/photo-180.jpg",
+          "type": "photo",
+          "title": "Stoles for sale",
+          "description": "Racks of block-printed and tie-dyed stoles in every colour.",
+          "chapter": "havelis",
+          "time": "17 Dec · 11:23 am",
+          "w": 2000,
+          "h": 1125,
+          "location": "Haveli quarter, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/105eavCv2KCyUeLEo5emOeL-gURyoeu4Y=s2000#/images/photo-181.jpg",
+          "type": "photo",
+          "title": "Anitha in the cloth shop",
+          "description": "Anitha choosing fabric in a shop piled high with textiles.",
+          "chapter": "havelis",
+          "time": "17 Dec · 11:24 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Haveli quarter, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1y85xc21PtEEiqwx8HuMsIMsdSY-TJ394=s2000#/images/photo-182.jpg",
+          "type": "photo",
+          "title": "Carved windows",
+          "description": "Lace-like stone windows on a haveli.",
+          "chapter": "havelis",
+          "time": "17 Dec · 11:27 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Haveli quarter, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1fBPi34I5AAXh01yed1_erlaLYLVBFBMC=s2000#/images/photo-183.jpg",
+          "type": "photo",
+          "title": "Haveli front",
+          "description": "The carved front of a haveli, with people coming down its steps.",
+          "chapter": "havelis",
+          "time": "17 Dec · 11:55 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Haveli quarter, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1LUxeCpX50D5-VrDnREMJnzIsjICmj_GW=s2000#/images/photo-184.jpg",
+          "type": "photo",
+          "title": "Painted figures",
+          "description": "Painted wooden figures with big moustaches and turbans.",
+          "chapter": "puppets",
+          "time": "17 Dec · 12:09 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Jaisalmer Fort area"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1OlFrqdZQnjizwTeIXdYn-fSkXYsegaYP=s2000#/images/photo-185.jpg",
+          "type": "photo",
+          "title": "Wooden musicians",
+          "description": "A row of painted wooden musicians in bright turbans.",
+          "chapter": "puppets",
+          "time": "17 Dec · 12:10 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Jaisalmer Fort area"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1goHGLrruDETrPu7zn_OnxmoUrjSoCOP0=s2000#/images/photo-186.jpg",
+          "type": "photo",
+          "title": "Kathputli",
+          "description": "String puppets in red and gold hanging on a sandstone wall.",
+          "chapter": "puppets",
+          "time": "17 Dec · 12:15 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Jaisalmer Fort area"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1y9j74aG2OPGqw__ArJkxIs6z-ZlZdp2q=s2000#/images/photo-187.jpg",
+          "type": "photo",
+          "title": "Anitha in the lane",
+          "description": "Anitha in the sandstone lanes near the fort.",
+          "chapter": "puppets",
+          "time": "17 Dec · 12:17 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Jaisalmer Fort area"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1hCRnDFV2EWPMnbUeAYBcukhYAfOAUOKE=s2000#/images/photo-188.jpg",
+          "type": "photo",
+          "title": "Anitha in a carved doorway",
+          "description": "Anitha at a carved stone doorway.",
+          "chapter": "puppets",
+          "time": "17 Dec · 12:22 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Jaisalmer Fort area"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1ibgpeG6baA0ragvoVzNKhlV8fZXNK1KO=s2000#/images/photo-189.jpg",
+          "type": "photo",
+          "title": "Vishnu in a carved doorway",
+          "description": "Vishnu in the same carved doorway.",
+          "chapter": "puppets",
+          "time": "17 Dec · 12:22 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Jaisalmer Fort area"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1-NBWsBAhAiOF7bXDGIsHoWMvgPRt3OQc=s2000#/images/photo-190.jpg",
+          "type": "photo",
+          "title": "Shri Ramdev Mandir",
+          "description": "The carved gate of the Shri Ramdev temple inside the fort.",
+          "chapter": "insidefort",
+          "time": "17 Dec · 12:40 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Inside Jaisalmer Fort"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1hqptqfR2adpUOeecYFwAMvdn3ibP4ALA=s2000#/images/photo-191.jpg",
+          "type": "photo",
+          "title": "Lunch stop in the fort",
+          "description": "Anitha, Vishnu, Subhash, a man in a brown jacket and Sohan outside the restaurant.",
+          "chapter": "insidefort",
+          "time": "17 Dec · 12:55 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Inside Jaisalmer Fort"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/126y4v6ojF-5IQByiY3UcLglOOqBoBZzB=s2000#/images/photo-192.jpg",
+          "type": "photo",
+          "title": "The Refreshing Point",
+          "description": "The carved stone sign of The Refreshing Point restaurant: continental, Italian, Mexican, Greek, Tibetan, Israeli, Chinese and Indian food.",
+          "chapter": "insidefort",
+          "time": "17 Dec · 1:10 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Inside Jaisalmer Fort"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1eWUqAG8zVzFbS2E4KkVKRkP8DX3D0qC3=s2000#/images/photo-193.jpg",
+          "type": "photo",
+          "title": "Subhash in the palace",
+          "description": "Subhash at a doorway inside the fort palace.",
+          "chapter": "insidefort",
+          "time": "17 Dec · 1:33 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Inside Jaisalmer Fort"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1lG2360CR25G7NgOp1q7LxcBkGE-St7WS=s2000#/images/photo-194.jpg",
+          "type": "photo",
+          "title": "The fort in miniature",
+          "description": "A carved stone model of Jaisalmer Fort and its town.",
+          "chapter": "insidefort",
+          "time": "17 Dec · 1:45 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Inside Jaisalmer Fort"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1WuZf62HyqqdbXK-aR2JzoZdfUO6ivI8G=s2000#/images/photo-195.jpg",
+          "type": "photo",
+          "title": "Subhash in the lanes",
+          "description": "Subhash tipping his hat by an old wooden door in the fort.",
+          "chapter": "insidefort",
+          "time": "17 Dec · 1:46 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Inside Jaisalmer Fort"
+        },
+        {
+          "file": "https://drive.google.com/file/d/1EC8xrcgGd7Ct0HhHjpOqL1NVvP4OOlrV/preview#/videos/video-11.mp4",
+          "type": "video",
+          "title": "Young musicians in the fort",
+          "description": "Boys in saffron turbans play harmonium and dholak in a lane of the fort.",
+          "chapter": "insidefort",
+          "time": "17 Dec · 1:54 pm",
+          "w": 1280,
+          "h": 720,
+          "poster": "https://lh3.googleusercontent.com/d/1ferNVOuzx4lH0qzRN2e-X3dBv3eV5l44=s2000#/images/video-11-poster.jpg",
+          "location": "Inside Jaisalmer Fort"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/13E6t-3-YZbHuR14o6KqrE1XfmM6Ks8QH=s2000#/images/photo-196.jpg",
+          "type": "photo",
+          "title": "A dip in December",
+          "description": "Someone braving the hotel pool on a December afternoon.",
+          "chapter": "pool",
+          "time": "17 Dec · 3:29 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Our hotel, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1JM4u4KNmEvO9uCHngBNxzKpRDO-DLB9h=s2000#/images/photo-197.jpg",
+          "type": "photo",
+          "title": "The hotel pool",
+          "description": "The pool and the yellow-stone wings of the hotel.",
+          "chapter": "pool",
+          "time": "17 Dec · 3:30 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Our hotel, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1SNK7f39FGylpQtDVQdtYdR4DhFGdfb0t=s2000#/images/photo-198.jpg",
+          "type": "photo",
+          "title": "The museum gate",
+          "description": "The red arch over the gate of the Jaisalmer War Museum.",
+          "chapter": "museum",
+          "time": "17 Dec · 4:29 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Jaisalmer War Museum, Jaisalmer–Jodhpur highway"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1H-2cK3NY5zPYqopF_A1LRyEMeJk9zTAn=s2000#/images/photo-199.jpg",
+          "type": "photo",
+          "title": "Jaisalmer War Museum",
+          "description": "The museum's reception building under its red sign.",
+          "chapter": "museum",
+          "time": "17 Dec · 4:32 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Jaisalmer War Museum, Jaisalmer–Jodhpur highway"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1_9TdLQa5sW0RM6SiXK2GkTP081menbDS=s2000#/images/photo-200.jpg",
+          "type": "photo",
+          "title": "Soldier on guard",
+          "description": "A soldier's statue on its plinth in the museum grounds.",
+          "chapter": "museum",
+          "time": "17 Dec · 4:32 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Jaisalmer War Museum, Jaisalmer–Jodhpur highway"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1aXPbYW91B8WggpupTaIFmmdE36V_WQRL=s2000#/images/photo-201.jpg",
+          "type": "photo",
+          "title": "Field Marshal Cariappa",
+          "description": "The exhibit on Field Marshal Cariappa, first Indian Commander-in-Chief of the Indian Army.",
+          "chapter": "museum",
+          "time": "17 Dec · 4:46 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Jaisalmer War Museum, Jaisalmer–Jodhpur highway"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1xuHf3KN2_qnPi37ZxvUAqc06Y2QpWCV-=s2000#/images/photo-202.jpg",
+          "type": "photo",
+          "title": "Subhash at the memorial",
+          "description": "Subhash in his blue jacket and white cap at the soldiers' memorial.",
+          "chapter": "museum",
+          "time": "17 Dec · 4:58 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Jaisalmer War Museum, Jaisalmer–Jodhpur highway"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1voHosezs14G1KDj_kG2TBjsf7fuNTGIG=s2000#/images/photo-203.jpg",
+          "type": "photo",
+          "title": "Param Vir Chakra",
+          "description": "The medal, with Colonel Hoshiar Singh and Second Lieutenant Arun Khetarpal.",
+          "chapter": "museum",
+          "time": "17 Dec · 5:01 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Jaisalmer War Museum, Jaisalmer–Jodhpur highway"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1Yn0y95SdjQkg9wz7UYChe8gGDBlRKxZT=s2000#/images/photo-204.jpg",
+          "type": "photo",
+          "title": "Cut hard, cut deep",
+          "description": "A framed photo of soldiers under the motto 'Cut hard, cut deep'.",
+          "chapter": "museum",
+          "time": "17 Dec · 5:05 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Jaisalmer War Museum, Jaisalmer–Jodhpur highway"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/10BvGZmDGKdzgIV9qZaqPgo89OKArdKg-=s2000#/images/photo-205.jpg",
+          "type": "photo",
+          "title": "I love Indian Army",
+          "description": "The big letters at the museum at sunset.",
+          "chapter": "museum",
+          "time": "17 Dec · 5:33 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Jaisalmer War Museum, Jaisalmer–Jodhpur highway"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1oNBS2lIYuen_YiUDtcuBcKBsoMaEl0Om=s2000#/images/photo-206.jpg",
+          "type": "photo",
+          "title": "Camel in steel",
+          "description": "A cut-steel camel sculpture on the museum lawn.",
+          "chapter": "museum",
+          "time": "17 Dec · 5:34 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Jaisalmer War Museum, Jaisalmer–Jodhpur highway"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1wdtckm9IzYV0G72YAi7OTkiiq4JP2wzl=s2000#/images/photo-207.jpg",
+          "type": "photo",
+          "title": "Anitha and Subhash at Gadisar",
+          "description": "Anitha and Subhash at Gadisar Lake, with a chhatri in the water behind.",
+          "chapter": "gadisar",
+          "time": "17 Dec · 6:27 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Gadisar Lake, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1w7NZClxhZ8ocvTkVEPrrkl4zyE1oqEEi=s2000#/images/photo-208.jpg",
+          "type": "photo",
+          "title": "Boats at sunset",
+          "description": "Rowing boats out on the lake under an orange sky.",
+          "chapter": "gadisar",
+          "time": "17 Dec · 6:27 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Gadisar Lake, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1O1G8T15hMjWtqjwtnRjDyT5kZZKtsJyd=s2000#/images/photo-209.jpg",
+          "type": "photo",
+          "title": "Chhatri in the lake",
+          "description": "The stone chhatri and its steps, with boats around it.",
+          "chapter": "gadisar",
+          "time": "17 Dec · 6:28 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Gadisar Lake, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/19TE19FjXmnkonnOWpXM8DGO-33WFSrEc=s2000#/images/photo-210.jpg",
+          "type": "photo",
+          "title": "Boat to the chhatri",
+          "description": "A yellow boat full of visitors rowing past the chhatri.",
+          "chapter": "gadisar",
+          "time": "17 Dec · 6:28 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Gadisar Lake, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/18p_R9TMCb53QFpDSQtFyplf29ynKQ1DR=s2000#/images/photo-211.jpg",
+          "type": "photo",
+          "title": "Watching the sunset",
+          "description": "A crowd on the ghats watching the last light over the lake.",
+          "chapter": "gadisar",
+          "time": "17 Dec · 6:36 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Gadisar Lake, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1VNxnkh_zi4Q9XrYgJwcxwJ9lNXJkBBOD=s2000#/images/photo-212.jpg",
+          "type": "photo",
+          "title": "Chhatri reflection",
+          "description": "The chhatri in the still water at dusk.",
+          "chapter": "gadisar",
+          "time": "17 Dec · 6:37 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Gadisar Lake, Jaisalmer"
+        },
+        {
+          "file": "https://drive.google.com/file/d/1XbBBSyoPKddTCO11M1eBQP7FPpe3h_hh/preview#/videos/video-12-1.mp4",
+          "type": "video",
+          "title": "Live music over dinner (part 1 of 3)",
+          "description": "A guitar singer on a small stage under red and purple lights.",
+          "chapter": "music",
+          "time": "17 Dec · 7:10 pm",
+          "w": 720,
+          "h": 1280,
+          "poster": "https://lh3.googleusercontent.com/d/1H2xGPj7raLgywNIPiLZgOjQbWgihVspg=s2000#/images/video-12-1-poster.jpg",
+          "location": "Near Gadisar Lake, Jaisalmer"
+        },
+        {
+          "file": "https://drive.google.com/file/d/12beUjAS48aNuNWFh_ABsqBjduodNGRL6/preview#/videos/video-12-2.mp4",
+          "type": "video",
+          "title": "Live music over dinner (part 2 of 3)",
+          "description": "The song continues.",
+          "chapter": "music",
+          "time": "17 Dec · 7:10 pm",
+          "w": 720,
+          "h": 1280,
+          "poster": "https://lh3.googleusercontent.com/d/1hlmAV-bjU_iedPfs_e3OV5ME8cdsJF88=s2000#/images/video-12-2-poster.jpg",
+          "location": "Near Gadisar Lake, Jaisalmer"
+        },
+        {
+          "file": "https://drive.google.com/file/d/1kPXr9cZzybB4u4NJa5meXZ-v1x0vmmjx/preview#/videos/video-12-3.mp4",
+          "type": "video",
+          "title": "Live music over dinner (part 3 of 3)",
+          "description": "The end of the song.",
+          "chapter": "music",
+          "time": "17 Dec · 7:11 pm",
+          "w": 720,
+          "h": 1280,
+          "poster": "https://lh3.googleusercontent.com/d/1Uw6cMahLdbQHsfg8ksZdlQKzo6m_DEsu=s2000#/images/video-12-3-poster.jpg",
+          "location": "Near Gadisar Lake, Jaisalmer"
+        },
+        {
+          "file": "https://drive.google.com/file/d/1CyU7mT_8MfSpbljlU69g9kcAFKADWB5C/preview#/videos/video-13.mp4",
+          "type": "video",
+          "title": "One more song",
+          "description": "Another song from the guitar singer.",
+          "chapter": "music",
+          "time": "17 Dec · 7:17 pm",
+          "w": 720,
+          "h": 1280,
+          "poster": "https://lh3.googleusercontent.com/d/1wtzh1qQHOXJIyRCvKF_gxEtsmcT2Rorw=s2000#/images/video-13-poster.jpg",
+          "location": "Near Gadisar Lake, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1f8lWJJPLirNLZjH0WUpLnfGKlFlx8Udw=s2000#/images/photo-213.jpg",
+          "type": "photo",
+          "title": "Our hotel",
+          "description": "The palace-style front of our hotel in the morning sun.",
+          "chapter": "hotelam",
+          "time": "18 Dec · 8:53 am",
+          "w": 2000,
+          "h": 1125,
+          "location": "Our hotel, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1dlV5ASmr4JcEf_w6IcsZgjVsEPg0Yvml=s2000#/images/photo-214.jpg",
+          "type": "photo",
+          "title": "Chhatri on the roof",
+          "description": "The carved chhatri pavilion on the hotel roof.",
+          "chapter": "hotelam",
+          "time": "18 Dec · 9:49 am",
+          "w": 2000,
+          "h": 1125,
+          "location": "Our hotel, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/11vzXWrUwYqZZCrhaMpHkVlRHaZL-n1KO=s2000#/images/photo-215.jpg",
+          "type": "photo",
+          "title": "Fort on the skyline",
+          "description": "Jaisalmer Fort on its hill, seen far across the desert.",
+          "chapter": "hotelam",
+          "time": "18 Dec · 9:50 am",
+          "w": 2000,
+          "h": 1125,
+          "location": "Our hotel, Jaisalmer"
+        },
+        {
+          "file": "https://drive.google.com/file/d/1dzZhGcntkYg8DclUl3GYjosCCdCcVzQJ/preview#/videos/video-14.mp4",
+          "type": "video",
+          "title": "Chhatri on the terrace",
+          "description": "A slow look round the hotel's chhatri and its chequered floor.",
+          "chapter": "hotelam",
+          "time": "18 Dec · 9:51 am",
+          "w": 720,
+          "h": 1280,
+          "poster": "https://lh3.googleusercontent.com/d/1-tePrB4EZElqY89kM0YrK3wwGG7St5fZ=s2000#/images/video-14-poster.jpg",
+          "location": "Our hotel, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1zzE3XXfyRRdIjrVDR_vnZxgq0_vda8b_=s2000#/images/photo-216.jpg",
+          "type": "photo",
+          "title": "Arch over the desert",
+          "description": "The desert framed in a scalloped stone arch at the hotel.",
+          "chapter": "hotelam",
+          "time": "18 Dec · 9:52 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Our hotel, Jaisalmer"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1KCclZfR4th2Q-CIC3abtrchEm-TeihnF=s2000#/images/photo-217.jpg",
+          "type": "photo",
+          "title": "Battle Axe",
+          "description": "Tanks on top of the Battle Axe sign on a hill outside Jaisalmer.",
+          "chapter": "leaving",
+          "time": "18 Dec · 10:09 am",
+          "w": 2000,
+          "h": 1125,
+          "location": "Jaisalmer Military Station"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1xji0jEZuNkMyVsHgpo_TE5NNdOybHGq_=s2000#/images/photo-218.jpg",
+          "type": "photo",
+          "title": "Jaisalmer Military Station",
+          "description": "The fort-like front of the Jaisalmer Military Station.",
+          "chapter": "leaving",
+          "time": "18 Dec · 10:10 am",
+          "w": 2000,
+          "h": 1125,
+          "location": "Jaisalmer Military Station"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/169VFbP5GWJYB2yftrdslfZTVbrUHXbav=s2000#/images/photo-219.jpg",
+          "type": "photo",
+          "title": "The station gate",
+          "description": "The gate of Jaisalmer Military Station, with its round towers.",
+          "chapter": "leaving",
+          "time": "18 Dec · 10:10 am",
+          "w": 2000,
+          "h": 1125,
+          "location": "Jaisalmer Military Station"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1YtJohFREfdTO7djuG8sN8ZXYmJxcsymJ=s2000#/images/photo-220.jpg",
+          "type": "photo",
+          "title": "Corona bhagao",
+          "description": "A Pokaran municipal wall painting: 'Corona bhagao, apna desh bachao' (chase corona away, save our country).",
+          "chapter": "leaving",
+          "time": "18 Dec · 11:50 am",
+          "w": 2000,
+          "h": 1125,
+          "location": "Jaisalmer Military Station"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/14gRBqC0jku-odF3Q1tEO7CEFSrBsO7Ob=s2000#/images/photo-221.jpg",
+          "type": "photo",
+          "title": "The road east",
+          "description": "The highway at Pokaran, with the sign for Jaipur and Jodhpur.",
+          "chapter": "leaving",
+          "time": "18 Dec · 11:51 am",
+          "w": 2000,
+          "h": 1125,
+          "location": "Jaisalmer Military Station"
         }
       ],
       "hero": "https://lh3.googleusercontent.com/d/1bbrkGhZDv56rOuAUqEJ5UhonP-fZcnk8=s2000#/images/photo-023.jpg",
@@ -84512,6 +85779,522 @@
               "s": "shoes off at the gate"
             }
           ]
+        },
+        {
+          "id": "bikmorning",
+          "section": "bikaner",
+          "title": "Bikaner: a shave, bhujia and Lalgarh Palace",
+          "time": "15 Dec evening – 16 Dec · 11 am",
+          "text": "A shave at a Bikaner barber's in the evening, Bikaji bhujia for the road, and Lalgarh Palace from the roadside as a camel cart rolls past.",
+          "stickers": [
+            {
+              "i": "razor",
+              "t": "Shave",
+              "s": "Bikaner barber"
+            },
+            {
+              "i": "packet",
+              "t": "Bhujia",
+              "s": "for the road"
+            },
+            {
+              "i": "camel",
+              "t": "Camel cart",
+              "s": "outside Lalgarh"
+            }
+          ],
+          "news": {
+            "heading": "Palace by the road",
+            "date": "Background",
+            "items": [
+              {
+                "place": "Bikaner",
+                "head": "Lalgarh Palace",
+                "text": "Built between 1902 and 1926 for Maharaja Ganga Singh in red sandstone, partly a hotel and museum today.",
+                "url": "https://en.wikipedia.org/wiki/Lalgarh_Palace",
+                "source": "Wikipedia"
+              }
+            ]
+          }
+        },
+        {
+          "id": "arrive",
+          "section": "jaisalmer",
+          "title": "Into Jaisalmer and out to the camp",
+          "time": "16 Dec · 4 – 5 pm",
+          "text": "Jaisalmer in the afternoon glare, then 40-odd km west on the Sam road to the tents of our desert camp.",
+          "stickers": [
+            {
+              "i": "car",
+              "t": "≈330 km",
+              "s": "Bikaner to Jaisalmer"
+            },
+            {
+              "i": "tent",
+              "t": "Desert camp",
+              "s": "Seven Palms"
+            },
+            {
+              "i": "sun",
+              "t": "Golden hour",
+              "s": "coming up"
+            }
+          ]
+        },
+        {
+          "id": "dunes",
+          "section": "jaisalmer",
+          "title": "Camels and sunset on the Sam dunes",
+          "time": "16 Dec · 5:30 – 6 pm",
+          "text": "Up the dunes on camels in red saddle cloths, and the sun sinking into the Thar.",
+          "about": {
+            "tag": "Sam Sand Dunes",
+            "known_for": "Sam: the best-known dunes of the Thar, about 40 km west of Jaisalmer, where the sand piles up in real rolling dunes.",
+            "facts": [
+              "The Thar, or Great Indian Desert, covers about 200,000 km², most of it in Rajasthan.",
+              "Sam lies at the edge of the Desert National Park, home of the great Indian bustard, one of the world's rarest birds.",
+              "The last day of Jaisalmer's Desert Festival, held each February around the full moon, is celebrated on the Sam dunes.",
+              "Camels can drink well over 100 litres in one go, and go days without water in winter."
+            ],
+            "try": "A sunset camel ride, then dal baati and kadhi at the camp.",
+            "web": {
+              "img": "web/w_sam.jpg",
+              "label": "Camel rides at Sam sand dunes",
+              "credit": "Dinesh Valke from Thane, India",
+              "license": "CC BY-SA 2.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Camels_at_Sam_sand_dunes,_Jaisalmer_(44753465845).jpg",
+              "wiki": "https://en.wikipedia.org/wiki/Sam_Sand_Dunes"
+            }
+          },
+          "news": {
+            "heading": "Desert Gazette",
+            "date": "Festival season",
+            "items": [
+              {
+                "place": "Jaisalmer",
+                "head": "At Rajasthan's Desert Festival",
+                "text": "Outlook Traveller's photo story of camels, turbans and moustaches at Jaisalmer's Desert Festival.",
+                "url": "https://www.outlooktraveller.com/see/photo-features/at-rajasthans-desert-festival",
+                "source": "Outlook Traveller"
+              }
+            ]
+          },
+          "stickers": [
+            {
+              "i": "camel",
+              "t": "Camel ride",
+              "s": "two to a camel"
+            },
+            {
+              "i": "dune",
+              "t": "Sam dunes",
+              "s": "Thar Desert"
+            },
+            {
+              "i": "sun",
+              "t": "5:56 pm",
+              "s": "sunset"
+            }
+          ]
+        },
+        {
+          "id": "dance",
+          "section": "jaisalmer",
+          "title": "Song and dance on the dune",
+          "time": "16 Dec · 6 pm",
+          "text": "As the sun went down, a singer, a drummer and a dancer in a swirling green skirt performed right on the sand.",
+          "about": {
+            "tag": "Folk music of the Thar",
+            "known_for": "The desert around Jaisalmer and Barmer is home to India's great hereditary folk musicians and dancers.",
+            "facts": [
+              "Manganiyar and Langa musicians have sung for their patron families for generations, with the kamaicha, khartal and dholak.",
+              "Kalbelia dance, with its spinning black skirts, was added to UNESCO's list of the Intangible Cultural Heritage of Humanity in 2010.",
+              "The morchang, a small metal jaw harp held to the lips, gives desert music its twanging beat."
+            ],
+            "try": "Ask for 'Kesariya Balam', the best-known song of Rajasthan.",
+            "web": {
+              "img": "web/w_kalbelia.jpg",
+              "label": "Kalbelia dancers",
+              "credit": "Kenneth Lewis",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Kalbelia_Dance_01.jpg",
+              "wiki": "https://en.wikipedia.org/wiki/Kalbelia"
+            }
+          },
+          "stickers": [
+            {
+              "i": "drum",
+              "t": "Dholak",
+              "s": "on the sand"
+            },
+            {
+              "i": "turban",
+              "t": "Pagri",
+              "s": "red for the desert"
+            }
+          ]
+        },
+        {
+          "id": "night",
+          "section": "jaisalmer",
+          "title": "Night at the desert camp",
+          "time": "16 Dec · 6:20 – 8:45 pm",
+          "text": "A jeep back over the dunes at dusk, the lit-up gate of the camp, a dancer in the round arena and a bonfire to keep the December cold away.",
+          "stickers": [
+            {
+              "i": "jeep",
+              "t": "Dune jeep",
+              "s": "lights on"
+            },
+            {
+              "i": "fire",
+              "t": "Bonfire",
+              "s": "desert nights are cold"
+            },
+            {
+              "i": "star",
+              "t": "Show time",
+              "s": "camp arena"
+            }
+          ]
+        },
+        {
+          "id": "sunrise2",
+          "section": "jaisalmer",
+          "title": "Sunrise tour of the dunes",
+          "time": "17 Dec · 7:25 – 8:05 am",
+          "text": "Back on the dunes by jeep before seven: the sun coming up out of the scrub, camels kneeling in their saddles, a chai stall, a sleepy dog and a desert musician.",
+          "stickers": [
+            {
+              "i": "sun",
+              "t": "7:35 am",
+              "s": "sunrise"
+            },
+            {
+              "i": "chai",
+              "t": "Chai",
+              "s": "thatched stall"
+            },
+            {
+              "i": "dog",
+              "t": "Dune dog",
+              "s": "in no hurry"
+            }
+          ]
+        },
+        {
+          "id": "campam",
+          "section": "jaisalmer",
+          "title": "Morning at the camp",
+          "time": "17 Dec · 9:30 am",
+          "text": "Packing up at the camp in bright sun, with the Seven Palms sign over the gate.",
+          "stickers": [
+            {
+              "i": "tent",
+              "t": "Checked out",
+              "s": "sand in every bag"
+            }
+          ]
+        },
+        {
+          "id": "fort",
+          "section": "jaisalmer",
+          "title": "Up to the golden fort",
+          "time": "17 Dec · 11 am",
+          "text": "A tuk-tuk ride into town and the first look at the sandstone walls and bastions of Jaisalmer Fort.",
+          "stickers": [
+            {
+              "i": "rickshaw",
+              "t": "Tuk-tuk",
+              "s": "into town"
+            },
+            {
+              "i": "fort",
+              "t": "99 bastions",
+              "s": "Sonar Quila"
+            }
+          ]
+        },
+        {
+          "id": "havelis",
+          "section": "jaisalmer",
+          "title": "Textiles and carved havelis",
+          "time": "17 Dec · 11:20 am – noon",
+          "text": "Racks of block-printed stoles, a cloth shop, and the lace-like stone windows of the havelis below the fort.",
+          "about": {
+            "tag": "Patwon ki Haveli",
+            "known_for": "Patwon ki Haveli: a row of five merchants' mansions in Jaisalmer, famous for their carved yellow-stone balconies and windows.",
+            "facts": [
+              "Guman Chand Patwa, a trader in brocade and gold thread, began the first haveli in 1805.",
+              "The five havelis took about fifty years to finish, one for each of his sons.",
+              "The stone screens (jalis) let in the breeze and keep out the desert sun, while the family could look out unseen."
+            ],
+            "try": "A mirror-work cushion cover or a block-printed stole from the shops around it.",
+            "web": {
+              "img": "web/w_patwon.jpg",
+              "label": "The Patwon ki Haveli quarter from the fort",
+              "credit": "Ashwin Kumar",
+              "license": "CC BY-SA 2.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Patwon_Ki_Haveli_-_26140771308.jpg",
+              "wiki": "https://en.wikipedia.org/wiki/Patwon_Ki_Haveli"
+            }
+          },
+          "stickers": [
+            {
+              "i": "fabric",
+              "t": "Stoles",
+              "s": "every colour"
+            },
+            {
+              "i": "arch",
+              "t": "Jharokhas",
+              "s": "carved in stone"
+            }
+          ]
+        },
+        {
+          "id": "puppets",
+          "section": "jaisalmer",
+          "title": "Puppets and carved doorways",
+          "time": "17 Dec · 12:10 – 12:25 pm",
+          "text": "Painted wooden musicians and string puppets in red and gold at the stalls, then a photo in every carved stone doorway.",
+          "about": {
+            "tag": "Kathputli",
+            "known_for": "Kathputli: Rajasthan's string puppets, carved from wood and dressed in bright mirror-work cloth.",
+            "facts": [
+              "The name joins kath (wood) and putli (doll).",
+              "Puppeteers of the Bhat community traditionally tell the stories of Rajput heroes such as Amar Singh Rathore.",
+              "The puppeteer speaks for the puppets through a small reed whistle held in the mouth, the boli."
+            ],
+            "try": "Watch a five-minute kathputli show; most stalls will put one on.",
+            "web": {
+              "img": "web/w_puppet.jpg",
+              "label": "Kathputli puppet of Rajasthan",
+              "credit": "Manojmeena",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Kathputli_(Puppet)_of_Rajasthan.jpg",
+              "wiki": "https://en.wikipedia.org/wiki/Kathputli_(puppet)"
+            }
+          },
+          "stickers": [
+            {
+              "i": "puppet",
+              "t": "Kathputli",
+              "s": "strings attached"
+            },
+            {
+              "i": "camera",
+              "t": "Doorways",
+              "s": "one photo each"
+            }
+          ]
+        },
+        {
+          "id": "insidefort",
+          "section": "jaisalmer",
+          "title": "Inside the fort: temple, lunch and the palace",
+          "time": "17 Dec · 12:40 – 2 pm",
+          "text": "The Shri Ramdev Mandir gate, lunch at The Refreshing Point, the fort palace with a stone model of the fort, and young musicians playing in the lane.",
+          "stickers": [
+            {
+              "i": "temple",
+              "t": "Ramdev Mandir",
+              "s": "inside the fort"
+            },
+            {
+              "i": "thali",
+              "t": "Lunch",
+              "s": "The Refreshing Point"
+            },
+            {
+              "i": "drum",
+              "t": "Street music",
+              "s": "harmonium and dholak"
+            }
+          ]
+        },
+        {
+          "id": "pool",
+          "section": "jaisalmer",
+          "title": "An afternoon at the hotel",
+          "time": "17 Dec · 3:30 pm",
+          "text": "A break at the hotel pool, built in the same yellow stone as the fort.",
+          "stickers": [
+            {
+              "i": "lake",
+              "t": "Pool",
+              "s": "cold in December"
+            }
+          ]
+        },
+        {
+          "id": "museum",
+          "section": "jaisalmer",
+          "title": "Jaisalmer War Museum: the highlight",
+          "time": "17 Dec · 4:30 – 5:35 pm",
+          "text": "The highlight of the trip: the Indian Army's war museum on the Jodhpur road. The soldiers' memorial, Field Marshal Cariappa, the Param Vir Chakra heroes, and the story of the Battle of Longewala, then 'I love Indian Army' at sunset.",
+          "about": {
+            "tag": "Jaisalmer War Museum",
+            "known_for": "Jaisalmer War Museum: the Indian Army's museum of its desert wars, about 10 km from the city on the Jaisalmer–Jodhpur highway. Entry is free.",
+            "facts": [
+              "It opened on 24 August 2015, in the 50th year after the 1965 war.",
+              "It has two halls, the Indian Army Hall and the Laungewala Hall, plus captured and Indian tanks outside and a Hunter jet of the kind the Air Force flew at Longewala.",
+              "At Longewala in December 1971 about 120 soldiers of 23 Punjab under Major Kuldip Singh Chandpuri held their post through the night against a Pakistani tank attack until Indian Air Force Hunters arrived at dawn. The 1997 film Border, made the year of our wedding, tells the story.",
+              "The Param Vir Chakra is India's highest award for bravery. The museum honours Colonel Hoshiar Singh and Second Lieutenant Arun Khetarpal, who won it in the 1971 war; Khetarpal was 21.",
+              "Field Marshal K. M. Cariappa became the first Indian Commander-in-Chief of the Indian Army on 15 January 1949, the day India now marks as Army Day."
+            ],
+            "try": "Stay for the evening light-and-sound show, and don't miss the Laungewala Hall.",
+            "web": {
+              "img": "web/w_longewala.jpg",
+              "label": "Longewala War Memorial, where the battle was fought",
+              "credit": "Lakshmikanta Manna",
+              "license": "CC0",
+              "source": "https://commons.wikimedia.org/wiki/File:Longewala_War_Memorial.jpg",
+              "wiki": "https://en.wikipedia.org/wiki/Jaisalmer_War_Museum"
+            }
+          },
+          "news": {
+            "heading": "Army Gazette",
+            "date": "24 August 2015",
+            "items": [
+              {
+                "place": "Jaisalmer",
+                "head": "Inauguration of Jaisalmer War Museum and Laungewala War Memorial",
+                "text": "Indian Defence Review on the opening of the museum by Lt Gen Ashok Singh, GOC-in-C Southern Command.",
+                "url": "https://indiandefencereview.com/inauguration-of-jaisalmer-war-museum-and-laungewala-war-memorial/",
+                "source": "Indian Defence Review"
+              },
+              {
+                "place": "Jaisalmer",
+                "head": "A war museum in the desert",
+                "text": "The Better India on the museum's halls, tanks and the Hunter aircraft from Longewala.",
+                "url": "https://www.thebetterindia.com/32362/jaisalmer-war-museum/",
+                "source": "The Better India"
+              }
+            ]
+          },
+          "stickers": [
+            {
+              "i": "medal",
+              "t": "Param Vir Chakra",
+              "s": "highest honour"
+            },
+            {
+              "i": "tank",
+              "t": "Longewala",
+              "s": "1971"
+            },
+            {
+              "i": "flag",
+              "t": "Jai Hind",
+              "s": "the highlight"
+            }
+          ]
+        },
+        {
+          "id": "gadisar",
+          "section": "jaisalmer",
+          "title": "Gadisar Lake at dusk",
+          "time": "17 Dec · 6:25 – 6:40 pm",
+          "text": "The stone chhatris standing in the water, rowing boats, and everyone on the ghats watching the sky go orange.",
+          "about": {
+            "tag": "Gadisar Lake",
+            "known_for": "Gadisar Lake: the old water tank of Jaisalmer, ringed by ghats, temples and chhatris standing in the water.",
+            "facts": [
+              "Maharawal Gadsi Singh rebuilt and enlarged it in the 14th century, and it is named after him.",
+              "For centuries it was the city's main water supply, filled by the rare desert rain.",
+              "Its gateway, Tilon ki Pol, is said to have been built by a courtesan named Tilon. The king was unhappy, so she put a Krishna temple on top so it could not be pulled down."
+            ],
+            "try": "A rowing boat out to the chhatris at sunset.",
+            "web": {
+              "img": "web/w_gadisar.jpg",
+              "label": "Gadisar Lake, Jaisalmer",
+              "credit": "Clément Bardot",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Gadisar_Lake,_Jaisalmer.jpg",
+              "wiki": "https://en.wikipedia.org/wiki/Gadisar_Lake"
+            }
+          },
+          "stickers": [
+            {
+              "i": "boat",
+              "t": "Boats",
+              "s": "out to the chhatris"
+            },
+            {
+              "i": "sun",
+              "t": "6:30 pm",
+              "s": "orange sky"
+            }
+          ]
+        },
+        {
+          "id": "music",
+          "section": "jaisalmer",
+          "title": "Live music over dinner",
+          "time": "17 Dec · 7:10 – 7:20 pm",
+          "text": "A guitar singer under purple and red lights at a restaurant near Gadisar, for our last night in the desert.",
+          "stickers": [
+            {
+              "i": "guitar",
+              "t": "Unplugged",
+              "s": "dinner show"
+            }
+          ]
+        },
+        {
+          "id": "hotelam",
+          "section": "jaisalmer",
+          "title": "Last morning at the hotel",
+          "time": "18 Dec · 8:50 – 10 am",
+          "text": "A palace-style hotel of yellow stone, a chhatri on the terrace, and the fort on the skyline in the distance.",
+          "stickers": [
+            {
+              "i": "arch",
+              "t": "Chhatri",
+              "s": "on the roof"
+            },
+            {
+              "i": "fort",
+              "t": "Fort view",
+              "s": "from afar"
+            }
+          ]
+        },
+        {
+          "id": "leaving",
+          "section": "jaisalmer",
+          "title": "Past the military station to Pokaran",
+          "time": "18 Dec · 10 am – noon",
+          "text": "Out of Jaisalmer past the Battle Axe sign and the gate of Jaisalmer Military Station, then east to Pokaran and its 'Corona bhagao' wall.",
+          "about": {
+            "tag": "Pokaran",
+            "known_for": "Pokaran (Pokhran): a desert town between Jaisalmer and Jodhpur, known across India for the nuclear tests at the range nearby.",
+            "facts": [
+              "India's first nuclear test, 'Smiling Buddha', was carried out near Pokaran on 18 May 1974.",
+              "Five more tests, Operation Shakti, followed in May 1998. 11 May is now National Technology Day.",
+              "The town has its own 14th-century fort, Balagarh."
+            ],
+            "try": "Pokaran's red pottery, sold along the highway.",
+            "web": null
+          },
+          "stickers": [
+            {
+              "i": "medal",
+              "t": "Battle Axe",
+              "s": "military station"
+            },
+            {
+              "i": "mask",
+              "t": "Corona bhagao",
+              "s": "chase corona away"
+            },
+            {
+              "i": "car",
+              "t": "→ Jodhpur",
+              "s": "road east"
+            }
+          ]
         }
       ],
       "sections": [
@@ -84588,13 +86371,13 @@
           "one_page": true,
           "title": "Deshnoke & Bikaner",
           "short": "Bikaner",
-          "when": "Thu 15 Dec 2022",
+          "when": "Thu 15 – Fri 16 Dec 2022",
           "pagri": "#c0392b",
           "lat": 27.79,
           "lon": 73.341,
           "km": 800,
-          "lede": "The rat temple at Deshnoke, where you hope to see a white rat (Subhash didn't), and a sick day in Bikaner.",
-          "story": "From Jaipur we carried on across Rajasthan to Bikaner. On the way we stopped at Deshnoke, at the Karni Mata temple, where thousands of rats run around with no fear at all. People believe that if you see a white rat it will bring you luck. Subhash's verdict: \"I will never visit this place. I don't want any luck.\"\n\nSubhash got sick on the way to Bikaner. In Bikaner all he could do was sleep until evening, with medicine in his system, so there are no Bikaner photos: just the guide below, for next time.",
+          "lede": "The rat temple at Deshnoke, where you hope to see a white rat (Subhash didn't), and a sick day in Bikaner, and bhujia for the road.",
+          "story": "From Jaipur we carried on across Rajasthan to Bikaner. On the way we stopped at Deshnoke, at the Karni Mata temple, where thousands of rats run around with no fear at all. People believe that if you see a white rat it will bring you luck. Subhash's verdict: \"I will never visit this place. I don't want any luck.\"\n\nSubhash got sick on the way to Bikaner. In Bikaner all he could do was sleep until evening, with medicine in his system, so there are only a few Bikaner photos: a shave at a barber's in the evening, then next morning Bikaji bhujia for the road and Lalgarh Palace from the roadside as a camel cart rolled past. Then we drove on west, into the Thar, to Jaisalmer.",
           "guide": {
             "tag": "Bikaner",
             "known_for": "Bikaner: a desert city of red sandstone, camels and the crunchy snack the whole of India knows by its name.",
@@ -84613,9 +86396,45 @@
               "wiki": "https://en.wikipedia.org/wiki/Junagarh_Fort"
             }
           }
+        },
+        {
+          "id": "jaisalmer",
+          "cover": "https://lh3.googleusercontent.com/d/1-4PQmKAo998CnDL1rLq0vlMFEi6fCx-a=s2000#/images/photo-151.jpg",
+          "no": "6",
+          "page": "jaisalmer.html",
+          "one_page": true,
+          "title": "Jaisalmer & the Thar",
+          "short": "Jaisalmer",
+          "when": "Fri 16 – Sun 18 Dec 2022",
+          "pagri": "#e0a43a",
+          "ink": "#3b1f12",
+          "lat": 26.915,
+          "lon": 70.912,
+          "km": 1130,
+          "lede": "A desert camp on the Sam dunes, camels at sunset and again at sunrise, the golden fort, and the highlight: the Indian Army's War Museum.",
+          "story": "From Bikaner we drove west across the Thar and reached Jaisalmer in the late afternoon. We went straight out to our desert camp near the Sam dunes for the evening: camel rides up the dunes, the sun going down over the sand, a folk singer and dancer on the crest of a dune, and then a show and a bonfire at the camp after dark.\n\nEarly the next morning we were back on the dunes by jeep for the sunrise tour: camels kneeling in their saddles, chai at a thatched stall and a desert musician.\n\nLater we visited the colourful Jaisalmer Fort, the golden 'Sonar Quila', where people still live inside the walls: textile shops, carved havelis, puppets in every colour, a temple gate and lunch at The Refreshing Point.\n\nThe highlight was visiting the Indian Army museum, the Jaisalmer War Museum on the Jodhpur road: the soldiers' memorial, Field Marshal Cariappa, the Param Vir Chakra heroes and the story of Longewala. We finished the day at Gadisar Lake at dusk and with live music over dinner, and on the last morning we left past the Battle Axe Division's military station and on through Pokaran.",
+          "guide": {
+            "tag": "Jaisalmer",
+            "known_for": "Jaisalmer: the 'Golden City' of the Thar Desert, built in yellow sandstone around a hilltop fort, close to the Pakistan border.",
+            "facts": [
+              "Rawal Jaisal, a Bhati Rajput chief, founded the city and its fort in 1156.",
+              "The fort is one of the few 'living forts' in the world: thousands of people still live and run shops inside its walls.",
+              "Its yellow sandstone turns honey-gold in the late sun, which gave it the name Sonar Quila (golden fort), and Satyajit Ray's 1974 film Sonar Kella.",
+              "In 2013 it became a UNESCO World Heritage Site as one of the Hill Forts of Rajasthan."
+            ],
+            "try": "Ker sangri, the desert's own dish of dried wild berries and beans, and ghotua laddoo, Jaisalmer's sweet.",
+            "web": {
+              "img": "web/w_jfort.jpg",
+              "label": "Jaisalmer Fort above the city",
+              "credit": "Harshitasin",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:The_mesmerizing_golden_fort_of_Jaisalmer.jpg",
+              "wiki": "https://en.wikipedia.org/wiki/Jaisalmer_Fort"
+            }
+          }
         }
       ],
-      "closing": "Delhi to Bikaner in four days, twenty-five years in. Khamma ghani, Rajasthan.",
+      "closing": "Delhi to Jaisalmer in a week, twenty-five years in. Khamma ghani, Rajasthan.",
       "hub": {
         "stamp": {
           "img": "web/w_stamp.jpg",

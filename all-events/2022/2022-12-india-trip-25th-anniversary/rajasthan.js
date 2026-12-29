@@ -52,7 +52,22 @@
     rat: '<path d="M3 16c0-4 4-7 9-7 4 0 6 2 7 4l2 1-2 1c-1 2-3 3-6 3H6"/><path d="M6 17c-3 0-4 2-3 4M16 12h.01M13 9.5a2 2 0 0 1 3-1"/>',
     nope: '<circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/>',
     shoe: '<path d="M3 17v-6l5 1 4 3 6 1c2 0 3 1 3 2v1H3z"/><path d="M8 12l1-4M3 20h18"/>',
-    pin: '<path d="M12 21s-7-6-7-12a7 7 0 0 1 14 0c0 6-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/>'
+    pin: '<path d="M12 21s-7-6-7-12a7 7 0 0 1 14 0c0 6-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/>',
+    camel: '<path d="M3 9l2-2h2l1 2v3c2 0 3-4 5-4s2 3 4 3 2-2 3-1l1 3-2 1v7M7 12v8M10 13v7M16 14v6M19 14v6"/>',
+    dune: '<path d="M2 19c4-6 8-6 11-2 2-3 5-5 9-2M2 21h20"/><circle cx="17" cy="6" r="2.5"/>',
+    jeep: '<path d="M3 16v-5h3l2-4h8v4h4l1 5z"/><path d="M8 7v4M3 11h18"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/>',
+    tent: '<path d="M2 20L12 4l10 16z"/><path d="M12 4v16M9 20l3-6 3 6"/>',
+    drum: '<ellipse cx="12" cy="7" rx="7" ry="3"/><path d="M5 7v10c0 1.7 3.1 3 7 3s7-1.3 7-3V7M5 9l7 9 7-9"/>',
+    fort: '<path d="M3 21V9h3V7h2v2h2V7h4v2h2V7h2v2h3v12z"/><path d="M10 21v-5a2 2 0 0 1 4 0v5M3 13h18"/>',
+    puppet: '<path d="M8 2l2 6M16 2l-2 6"/><circle cx="12" cy="9" r="2.5"/><path d="M9 4c1-1 5-1 6 0M7 21l2-9h6l2 9z"/><path d="M9 14l-3-2M15 14l3-2"/>',
+    lake: '<path d="M2 15c3-2 5 2 8 0s5-2 8 0 3 1 4 0M2 19c3-2 5 2 8 0s5-2 8 0 3 1 4 0"/><path d="M8 12V7a4 4 0 0 1 8 0v5M6 12h12"/>',
+    boat: '<path d="M3 15h18l-3 4H6z"/><path d="M12 15V4l6 9h-6M8 10l4-3"/>',
+    guitar: '<path d="M14 10l6-6M18 3l3 3"/><path d="M14 10a4 4 0 0 0-5-1 4 4 0 0 1-5 4 4 4 0 0 0 5 6 4 4 0 0 1 4-5 4 4 0 0 0 1-4z"/><circle cx="9.5" cy="14.5" r="1.5"/>',
+    medal: '<path d="M8 2h8l-2 7h-4z"/><circle cx="12" cy="15" r="6"/><path d="M12 11.5l1 2.2 2.4.3-1.8 1.6.5 2.4-2.1-1.2-2.1 1.2.5-2.4-1.8-1.6 2.4-.3z"/>',
+    tank: '<path d="M3 15h18v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M6 15v-3h10v3M9 12V9h5v3M14 10h8"/><circle cx="7" cy="17" r="1"/><circle cx="12" cy="17" r="1"/><circle cx="17" cy="17" r="1"/>',
+    flag: '<path d="M5 21V3"/><path d="M5 4h14v4H5M5 8h14v4H5"/><circle cx="12" cy="8" r="1.5"/>',
+    razor: '<path d="M4 20l9-9"/><path d="M11 9l4-6 6 6-6 4z"/><path d="M13 11l-2-2"/>',
+    packet: '<path d="M6 3h12l-1 3v12l1 3H6l1-3V6z"/><path d="M8 9h8M8 13h8M10 16h4"/>'
   };
   const ic = n => ICON[n] ? `<svg viewBox="0 0 24 24" aria-hidden="true">${ICON[n]}</svg>` : "";
 
@@ -134,7 +149,7 @@
 
   /* hub: the route map, the jubilee seal, a gate card per city, the turban stamp and the cartoon */
   function hub() {
-    const lon0 = 72.8, lon1 = 78.8, lat0 = 26.4, lat1 = 29.0, Wd = 900, Hd = 420, pad = 50;
+    const lon0 = 70.3, lon1 = 78.8, lat0 = 26.4, lat1 = 29.0, Wd = 900, Hd = 420, pad = 50;
     const X = lo => pad + (lo - lon0) / (lon1 - lon0) * (Wd - 2 * pad), Y = la => pad + (lat1 - la) / (lat1 - lat0) * (Hd - 2 * pad);
     const pts = S.map(s => [X(s.lon), Y(s.lat)]);
     const road = pts.map((p, i) => `${i ? "L" : "M"}${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join(" ");
@@ -142,11 +157,11 @@
       return `<a class="pt" href="${esc(s.page)}" aria-label="${esc(s.title)}"><circle cx="${x}" cy="${y}" r="15" fill="${esc(s.pagri)}" stroke="#3b1f12" stroke-width="3"/>
         <text x="${x}" y="${y + 5}" text-anchor="middle" class="n" fill="${esc(s.ink || "#fff")}">${esc(s.no)}</text>
         <text x="${x}" y="${y + up}" text-anchor="middle" class="lab">${esc(s.short)}</text></a>`; }).join("");
-    const map = `<section class="map reveal" aria-label="Route map"><h2>The royal route</h2><p>Five stops in four days, about 800 km by road from Delhi to Bikaner. Tap a city to open it.</p>
-      <svg viewBox="0 0 ${Wd} ${Hd}" role="img" aria-label="Route from Delhi via Agra, Abhaneri and Jaipur to Deshnoke and Bikaner">
+    const map = `<section class="map reveal" aria-label="Route map"><h2>The royal route</h2><p>Six stops in a week, about 1,130 km by road from Delhi to Jaisalmer and the Thar. Tap a city to open it.</p>
+      <svg viewBox="0 0 ${Wd} ${Hd}" role="img" aria-label="Route from Delhi via Agra, Abhaneri, Jaipur, Deshnoke and Bikaner to Jaisalmer">
         <rect x="0" y="0" width="${Wd}" height="${Hd}" rx="18" fill="#f6e7c8"/>
         <path d="M0 ${Hd * 0.55} C ${Wd * 0.15} ${Hd * 0.4}, ${Wd * 0.25} ${Hd * 0.7}, ${Wd * 0.42} ${Hd * 0.62}" stroke="#e7cf9f" stroke-width="60" fill="none" stroke-linecap="round" opacity=".7"/>
-        <text x="${X(73.6)}" y="${Y(28.6)}" class="reg">THAR DESERT</text><text x="${X(74.6)}" y="${Y(26.75)}" class="reg">RAJASTHAN</text><text x="${X(77.9)}" y="${Y(28.75)}" class="reg">UTTAR PRADESH</text>
+        <text x="${X(72.0)}" y="${Y(28.3)}" class="reg">THAR DESERT</text><text x="${X(73.6)}" y="${Y(26.6)}" text-anchor="middle" class="reg">RAJASTHAN</text><text x="${X(78.75)}" y="${Y(26.5)}" text-anchor="end" class="reg">UTTAR PRADESH</text>
         <path d="${road}" stroke="#3b1f12" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".18"/>
         <path d="${road}" stroke="#7a1f2b" stroke-width="3.5" fill="none" stroke-dasharray="10 8" stroke-linecap="round"/>${pins}</svg>
       <ul class="legs">${S.slice(1).map((s, i) => `<li><b>${esc(S[i].short)} → ${esc(s.short)}</b><span>≈${s.km - S[i].km} km</span></li>`).join("")}</ul></section>`;
@@ -163,7 +178,7 @@
         ${map}
         <h2 class="bh">City by city <small>${K.order.length} photos &amp; videos</small></h2><ol class="cities">${cards}</ol>
         ${st ? `<section class="stamp reveal" aria-label="Rajasthani turban stamp"><figure><img src="${esc(st.img)}" alt="${esc(st.label)}" loading="lazy"></figure>
-          <div><small>Theme of the trip</small><h3>Forts and pagris</h3><p>In Rajasthan the turban (pagri or safa) says where you are from and what the day is: saffron and pink for weddings and festivals, leheriya waves for the monsoon. On these pages every city wears its own: marigold for Delhi, marble white for Agra, stepwell indigo for Abhaneri, pink for Jaipur and desert red for Bikaner.</p>
+          <div><small>Theme of the trip</small><h3>Forts and pagris</h3><p>In Rajasthan the turban (pagri or safa) says where you are from and what the day is: saffron and pink for weddings and festivals, leheriya waves for the monsoon. On these pages every city wears its own: marigold for Delhi, marble white for Agra, stepwell indigo for Abhaneri, pink for Jaipur, desert red for Bikaner and golden sand for Jaisalmer.</p>
           <p class="src">Image: <a href="${esc(st.source)}" target="_blank" rel="noopener">${esc(st.label)}</a>, ${esc(st.credit)}, Wikimedia Commons (${esc(st.license)}).</p></div></section>` : ""}
         ${cartoon()}
       </main>${foot({ href: S[0].page, title: S[0].title }, "Start")}`;
