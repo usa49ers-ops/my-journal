@@ -112,6 +112,7 @@ Each designed event has its own look, matched to the event:
 | `2026-08-maya-rao-wedding` | elegant wedding album: full-screen photo, chapters, photo rows |
 | `2026-11-subhash-58th-birthday` | sunset evening party: framed photo, badge, detail cards, filterable gallery, light/dark |
 | `2026-12-santa-monica-visit` | same family as the birthday page, in pier-at-dusk pinks, with hearts |
+| `2026-12-hiking-with-mocha-in-julian` | trail sign & pie box: a routed wooden trail sign (Rye) on kraft-paper store colours, an elevation profile from the photos' GPS altitudes with a paw print per photo, hanging wooden shingles with icons for each stop, kraft shop-tag place guides with Wikimedia pictures, a newspaper clipping, round stickers and a pie-box ending (Rye + Merriweather Sans) |
 | `2026-09-hike-to-mt-wilson` | trail log: contour lines, elevation profile, waypoints with each photo's live clip |
 | `2026-09-camping-with-vijay-and-prasadee` | campfire scrapbook: kraft paper, taped prints, handwriting, campfire |
 | `2025-12-new-year-2026` | carnival, two midnights: flat carnival colors, light-wall rings, Carnival arch with marquee bulbs, one bold color per chapter, confetti at midnight |

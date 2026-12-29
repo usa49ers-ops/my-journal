@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subhash's Journal</title>
+<!--
+  Hiking with Mocha in Julian: "trail sign & pie box" style.
+  Julian's mountains and its old stores: the title is a routed wooden trail sign like the real Volcan Mountain one,
+  on kraft-paper store colours (oak green, apple red, cream). An elevation profile drawn from the photos' own GPS
+  altitudes has a paw print for every photo (Mocha's first long hike). Each stop hangs a wooden shingle with an icon;
+  place guides are kraft shop tags on a string, the Dudley's news is a newspaper clipping, and round stickers mark
+  the day's numbers. It ends on a pie-box label. Fonts: Rye (wood-sign display) + Merriweather Sans.
+  All text, photos and clips come from this folder's event.json (via ../../../journal.js); web pictures are in web/.
+-->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rye&family=Merriweather+Sans:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--oak:#2f3b23;--oak2:#435331;--wood:#6b4423;--wood2:#4a2e17;--cream:#f6ecd6;--kraft:#d8b98a;--kraft2:#c9a56f;--apple:#b3261e;--ink:#2a1d12;--muted:#6d5a44;
+  --sign:'Rye',Georgia,serif;--body:'Merriweather Sans',system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font:400 16px/1.65 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  background:radial-gradient(1200px 700px at 10% -10%,#efdcb6,transparent 60%),repeating-linear-gradient(93deg,rgba(120,80,30,.035) 0 2px,transparent 2px 7px),#e9d3a9}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 36px);margin-inline:auto}
+.kick{font:800 .72rem/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--apple)}
+svg.ic{width:1.1em;height:1.1em;vertical-align:-.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* top bar */
+.bar{position:fixed;inset:0 0 auto;z-index:40;display:flex;align-items:center;gap:14px;padding:12px 68px 12px 22px;transition:.3s}
+.bar.solid{background:rgba(47,59,35,.94);box-shadow:0 2px 0 var(--wood2)}
+.bar a{color:var(--cream);text-decoration:none;font:600 .85rem var(--body)}
+.bar nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.bar nav a{white-space:nowrap;padding:5px 10px;border-radius:4px;background:rgba(246,236,214,.12)}
+.bar nav a:hover{background:var(--apple)}
+@media(max-width:760px){.bar nav{display:none}}
+
+/* hero: photo + routed wooden sign */
+.hero{position:relative;min-height:92svh;display:grid;place-items:end start;padding:120px max(18px,calc(50vw - 560px)) 70px;overflow:hidden;background:var(--oak)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;filter:saturate(1.05)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,38,22,.35),rgba(30,38,22,0) 30%,rgba(30,38,22,.55))}
+.sign{position:relative;z-index:1;max-width:640px;padding:26px 34px 24px;border-radius:120px 120px 18px 18px / 60px 60px 18px 18px;color:var(--cream);
+  background:repeating-linear-gradient(176deg,rgba(0,0,0,.09) 0 3px,transparent 3px 11px),repeating-linear-gradient(181deg,rgba(255,255,255,.05) 0 1px,transparent 1px 17px),linear-gradient(180deg,#7a4e29,#5b381b);
+  box-shadow:0 0 0 6px #3d2410,0 18px 40px rgba(0,0,0,.45);text-align:center}
+.sign h1{font:400 clamp(2.2rem,6vw,4.2rem)/1.02 var(--sign);margin:4px 0 8px;letter-spacing:.01em;text-shadow:0 2px 0 rgba(0,0,0,.35)}
+.sign .sub{font:600 .8rem/1.4 var(--body);letter-spacing:.2em;text-transform:uppercase;opacity:.9}
+.sign p{margin:12px auto 0;max-width:34em;font-size:1rem;opacity:.95}
+.post{position:absolute;left:50%;bottom:-70px;width:26px;height:70px;margin-left:-13px;background:linear-gradient(90deg,#3d2410,#5b381b,#3d2410);z-index:-1}
+
+/* stickers */
+.stickers{position:absolute;z-index:2;right:max(18px,calc(50vw - 560px));top:110px;display:flex;flex-direction:column;gap:14px;align-items:flex-end}
+.stk{display:grid;place-items:center;text-align:center;width:118px;height:118px;border-radius:50%;padding:12px;font:800 .78rem/1.15 var(--body);text-transform:uppercase;letter-spacing:.04em;
+  box-shadow:0 0 0 5px #fff,0 8px 18px rgba(0,0,0,.35);transform:rotate(var(--r,-6deg))}
+.stk b{display:block;font:400 1.5rem/1 var(--sign);text-transform:none;letter-spacing:0;margin:2px 0}
+.stk svg{width:28px;height:28px}
+.stk.paw{background:var(--apple);color:#fff;--r:-8deg}
+.stk.mi{background:var(--cream);color:var(--oak);--r:7deg}
+.stk.ft{background:var(--oak2);color:var(--cream);--r:-4deg}
+@media(max-width:760px){.hero{display:block;min-height:0;padding:0 0 26px}.hero>img{position:relative;height:58svh;object-position:64% 42%}.hero::after{height:58svh;bottom:auto}
+  .sign{margin:-34px 14px 0;border-radius:60px 60px 14px 14px / 34px 34px 14px 14px;padding:22px 18px 20px}.post{display:none}
+  .stickers{position:static;flex-direction:row;justify-content:center;margin:22px auto 0}.stk{width:96px;height:96px;font-size:.66rem}.stk b{font-size:1.2rem}}
+
+/* story + profile */
+.intro{padding:70px 0 30px}
+.intro .cols{display:grid;grid-template-columns:1fr 1.25fr;gap:40px;align-items:start}
+.intro h2,.stop h2,.end h2{font:400 clamp(1.7rem,3.6vw,2.6rem)/1.1 var(--sign);margin:8px 0 16px;color:var(--oak)}
+.intro p{margin:0 0 14px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:20px}
+.facts div{background:var(--cream);border:2px dashed var(--kraft2);border-radius:8px;padding:10px 14px}
+.facts span{font:800 .66rem var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.facts b{display:block;font:400 1.15rem/1.3 var(--sign);color:var(--oak)}
+.profile{background:var(--cream);border-radius:14px;padding:18px 18px 8px;box-shadow:0 10px 0 var(--kraft2)}
+.profile svg:not(.ic){width:100%;height:auto;overflow:visible}
+.profile .pw{cursor:pointer}
+.profile .pw:hover use,.profile .pw:focus use{fill:var(--apple)}
+.profile .note{font-size:.8rem;color:var(--muted);margin:4px 0 6px}
+@media(max-width:860px){.intro .cols{grid-template-columns:1fr}}
+
+/* stops */
+.stop{padding:40px 0 30px;position:relative}
+.shingle{position:relative;display:inline-flex;align-items:center;gap:12px;margin:34px 0 18px;padding:12px 24px 12px 18px;color:var(--cream);border-radius:6px;
+  background:repeating-linear-gradient(178deg,rgba(0,0,0,.1) 0 2px,transparent 2px 9px),linear-gradient(180deg,#7a4e29,#5b381b);box-shadow:0 0 0 3px #3d2410,0 8px 16px rgba(0,0,0,.25)}
+.shingle::before,.shingle::after{content:"";position:absolute;top:-34px;width:2px;height:34px;background:repeating-linear-gradient(180deg,#6d5a44 0 5px,transparent 5px 8px)}
+.shingle::before{left:22%}.shingle::after{right:22%}
+.shingle svg.ic{width:30px;height:30px;color:#f3c66b}
+.shingle h2{margin:0;color:var(--cream);font-size:clamp(1.4rem,3vw,2.1rem)}
+.shingle .tm{font:800 .7rem var(--body);letter-spacing:.14em;color:#f3c66b;display:block;text-transform:uppercase}
+.stop .lede{max-width:46em;margin:0 0 24px;font-size:1.05rem}
+.row{display:flex;gap:clamp(12px,2.4vw,24px);margin-bottom:clamp(12px,2.4vw,24px);align-items:flex-start}
+.row.solo{justify-content:center}.row.solo .ph{flex:0 1 440px!important}
+.ph{margin:0;min-width:0}
+.ph .frame{background:#fff;padding:9px 9px 0;border-radius:4px;box-shadow:0 6px 16px rgba(60,40,15,.22)}
+.ph [data-k]{cursor:zoom-in;display:block;overflow:hidden}
+.ph img,.ph video{width:100%;height:auto;background:#222}
+.ph [data-k] img{transition:transform .5s}
+.ph [data-k]:hover img{transform:scale(1.03)}
+.ph figcaption{padding:9px 2px 11px;font-size:.88rem;line-height:1.45;color:var(--muted)}
+.ph figcaption b{display:block;color:var(--ink);font-size:.98rem}
+.ph figcaption span{font:800 .66rem var(--body);letter-spacing:.12em;color:var(--apple);text-transform:uppercase}
+.vtag{display:inline-block;background:var(--apple);color:#fff;border-radius:3px;padding:1px 6px;margin-right:6px}
+@media(max-width:680px){.row{flex-direction:column}.row .ph,.row.solo .ph{flex:none!important;width:100%}}
+
+/* place guide: kraft shop tag */
+.tag{position:relative;display:grid;grid-template-columns:230px 1fr;gap:22px;margin:30px 0 10px;padding:22px 26px 22px 46px;background:linear-gradient(160deg,var(--kraft),var(--kraft2));
+  border-radius:8px 8px 8px 8px;clip-path:polygon(22px 0,100% 0,100% 100%,22px 100%,0 50%);box-shadow:inset 0 0 0 2px rgba(74,46,23,.25)}
+.tag::before{content:"";position:absolute;left:16px;top:50%;width:14px;height:14px;margin-top:-7px;border-radius:50%;background:#e9d3a9;box-shadow:inset 0 0 0 2px rgba(74,46,23,.4)}
+.tag figure{margin:0}
+.tag figure img{width:230px;height:160px;object-fit:cover;border-radius:4px;border:4px solid #fff}
+.tag figcaption{font-size:.66rem;line-height:1.35;color:#4f3a23;margin-top:5px}
+.tag h3{font:400 1.45rem/1.15 var(--sign);margin:2px 0 6px;color:var(--wood2)}
+.tag p{margin:0 0 8px;font-size:.93rem}
+.tag ul{margin:0 0 8px;padding-left:1.1em;font-size:.9rem}
+.tag li{margin:2px 0}
+.tag .try{font-weight:600}
+.tag .try svg{color:var(--apple)}
+.tag a{color:var(--wood2);font-weight:600}
+@media(max-width:720px){.tag{grid-template-columns:1fr;clip-path:none;padding:20px}.tag::before{display:none}.tag figure img{width:100%;height:190px}}
+
+/* news clipping */
+.clip{max-width:560px;margin:26px 0 8px;background:#fbf7ec;color:#222;padding:18px 22px 16px;transform:rotate(-1deg);box-shadow:0 8px 18px rgba(0,0,0,.18);
+  clip-path:polygon(0 3%,4% 0,9% 2%,15% 0,22% 2%,30% 0,38% 2%,46% 0,55% 2%,63% 0,71% 2%,80% 0,88% 2%,95% 0,100% 3%,100% 97%,95% 100%,88% 98%,80% 100%,71% 98%,62% 100%,54% 98%,46% 100%,37% 98%,29% 100%,21% 98%,13% 100%,6% 98%,0 100%)}
+.clip .src{font:800 .66rem var(--body);letter-spacing:.16em;text-transform:uppercase;border-bottom:2px solid #222;padding-bottom:6px;display:flex;justify-content:space-between}
+.clip h4{font:400 1.35rem/1.2 var(--sign);margin:10px 0 6px}
+.clip p{margin:0 0 6px;font-size:.92rem;column-count:1}
+.clip a{font-size:.8rem;font-weight:600}
+
+/* paw-print trail between stops */
+.trail{height:44px;background-repeat:space no-repeat;background-size:44px 44px;opacity:.45}
+
+/* end: pie box */
+.end{padding:60px 0 90px;text-align:center}
+.box{display:inline-block;max-width:620px;margin:0 auto 30px;padding:30px 34px;background:#fff;border:3px solid var(--apple);border-radius:12px;box-shadow:0 0 0 8px #fff,0 0 0 11px var(--apple),0 18px 30px rgba(0,0,0,.18);position:relative}
+.box svg.pie{width:84px;height:84px;margin:-70px auto 6px;display:block;background:#fff;border-radius:50%;padding:6px;box-shadow:0 0 0 3px var(--apple)}
+.box h2{margin:0 0 8px;color:var(--apple)}
+.box p{margin:0;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:6px auto 28px;max-width:760px}
+.chips a{background:var(--cream);border:1px solid var(--kraft2);padding:4px 10px;border-radius:99px;text-decoration:none;font-size:.82rem}
+.chips a:hover{background:var(--apple);color:#fff}
+.nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.nav a{text-decoration:none;padding:10px 18px;border-radius:6px;background:var(--oak);color:var(--cream);font-weight:600;font-size:.9rem}
+.nav a:hover{background:var(--apple)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../../drive-video.js"></script>
+<script src="../../journal-g.js"></script>
+<script src="../../../assets/event-kit.js"></script>
+<script>
+(function () {
+  const K = EventKit.init(); if (!K) return;
+  const { e, esc, src } = K, k = m => K.order.indexOf(m);
+
+  /* line icons */
+  const P = {
+    cup: '<path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 10h2a2.5 2.5 0 0 1 0 5h-2"/><path d="M8 3c-1 1.5 1 2.5 0 4M12 3c-1 1.5 1 2.5 0 4"/>',
+    gate: '<path d="M3 21V8l9-5 9 5v13"/><path d="M7 21v-8h10v8"/><path d="M3 8h18"/>',
+    oak: '<path d="M12 21v-7"/><path d="M12 14c-4 0-7-2.5-7-6 1.5.5 2.5 0 3-1.5C9 3 11 2 12 2s3 1 4 4.5c.5 1.5 1.5 2 3 1.5 0 3.5-3 6-7 6z"/>',
+    peak: '<path d="M2 20 9 7l4 6 3-4 6 11z"/><path d="m7.5 10 1.5 2 1.5-1.5"/>',
+    boot: '<path d="M6 3h6v8l6 3a3 3 0 0 1 2 3v2H4V8z"/><path d="M4 19h16M9 7h3M9 10h3"/>',
+    mug: '<path d="M5 6h10v13a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z"/><path d="M15 9h2a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-2"/><path d="M5 6c0-2 2-3 3-2 1-2 4-2 5 0 1-1 3 0 2 2"/>',
+    pie: '<path d="M3 13h18l-2 6H5z"/><path d="M3 13c1-5 5-8 9-8s8 3 9 8"/><path d="M8 9l2 2M12 7v3M16 9l-2 2"/>',
+    apple: '<path d="M12 7c-2-2-7-1.5-7 4 0 5 3 9 5 9 1 0 1.3-.5 2-.5s1 .5 2 .5c2 0 5-4 5-9 0-5.5-5-6-7-4z"/><path d="M12 7c0-2 1-4 3-4"/>',
+    paw: '<circle cx="6" cy="10" r="2"/><circle cx="10" cy="6" r="2"/><circle cx="14" cy="6" r="2"/><circle cx="18" cy="10" r="2"/><path d="M8 17c0-3 2-5 4-5s4 2 4 5c0 2-2 2-4 2s-4 0-4-2z"/>'
+  };
+  const ic = n => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${P[n]}</svg>`;
+  const ICON = { dudleys: "cup", gateway: "gate", climb: "oak", top: "peak", down: "boot", lunch: "mug", pie: "pie" };
+  const pawData = `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 88 44'><g fill='#4a2e17'><g transform='translate(4 18) rotate(-20 10 10)'><circle cx='4' cy='6' r='2.6'/><circle cx='9' cy='2.5' r='2.6'/><circle cx='15' cy='2.5' r='2.6'/><circle cx='20' cy='6' r='2.6'/><ellipse cx='12' cy='13' rx='6' ry='5'/></g><g transform='translate(50 4) rotate(20 10 10)'><circle cx='4' cy='6' r='2.6'/><circle cx='9' cy='2.5' r='2.6'/><circle cx='15' cy='2.5' r='2.6'/><circle cx='20' cy='6' r='2.6'/><ellipse cx='12' cy='13' rx='6' ry='5'/></g></g></svg>`)}")`;
+
+  /* the hike in numbers, from the photos' own GPS altitudes */
+  const mins = t => { const m = /(\d+):(\d+)\s*(AM|PM)/i.exec(t || ""); return m ? (+m[1] % 12 + (/pm/i.test(m[3]) ? 12 : 0)) * 60 + +m[2] : null; };
+  const HIKE = ["gateway", "climb", "top", "down"];
+  const trail = e.media.filter(m => HIKE.includes(m.chapter) && m.alt);
+  const ft = m => Math.round(m * 3.28084);
+  const altMin = Math.min(...trail.map(m => m.alt)), altMax = Math.max(...trail.map(m => m.alt));
+  const t0 = mins(trail[0].time), t1 = mins(trail[trail.length - 1].time), dur = t1 - t0;
+  const fmt = n => n.toLocaleString("en-US");
+  const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+
+  const W = 900, H = 230, X = t => 40 + (t - t0) / (dur || 1) * (W - 80), Y = a => H - 34 - (a - altMin) / ((altMax - altMin) || 1) * (H - 80);
+  const pts = trail.map(m => [X(mins(m.time)), Y(m.alt)]);
+  const line = pts.map((p, i) => (i ? "L" : "M") + p[0].toFixed(1) + " " + p[1].toFixed(1)).join(" ");
+  const ticks = [altMin, (altMin + altMax) / 2, altMax].map(a => `<g><line x1="34" x2="${W - 30}" y1="${Y(a)}" y2="${Y(a)}" stroke="#d8b98a" stroke-dasharray="4 5"/><text x="30" y="${Y(a) + 4}" text-anchor="end" font-size="11" fill="#6d5a44">${fmt(ft(a))} ft</text></g>`).join("");
+  const chapLabels = HIKE.map(id => { const c = K.chapters.find(x => x.id === id), f = trail.find(m => m.chapter === id); if (!c || !f) return "";
+    return `<text x="${X(mins(f.time))}" y="${H - 6}" font-size="11.5" font-weight="800" fill="#b3261e" text-anchor="start">${esc(cap(c.title.replace(/^The /, "")))}</text>`; }).join("");
+  const profile = `<svg viewBox="0 0 ${W} ${H}" role="group" aria-label="Elevation profile of the hike, one paw print per photo">
+    <defs><symbol id="paw" viewBox="0 0 24 22"><circle cx="4" cy="7" r="2.8"/><circle cx="9" cy="3" r="2.8"/><circle cx="15" cy="3" r="2.8"/><circle cx="20" cy="7" r="2.8"/><ellipse cx="12" cy="15" rx="6.5" ry="5.5"/></symbol>
+      <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#435331" stop-opacity=".55"/><stop offset="1" stop-color="#435331" stop-opacity="0"/></linearGradient></defs>
+    ${ticks}<path d="${line} L${pts[pts.length - 1][0]} ${H - 30} L${pts[0][0]} ${H - 30} Z" fill="url(#hill)"/>
+    <path d="${line}" fill="none" stroke="#4a2e17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    ${trail.map((m, i) => { const [x, y] = pts[i]; return `<g class="pw" data-k="${k(m)}" tabindex="0" role="button" aria-label="Open: ${esc(m.title)}, ${esc(m.time)}"><title>${esc(m.title)} · ${esc(m.time)} · ${fmt(ft(m.alt))} ft</title>
+      <use href="#paw" x="${x - 9}" y="${y - 20}" width="18" height="17" fill="${m.type === "video" ? "#b3261e" : "#2f3b23"}" transform="rotate(${i % 2 ? 14 : -14} ${x} ${y - 11})"/></g>`; }).join("")}
+    ${chapLabels}</svg>`;
+
+  /* media tiles, two per row */
+  const tile = m => { const vid = m.type === "video";
+    const inner = vid ? `<video src="${src(m.file)}" poster="${src(m.poster)}" controls playsinline preload="none" width="${m.w}" height="${m.h}" aria-label="${esc(m.description)}"></video>`
+      : `<div data-k="${k(m)}" tabindex="0" role="button" aria-label="Open photo: ${esc(m.title)}"><img src="${src(m.file)}" width="${m.w}" height="${m.h}" alt="${esc(m.description)}" loading="lazy"></div>`;
+    return `<figure class="ph reveal" style="flex:${(K.ratio(m) * 10).toFixed(2)} 1 0"><div class="frame">${inner}
+      <figcaption><b>${vid ? '<span class="vtag">Video</span>' : ""}${esc(m.title)}</b>${esc(m.description)}<br><span>${esc(m.time)}${m.alt ? ` · ${fmt(ft(m.alt))} ft` : ""}</span></figcaption></div></figure>`; };
+  const rowsOf = a => { let h = ""; for (let i = 0; i < a.length; i += 2) { const r = a.slice(i, i + 2); h += `<div class="row${r.length === 1 && K.ratio(r[0]) < 1.2 ? " solo" : ""}">${r.map(tile).join("")}</div>`; } return h; };
+
+  const guide = a => !a ? "" : `<aside class="tag reveal">
+      ${a.web ? `<figure><img src="${esc(a.web.img)}" alt="${esc(a.web.label)}" loading="lazy"><figcaption>${esc(a.web.label)}. Photo: ${esc(a.web.credit)}, <a href="${esc(a.web.source)}" target="_blank" rel="noopener">${esc(a.web.license)}</a>, Wikimedia Commons</figcaption></figure>` : "<div></div>"}
+      <div><div class="kick">${ic("apple")} Local guide · ${esc(a.tag)}</div><h3>${esc(a.known_for.split(":")[0])}</h3>
+        <p>${esc(cap(a.known_for.includes(":") ? a.known_for.split(":").slice(1).join(":").trim() : ""))}</p>
+        <ul>${(a.facts || []).map(f => `<li>${esc(f)}</li>`).join("")}</ul>
+        ${a.try ? `<p class="try">${ic("cup")} Try: ${esc(a.try)}</p>` : ""}
+        ${a.web && a.web.wiki ? `<a href="${esc(a.web.wiki)}" target="_blank" rel="noopener">Read more on Wikipedia →</a>` : ""}</div></aside>`;
+  const news = n => !n ? "" : `<article class="clip reveal"><div class="src"><span>${esc(n.source)}</span><span>${esc(n.date)}</span></div>
+      <h4>${esc(n.head)}</h4><p>${esc(n.text)}</p><a href="${esc(n.url)}" target="_blank" rel="noopener">Read the article →</a></article>`;
+
+  const stop = c => `<section class="stop" id="${esc(c.id)}"><div class="wrap">
+      <div class="shingle reveal">${ic(ICON[c.id] || "paw")}<div><span class="tm">${esc(c.time)}</span><h2>${esc(c.title)}</h2></div></div>
+      <p class="lede">${esc(c.text)}</p>${rowsOf(c.items)}${news(c.news)}${guide(c.about)}</div></section>
+    <div class="wrap trail" aria-hidden="true"></div>`;
+
+  const heroM = e.media.find(m => m.file === K.hero) || K.order[0];
+  document.getElementById("app").innerHTML = `
+  <header class="bar" id="bar"><a href="${K.home}">← ${esc(K.journalTitle)}</a>
+    <nav aria-label="Stops">${K.chapters.map(c => `<a href="#${esc(c.id)}">${esc(cap(c.title.replace(/^(The |Coffee at |Lunch at the )/, "")))}</a>`).join("")}</nav></header>
+  <section class="hero">
+    <img src="${src(heroM.file)}" alt="${esc(heroM.description)}">
+    <div class="sign"><div class="sub">${esc(K.longDate)} · San Diego County</div><h1>${esc(e.name)}</h1><p>${esc(e.description)}</p><div class="post"></div></div>
+    <div class="stickers" aria-label="The day in numbers">
+      <div class="stk paw">${ic("paw")}Mocha's<b>first</b>long hike</div>
+      <div class="stk mi">${ic("boot")}<b>5+</b>miles</div>
+      <div class="stk ft">${ic("peak")}<b>${fmt(ft(altMax))}</b>ft high point</div>
+    </div>
+  </section>
+  <section class="intro"><div class="wrap cols">
+    <div class="reveal"><div class="kick">${ic("paw")} The day</div><h2>Coffee, a mountain, and pie</h2>${K.paras.map(p => `<p>${esc(p)}</p>`).join("")}
+      <div class="facts">
+        <div><span>Trailhead</span><b>${esc(trail[0].time)}</b></div><div><span>Back down</span><b>${esc(trail[trail.length - 1].time)}</b></div>
+        <div><span>Climb</span><b>${fmt(Math.round(ft(altMax - altMin) / 10) * 10)} ft</b></div><div><span>On the trail</span><b>${Math.floor(dur / 60)} h ${dur % 60} min</b></div>
+      </div></div>
+    <div class="profile reveal"><div class="kick">${ic("peak")} Up and back</div><p class="note">Altitude from each photo's GPS. Every paw print is a photo (red for the video): click one to open it.</p>${profile}</div>
+  </div></section>
+  <div class="wrap trail" aria-hidden="true"></div>
+  ${K.chapters.map(stop).join("")}
+  <section class="end"><div class="wrap">
+    <div class="box reveal"><svg class="pie" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#b3261e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${P.pie}</svg>
+      <div class="kick">Taken home: one Julian apple pie</div><h2>The end of the trail</h2><p>${esc(e.closing)}</p></div>
+    <div class="chips">${K.chipLinks().map(c => `<a href="${c.href}">${esc(c.label)}</a>`).join("")}</div>
+    <nav class="nav">${K.prev ? `<a href="${src(K.prev.page)}">← ${esc(K.prev.name)}</a>` : ""}<a href="${K.home}">Back to the journal</a>${K.next ? `<a href="${src(K.next.page)}">${esc(K.next.name)} →</a>` : ""}</nav>
+  </div></section>`;
+
+  document.querySelectorAll(".trail").forEach(t => { t.style.backgroundImage = pawData; });   // set here: the data URL has quotes
+  const bar = document.getElementById("bar");
+  addEventListener("scroll", () => bar.classList.toggle("solid", scrollY > 60), { passive: true });
+  /* only one video plays at a time */
+  const vids = [...document.querySelectorAll("video")];
+  vids.forEach(v => v.addEventListener("play", () => vids.forEach(o => o !== v && o.pause())));
+  document.querySelectorAll("[data-k]").forEach(t => t.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); t.dispatchEvent(new MouseEvent("click", { bubbles: true })); } }));
+  EventKit.lightbox(K, { accent: "#b3261e", font: "'Merriweather Sans', system-ui, sans-serif", titleFont: "400 1.6rem/1.15 Rye, Georgia, serif", bg: "rgba(36,28,18,.96)", radius: 6 });
+  EventKit.reveal();
+})();
+</script>
+<script src="../../../assets/autoscroll.js"></script>
+<script src="../../../assets/home-button.js"></script>
+</body>
+</html>
