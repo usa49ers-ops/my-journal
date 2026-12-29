@@ -14,13 +14,12 @@ python3 build_journal.py --organize  # also move misplaced event folders to all-
 python3 build_journal.py --watch     # rebuild on change
 ```
 
-Sync to the GitHub working copy (Step 2 of the standard workflow, below):
+Sync to the GitHub working copy (Step 2 of the standard workflow, below) with `sync-github.sh`. The GitHub copy gets the **Google Drive version** of the events: `all-events-g/` (empty `images/`/`videos/`) is copied there as `all-events/`, there is **no `all-events-g/`** in it, and its `journal.js` is the Drive data with `all-events-g/` paths renamed to `all-events/` (so its main page, jigsaw and slideshow show Drive pictures). Everything else is mirrored as is.
 
 ```bash
-G="/Users/subhashgowda/Documents/GitHub/subhash journal"
-rsync -an --delete -i --exclude='.git/' --exclude='.DS_Store' ./ "$G/" | grep -c deleting   # dry run: expect 0
-rsync -a  --delete    --exclude='.git/' --exclude='.DS_Store' ./ "$G/"
-diff -rq -x .git -x .DS_Store ./ "$G/" && echo IN SYNC
+python3 build_journal.py && python3 all-events-g/build_g.py   # make both copies current first
+./sync-github.sh --dry-run   # look at what would change and be deleted
+./sync-github.sh             # sync; ends with IN SYNC (GitHub all-events = Drive copy, no all-events-g, no media)
 ```
 
 Never commit or push in either folder unless asked.
@@ -61,7 +60,7 @@ Never commit or push in either folder unless asked.
    - Write `event.json` and the designed `index.html`.
    - Add a row to the style table in `README.md`.
    - Run `python3 build_journal.py`.
-2. **Sync** to the GitHub folder (commands above).
+2. **Sync** to the GitHub folder (commands above): dry run first, and check its deletions before the real sync.
 
 Conventions for designed pages:
 - **Every page has its own visual concept and its own Google Fonts pair, unused by any other page.** Check what's taken with `grep -oh "family=[A-Za-z+]*" all-events/*/*/index.html | sort -u`.

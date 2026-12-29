@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T00:31:12",
+  "generated": "2026-12-29T00:58:14",
   "media_source": "local",
   "profile": {
     "name": "Subhash",
@@ -8,56 +8,20 @@
     "photo": "profile/subhash.jpg",
     "collage": [
       {
-        "file": "https://lh3.googleusercontent.com/d/126A8pJaQHsuX26ictjKTWDw4POH3phP7=s2000#/images/photo-01.jpg",
-        "title": "Ready at the trailhead",
-        "subtitle": "Hike to Mt. Wilson · Sep 2026",
-        "w": 1600,
-        "h": 900,
+        "file": "https://lh3.googleusercontent.com/d/1C5XtXz-5Cs5ERfhZyf26ZYaOL_tDveI5=s2000#/images/photo-17.jpg",
+        "title": "A lazy afternoon",
+        "subtitle": "Reno with Salinas Friends · Jan 1997",
+        "w": 2000,
+        "h": 1333,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2026-09-hike-to-mt-wilson"
+        "event": "1997-01-reno-with-salinas-friends"
       },
       {
-        "file": "https://lh3.googleusercontent.com/d/1rcAm5xM5IepWlLU1hHU4ypm6xq-V3moN=s2000#/images/photo-102.jpg",
-        "title": "Dinner and a match",
-        "subtitle": "Mexico City · Apr 2026",
-        "w": 1600,
-        "h": 900,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-04-mexico-city"
-      },
-      {
-        "file": "https://lh3.googleusercontent.com/d/1VBj7TGO1e2rZ--rbhzFTp3hcLrPQDQ_E=s2000#/images/photo-25.jpg",
-        "title": "The view down the canyon",
-        "subtitle": "Yosemite National Park · Nov 2026",
-        "w": 1600,
-        "h": 900,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-11-yosemite-national-park"
-      },
-      {
-        "file": "https://lh3.googleusercontent.com/d/1bHy018HsWkOP9zmGCisYPFX-gCK8FjvL=s2000#/images/photo-13.jpg",
-        "title": "Lights at Highway Circle",
-        "subtitle": "Mysore Dasara and Torch Light Parade · Oct 2024",
-        "w": 1125,
-        "h": 2000,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2024-10-mysore-dasara-and-torch-light-parade"
-      },
-      {
-        "file": "https://lh3.googleusercontent.com/d/1-ap9bldErjL2tsSwUbCHCmk_e1PBEVtL=s2000#/images/photo-10.jpg",
-        "title": "Firelight glasses",
+        "file": "https://lh3.googleusercontent.com/d/1oiD8NGkitj8cVPEaoeYBpZ_74FYvi-Cy=s2000#/images/photo-12.jpg",
+        "title": "Fire, food and family",
         "subtitle": "Subhash's 58th Birthday · Nov 2026",
         "w": 0,
         "h": 0,
@@ -68,40 +32,76 @@
         "event": "2026-11-subhash-58th-birthday"
       },
       {
-        "file": "https://lh3.googleusercontent.com/d/1aO7-y8sGJkML_QqsS247ebI-JRKjU2oA=s2000#/images/photo-10.jpg",
-        "title": "Taking a break",
-        "subtitle": "Mocha's Entry into Our Life · May 2026",
+        "file": "https://lh3.googleusercontent.com/d/18jSRND9dhQN7KT7gc6SM4c1V7psZJgRk=s2000#/images/photo-05.jpg",
+        "title": "Now that is a fire",
+        "subtitle": "Camping with the Inder Family at Guajome Regional Park · Feb 2026",
+        "w": 1600,
+        "h": 900,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-02-camping-with-inder-family-at-guajome"
+      },
+      {
+        "file": "https://lh3.googleusercontent.com/d/1FMRLfHpTAoIbjSnVWJp60s8jrEP3RQ0L=s2000#/images/photo-03.jpg",
+        "title": "The whole team",
+        "subtitle": "Hike with the Intuit Data Team · Jun 2026",
+        "w": 2400,
+        "h": 1275,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-06-hike-with-the-intuit-data-team"
+      },
+      {
+        "file": "https://lh3.googleusercontent.com/d/1iBNIZ6ttYpA00VddGtLfiPM7qMNX7U5v=s2000#/images/photo-19.jpg",
+        "title": "Landing in a tree?",
+        "subtitle": "Mexico City · Apr 2026",
         "w": 900,
         "h": 1600,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2026-05-mochas-entry-into-our-life"
+        "event": "2026-04-mexico-city"
       },
       {
-        "file": "https://lh3.googleusercontent.com/d/1hZ7mue-uYQ8Yq9SL-LZNrNvVOM8Upes8=s2000#/images/photo-0825.jpg",
-        "title": "Thukla sign",
-        "subtitle": "Everest Base Camp Trek – A Journey to the Foot of the World's Highest Mountain 🏔️ · Oct 2024",
+        "file": "https://lh3.googleusercontent.com/d/14mwVbCL-NcHbORG6sX-0xHMF5F7LF3Cm=s2000#/images/photo-16.jpg",
+        "title": "Wave to the drone",
+        "subtitle": "Kollur and Kodachadri Hill · Dec 2020",
         "w": 2000,
         "h": 1125,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2024-10-everest-base-camp-trek"
+        "event": "2020-12-kollur-and-kodachadri-hill"
       },
       {
-        "file": "https://lh3.googleusercontent.com/d/1ibHz9MG9IBIvz5t1ZlawpIRS97kKSeA0=s2000#/images/photo-04.jpg",
-        "title": "Ice cream party",
-        "subtitle": "Life at Alpha Systems · Jan 1991",
-        "w": 2000,
-        "h": 1416,
+        "file": "https://lh3.googleusercontent.com/d/1f6SyFRE2svJi_7RaCtbLzBpJ1s6Wa2WZ=s2000#/images/photo-03.jpg",
+        "title": "Our table",
+        "subtitle": "New Year 2026 · Dec 2025",
+        "w": 1600,
+        "h": 900,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "1991-01-life-at-alpha-systems"
+        "event": "2025-12-new-year-2026"
+      },
+      {
+        "file": "https://lh3.googleusercontent.com/d/17oWfKRfJYqEbiNuJLjl_9rknHsCIMM07=s2000#/images/photo-07.jpg",
+        "title": "Welcome sign",
+        "subtitle": "LCPO Offsite · Oct 2026",
+        "w": 900,
+        "h": 1600,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-10-lcpo-offsite"
       }
     ]
   },
@@ -715,7 +715,7 @@
     {
       "id": "2026-12-santa-monica-visit",
       "name": "Santa Monica Visit",
-      "folder": "all-events-g/2026/2026-12-santa-monica-visit/",
+      "folder": "all-events/2026/2026-12-santa-monica-visit/",
       "description": "A wedding anniversary celebration by the ocean, with lunch at Santa Monica Seafood, a caricature on the pier and the Ferris wheel lighting up the night.",
       "story": "We spent our anniversary in Santa Monica, with a sunny afternoon under the palm trees and a seafood lunch with Sohan.\n\nAs the sun went down we wandered out onto the pier, where a street artist sketched the two of us by lamplight. We ended the evening bundled up in beanies in front of the Pacific Park Ferris wheel, glowing against the dark sky.",
       "location": "Santa Monica, CA",
@@ -739,7 +739,7 @@
         "seafood"
       ],
       "cover": "https://lh3.googleusercontent.com/d/1DoU8PjkfyPdlwXdkwWz4_a2ZwCLh1YAp=s2000#/images/photo-06.jpg",
-      "page": "all-events-g/2026/2026-12-santa-monica-visit/index.html",
+      "page": "all-events/2026/2026-12-santa-monica-visit/index.html",
       "photo_count": 6,
       "video_count": 0,
       "media": [
@@ -830,7 +830,7 @@
     {
       "id": "2026-11-thanksgiving",
       "name": "Thanksgiving",
-      "folder": "all-events-g/2026/2026-11-thanksgiving/",
+      "folder": "all-events/2026/2026-11-thanksgiving/",
       "description": "Thanksgiving night with family and friends: photos by the Christmas tree, a fire pit on the patio, and a long table of food and pie.",
       "story": "We spent Thanksgiving evening with family and friends.\n\nThe Christmas tree was already up, so everyone took their turn in front of it. The men took their chairs out to the fire pit, and the kitchen island filled up with trays of food.\n\nIt ended the way it should: with a cake that said Happy Thanksgiving, and pumpkin and pecan pie.",
       "location": "San Diego, CA",
@@ -864,7 +864,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/14n4DrX8Od0IDr98caczgDmXmlN5SbRoh=s2000#/images/photo-02.jpg",
       "cover_focus": "50% 18%",
-      "page": "all-events-g/2026/2026-11-thanksgiving/index.html",
+      "page": "all-events/2026/2026-11-thanksgiving/index.html",
       "photo_count": 9,
       "video_count": 0,
       "media": [
@@ -985,7 +985,7 @@
     {
       "id": "2026-11-subhash-58th-birthday",
       "name": "Subhash's 58th Birthday",
-      "folder": "all-events-g/2026/2026-11-subhash-58th-birthday/",
+      "folder": "all-events/2026/2026-11-subhash-58th-birthday/",
       "description": "A golden San Diego sunset, a fire-pit dinner and a table full of family and laughter.",
       "story": "The evening began at the beach, watching the sun slip into the Pacific from the grassy bluff while surfers bobbed in the waves below.\n\nAs the sky turned from gold to deep blue we headed to dinner at an outdoor pizza place, where a glowing fire-pit table kept everyone warm. There was pizza, there were card games and scorecards, there were silly selfies, and there was a lot of laughter.",
       "location": "San Diego, CA",
@@ -1016,7 +1016,7 @@
         "sohan"
       ],
       "cover": "https://lh3.googleusercontent.com/d/19BBE9yPNLv0NzVa0BHmhT4tzPlVlnDfH=s2000#/images/photo-01.jpg",
-      "page": "all-events-g/2026/2026-11-subhash-58th-birthday/index.html",
+      "page": "all-events/2026/2026-11-subhash-58th-birthday/index.html",
       "photo_count": 14,
       "video_count": 2,
       "media": [
@@ -1123,7 +1123,7 @@
     {
       "id": "2026-11-diwali-dance-at-intuit",
       "name": "Diwali Dance at Intuit",
-      "folder": "all-events-g/2026/2026-11-diwali-dance-at-intuit/",
+      "folder": "all-events/2026/2026-11-diwali-dance-at-intuit/",
       "description": "Ten dancers, yellow skirts and dandiya sticks: the practice and the final show.",
       "story": "I danced for Diwali at Intuit with the Intuit dance group, led by Shalima Sidhik.\n\nFirst came the preparation in the gym, then the final show in full costume. I enjoyed the dance and the practices.\n\nTechnically, it was a good workout.",
       "location": "Intuit campus, San Diego, CA",
@@ -1150,7 +1150,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1HjW_fvJP7TqKqTtY9vkJLIVjQxm28_qH=s2000#/images/photo-06.jpg",
       "cover_focus": "50% 58%",
-      "page": "all-events-g/2026/2026-11-diwali-dance-at-intuit/index.html",
+      "page": "all-events/2026/2026-11-diwali-dance-at-intuit/index.html",
       "photo_count": 6,
       "video_count": 0,
       "media": [
@@ -1241,7 +1241,7 @@
     {
       "id": "2026-11-yosemite-national-park",
       "name": "Yosemite National Park",
-      "folder": "all-events-g/2026/2026-11-yosemite-national-park/",
+      "folder": "all-events/2026/2026-11-yosemite-national-park/",
       "description": "Three cold, beautiful days in Yosemite with Anitha, Sohan and Anupa: the Valley Loop, then up the Mist Trail to Nevada Fall and down the John Muir Trail, with fall colors everywhere.",
       "story": "At the very beginning of winter we drove up from San Diego to Yosemite: Anitha, Sohan and me, with Anupa joining us for the hikes. On the way we stopped in Madera, CA to meet Anupa's parents, and Anupa hosted us for a delicious lunch, then did it all over again on our way back home.\n\nIt was cold, but the whole park was lit up in fall colors: yellow maples, golden oaks and red dogwood against the grey granite. We stayed among the tent cabins of Curry Village, under the tall pines.\n\nOn day one we walked the Valley Loop: the meadows, the river, the dry sandy bed of Mirror Lake under Half Dome, and Lower Yosemite Fall.\n\nOn day two we took the shuttle to the trailhead and climbed the Mist Trail past Vernal Fall, all the way up to Nevada Fall. We came back down the John Muir Trail, with Half Dome and Liberty Cap watching over us and golden leaves on every step.\n\nA cozy little vacation to start the winter.",
       "location": "Yosemite National Park, CA",
@@ -1280,7 +1280,7 @@
         "squirrel"
       ],
       "cover": "https://lh3.googleusercontent.com/d/1mBtKh1N-SMxfgkFiqLE4WaLGuaqDnLEJ=s2000#/images/photo-23.jpg",
-      "page": "all-events-g/2026/2026-11-yosemite-national-park/index.html",
+      "page": "all-events/2026/2026-11-yosemite-national-park/index.html",
       "photo_count": 30,
       "video_count": 6,
       "media": [
@@ -1692,7 +1692,7 @@
     {
       "id": "2026-10-lcpo-offsite",
       "name": "LCPO Offsite",
-      "folder": "all-events-g/2026/2026-10-lcpo-offsite/",
+      "folder": "all-events/2026/2026-10-lcpo-offsite/",
       "description": "Three days in Coronado with the LCPO team from across the US and the UK: information sessions, fun activities and a beach day. A lot to learn, and a lot of people to connect with.",
       "story": "In October the whole LCPO team came together in Coronado, CA for our offsite: colleagues from across the US and from the UK, many of whom I had only ever seen on a video call.\n\nThe days were full of information sessions, with plenty to learn about what every part of the team is working on, and plenty of fun activities in between.\n\nThe highlight was the beach day. As the sun went down over the Pacific there were fire pits in the sand, a live band on a little stage, picnic tables, heaters and string lights, and long conversations with people I was meeting in person for the first time.\n\nOverall, a lot to learn, and a great chance to connect with folks from LCPO.",
       "location": "Coronado, CA",
@@ -1727,7 +1727,7 @@
         "fire pit"
       ],
       "cover": "https://lh3.googleusercontent.com/d/1RfWyM-zEBitA7RreIkEctcNAMBHgzJqC=s2000#/images/photo-02.jpg",
-      "page": "all-events-g/2026/2026-10-lcpo-offsite/index.html",
+      "page": "all-events/2026/2026-10-lcpo-offsite/index.html",
       "photo_count": 10,
       "video_count": 4,
       "media": [
@@ -1934,7 +1934,7 @@
     {
       "id": "2026-09-hike-to-mt-wilson",
       "name": "Hike to Mt. Wilson",
-      "folder": "all-events-g/2026/2026-09-hike-to-mt-wilson/",
+      "folder": "all-events/2026/2026-09-hike-to-mt-wilson/",
       "description": "A full day on the trail with Arun, from a 7 AM start to the summit towers and the whole of Los Angeles spread out below.",
       "story": "We hit the trail just after seven, with straw hats on, packs loaded and the canyon still cool in the morning shade.\n\nBy lunchtime we were standing by the broadcast towers at the top of Mt. Wilson, looking out over the entire LA basin. After soaking in the view we headed back down, reaching the parking lot just before five: tired, sunburned and very happy.",
       "location": "Mt. Wilson, near Los Angeles, CA",
@@ -1957,7 +1957,7 @@
         "day hike"
       ],
       "cover": "https://lh3.googleusercontent.com/d/1P2s2pTBJJQjcGlviJUA6QLMyeIBkRmcK=s2000#/images/photo-03.jpg",
-      "page": "all-events-g/2026/2026-09-hike-to-mt-wilson/index.html",
+      "page": "all-events/2026/2026-09-hike-to-mt-wilson/index.html",
       "photo_count": 5,
       "video_count": 5,
       "media": [
@@ -2099,7 +2099,7 @@
     {
       "id": "2026-09-camping-with-vijay-and-prasadee",
       "name": "Camping with Vijay and Prasadee",
-      "folder": "all-events-g/2026/2026-09-camping-with-vijay-and-prasadee/",
+      "folder": "all-events/2026/2026-09-camping-with-vijay-and-prasadee/",
       "description": "A weekend under the oaks in Ramona with Vijay and Prasadee: pitching the tent, a hammock in the shade and a morning walk through the golden hills.",
       "story": "We drove out to Ramona for a two-day camping trip with Vijay and Prasadee. The first morning went to unloading the truck and pitching the tent, then claiming the hammock in the shade of the oaks.\n\nLate morning we found a picnic table under the trees for a rest, and before lunch we set off on a walk through the dry golden grass, with the hills of the San Diego backcountry all around us.",
       "location": "Ramona, CA",
@@ -2126,7 +2126,7 @@
         "vijay balakrishna"
       ],
       "cover": "https://lh3.googleusercontent.com/d/1ZNwlzsEXK6eECpIb3KvPqCI-mlclFbxg=s2000#/images/photo-04.jpg",
-      "page": "all-events-g/2026/2026-09-camping-with-vijay-and-prasadee/index.html",
+      "page": "all-events/2026/2026-09-camping-with-vijay-and-prasadee/index.html",
       "photo_count": 4,
       "video_count": 0,
       "media": [
@@ -2191,7 +2191,7 @@
     {
       "id": "2026-08-maya-rao-wedding",
       "name": "Maya Rao's Wedding",
-      "folder": "all-events-g/2026/2026-08-maya-rao-wedding/",
+      "folder": "all-events/2026/2026-08-maya-rao-wedding/",
       "description": "An Indian ceremony under a white mandap in the orchard, cocktails on the terrace, a sunset over the hills and a dance floor that never emptied.",
       "story": "The day began among the fruit trees, with rows of crossback chairs, a white mandap and a violinist playing as guests arrived in their brightest saris and sharpest suits.\n\nAfter the ceremony we wandered the gardens for photos, caught up with old friends over cocktails, and watched the sky over the valley turn gold. Then the lights came on, the bride changed into white, and the dancing began.",
       "location": "San Diego, CA",
@@ -2220,7 +2220,7 @@
         "string lights"
       ],
       "cover": "https://lh3.googleusercontent.com/d/1wRFDPakdKkFlZz6c6SePsqjMKtXc0C2V=s2000#/images/photo-07.jpg",
-      "page": "all-events-g/2026/2026-08-maya-rao-wedding/index.html",
+      "page": "all-events/2026/2026-08-maya-rao-wedding/index.html",
       "photo_count": 20,
       "video_count": 1,
       "media": [
@@ -2474,7 +2474,7 @@
     {
       "id": "2026-06-hike-with-the-intuit-data-team",
       "name": "Hike with the Intuit Data Team",
-      "folder": "all-events-g/2026/2026-06-hike-with-the-intuit-data-team/",
+      "folder": "all-events/2026/2026-06-hike-with-the-intuit-data-team/",
       "description": "A relaxed hike with data folks at Torrey Pines.",
       "story": "A relaxed hike at Torrey Pines with data folks from Intuit.\n\nNo dashboards and no deadlines, just blue sky, sandstone cliffs and good company by the ocean.",
       "location": "Torrey Pines State Natural Reserve, San Diego, CA",
@@ -2499,7 +2499,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1FMRLfHpTAoIbjSnVWJp60s8jrEP3RQ0L=s2000#/images/photo-03.jpg",
       "cover_focus": "50% 48%",
-      "page": "all-events-g/2026/2026-06-hike-with-the-intuit-data-team/index.html",
+      "page": "all-events/2026/2026-06-hike-with-the-intuit-data-team/index.html",
       "photo_count": 3,
       "video_count": 0,
       "media": [
@@ -2554,7 +2554,7 @@
     {
       "id": "2026-06-vishnu-graduation",
       "name": "Vishnu Graduation",
-      "folder": "all-events-g/2026/2026-06-vishnu-graduation/",
+      "folder": "all-events/2026/2026-06-vishnu-graduation/",
       "description": "A sunny commencement day at UC San Diego, cheering for Vishnu as he walked the final walk with a Master's in Materials Science, with his friends and Anitha.",
       "story": "June 12 was a perfect San Diego day: blue sky, bright sun and a field full of white chairs facing the big UC San Diego stage.\n\nThousands of graduates walked the final walk that morning, each one leaving one of the most popular universities in the country with a degree in hand and a new adventure ahead.\n\nThen Vishnu's name came up on the big screen: Master of Science, Materials Science and Engineering. A proud, happy moment.\n\nAfter the ceremony we found him out on the lawn in his gown and gold-and-blue stole, and we spent the rest of the day celebrating with Vishnu, his friends and Anitha.",
       "location": "UC San Diego, La Jolla, CA",
@@ -2586,7 +2586,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1twlLXizHipiWLNB0Y2rxocmSkaZjdIah=s2000#/images/photo-03.jpg",
       "cover_focus": "50% 25%",
-      "page": "all-events-g/2026/2026-06-vishnu-graduation/index.html",
+      "page": "all-events/2026/2026-06-vishnu-graduation/index.html",
       "photo_count": 27,
       "video_count": 2,
       "media": [
@@ -2915,7 +2915,7 @@
     {
       "id": "2026-05-mochas-entry-into-our-life",
       "name": "Mocha's Entry into Our Life",
-      "folder": "all-events-g/2026/2026-05-mochas-entry-into-our-life/",
+      "folder": "all-events/2026/2026-05-mochas-entry-into-our-life/",
       "description": "Gotcha Day! Anitha and I picked up Mocha, a little pup from Napa Valley, in Berkeley, CA. From the very first moment we knew she was a bundle of joy and trouble.",
       "story": "On May 31, Anitha and I drove up to Berkeley, CA to pick up Mocha, a tiny black-and-white pup from Napa Valley.\n\nThe moment we picked her up, we knew: she is a bundle of joy and trouble :) She sniffed every crack in the pavement, sat still for exactly one photo, and then wanted to explore everything all over again.\n\nBefore the long drive home, Mocha was thoroughly pampered by Neha and Neil in Pleasanton, with cuddles, belly rubs and playtime on the lawn.\n\nThen we drove her all the way from the Bay Area down to San Diego, to her new home and her new life with us.",
       "location": "Berkeley, CA",
@@ -2946,7 +2946,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1bmBDqXwHXvvJfK9LYu-Bc78Z0oIpCXZn=s2000#/images/photo-02.jpg",
       "cover_focus": "50% 5%",
-      "page": "all-events-g/2026/2026-05-mochas-entry-into-our-life/index.html",
+      "page": "all-events/2026/2026-05-mochas-entry-into-our-life/index.html",
       "photo_count": 12,
       "video_count": 5,
       "media": [
@@ -3162,7 +3162,7 @@
     {
       "id": "2026-05-nehas-high-school-graduation",
       "name": "Neha's High School Graduation",
-      "folder": "all-events-g/2026/2026-05-nehas-high-school-graduation/",
+      "folder": "all-events/2026/2026-05-nehas-high-school-graduation/",
       "description": "We travelled from San Diego to Pleasanton to cheer for Neha as she graduated from Foothill High School. Next stop for her: Pitzer College, one of the Claremont Colleges, for her Bachelor's.",
       "story": "We travelled from San Diego up to Pleasanton, CA for a very special day: Neha's high school graduation.\n\nWe had a blast at the ceremony, cheering as Neha crossed the stage at Foothill High in her blue cap and gown and leis, with her diploma in hand.\n\nAfterwards we celebrated with Thai food, and spent a wonderful evening with Neha's parents and her brother Neil.\n\nNeha is heading to the Claremont Colleges, to Pitzer College in Southern California, for her Bachelor's. We wish her the very best in the next part of her journey.\n\nNext to graduate in our family is Neil. Or maybe Mocha, from a puppy to a gentle giant Bernese Mountain Dog!",
       "location": "Pleasanton, CA",
@@ -3195,7 +3195,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1pGiuFY6EGVzbC_NP_qEO4mOOKxnBa7vm=s2000#/images/photo-06.jpg",
       "cover_focus": "50% 0%",
-      "page": "all-events-g/2026/2026-05-nehas-high-school-graduation/index.html",
+      "page": "all-events/2026/2026-05-nehas-high-school-graduation/index.html",
       "photo_count": 15,
       "video_count": 1,
       "media": [
@@ -3393,7 +3393,7 @@
     {
       "id": "2026-04-mexico-city",
       "name": "Mexico City",
-      "folder": "all-events-g/2026/2026-04-mexico-city/",
+      "folder": "all-events/2026/2026-04-mexico-city/",
       "description": "Eight days of museums, painted streets, fruit and great food, and a balloon ride over the pyramids of the Sun and the Moon.",
       "story": "What a colorful city with deep culture, astonishing museums, colorful streets, plenty of fruits and great food.\n\nThe best part of the trip was the hot air balloon ride over the Sun and Moon pyramids. We also visited Frida's home, Casa Azul, and the markets nearby.\n\nI would love to visit again and stay in the city for 3 months or longer.",
       "location": "Mexico City, Mexico",
@@ -3422,7 +3422,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1NQDN3UeFupL-Qnf1XniTv_36NBS-NZHT=s2000#/images/photo-20.jpg",
       "cover_focus": "50% 70%",
-      "page": "all-events-g/2026/2026-04-mexico-city/index.html",
+      "page": "all-events/2026/2026-04-mexico-city/index.html",
       "photo_count": 104,
       "video_count": 12,
       "media": [
@@ -4802,7 +4802,7 @@
     {
       "id": "2026-02-final-goodbye-to-our-snowy",
       "name": "Final Goodbye to Our Snowy",
-      "folder": "all-events-g/2026/2026-02-final-goodbye-to-our-snowy/",
+      "folder": "all-events/2026/2026-02-final-goodbye-to-our-snowy/",
       "description": "Snowy spent 14 years with us and gave us joy every day and every minute. With heavy hearts, we said our final goodbye.",
       "story": "Snowy spent 14 years with us, and gave us moments of joy every day and every minute.\n\nOn this fateful day, with heavy hearts, we had to say our final goodbye.\n\nLife is not the same without Snowy. His departure has left a big vacuum in our entire family.\n\nWe will cherish him through the sweet memories and the moments he spent with us.",
       "location": "San Diego, CA",
@@ -4828,7 +4828,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1LSogeKBHUYTLzl76A0OgpeyjqEb_dcU3=s2000#/images/photo-01.jpg",
       "cover_focus": "50% 48%",
-      "page": "all-events-g/2026/2026-02-final-goodbye-to-our-snowy/index.html",
+      "page": "all-events/2026/2026-02-final-goodbye-to-our-snowy/index.html",
       "photo_count": 15,
       "video_count": 1,
       "media": [
@@ -5034,7 +5034,7 @@
     {
       "id": "2026-02-camping-with-inder-family-at-guajome",
       "name": "Camping with the Inder Family at Guajome Regional Park",
-      "folder": "all-events-g/2026/2026-02-camping-with-inder-family-at-guajome/",
+      "folder": "all-events/2026/2026-02-camping-with-inder-family-at-guajome/",
       "description": "A night by the campfire with the Inder family, with good pasta, plenty of snacks and a chilly, pleasant morning walk.",
       "story": "We went camping with the Inder family at Guajome Regional Park, near San Diego.\n\nDinner was pasta, cooked at the campsite by lantern light, and there were plenty of snacks to go with it. Then everyone pulled their chairs up to the fire.\n\nThe next morning was chilly, and the morning walk was lovely.",
       "location": "Guajome Regional Park, Oceanside, CA",
@@ -5062,7 +5062,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1R8EvP0tBJfqn4OypYEIish5Ku34csVaY=s2000#/images/photo-07.jpg",
       "cover_focus": "50% 70%",
-      "page": "all-events-g/2026/2026-02-camping-with-inder-family-at-guajome/index.html",
+      "page": "all-events/2026/2026-02-camping-with-inder-family-at-guajome/index.html",
       "photo_count": 7,
       "video_count": 2,
       "media": [
@@ -5185,7 +5185,7 @@
     {
       "id": "2026-01-thaipusam-in-the-bay-area",
       "name": "Thaipusam in the Bay Area",
-      "folder": "all-events-g/2026/2026-01-thaipusam-in-the-bay-area/",
+      "folder": "all-events/2026/2026-01-thaipusam-in-the-bay-area/",
       "description": "A Thaipusam walk from Danville to the Shiva Murugan Temple in Concord, with thanks to Raji for the invitation.",
       "story": "For Thaipusam, the festival of Lord Murugan, I joined the walk from Danville to the Shiva Murugan Temple in Concord.\n\nThe path was full of people walking together, with bright orange temple signs along the way counting the miles. At the temple, Lord Murugan was dressed in garlands of red, orange, purple and yellow.\n\nThank you, Raji, for inviting me. It was so good to meet you at the service counter.",
       "location": "Danville to Concord, CA",
@@ -5212,7 +5212,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1Tj8I0LF3qxzTo78RsKORX9KPdOznzeK3=s2000#/images/photo-04.jpg",
       "cover_focus": "50% 60%",
-      "page": "all-events-g/2026/2026-01-thaipusam-in-the-bay-area/index.html",
+      "page": "all-events/2026/2026-01-thaipusam-in-the-bay-area/index.html",
       "photo_count": 8,
       "video_count": 2,
       "media": [
@@ -5355,7 +5355,7 @@
     {
       "id": "2026-01-nareshs-granddaughters-naming-ceremony",
       "name": "Naresh's Granddaughter's Naming Ceremony",
-      "folder": "all-events-g/2026/2026-01-nareshs-granddaughters-naming-ceremony/",
+      "folder": "all-events/2026/2026-01-nareshs-granddaughters-naming-ceremony/",
       "description": "San Diego friends gathered in Naresh's backyard to celebrate his baby granddaughter's naming, with live dhol, dancing and a three-course meal.",
       "story": "Naresh's granddaughter has a name, and all our San Diego friends came to celebrate it with her.\n\nThe party was in Naresh's backyard, under the string lights and the palms. There was live dhol, there was dancing around the fire pit and, of course, there was a three-course meal.\n\nAnitha and I had so much fun with everyone.",
       "location": "San Diego, CA",
@@ -5385,7 +5385,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1_k6IuUL77o_VEV7s5vDAo094Zw5iSGec=s2000#/images/photo-02.jpg",
       "cover_focus": "50% 45%",
-      "page": "all-events-g/2026/2026-01-nareshs-granddaughters-naming-ceremony/index.html",
+      "page": "all-events/2026/2026-01-nareshs-granddaughters-naming-ceremony/index.html",
       "photo_count": 8,
       "video_count": 5,
       "media": [
@@ -5557,7 +5557,7 @@
     {
       "id": "2025-12-new-year-2026",
       "name": "New Year 2026",
-      "folder": "all-events-g/2025/2025-12-new-year-2026/",
+      "folder": "all-events/2025/2025-12-new-year-2026/",
       "description": "One new year, two midnights: an electric carnival night with friends in Bangalore, and the family celebrating at home in San Diego.",
       "story": "The new year started in Bangalore, India, partying with friends at a fine setup: a carnival arch, a red carpet, tables full of desserts and a stage lit up in every color.\n\nI welcomed 2026 with Jaki, Shankar Dada, Amar, Raju, Rama and Shetty. It was an electric show, with one of the best DJs in town.\n\nWhile I was in India, the family celebrated the new year at home in San Diego with Sohan, Vishnu and Dad.",
       "location": "Bangalore, India",
@@ -5594,7 +5594,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1DgSzyOfI0eALiorVLC7HpSHLTauCR0hf=s2000#/images/photo-05.jpg",
       "cover_focus": "50% 25%",
-      "page": "all-events-g/2025/2025-12-new-year-2026/index.html",
+      "page": "all-events/2025/2025-12-new-year-2026/index.html",
       "photo_count": 14,
       "video_count": 8,
       "media": [
@@ -5862,7 +5862,7 @@
     {
       "id": "2025-12-new-year-2026-g",
       "name": "New Year 2026 (Google Drive)",
-      "folder": "all-events-g/2025/2025-12-new-year-2026-g/",
+      "folder": "all-events/2025/2025-12-new-year-2026-g/",
       "description": "One new year, two midnights: an electric carnival night with friends in Bangalore, and the family celebrating at home in San Diego.",
       "story": "The new year started in Bangalore, India, partying with friends at a fine setup: a carnival arch, a red carpet, tables full of desserts and a stage lit up in every color.\n\nI welcomed 2026 with Jaki, Shankar Dada, Amar, Raju, Rama and Shetty. It was an electric show, with one of the best DJs in town.\n\nWhile I was in India, the family celebrated the new year at home in San Diego with Sohan, Vishnu and Dad.",
       "location": "Bangalore, India",
@@ -5899,7 +5899,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1oAi0Kra0niDGQaFh-izhag5QEK00hhRE=w2000",
       "cover_focus": "50% 25%",
-      "page": "all-events-g/2025/2025-12-new-year-2026-g/index.html",
+      "page": "all-events/2025/2025-12-new-year-2026-g/index.html",
       "photo_count": 14,
       "video_count": 8,
       "media": [
@@ -6167,7 +6167,7 @@
     {
       "id": "2025-12-isha-samyama-program",
       "name": "Isha - Samyama Program",
-      "folder": "all-events-g/2025/2025-12-isha-samyama-program/",
+      "folder": "all-events/2025/2025-12-isha-samyama-program/",
       "description": "Eight days of deep meditation in the Samyama program at the Isha Yoga Center: satvik food, no talking, no phones, just looking inward and focusing on the breath.",
       "story": "In December I went to the Isha Yoga Center near Coimbatore for the Samyama program. We arrived on the evening of December 15th and stood in front of the Adiyogi as the sun went down, before the program began.\n\nFor the next eight days there was only deep meditation. Simple satvik food, no talking, no phones: nothing to do but look inside and keep coming back to the breath.\n\nWhen the silence ended, the people I had sat beside all week, without a single word between us, turned into good friends: Deepaka, Ravi and many others. We spent the last day together, with meals in the dining hall, a visit to the Dhyanalinga, chai, a walk in the foothills of the Velliangiri mountains, and a final evening under the lights at the Adiyogi.",
       "location": "Isha Yoga Center, Coimbatore, India",
@@ -6202,7 +6202,7 @@
         "azhar"
       ],
       "cover": "https://lh3.googleusercontent.com/d/1qkSjrZcKgriKTpsKt5fVqfE68BEnKp7_=s2000#/images/photo-03.jpg",
-      "page": "all-events-g/2025/2025-12-isha-samyama-program/index.html",
+      "page": "all-events/2025/2025-12-isha-samyama-program/index.html",
       "photo_count": 15,
       "video_count": 0,
       "media": [
@@ -6389,7 +6389,7 @@
     {
       "id": "2025-11-787-deodar-housewarming",
       "name": "787 Deodar Housewarming",
-      "folder": "all-events-g/2025/2025-11-787-deodar-housewarming/",
+      "folder": "all-events/2025/2025-11-787-deodar-housewarming/",
       "description": "A puja at the door, milk boiled in the new kitchen, and blessings for our new home.",
       "story": "Before we moved in to 787 Deodar, we did a puja before entering the home.\n\nPriest Srikanta Sastry did the puja and the rituals. We invited Ganesh, Manish, Pankaj and Bindu.\n\nBoth kids, Vishnu and Sohan, were there for the puja, along with Snowy.",
       "location": "San Diego, CA",
@@ -6421,7 +6421,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1Zi9kC3E3wQ-AWWj2iMgK6ydXemKR_gA_=s2000#/images/photo-03.jpg",
       "cover_focus": "50% 40%",
-      "page": "all-events-g/2025/2025-11-787-deodar-housewarming/index.html",
+      "page": "all-events/2025/2025-11-787-deodar-housewarming/index.html",
       "photo_count": 30,
       "video_count": 4,
       "media": [
@@ -6814,7 +6814,7 @@
     {
       "id": "2025-07-kailash-calling",
       "name": "Kailash Calling – A Journey of Faith and Discovery 🕉️",
-      "folder": "all-events-g/2025/2025-07-kailash-calling/",
+      "folder": "all-events/2025/2025-07-kailash-calling/",
       "description": "Raji, Viji, Kumar, Suhas, Aparna and Subhash set out, as usual, from Kathmandu for Shiva's mountain: the temples of the valley, the Kodari crossing after the Rasuwagadhi flood, Peiku Tso and Saga, the holy lake Manasarovar, and the 52 km kora around Mount Kailash over the Dolma La.",
       "story": "In July 2025 six of us, Raji, Viji, Kumar, Suhas, Aparna and I, answered Kailash's call. As usual, we started in Kathmandu, and made our way from there to Shiva's mountain in Tibet.\n\nFour days in the Kathmandu Valley came first: Budhanilkantha and Pashupatinath, the cable car to Chandragiri, Doleshwor, Changu Narayan and Bhaktapur, the evening aarti on the Bagmati, Swayambhu, Kathmandu Durbar Square and Nagarkot.\n\nA flood had just washed away the bridge at Rasuwagadhi, so we drove the old road up the Bhote Koshi and crossed at Kodari. Across the plateau, by Peiku Tso and Saga, we reached Lake Manasarovar and then Darchen, and walked the kora around Kailash: Yam Dwar, the Lha Chu valley, a golden evening under the north face at Dirapuk, and the climb over the Dolma La at 5,636 m. Then all the way back to Kathmandu in two long days.",
       "location": "Kathmandu → Lake Manasarovar → Mount Kailash, Tibet",
@@ -6848,7 +6848,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1MJk6vRa98EXWd_qG-X0AaR-oZtxGMfeE=s2000#/images/photo-0955.jpg",
       "cover_focus": "50% 45%",
-      "page": "all-events-g/2025/2025-07-kailash-calling/index.html",
+      "page": "all-events/2025/2025-07-kailash-calling/index.html",
       "photo_count": 1234,
       "video_count": 96,
       "media": [
@@ -23067,7 +23067,7 @@
     {
       "id": "2024-10-everest-base-camp-trek",
       "name": "Everest Base Camp Trek – A Journey to the Foot of the World's Highest Mountain 🏔️",
-      "folder": "all-events-g/2024/2024-10-everest-base-camp-trek/",
+      "folder": "all-events/2024/2024-10-everest-base-camp-trek/",
       "description": "Nine friends from Bangalore walk to Everest Base Camp and back: Kathmandu's temples, a jeep road over the hills when the Lukla flights were grounded, the Khumbu trail to 5,364 m, sunrise on Kala Patthar, Tihar lights on the way home, and a last Bhai Tika morning in Thamel.",
       "story": "In October 2024 nine of us, Kumar, Viji, Raji, Shivu, Lata, Rekha, Amar, Bhusan and I, set out for Everest Base Camp.\n\nIt began in Kathmandu, where our tour facilitator Sharan Karki met us at the airport. That week bad weather had grounded the Lukla flights, so instead of flying we drove: east to Manthali, through the night to Phaplu, over a landslide we cleared ourselves, and on foot from the Dudh Koshi over the Kari La.\n\nFrom Phakding the classic trail took us to Namche, Tengboche, Dingboche and Lobuche, and on Day 10 to Base Camp at 5,364 m. The next dawn we watched the sun rise on Everest's summit from Kala Patthar, then walked all the way back down to Lukla, out to Paiya, and drove home to Kathmandu under the lights of Tihar. On Bhai Tika morning Sharan handed out the last certificates in Thamel, and we said hasta luego.\n\nEach day of the trip has its own page. The biggest days have a sub-page for each stop.",
       "location": "Kathmandu → Everest Base Camp → Kathmandu, Nepal",
@@ -23101,7 +23101,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1tj8UTwHL7QVfxJyEenL9BQrHHqHjziFC=s2000#/images/photo-70.jpg",
       "cover_focus": "50% 62%",
-      "page": "all-events-g/2024/2024-10-everest-base-camp-trek/index.html",
+      "page": "all-events/2024/2024-10-everest-base-camp-trek/index.html",
       "photo_count": 1438,
       "video_count": 188,
       "media": [
@@ -43823,7 +43823,7 @@
     {
       "id": "2024-10-party-in-shankars-farm",
       "name": "Party in Shankar's Farm",
-      "folder": "all-events-g/2024/2024-10-party-in-shankars-farm/",
+      "folder": "all-events/2024/2024-10-party-in-shankars-farm/",
       "description": "13 October 2024, the day after Dasara: breakfast in Mysuru, then an afternoon and a long night at Shankar's farm on the KRS backwaters. Karaoke Party: where Music, Masti and Madness meet, singing and dancing with my Mysore buddies.",
       "story": "Karaoke Party: where Music, Masti and Madness meet!\n\nThe day after Dasara we had breakfast in Mysuru, picked up sweets and drove out to Shankar's farm on the backwaters of KRS.\n\nAn afternoon by the water, a bonfire at dusk, and then a karaoke tent with purple lights: singing and dancing with my Mysore buddies till nearly midnight.",
       "location": "Shankar's farm, near KRS, Mysuru",
@@ -43856,7 +43856,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1RIoaB-vs1bJwxk7ofh-au5oD57NaKGDD=s2000#/images/photo-04.jpg",
       "cover_focus": "48% 30%",
-      "page": "all-events-g/2024/2024-10-party-in-shankars-farm/index.html",
+      "page": "all-events/2024/2024-10-party-in-shankars-farm/index.html",
       "photo_count": 17,
       "video_count": 36,
       "media": [
@@ -44710,7 +44710,7 @@
     {
       "id": "2024-10-mysore-dasara-and-torch-light-parade",
       "name": "Mysore Dasara and Torch Light Parade",
-      "folder": "all-events-g/2024/2024-10-mysore-dasara-and-torch-light-parade/",
+      "folder": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/",
       "description": "Vijayadashami, 12 October 2024: golden-pass seats in front of Mysuru Palace for the Jamboo Savari, a downpour we watched from under the canopy, Abhimanyu and the golden howdah, then the torchlight parade and a 1,500-drone show at Bannimantap.",
       "story": "Murli got us golden passes, so Azhar and I went to the Dasara procession at Mysuru Palace, with seats right in front of the palace.\n\nIt rained a lot. Fortunately we were under the canopy, while all around us people held plastic chairs over their heads and stayed to watch the elephants, the tableaux and finally the golden howdah.\n\nAt night, along with Ashok, we went to the torchlight parade at Bannimantap to see the drone show. Spectacular.",
       "location": "Mysuru, Karnataka, India",
@@ -44746,7 +44746,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1v40HvjxL8r7JAr3kBYLbLAceQPUfDrvL=s2000#/images/photo-04.jpg",
       "cover_focus": "52% 38%",
-      "page": "all-events-g/2024/2024-10-mysore-dasara-and-torch-light-parade/index.html",
+      "page": "all-events/2024/2024-10-mysore-dasara-and-torch-light-parade/index.html",
       "photo_count": 16,
       "video_count": 20,
       "media": [
@@ -45470,7 +45470,7 @@
     {
       "id": "2024-09-half-dome-hike-with-lawyers",
       "name": "Half Dome Hike with Lawyers",
-      "folder": "all-events-g/2024/2024-09-half-dome-hike-with-lawyers/",
+      "folder": "all-events/2024/2024-09-half-dome-hike-with-lawyers/",
       "description": "No permit, three lawyers with extras, and a 70-degree climb up the cables of Half Dome.",
       "story": "I drove to Yosemite from the Bay Area at 2 AM the night before, slept in the car, and got up at 5 AM to start this hike without a permit.\n\nFortunately, I found Chris, Alan Manzagol and Kirk on my way. I tagged along with these gentlemen and could use their extra permits.\n\nThe last part of Half Dome is all about climbing a 70-degree big rock, pulling yourself up with your upper body. Definitely challenging, but worth it once you reach the top.\n\nI had a good time with my lawyer friends, who also happened to be music fans, and big fans of the group Foreigner.\n\nLate that night, after a social drink with the lawyers, I drove down to Oakhurst for a short nap before starting the drive to San Diego.\n\nAnitha was kept in the dark the whole time. Otherwise she would not have let me go on this hike.",
       "location": "Half Dome, Yosemite National Park, CA",
@@ -45499,7 +45499,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1T8ANLgox8rxPwvH_pV6tChTKYh17jQ45=s2000#/images/photo-18.jpg",
       "cover_focus": "50% 45%",
-      "page": "all-events-g/2024/2024-09-half-dome-hike-with-lawyers/index.html",
+      "page": "all-events/2024/2024-09-half-dome-hike-with-lawyers/index.html",
       "photo_count": 34,
       "video_count": 4,
       "media": [
@@ -45940,7 +45940,7 @@
     {
       "id": "2024-04-europe",
       "name": "Europe",
-      "folder": "all-events-g/2024/2024-04-europe/",
+      "folder": "all-events/2024/2024-04-europe/",
       "description": "Three months in Europe, April 1 to June 28, 2024: a month in Hilversum, exploring Europe, life in Amersfoort, and Vishnu in Netherlands and Italy.",
       "story": "Three months in Europe, from April 1 to June 28, 2024, in four parts: a month in Hilversum, exploring Europe, life in Amersfoort, and Vishnu in Netherlands and Italy.",
       "location": "Netherlands and Europe",
@@ -46016,7 +46016,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1tM9n7xDBww5SRcnoGlUgVdi1XCwP61c-=s2000#/images/photo-49.jpg",
       "cover_focus": "55% 42%",
-      "page": "all-events-g/2024/2024-04-europe/index.html",
+      "page": "all-events/2024/2024-04-europe/index.html",
       "photo_count": 2244,
       "video_count": 172,
       "media": [
@@ -81810,7 +81810,7 @@
           "when": "April 2024",
           "page": "hilversum.html",
           "lede": "My little apartment in the heart of downtown Hilversum",
-          "home": "all-events-g/2024/2024-04-europe/https://lh3.googleusercontent.com/d/158lDgeZB7IB7Z2iyt8rOrGJNdJi775qc=s2000#/images/photo-01.jpg",
+          "home": "all-events/2024/2024-04-europe/https://lh3.googleusercontent.com/d/158lDgeZB7IB7Z2iyt8rOrGJNdJi775qc=s2000#/images/photo-01.jpg",
           "home_title": "Home, above De Vlaamse Frietboetiek",
           "home_text": "My apartment sat directly above De Vlaamse Frietboetiek, a Belgian-style fries shop in the heart of Hilversum: the dark shop sign, the striped awning, bicycles parked outside and the pink-and-white outdoor seating. It has that unmistakable European town-centre character, and it became one of the defining memories of my month here.",
           "story": "For a month, I had the pleasure of living in Hilversum, a charming Dutch town that gave me a glimpse of everyday life in the Netherlands. I stayed in a small apartment right in the middle of downtown, on the second floor of a building with a French fries restaurant on the ground floor. It was an unusual but wonderful location. My little home was perched above the hustle and bustle of the town, with the streets practically becoming an extension of my living room.\n\nStepping outside meant immediately becoming part of the town's daily rhythm. The aroma of freshly fried potatoes drifted up from the restaurant below, mixing with the smells of coffee, freshly baked bread and food coming from nearby cafés. The sound of people chatting, bicycles passing, restaurant doors opening and closing, and the occasional delivery scooter created a lively soundtrack throughout the day.\n\nHilversum has a character of its own. Unlike the overwhelming pace of a large European capital, it has the intimacy of a small town while offering the energy of a busy urban centre. The downtown streets, particularly around Groest, Kerkstraat and the Marktplein, were places where everyday Dutch life unfolded right in front of me.\n\n## The Streets, the People and the Food\n\nOne of my favourite places to wander was De Groest, the lively pedestrian-friendly street that forms the heart of Hilversum's downtown. It was never quite the same from one hour to another. Mornings brought people heading to work, shoppers opening their day, and locals stopping for their morning coffee. By lunchtime, outdoor restaurant tables began filling up. Friends met for a quick bite, office workers stepped out for lunch, and visitors slowly explored the shops.\n\nAs the afternoon progressed, the town seemed to come alive even more. People strolled along with shopping bags, couples occupied café terraces, and groups of friends gathered around tables with drinks and snacks. Bicycles were an unmistakable part of the landscape, with cyclists weaving through the surrounding streets and parking their bikes near shops and restaurants. The Dutch seemed to have mastered the art of making ordinary everyday activities look effortlessly enjoyable.\n\nA short walk brought me to Kerkstraat, another busy shopping street, with fashion stores, specialty shops, bakeries and cafés. The nearby Marktplein was particularly interesting. On Wednesdays and Saturdays, the weekly market brought another dimension to downtown life, with stalls selling fresh vegetables, cheese, bread, flowers, clothing and other everyday items. It was a wonderful place to observe the local culture.\n\n## The Restaurants and Café Culture\n\nHilversum's food scene was surprisingly diverse for a town of its size. There were plenty of places to grab a quick meal, but also inviting restaurants where people seemed happy to spend hours over lunch or dinner.",
@@ -81868,7 +81868,7 @@
     {
       "id": "2020-12-goa-with-friends",
       "name": "Goa with Friends",
-      "folder": "all-events-g/2020/2020-12-goa-with-friends/",
+      "folder": "all-events/2020/2020-12-goa-with-friends/",
       "description": "New Year in Goa with Shankar, Amar, Raju, Ramdas, Jaki and Nitin Mallare: dawn beaches, beach dogs, a coffee-shop chat with Brandon, a fusion concert and fireworks.",
       "story": "After Kollur we headed for Goa with Shankar, Amar, Raju, Ramdas, Jaki and Nitin Mallare for the New Year celebration.\n\nIn a coffee shop we met Brandon and his fiancée, and had a fun chat with them.\n\nGoa is fantastic at New Year time. We went to a fusion music concert, and met lots of dogs and played with them.\n\nRaju had to head back for a family emergency, but the rest of us stayed on for New Year. Afterwards we had food at Ritz Classic in Panjim.\n\nNext stop: Mangalore.",
       "location": "Goa, India",
@@ -81906,7 +81906,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1Jta-dUlLA00f6OhR9K4_59buIzeaW2KI=s2000#/images/photo-07.jpg",
       "cover_focus": "50% 55%",
-      "page": "all-events-g/2020/2020-12-goa-with-friends/index.html",
+      "page": "all-events/2020/2020-12-goa-with-friends/index.html",
       "photo_count": 38,
       "video_count": 10,
       "media": [
@@ -82499,7 +82499,7 @@
     {
       "id": "2020-12-kollur-and-kodachadri-hill",
       "name": "Kollur and Kodachadri Hill",
-      "folder": "all-events-g/2020/2020-12-kollur-and-kodachadri-hill/",
+      "folder": "all-events/2020/2020-12-kollur-and-kodachadri-hill/",
       "description": "From Mysore to Kollur, the Mookambika temple at dawn, a jeep ride up Kodachadri and a walk to Shankaracharya's Sarvajna Peetha, with drone views from the top.",
       "story": "We drove from Mysore. I had food poisoning, so I was down through the whole journey, but I recovered by the end of the day. We reached Kollur and slept.\n\nWe decided to skip the Kodachadri hike and instead take a jeep up Kodachadri, then walk up to Shankaracharya's Sarvajna Peetha.\n\nIn the morning we visited the Kollur temple and met a flower vendor who happened to be in the Malayalam movie Aravindante Athidhikal.\n\nAfter breakfast we headed for Kodachadri in a jeep. The road and the mountain are rocky; only experienced, professional drivers can drive here. From where the jeep stopped we hiked up to Shankaracharya's Sarvajna Peetha. Shankar was out of breath by the time we reached the top.\n\nWhat a view from the top! I got great drone shots of the view and the Peetha. It is believed that Shankaracharya, the great Indian saint, meditated here, hence the name Sarvajna Peetha. You cannot walk away from this place without meditating: inspiring and serene.\n\nWe came down to meet the priest and the rest of the team. Amar and I climbed another mountain while Shankar was flat out under a tree.\n\nNext stop: Goa, for the New Year celebration.",
       "location": "Kollur and Kodachadri, Karnataka, India",
@@ -82537,7 +82537,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/17HRl6jd6s-YEwiVlu8kxwImbXpH5hf4T=s2000#/images/photo-17.jpg",
       "cover_focus": "50% 55%",
-      "page": "all-events-g/2020/2020-12-kollur-and-kodachadri-hill/index.html",
+      "page": "all-events/2020/2020-12-kollur-and-kodachadri-hill/index.html",
       "photo_count": 28,
       "video_count": 5,
       "media": [
@@ -82942,7 +82942,7 @@
     {
       "id": "2020-05-the-ultimate-jigsaw-showdown",
       "name": "The Ultimate Jigsaw Showdown",
-      "folder": "all-events-g/2020/2020-05-the-ultimate-jigsaw-showdown/",
+      "folder": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/",
       "description": "Puzzle Mania at home in spring 2020: a coral reef, Zion, a wizard, a canyon panorama and the pyramids of Giza, piece by piece.",
       "story": "Welcome to Puzzle Mania: 1000 pieces of fun.\n\nOver four weeks in May and June 2020 we took on The Great Puzzle Quest at home: a coral reef, Zion National Park, a wizard among the planets, a canyon panorama and the pyramids of Giza.\n\nEarly mornings, late nights and one missing piece. Piece of cake? Think again!",
       "location": "Home, San Diego, CA",
@@ -82969,7 +82969,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1y--gbViANSrW7Exv-43aKKknKjmWAHXw=s2000#/images/photo-09.jpg",
       "cover_focus": "50% 50%",
-      "page": "all-events-g/2020/2020-05-the-ultimate-jigsaw-showdown/index.html",
+      "page": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/index.html",
       "photo_count": 23,
       "video_count": 9,
       "media": [
@@ -83373,7 +83373,7 @@
     {
       "id": "2020-02-being-a-mentor-for-tye",
       "name": "Being a Mentor for TYE (TiE Young Entrepreneurs)",
-      "folder": "all-events-g/2020/2020-02-being-a-mentor-for-tye/",
+      "folder": "all-events/2020/2020-02-being-a-mentor-for-tye/",
       "description": "Mentoring a bunch of extremely smart kids in TiE Young Entrepreneurs: business plans, SWOT analysis, financial estimates and pitches. Some went on to Stanford and Brown.",
       "story": "In 2020 I was a mentor for TYE, TiE Young Entrepreneurs.\n\nTYE is a competition for young entrepreneurs: teams pitch business ideas backed by a thorough business plan, with a SWOT analysis and financial estimates.\n\nI mentored a bunch of extremely smart kids, and some of them went on to Stanford and Brown University.\n\nI enjoyed every bit of being a mentor, and I was well supported by our program leader, Sandeep Verma.",
       "location": "San Diego, CA",
@@ -83401,7 +83401,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1gTKm28zZFkmP09xbQ5wS5FnjBtHhBS24=s2000#/images/photo-06.jpg",
       "cover_focus": "50% 40%",
-      "page": "all-events-g/2020/2020-02-being-a-mentor-for-tye/index.html",
+      "page": "all-events/2020/2020-02-being-a-mentor-for-tye/index.html",
       "photo_count": 17,
       "video_count": 5,
       "media": [
@@ -83691,7 +83691,7 @@
     {
       "id": "2020-02-big-game-championship-run-at-mission-bay",
       "name": "2020 Big Game Championship Run at Mission Bay",
-      "folder": "all-events-g/2020/2020-02-big-game-championship-run-at-mission-bay/",
+      "folder": "all-events/2020/2020-02-big-game-championship-run-at-mission-bay/",
       "description": "Super Bowl Sunday morning at Mission Bay: Zack and I ran the Big Game Championship Run for Cubic. An easy run, and a medal at the end.",
       "story": "On Super Bowl Sunday, Zack and I took part in the Big Game Championship Run at Mission Bay, representing Cubic.\n\nIt was an easy run on a sunny morning, along the path by the water.\n\nAt the finish we got our medals and our photos in front of the champion wall.",
       "location": "Mission Bay, San Diego, CA",
@@ -83718,7 +83718,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1fjsRkP2e-8eRr0C4Z_CizWjYqVdNhpY1=s2000#/images/photo-02.jpg",
       "cover_focus": "50% 35%",
-      "page": "all-events-g/2020/2020-02-big-game-championship-run-at-mission-bay/index.html",
+      "page": "all-events/2020/2020-02-big-game-championship-run-at-mission-bay/index.html",
       "photo_count": 5,
       "video_count": 2,
       "media": [
@@ -83822,7 +83822,7 @@
     {
       "id": "2020-01-snowy-all-over",
       "name": "Snowy All Over",
-      "folder": "all-events-g/2020/2020-01-snowy-all-over/",
+      "folder": "all-events/2020/2020-01-snowy-all-over/",
       "description": "A year of Snowy in 2020: on guard at home, happy, punk-rock pink, hungry, exploring, sleepy and posing. All the moods of our little white dog.",
       "story": "2020 was a year at home, and Snowy was everywhere.\n\nHe guarded the house, stared down a tiger statue, went pink for a while, begged for treats, explored the trails and napped in every corner.\n\nHere is Snowy in all his moods.",
       "location": "San Diego, CA",
@@ -83849,7 +83849,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/16LyLY_nz6PsxQCzkM_VOOVGcWIO4wm8x=s2000#/images/photo-02.jpg",
       "cover_focus": "50% 40%",
-      "page": "all-events-g/2020/2020-01-snowy-all-over/index.html",
+      "page": "all-events/2020/2020-01-snowy-all-over/index.html",
       "photo_count": 24,
       "video_count": 6,
       "media": [
@@ -84240,7 +84240,7 @@
     {
       "id": "2020-01-visit-to-coronado-with-aunt-and-uncle",
       "name": "Visit to Coronado with Aunt and Uncle",
-      "folder": "all-events-g/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/",
+      "folder": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/",
       "description": "A family visit during Christmas time: a New Year's Day afternoon at the Coronado Ferry Landing with Aunt and Uncle, the San Diego skyline across the bay, and Snowy enjoying the outing.",
       "story": "A family visit during Christmas time.\n\nOn New Year's Day we took Aunt and Uncle to Coronado. We sat on the benches, walked on the grass by the Ferry Landing, and looked across the bay at the San Diego skyline.\n\nSnowy came too, and he enjoyed the family outing.\n\nWe stayed until the sun went low and turned the whole city gold.",
       "location": "Coronado Ferry Landing, Coronado, CA",
@@ -84270,7 +84270,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1t3LNH9O5yliUJ-LGvE9SDihW2ENSun-1=s2000#/images/photo-14.jpg",
       "cover_focus": "50% 45%",
-      "page": "all-events-g/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/index.html",
+      "page": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/index.html",
       "photo_count": 18,
       "video_count": 6,
       "media": [
@@ -84571,7 +84571,7 @@
     {
       "id": "2019-12-road-trip-to-southern-national-parks",
       "name": "Road Trip to Southern National Parks",
-      "folder": "all-events-g/2019/2019-12-road-trip-to-southern-national-parks/",
+      "folder": "all-events/2019/2019-12-road-trip-to-southern-national-parks/",
       "description": "A road trip with no fixed destination through six national parks: Saguaro and Chiricahua in Arizona; Big Bend and a snowy Guadalupe Peak in Texas; Carlsbad Caverns and White Sands in New Mexico. 2,898.8 miles, and home to Snowy.",
       "story": "Sohan, Vishnu and I set off on a road trip to the southern national parks, with no fixed destination.\n\nFirst came the prep work. Our helper was Sharu, who made sure the roof box and the bins were packed.\n\nWe started from San Diego, past El Centro and Gila Bend, and our first stop was Saguaro National Park.\n\nUnbelievable beauty in nature. Even a cactus makes a great picture.\n\nThe next day we walked the east side of Saguaro, then drove on past Willcox to our next stop, Chiricahua. It was Chiricahua National Monument then; it's a national park now. A wonderland of rocks: thousands of stone spires, and we stayed until the light turned blue.\n\nOn the way into Texas we stopped at Paint the Rock Mountain and left our own mark in blue. Then came a beautiful sunset over the Texas plain land.\n\nWe spent the night at an A-frame campsite. We woke up in the morning to the Texas cold and had a decent breakfast, and met a Willie Nelson fan (the biggest, I guess), whose bus has Willie's face painted on its side.\n\nThen we were off, heading to Big Bend National Park.\n\nOn Christmas Day we entered Big Bend. Sohan, Vishnu and I hiked the Window Trail, down the canyon to the narrow gap where the water pours off. Back in the parking lot, Vishnu met his buddy Victor: a completely unexpected encounter.\n\nThen we headed for camping in the southern part of Big Bend, near the Rio Grande, and after dinner we walked the Rio Grande Village Nature Trail in the dark.\n\nThe next morning we got up early to a beautiful sunrise sky, and went for an early morning soak at the hot springs, right next to the Rio Grande. In the afternoon a coyote walked up the road on our way to Balanced Rock, and in the evening we walked into Santa Elena Canyon.\n\nThe day after, there was another sunrise over the river. After breakfast we went for a morning hike, and had breakfast again in the middle of nowhere: the Indian delicacy uppama, with cashews.\n\nFrom Texas we moved on to New Mexico, and had dinner at the Lucky Bull Grill in Carlsbad.\n\nThe next morning we visited Carlsbad Caverns National Park, walked in through the natural entrance, and went deep underground to the Big Room.\n\nNext stop: Guadalupe Mountains National Park. We climbed the mountain at –25°F, with snow and ice, and slippery everywhere, all the way to the top of Guadalupe Peak.\n\nThen we went to White Sands National Park in New Mexico. It is a dune. Sand ... sand ... sand everywhere. We wrote our names in hearts in the sand, Snowy's too, and sledded down the dunes.\n\nThen we drove back to California, and stopped at a few places on the way: a field of hay bales, and the wind turbines near Ocotillo.\n\nWe reached home on New Year's Eve. Home, sweet home. 2,898.8 miles on the trip meter. Snowy was lonely without us.",
       "location": "San Diego, CA to Arizona, West Texas and New Mexico, and back",
@@ -84648,7 +84648,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/16bt7ik8nVDjrzWOAJBT60pud_e0ESaLJ=s2000#/images/photo-17.jpg",
       "cover_focus": "50% 50%",
-      "page": "all-events-g/2019/2019-12-road-trip-to-southern-national-parks/index.html",
+      "page": "all-events/2019/2019-12-road-trip-to-southern-national-parks/index.html",
       "photo_count": 255,
       "video_count": 39,
       "media": [
@@ -88186,7 +88186,7 @@
     {
       "id": "2017-10-diwali-at-rajeshs-home",
       "name": "Diwali at Rajesh's Home",
-      "folder": "all-events-g/2017/2017-10-diwali-at-rajeshs-home/",
+      "folder": "all-events/2017/2017-10-diwali-at-rajeshs-home/",
       "description": "Diwali night at Rajesh's home: a puja table for Lakshmi, the brightest silks of the year, and sparklers by the fireplace.",
       "story": "We spent Diwali night at Rajesh's home.\n\nThe puja table was ready for Lakshmi: a coconut on the kalash, fruit, and plates of sweets and savories.\n\nEveryone came in their most colorful clothes: peacock blue, turmeric yellow, red silk woven with gold. And after the photos, out came the sparklers.",
       "location": "San Diego, CA",
@@ -88215,7 +88215,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1uOxzTnJ90p4sQlgIHkZepoLmqxjRGWCF=s2000#/images/photo-11.jpg",
       "cover_focus": "50% 35%",
-      "page": "all-events-g/2017/2017-10-diwali-at-rajeshs-home/index.html",
+      "page": "all-events/2017/2017-10-diwali-at-rajeshs-home/index.html",
       "photo_count": 11,
       "video_count": 0,
       "media": [
@@ -88356,7 +88356,7 @@
     {
       "id": "2017-06-karthik-and-christine-wedding",
       "name": "Karthik and Christine Wedding",
-      "folder": "all-events-g/2017/2017-06-karthik-and-christine-wedding/",
+      "folder": "all-events/2017/2017-06-karthik-and-christine-wedding/",
       "description": "Three days in San Diego: a sangeet with a dance by the bride and groom, a ceremony under flowers by the bay, and a Hindu wedding with garlands and a sea of silk sarees.",
       "story": "Karthik and Christine got married in San Diego, over three days.\n\nOn June 16 came the sangeet in Mission Valley: great food, and a dance by the groom and the bride.\n\nOn June 17 there was a function on the lawn by the bay at Shelter Island: a walk across the grass, a ceremony under a floral arch, and family photos as the sun went down over the water.\n\nOn June 18 came the Hindu-style wedding: garlands in the morning, a sunny afternoon with friends dressed in their brightest silks, and an evening that went on late into the night.",
       "location": "Mission Valley and Shelter Island, San Diego, CA",
@@ -88397,7 +88397,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1UscZ4eN0lTNYOAMxjeGkm3-CfMr2WMMA=s2000#/images/photo-02.jpg",
       "cover_focus": "55% 35%",
-      "page": "all-events-g/2017/2017-06-karthik-and-christine-wedding/index.html",
+      "page": "all-events/2017/2017-06-karthik-and-christine-wedding/index.html",
       "photo_count": 27,
       "video_count": 4,
       "media": [
@@ -88791,7 +88791,7 @@
     {
       "id": "2013-12-lands-end",
       "name": "Land's End – A Journey to India's Southern Tip 🌅",
-      "folder": "all-events-g/2013/2013-12-lands-end/",
+      "folder": "all-events/2013/2013-12-lands-end/",
       "description": "Amar, Sateesh, Raju, Shankar, Murli and Subhash took the night train from Mysuru to Madurai, then went on to the Pamban bridge, the ruins of Dhanushkodi and Kanyakumari, where three seas meet: sunrise, Vivekananda Rock and New Year's Eve at the tip of India.",
       "story": "At the end of 2013 Amar, Sateesh, Raju, Shankar, Murli and I set off for the Land's End, the southern tip of India. We started from Mysuru and took the overnight train to Madurai.\n\nFrom there it was the Meenakshi temple, a drive east over the Pamban bridge to sunset at Dhanushkodi, and then the road south to Kanyakumari, where the Bay of Bengal, the Indian Ocean and the Arabian Sea meet.\n\nWe watched the sun set into the sea on 30 December and rise out of it on the 31st, took the ferry to Vivekananda Rock, had our fortunes told by a parrot, saw in 2014 at a New Year's Eve party, and rode the train home on New Year's Day.",
       "location": "Mysuru → Madurai → Rameswaram → Kanyakumari, Tamil Nadu",
@@ -88821,7 +88821,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1DGHUtdAdp-E0IkAy7w0YgiQJC8ptJwRV=s2000#/images/photo-177.jpg",
       "cover_focus": "72% 40%",
-      "page": "all-events-g/2013/2013-12-lands-end/index.html",
+      "page": "all-events/2013/2013-12-lands-end/index.html",
       "photo_count": 254,
       "video_count": 0,
       "media": [
@@ -92596,7 +92596,7 @@
     {
       "id": "1997-12-post-wedding-pune-and-new-year",
       "name": "Post Wedding, New Year Party and Pune Visit",
-      "folder": "all-events-g/1997/1997-12-post-wedding-pune-and-new-year/",
+      "folder": "all-events/1997/1997-12-post-wedding-pune-and-new-year/",
       "description": "Just married in December 1997: welcomes and blessings, Dinesh uncle's home in Pune, two days in Mahabaleshwar and Panchgani, a best-couple prize at a Bangalore New Year's Eve party, and a drive up to Tirumala.",
       "story": "We got married in December 1997, and after the wedding there was a round of dinners, gifts and blessings from family and friends.\n\nThen we left for Pune. We visited Dinesh uncle's place and met my childhood friend Rajesh and his wife, and we visited a few places around Pune, best of all the hill stations of Mahabaleshwar and Panchgani, with their red rocks, deep valleys and a night boat ride.\n\nFor New Year we came back to Bangalore. On New Year's Eve we went to a party with Amar, Rashmi and Raju. It was a fun party: Amar and Rashmi won prizes, and Anitha and I won the best couple prize.\n\nTwo days into 1998, friends drove us up the seven hills to Tirumala.",
       "location": "Pune and Bangalore, India",
@@ -92637,7 +92637,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1ow69kwvfNR7aqm-XbXv7cDMvEuME5dCp=s2000#/images/photo-01.jpg",
       "cover_focus": "50% 30%",
-      "page": "all-events-g/1997/1997-12-post-wedding-pune-and-new-year/index.html",
+      "page": "all-events/1997/1997-12-post-wedding-pune-and-new-year/index.html",
       "photo_count": 47,
       "video_count": 0,
       "media": [
@@ -93512,7 +93512,7 @@
     {
       "id": "1997-12-my-wedding-day",
       "name": "My Wedding Day",
-      "folder": "all-events-g/1997/1997-12-my-wedding-day/",
+      "folder": "all-events/1997/1997-12-my-wedding-day/",
       "description": "3 and 4 December 1997, Mysore: Anitha and Subhash's wedding, with the reception on the 3rd and the wedding on the 4th, full of colour, rituals, friends and relatives.",
       "story": "I was married to Anitha on 4 December 1997 in Mysore. The reception was on the 3rd and the wedding on the 4th.\n\nLike any typical Indian wedding it was full of colours, rituals, friends and relatives. Many of my friends came for the wedding along with their families.\n\nBy the end of the day all I wanted was to rest and crash in a bed.",
       "location": "Mysore, Karnataka, India",
@@ -93548,7 +93548,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1XRBxDriqI7yHXZJD6Ju1Yv05ki687xbw=s2000#/images/photo-043.jpg",
       "cover_focus": "50% 35%",
-      "page": "all-events-g/1997/1997-12-my-wedding-day/index.html",
+      "page": "all-events/1997/1997-12-my-wedding-day/index.html",
       "photo_count": 273,
       "video_count": 0,
       "media": [
@@ -96987,7 +96987,7 @@
     {
       "id": "1997-04-visit-to-santa-barbara",
       "name": "Visit to Santa Barbara",
-      "folder": "all-events-g/1997/1997-04-visit-to-santa-barbara/",
+      "folder": "all-events/1997/1997-04-visit-to-santa-barbara/",
       "description": "April 1997: a couple of days in Santa Barbara visiting Gucci (Udgosh Bhabore), with sunny State Street by day and O'Malley's Irish pub by night, where the highlight was Michael Jordan serving drinks behind the counter.",
       "story": "Gucci (Udgosh Bhabore) used to live in Santa Barbara, so in April 1997 I went down to see him and spent a couple of days in the city.\n\nWe walked State Street under the palms, past white stucco arcades and an antique sale, poked around the shops and lazed on a patio.\n\nThe highlight came at night, in an Irish pub downtown: Michael Jordan, behind the counter, serving drinks.",
       "location": "Santa Barbara, California, USA",
@@ -97018,7 +97018,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/13FXLgURJ72hsaNhCRtCVM5dFAuLyUuRW=s2000#/images/photo-02.jpg",
       "cover_focus": "50% 30%",
-      "page": "all-events-g/1997/1997-04-visit-to-santa-barbara/index.html",
+      "page": "all-events/1997/1997-04-visit-to-santa-barbara/index.html",
       "photo_count": 12,
       "video_count": 0,
       "media": [
@@ -97328,7 +97328,7 @@
     {
       "id": "1997-01-new-year-in-san-diego",
       "name": "New Year in San Diego 1997",
-      "folder": "all-events-g/1997/1997-01-new-year-in-san-diego/",
+      "folder": "all-events/1997/1997-01-new-year-in-san-diego/",
       "description": "New Year 1997 down the California coast: Amtrak from Salinas to San Diego, Rosarito Beach in Baja with Diwakar, Soumya and little Daksha, a day with rhinos and lorikeets at the Wild Animal Park, and holiday lights after dark.",
       "story": "Over the New Year holidays of 1997 I took the Amtrak from Salinas to San Diego, the Coast Starlight to Los Angeles and the San Diegan along the ocean.\n\nWith Diwakar, Soumya and their daughter Daksha I crossed into Mexico and visited Rosarito Beach, with its grand old hotel and a wide winter beach.\n\nWe went to the zoo too. The photos are from the Wild Animal Park, the San Diego Zoo's open-range park, with rhinos, oryx and lorikeets, and holiday lights after dark.\n\nI never knew then that San Diego would become my home after 2001.",
       "location": "San Diego, California, USA",
@@ -97364,7 +97364,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1d2zTw-Wk8ilU9Iinl65oPf5wNfunQ52q=s2000#/images/photo-19.jpg",
       "cover_focus": "45% 30%",
-      "page": "all-events-g/1997/1997-01-new-year-in-san-diego/index.html",
+      "page": "all-events/1997/1997-01-new-year-in-san-diego/index.html",
       "photo_count": 27,
       "video_count": 0,
       "media": [
@@ -97919,7 +97919,7 @@
     {
       "id": "1997-01-reno-with-salinas-friends",
       "name": "Reno with Salinas Friends",
-      "folder": "all-events-g/1997/1997-01-reno-with-salinas-friends/",
+      "folder": "all-events/1997/1997-01-reno-with-salinas-friends/",
       "description": "January 1997 with the Salinas gang: a drive over the Sierra to Reno with Jaanaki, Ramnath's parents and Tommy, with neon, fur hats, golf into a lake and a mountain lake on the way, plus Salinas days, Pacific bluffs and a short flying trip.",
       "story": "In January 1997 I was living in Salinas, in an apartment with a computer corner, a TV and a steady stream of friends.\n\nWe spent weekends on the bluffs above Monterey Bay and at a park pond full of geese, and I took a short trip by plane.\n\nThen we went to Reno: Jaanaki, Ramnath's parents, Tommy and the rest of us, over the Sierra past a mountain lake to the Biggest Little City in the World. There was neon, a midway, fur hats and leis, golf balls hit into a lake and hot rods and bronze horses in the casino lobbies.",
       "location": "Reno, Nevada, USA",
@@ -97952,7 +97952,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1hBYElVbhpMqh16d5lhPfbr9oaDd3UOEo=s2000#/images/photo-27.jpg",
       "cover_focus": "50% 35%",
-      "page": "all-events-g/1997/1997-01-reno-with-salinas-friends/index.html",
+      "page": "all-events/1997/1997-01-reno-with-salinas-friends/index.html",
       "photo_count": 44,
       "video_count": 0,
       "media": [
@@ -98697,7 +98697,7 @@
     {
       "id": "1996-01-amar-engagement",
       "name": "Amar's Engagement",
-      "folder": "all-events-g/1996/1996-01-amar-engagement/",
+      "folder": "all-events/1996/1996-01-amar-engagement/",
       "description": "Amar's Nischaya Tamboola at Nandalike in January 1996: a car full of friends from Mangalore, jasmine and rings, a walk round the village, a day on the beach and cricket at Thannirbhavi on the way back.",
       "story": "On 26 January 1996 we set off from Mangalore to Nandalike for Amar's engagement, with Amar's friends from Widia and our own friends. Premi and Sheela joined us.\n\nThe engagement was in front of a navy-blue backdrop hung with strings of jasmine and red hibiscus. Amar put the ring on his bride-to-be's finger, and we all lined up with our gifts.\n\nAccording to Amar's dad, I made those girls stand in a line for a picture.\n\nAfterwards we wandered around Nandalike, spent time on the beach, and on our way back we played cricket near Thannirbhavi beach with Ranga and friends, staying on to watch the sunset.",
       "location": "Nandalike, Karkala taluk, Udupi district, Karnataka, India",
@@ -98732,7 +98732,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1tSUtGCJUnXA72DKw1glTrEbMOQXLchRX=s2000#/images/photo-06.jpg",
       "cover_focus": "50% 30%",
-      "page": "all-events-g/1996/1996-01-amar-engagement/index.html",
+      "page": "all-events/1996/1996-01-amar-engagement/index.html",
       "photo_count": 27,
       "video_count": 0,
       "media": [
@@ -99403,7 +99403,7 @@
     {
       "id": "1991-01-life-at-alpha-systems",
       "name": "Life at Alpha Systems",
-      "folder": "all-events-g/1991/1991-01-life-at-alpha-systems/",
+      "folder": "all-events/1991/1991-01-life-at-alpha-systems/",
       "description": "One of my early companies, 1991 to 1993: mentors, a great bunch of co-workers, the Mysore Paper Mills and banking projects, and an assignment in Indore. Lots of hard work and lots of fun.",
       "story": "Alpha Systems was one of the earlier companies I worked for, from 1991 to 1993.\n\nI worked with my mentor Krishnamurthy sir, and with Viswanath sir and Krishnan sir. All three were the founders.\n\nMy co-workers were Jaya, Gundu Lata, Lata Mohan, Senthil, Srikanth, Suma and Vadi. My favourite co-worker was Kalyani. She was new to the company and easy to get along with.\n\nRadhika Madam was my boss on the Mysore Paper Mills project. Later I moved to the banking sector, where I mainly worked with Krishnamurthy sir.\n\nOn a project assignment I went to Indore, where I met Raghunandan Gosavi, Atul Patil and Nisha Khare. Nisha and Atul got married later that year.\n\nOverall, life at Alpha Systems was lots of hard work and lots of fun.",
       "location": "India",
@@ -99444,7 +99444,7 @@
       ],
       "cover": "https://lh3.googleusercontent.com/d/1ibHz9MG9IBIvz5t1ZlawpIRS97kKSeA0=s2000#/images/photo-04.jpg",
       "cover_focus": "50% 45%",
-      "page": "all-events-g/1991/1991-01-life-at-alpha-systems/index.html",
+      "page": "all-events/1991/1991-01-life-at-alpha-systems/index.html",
       "photo_count": 9,
       "video_count": 0,
       "media": [

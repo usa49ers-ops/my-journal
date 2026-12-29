@@ -14,7 +14,7 @@
     let id = new URLSearchParams(location.search).get("e");
     if (!id) {
       const parts = decodeURIComponent(location.pathname).split("/");
-      const i = parts.lastIndexOf("all-events");
+      const i = Math.max(parts.lastIndexOf("all-events"), parts.lastIndexOf("all-events-g"));  // all-events-g: the Google Drive copy
       const folder = i >= 0 ? parts[i + 2] : "";
       const e = folder && window.JOURNAL && (window.JOURNAL.events || []).find(x => (x.folder || "").replace(/\/$/, "").endsWith("/" + folder));
       id = e ? e.id : folder;
