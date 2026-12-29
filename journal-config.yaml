@@ -1,0 +1,14 @@
+# Subhash's Journal settings. build_journal.py reads this file:
+# run `python3 build_journal.py` after changing it, then reload the page.
+
+# Where the main page (index.html: event cover photos, photo strips and the jigsaw puzzle)
+# loads its pictures and video posters from:
+#   local    the files in all-events/ (the default)
+#   gdrive   their Google Drive copies, looked up in gdrive_map below. A picture that is not
+#            on Drive yet still loads from all-events/.
+# Event pages always use their local files; the Drive copy of every page lives in all-events-g/.
+main_page_media: gdrive
+
+# The list of files on Google Drive (path -> Drive file id), used when main_page_media is gdrive.
+# all-events-g/build_g.py writes it from the shared Drive folder; run that script again to refresh it.
+gdrive_map: all-events-g/drive-map.json

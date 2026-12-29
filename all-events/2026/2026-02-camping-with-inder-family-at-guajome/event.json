@@ -60,7 +60,7 @@
       "h": 3000
     },
     {
-      "file": "videos/video-01.mp4",
+      "file": "https://drive.google.com/file/d/1QQOCZbImcFDFTfSsLvSNVeOHwEwMqYKg/preview#/videos/video-01.mp4",
       "type": "video",
       "title": "The kitchen crew",
       "description": "Two cheerful cooks at the picnic table, working by headlamp.",
@@ -71,7 +71,7 @@
       "h": 1920
     },
     {
-      "file": "videos/video-02.mp4",
+      "file": "https://drive.google.com/file/d/1rM2f2T-Go9k8hcqwnC2RaU8s7d_0jl46/preview#/videos/video-02.mp4",
       "type": "video",
       "title": "What is in the pan",
       "description": "Red and yellow peppers and zucchini, stirred over the camp stove.",

@@ -60,7 +60,7 @@
   ],
   "media": [
     {
-      "file": "videos/video-01.mp4",
+      "file": "https://drive.google.com/file/d/1hgU5HCH5C-q-njpZ4OJDJPV5aWSq3gBJ/preview#/videos/video-01.mp4",
       "type": "video",
       "title": "Waiting for the ceremony (part 1 of 2)",
       "description": "The crowd settling in on the field in front of the UC San Diego stages.",
@@ -71,7 +71,7 @@
       "h": 1080
     },
     {
-      "file": "videos/video-02.mp4",
+      "file": "https://drive.google.com/file/d/19CCTNXrPUwxreYYTdrUm0j1jt_iU1rXa/preview#/videos/video-02.mp4",
       "type": "video",
       "title": "Waiting for the ceremony (part 2 of 2)",
       "description": "The crowd settling in on the field in front of the UC San Diego stages.",

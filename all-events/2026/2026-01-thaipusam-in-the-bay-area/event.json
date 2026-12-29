@@ -71,7 +71,7 @@
       "h": 1125
     },
     {
-      "file": "videos/video-01.mp4",
+      "file": "https://drive.google.com/file/d/1VEBfwuI8Ar77fiM2hOx6bzTyqs6Xv85K/preview#/videos/video-01.mp4",
       "type": "video",
       "title": "A walk past the temple",
       "description": "A slow look along the carved walls, the tower and the golden dome.",
@@ -105,7 +105,7 @@
       "h": 900
     },
     {
-      "file": "videos/video-02.mp4",
+      "file": "https://drive.google.com/file/d/1LHkKMUj3Z-7UV8i4991D7oxiHMQuYIpQ/preview#/videos/video-02.mp4",
       "type": "video",
       "title": "Here come the walkers",
       "description": "Group after group coming down the shaded path.",

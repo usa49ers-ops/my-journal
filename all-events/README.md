@@ -10,6 +10,10 @@ Every `images/` and `videos/` folder here is empty on purpose.
     python3 all-events-g/build_g.py              # copy, relist Drive, relink, build journal-g.js
     python3 all-events-g/build_g.py --no-crawl   # reuse drive-map.json
 
-Pages here load `journal-g.js` and `drive-video.js` (Drive videos play in Drive's own player).
+Open **`all-events-g/index.html`**: the master page (cards, timeline, jigsaw) for this copy, with its own
+`slideshow.html`. Both are generated from the journal's `index.html` / `slideshow.html` and read `journal-g.js`
+through `journal-common-g.js` (local paths get `../`).
+Event pages here load `journal-g.js` and `drive-video.js` (Drive videos play in Drive's own player;
+the house button and "back" links lead to `all-events-g/index.html`).
 Media not yet on Drive are served from `../all-events`; the script lists them.
 Do not edit files here by hand: the next run overwrites them.

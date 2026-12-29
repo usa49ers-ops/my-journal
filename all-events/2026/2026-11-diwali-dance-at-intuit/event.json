@@ -22,7 +22,7 @@
     "practice",
     "workout"
   ],
-  "cover": "images/photo-06.jpg",
+  "cover": "https://lh3.googleusercontent.com/d/1HjW_fvJP7TqKqTtY9vkJLIVjQxm28_qH=s2000#/images/photo-06.jpg",
   "cover_focus": "50% 58%",
   "hero": "https://lh3.googleusercontent.com/d/1ujr64XEjBHlOwDoPL_ildr_nzHCGG-yO=s2000#/images/photo-05.jpg",
   "page": "index.html",
@@ -99,7 +99,7 @@
       "h": 1350
     },
     {
-      "file": "images/photo-06.jpg",
+      "file": "https://lh3.googleusercontent.com/d/1HjW_fvJP7TqKqTtY9vkJLIVjQxm28_qH=s2000#/images/photo-06.jpg",
       "type": "photo",
       "title": "The whole group",
       "description": "All ten dancers with their dandiya sticks, in front of the Diwali backdrop.",

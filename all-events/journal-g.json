@@ -1,5 +1,6 @@
 {
-  "generated": "2026-12-28T22:01:39",
+  "generated": "2026-12-29T00:31:12",
+  "media_source": "local",
   "profile": {
     "name": "Subhash",
     "title": "Subhash's Journal",
@@ -7,8 +8,8 @@
     "photo": "profile/subhash.jpg",
     "collage": [
       {
-        "file": "https://lh3.googleusercontent.com/d/1P2s2pTBJJQjcGlviJUA6QLMyeIBkRmcK=s2000#/images/photo-03.jpg",
-        "title": "Above the clouds of LA",
+        "file": "https://lh3.googleusercontent.com/d/126A8pJaQHsuX26ictjKTWDw4POH3phP7=s2000#/images/photo-01.jpg",
+        "title": "Ready at the trailhead",
         "subtitle": "Hike to Mt. Wilson · Sep 2026",
         "w": 1600,
         "h": 900,
@@ -19,32 +20,20 @@
         "event": "2026-09-hike-to-mt-wilson"
       },
       {
-        "file": "https://lh3.googleusercontent.com/d/1LSogeKBHUYTLzl76A0OgpeyjqEb_dcU3=s2000#/images/photo-01.jpg",
-        "title": "Snowy",
-        "subtitle": "Final Goodbye to Our Snowy · Feb 2026",
-        "w": 1178,
-        "h": 1600,
+        "file": "https://lh3.googleusercontent.com/d/1rcAm5xM5IepWlLU1hHU4ypm6xq-V3moN=s2000#/images/photo-102.jpg",
+        "title": "Dinner and a match",
+        "subtitle": "Mexico City · Apr 2026",
+        "w": 1600,
+        "h": 900,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2026-02-final-goodbye-to-our-snowy"
+        "event": "2026-04-mexico-city"
       },
       {
-        "file": "https://lh3.googleusercontent.com/d/16BaZU-x7Sz_HcX78WYX_C0-Iof2es4bm=s2000#/images/photo-11.jpg",
-        "title": "Dancing on the bar",
-        "subtitle": "Visit to Santa Barbara · Apr 1997",
-        "w": 2000,
-        "h": 1367,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "1997-04-visit-to-santa-barbara"
-      },
-      {
-        "file": "https://lh3.googleusercontent.com/d/1yUp6OJH_RV2IdalsyXyOKzDHSJ34-1eV=s2000#/images/photo-13.jpg",
-        "title": "Crossing the valley",
+        "file": "https://lh3.googleusercontent.com/d/1VBj7TGO1e2rZ--rbhzFTp3hcLrPQDQ_E=s2000#/images/photo-25.jpg",
+        "title": "The view down the canyon",
         "subtitle": "Yosemite National Park · Nov 2026",
         "w": 1600,
         "h": 900,
@@ -55,52 +44,64 @@
         "event": "2026-11-yosemite-national-park"
       },
       {
-        "file": "https://lh3.googleusercontent.com/d/1Jh9igfY2NL73hqBFNfEx5SjQGmHlNAjd=s2000#/images/photo-01.jpg",
-        "title": "The challenge arrives",
-        "subtitle": "The Ultimate Jigsaw Showdown · May 2020",
+        "file": "https://lh3.googleusercontent.com/d/1bHy018HsWkOP9zmGCisYPFX-gCK8FjvL=s2000#/images/photo-13.jpg",
+        "title": "Lights at Highway Circle",
+        "subtitle": "Mysore Dasara and Torch Light Parade · Oct 2024",
+        "w": 1125,
+        "h": 2000,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2024-10-mysore-dasara-and-torch-light-parade"
+      },
+      {
+        "file": "https://lh3.googleusercontent.com/d/1-ap9bldErjL2tsSwUbCHCmk_e1PBEVtL=s2000#/images/photo-10.jpg",
+        "title": "Firelight glasses",
+        "subtitle": "Subhash's 58th Birthday · Nov 2026",
+        "w": 0,
+        "h": 0,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-11-subhash-58th-birthday"
+      },
+      {
+        "file": "https://lh3.googleusercontent.com/d/1aO7-y8sGJkML_QqsS247ebI-JRKjU2oA=s2000#/images/photo-10.jpg",
+        "title": "Taking a break",
+        "subtitle": "Mocha's Entry into Our Life · May 2026",
+        "w": 900,
+        "h": 1600,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-05-mochas-entry-into-our-life"
+      },
+      {
+        "file": "https://lh3.googleusercontent.com/d/1hZ7mue-uYQ8Yq9SL-LZNrNvVOM8Upes8=s2000#/images/photo-0825.jpg",
+        "title": "Thukla sign",
+        "subtitle": "Everest Base Camp Trek – A Journey to the Foot of the World's Highest Mountain 🏔️ · Oct 2024",
         "w": 2000,
         "h": 1125,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2020-05-the-ultimate-jigsaw-showdown"
+        "event": "2024-10-everest-base-camp-trek"
       },
       {
-        "file": "https://lh3.googleusercontent.com/d/10MY2f4nncQTV7izN1rjCA2BNHvBKJ6qM=s2000#/images/photo-25.jpg",
-        "title": "Last light",
-        "subtitle": "Karthik and Christine Wedding · Jun 2017",
+        "file": "https://lh3.googleusercontent.com/d/1ibHz9MG9IBIvz5t1ZlawpIRS97kKSeA0=s2000#/images/photo-04.jpg",
+        "title": "Ice cream party",
+        "subtitle": "Life at Alpha Systems · Jan 1991",
         "w": 2000,
-        "h": 1500,
+        "h": 1416,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2017-06-karthik-and-christine-wedding"
-      },
-      {
-        "file": "https://lh3.googleusercontent.com/d/1ujr64XEjBHlOwDoPL_ildr_nzHCGG-yO=s2000#/images/photo-05.jpg",
-        "title": "Sticks high",
-        "subtitle": "Diwali Dance at Intuit · Nov 2026",
-        "w": 2400,
-        "h": 1350,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-11-diwali-dance-at-intuit"
-      },
-      {
-        "file": "https://lh3.googleusercontent.com/d/1LC9YGqEOGVgr3Cc35uypQZvLS5OInRps=s2000#/images/photo-15.jpg",
-        "title": "By the bay with the ferry",
-        "subtitle": "Visit to Coronado with Aunt and Uncle · Jan 2020",
-        "w": 2000,
-        "h": 1500,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2020-01-visit-to-coronado-with-aunt-and-uncle"
+        "event": "1991-01-life-at-alpha-systems"
       }
     ]
   },
@@ -1045,7 +1046,7 @@
           "description": "Two big grins, one of them Venkat's, peeking over the glass of the fire-pit table."
         },
         {
-          "file": "all-events/2026/2026-11-subhash-58th-birthday/videos/video-02.mp4",
+          "file": "https://drive.google.com/file/d/113YbuBWIqd3PZ1ufc2uUkCg-HzX47uVL/preview#/videos/video-02.mp4",
           "type": "video",
           "title": "Flames and funny faces",
           "description": "Flames dance across blue fire glass while the camera catches Venkat and everyone having a great time.",
@@ -1147,7 +1148,7 @@
         "practice",
         "workout"
       ],
-      "cover": "all-events/2026/2026-11-diwali-dance-at-intuit/images/photo-06.jpg",
+      "cover": "https://lh3.googleusercontent.com/d/1HjW_fvJP7TqKqTtY9vkJLIVjQxm28_qH=s2000#/images/photo-06.jpg",
       "cover_focus": "50% 58%",
       "page": "all-events-g/2026/2026-11-diwali-dance-at-intuit/index.html",
       "photo_count": 6,
@@ -1204,7 +1205,7 @@
           "h": 1350
         },
         {
-          "file": "all-events/2026/2026-11-diwali-dance-at-intuit/images/photo-06.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1HjW_fvJP7TqKqTtY9vkJLIVjQxm28_qH=s2000#/images/photo-06.jpg",
           "type": "photo",
           "title": "The whole group",
           "description": "All ten dancers with their dandiya sticks, in front of the Diwali backdrop.",
@@ -1447,7 +1448,7 @@
           "h": 1600
         },
         {
-          "file": "all-events/2026/2026-11-yosemite-national-park/videos/video-06.mp4",
+          "file": "https://drive.google.com/file/d/1ktPxDkqbJ3LzOzCj-Fi8XkFrIkjJAdfA/preview#/videos/video-06.mp4",
           "type": "video",
           "title": "Vernal Fall, moving",
           "description": "A few seconds of the water coming down.",
@@ -1468,7 +1469,7 @@
           "h": 1600
         },
         {
-          "file": "all-events/2026/2026-11-yosemite-national-park/videos/video-01.mp4",
+          "file": "https://drive.google.com/file/d/1LyFpL5Eti8aKnNrvuny8HOC1xM2fg55n/preview#/videos/video-01.mp4",
           "type": "video",
           "title": "Climbing the granite steps",
           "description": "One step at a time up the Mist Trail, with yellow leaves on the stairs.",
@@ -1479,7 +1480,7 @@
           "h": 1920
         },
         {
-          "file": "all-events/2026/2026-11-yosemite-national-park/videos/video-02.mp4",
+          "file": "https://drive.google.com/file/d/1RsRkashu2Q6c526VzKbXz8-sFmvDxruu/preview#/videos/video-02.mp4",
           "type": "video",
           "title": "Squirrel lunch (part 1 of 4)",
           "description": "A ground squirrel on the boulders by the trail, busy with its own lunch.",
@@ -1490,7 +1491,7 @@
           "h": 1920
         },
         {
-          "file": "all-events/2026/2026-11-yosemite-national-park/videos/video-03.mp4",
+          "file": "https://drive.google.com/file/d/1XTULJvmBe6KpkU3Q8sNpMB2PvYTK_oca/preview#/videos/video-03.mp4",
           "type": "video",
           "title": "Squirrel lunch (part 2 of 4)",
           "description": "Foraging among the fallen oak leaves.",
@@ -1501,7 +1502,7 @@
           "h": 1920
         },
         {
-          "file": "all-events/2026/2026-11-yosemite-national-park/videos/video-04.mp4",
+          "file": "https://drive.google.com/file/d/1fOvUh8chgtYg3UCQWC2lGX25E4tJoM0O/preview#/videos/video-04.mp4",
           "type": "video",
           "title": "Squirrel lunch (part 3 of 4)",
           "description": "Back up on the rock to keep watch.",
@@ -1512,7 +1513,7 @@
           "h": 1920
         },
         {
-          "file": "all-events/2026/2026-11-yosemite-national-park/videos/video-05.mp4",
+          "file": "https://drive.google.com/file/d/1NgNtl9kIgywfUFxuEcHUHlMWpozy_ZWp/preview#/videos/video-05.mp4",
           "type": "video",
           "title": "Squirrel lunch (part 4 of 4)",
           "description": "And off it goes.",
@@ -1787,7 +1788,7 @@
           "h": 900
         },
         {
-          "file": "all-events/2026/2026-10-lcpo-offsite/videos/video-02.mp4",
+          "file": "https://drive.google.com/file/d/1_mWXE4RRf_R44Em6BR5uIzRA-vfkGNUf/preview#/videos/video-02.mp4",
           "type": "video",
           "title": "Sunset on the beach",
           "description": "A slow look around the beach party as the sky turns orange.",
@@ -1818,7 +1819,7 @@
           "h": 900
         },
         {
-          "file": "all-events/2026/2026-10-lcpo-offsite/videos/video-03.mp4",
+          "file": "https://drive.google.com/file/d/1ZYyqLMt9fot6yZYcLnNGoGCCnQhaOkCu/preview#/videos/video-03.mp4",
           "type": "video",
           "title": "Hello from the team",
           "description": "Colleagues waving hello as the party gets going at dusk.",
@@ -1869,7 +1870,7 @@
           "h": 1600
         },
         {
-          "file": "all-events/2026/2026-10-lcpo-offsite/videos/video-04.mp4",
+          "file": "https://drive.google.com/file/d/1GDeHoEXDVGRmGpC9Fw_QWTaajyghlY5_/preview#/videos/video-04.mp4",
           "type": "video",
           "title": "Live band",
           "description": "The band playing on the beach after dark.",
@@ -1890,7 +1891,7 @@
           "h": 900
         },
         {
-          "file": "all-events/2026/2026-10-lcpo-offsite/videos/video-01.mp4",
+          "file": "https://drive.google.com/file/d/10oBbJSBGgo0zjBeUMYFsIqEsDYr2D9OD/preview#/videos/video-01.mp4",
           "type": "video",
           "title": "Across the bay",
           "description": "Calm blue water and the San Diego skyline from Coronado.",
@@ -2011,7 +2012,7 @@
           "h": 900
         },
         {
-          "file": "all-events/2026/2026-09-hike-to-mt-wilson/videos/video-01.mp4",
+          "file": "https://drive.google.com/file/d/12lroH6-8FJt9LihUMXReiHYsMT7BzG4s/preview#/videos/video-01.mp4",
           "type": "video",
           "title": "Live: ready at the trailhead",
           "description": "A few seconds of the same moment, in motion.",
@@ -2022,7 +2023,7 @@
           "h": 720
         },
         {
-          "file": "all-events/2026/2026-09-hike-to-mt-wilson/videos/video-02.mp4",
+          "file": "https://drive.google.com/file/d/1PtYDTQPpPrkuoauav9LqcLmw3wni8Ckz/preview#/videos/video-02.mp4",
           "type": "video",
           "title": "Live: made it to the top",
           "description": "A few seconds of the same moment, in motion.",
@@ -2033,7 +2034,7 @@
           "h": 720
         },
         {
-          "file": "all-events/2026/2026-09-hike-to-mt-wilson/videos/video-03.mp4",
+          "file": "https://drive.google.com/file/d/1xlGICmoT-aFxQIOVFvm-IU55v8S7jjbn/preview#/videos/video-03.mp4",
           "type": "video",
           "title": "Live: above the clouds of LA",
           "description": "A few seconds of the same moment, in motion.",
@@ -2044,7 +2045,7 @@
           "h": 720
         },
         {
-          "file": "all-events/2026/2026-09-hike-to-mt-wilson/videos/video-04.mp4",
+          "file": "https://drive.google.com/file/d/1Y1tjKX0XhtL7x-5-UZiBWLiFtNQRkbkP/preview#/videos/video-04.mp4",
           "type": "video",
           "title": "Live: the view that made the climb worth it",
           "description": "A few seconds of the same moment, in motion.",
@@ -2055,7 +2056,7 @@
           "h": 720
         },
         {
-          "file": "all-events/2026/2026-09-hike-to-mt-wilson/videos/video-05.mp4",
+          "file": "https://drive.google.com/file/d/1P-qy7Tcv5fv1kLwR0CuumOhJ8IlooSdT/preview#/videos/video-05.mp4",
           "type": "video",
           "title": "Live: back at the bottom",
           "description": "A few seconds of the same moment, in motion.",
@@ -2424,7 +2425,7 @@
           "h": 1600
         },
         {
-          "file": "all-events/2026/2026-08-maya-rao-wedding/videos/video-01.mp4",
+          "file": "https://drive.google.com/file/d/128O91979C6bdCc2jIHHiiJsfRXyrhqRn/preview#/videos/video-01.mp4",
           "type": "video",
           "title": "Dance floor, full swing",
           "description": "The party moves to the checkered floor and everyone joins in under the string lights.",
@@ -2590,7 +2591,7 @@
       "video_count": 2,
       "media": [
         {
-          "file": "all-events/2026/2026-06-vishnu-graduation/videos/video-01.mp4",
+          "file": "https://drive.google.com/file/d/1hgU5HCH5C-q-njpZ4OJDJPV5aWSq3gBJ/preview#/videos/video-01.mp4",
           "type": "video",
           "title": "Waiting for the ceremony (part 1 of 2)",
           "description": "The crowd settling in on the field in front of the UC San Diego stages.",
@@ -2601,7 +2602,7 @@
           "h": 1080
         },
         {
-          "file": "all-events/2026/2026-06-vishnu-graduation/videos/video-02.mp4",
+          "file": "https://drive.google.com/file/d/19CCTNXrPUwxreYYTdrUm0j1jt_iU1rXa/preview#/videos/video-02.mp4",
           "type": "video",
           "title": "Waiting for the ceremony (part 2 of 2)",
           "description": "The crowd settling in on the field in front of the UC San Diego stages.",
@@ -3031,7 +3032,7 @@
           "location": "Pleasanton, CA"
         },
         {
-          "file": "all-events/2026/2026-05-mochas-entry-into-our-life/videos/video-01.mp4",
+          "file": "https://drive.google.com/file/d/12GucpnB449n57MjDW0hVh6FRH7nQJvxJ/preview#/videos/video-01.mp4",
           "type": "video",
           "title": "Playtime on the lawn (part 1 of 2)",
           "description": "Rolling around on the grass with Mocha.",
@@ -3043,7 +3044,7 @@
           "location": "Pleasanton, CA"
         },
         {
-          "file": "all-events/2026/2026-05-mochas-entry-into-our-life/videos/video-02.mp4",
+          "file": "https://drive.google.com/file/d/15I3UqQc5bNgQa9KgwyzvQ1McjCfFN4mb/preview#/videos/video-02.mp4",
           "type": "video",
           "title": "Playtime on the lawn (part 2 of 2)",
           "description": "Rolling around on the grass with Mocha.",
@@ -3066,7 +3067,7 @@
           "location": "Pleasanton, CA"
         },
         {
-          "file": "all-events/2026/2026-05-mochas-entry-into-our-life/videos/video-03.mp4",
+          "file": "https://drive.google.com/file/d/1TjmG-RxhiEdaBYq9wzH1t0MySZU0mlq_/preview#/videos/video-03.mp4",
           "type": "video",
           "title": "Zoomies (part 1 of 2)",
           "description": "Mocha bounding across the grass on her leash.",
@@ -3078,7 +3079,7 @@
           "location": "On the road to San Diego"
         },
         {
-          "file": "all-events/2026/2026-05-mochas-entry-into-our-life/videos/video-04.mp4",
+          "file": "https://drive.google.com/file/d/1anYOQcWY1M3i9hBRa29jQky82UMwmEzr/preview#/videos/video-04.mp4",
           "type": "video",
           "title": "Zoomies (part 2 of 2)",
           "description": "Mocha bounding across the grass on her leash.",
@@ -3101,7 +3102,7 @@
           "location": "On the road to San Diego"
         },
         {
-          "file": "all-events/2026/2026-05-mochas-entry-into-our-life/videos/video-05.mp4",
+          "file": "https://drive.google.com/file/d/1j6RnMMLvIGrQNHDFyKK6_x3XK_opuQ0L/preview#/videos/video-05.mp4",
           "type": "video",
           "title": "Anitha and a fluffy new friend",
           "description": "Anitha walking the white fluffy pup on the grass.",
@@ -3209,7 +3210,7 @@
           "h": 1600
         },
         {
-          "file": "all-events/2026/2026-05-nehas-high-school-graduation/videos/video-01.mp4",
+          "file": "https://drive.google.com/file/d/1KNaUTFJHOjJ_Z6caB06GhCBfn90d-eYN/preview#/videos/video-01.mp4",
           "type": "video",
           "title": "Family photo with the GRAD balloons",
           "description": "Neha with her family, Jani and Venkat among them, at home before the ceremony, holding GRAD balloons.",
@@ -3481,7 +3482,7 @@
           "h": 1600
         },
         {
-          "file": "all-events/2026/2026-04-mexico-city/videos/video-01.mp4",
+          "file": "https://drive.google.com/file/d/1KJfaaTMC6SOSDVliDcOxxXbyIWxHMAKr/preview#/videos/video-01.mp4",
           "type": "video",
           "title": "Up with the sun",
           "description": "The ground lets go just as the sun clears the hills.",
@@ -3493,7 +3494,7 @@
           "h": 1920
         },
         {
-          "file": "all-events/2026/2026-04-mexico-city/videos/video-02.mp4",
+          "file": "https://drive.google.com/file/d/1EeeeVqi1wyIepXDsnO9UyVeMsIMEdFJl/preview#/videos/video-02.mp4",
           "type": "video",
           "title": "Over the rooftops",
           "description": "Drifting over the town, with the Sun pyramid on the horizon.",
@@ -3604,7 +3605,7 @@
           "h": 1600
         },
         {
-          "file": "all-events/2026/2026-04-mexico-city/videos/video-03.mp4",
+          "file": "https://drive.google.com/file/d/1U97xD9-2XThOYv8dq-JtyEj21GLnjF5h/preview#/videos/video-03.mp4",
           "type": "video",
           "title": "The best view of the trip",
           "description": "The pyramids below, and balloons at every height.",
@@ -4089,7 +4090,7 @@
           "h": 900
         },
         {
-          "file": "all-events/2026/2026-04-mexico-city/videos/video-06.mp4",
+          "file": "https://drive.google.com/file/d/1u9neC23UqkJZ0yIIFVqYdWeoXnrfraoH/preview#/videos/video-06.mp4",
           "type": "video",
           "title": "Siesta",
           "description": "The most relaxed resident of Mexico City.",
@@ -4200,7 +4201,7 @@
           "h": 900
         },
         {
-          "file": "all-events/2026/2026-04-mexico-city/videos/video-04.mp4",
+          "file": "https://drive.google.com/file/d/1Wfgo-N-kBVVhMM8G7wWKLkbr7i-GLEs9/preview#/videos/video-04.mp4",
           "type": "video",
           "title": "Floating shop",
           "description": "Hats and toys, delivered by boat.",
@@ -4234,7 +4235,7 @@
           "h": 900
         },
         {
-          "file": "all-events/2026/2026-04-mexico-city/videos/video-05.mp4",
+          "file": "https://drive.google.com/file/d/1j4wls04Hvh2uGI7dDzFY5WGmQJCJNiX1/preview#/videos/video-05.mp4",
           "type": "video",
           "title": "Boat traffic",
           "description": "Close enough to wave.",
@@ -4488,7 +4489,7 @@
           "h": 1600
         },
         {
-          "file": "all-events/2026/2026-04-mexico-city/videos/video-07.mp4",
+          "file": "https://drive.google.com/file/d/1QST6kt1P17BwuU18YwAQkmEJ0-SlHN6y/preview#/videos/video-07.mp4",
           "type": "video",
           "title": "The lucky little bird",
           "description": "A tiny yellow bird picks your fortune.",
@@ -4500,7 +4501,7 @@
           "h": 1920
         },
         {
-          "file": "all-events/2026/2026-04-mexico-city/videos/video-10.mp4",
+          "file": "https://drive.google.com/file/d/1TsUT-pAhT079v8HhXmlJVHTjXd_4SavD/preview#/videos/video-10.mp4",
           "type": "video",
           "title": "Painting an alebrije",
           "description": "One careful scale at a time.",
@@ -4512,7 +4513,7 @@
           "h": 1920
         },
         {
-          "file": "all-events/2026/2026-04-mexico-city/videos/video-08.mp4",
+          "file": "https://drive.google.com/file/d/1o1cMKSjIz1gfxf5G3Qweqo_Q8YB8vPc8/preview#/videos/video-08.mp4",
           "type": "video",
           "title": "The shopkeeper",
           "description": "Asleep on the job, and open to petting.",
@@ -4524,7 +4525,7 @@
           "h": 1920
         },
         {
-          "file": "all-events/2026/2026-04-mexico-city/videos/video-09.mp4",
+          "file": "https://drive.google.com/file/d/1FTNLUDMTltJdX5wkQIO1-s9YqkdJ4lL7/preview#/videos/video-09.mp4",
           "type": "video",
           "title": "Dancing in the plaza",
           "description": "Couples dancing in the last of the sun.",
@@ -4547,7 +4548,7 @@
           "h": 900
         },
         {
-          "file": "all-events/2026/2026-04-mexico-city/videos/video-11.mp4",
+          "file": "https://drive.google.com/file/d/1iXRQt4t2IaOMM2Mjhnaft0LBKSIVXPqU/preview#/videos/video-11.mp4",
           "type": "video",
           "title": "Souvenirs for everyone",
           "description": "Snoopy, Pikachu, Mario, Bart and the World Cup.",
@@ -4635,7 +4636,7 @@
           "h": 1600
         },
         {
-          "file": "all-events/2026/2026-04-mexico-city/videos/video-12.mp4",
+          "file": "https://drive.google.com/file/d/1nRPj0G5i_6-lglt4nuTFjAj4ckDBAXfb/preview#/videos/video-12.mp4",
           "type": "video",
           "title": "The marquesita stand",
           "description": "The sign asks: what is a marquesita? We found out.",
@@ -4897,7 +4898,7 @@
           "collage": false
         },
         {
-          "file": "all-events/2026/2026-02-final-goodbye-to-our-snowy/videos/video-01.mp4",
+          "file": "https://drive.google.com/file/d/1tUbI_2Ao6XMNt1LmMuFS5SKdoorg0CKw/preview#/videos/video-01.mp4",
           "type": "video",
           "title": "A treat in the yard",
           "description": "Snowy standing on the garden chair, enjoying a treat from a loving hand.",
@@ -5076,7 +5077,7 @@
           "h": 3000
         },
         {
-          "file": "all-events/2026/2026-02-camping-with-inder-family-at-guajome/videos/video-01.mp4",
+          "file": "https://drive.google.com/file/d/1QQOCZbImcFDFTfSsLvSNVeOHwEwMqYKg/preview#/videos/video-01.mp4",
           "type": "video",
           "title": "The kitchen crew",
           "description": "Two cheerful cooks at the picnic table, working by headlamp.",
@@ -5087,7 +5088,7 @@
           "h": 1920
         },
         {
-          "file": "all-events/2026/2026-02-camping-with-inder-family-at-guajome/videos/video-02.mp4",
+          "file": "https://drive.google.com/file/d/1rM2f2T-Go9k8hcqwnC2RaU8s7d_0jl46/preview#/videos/video-02.mp4",
           "type": "video",
           "title": "What is in the pan",
           "description": "Red and yellow peppers and zucchini, stirred over the camp stove.",
@@ -5238,7 +5239,7 @@
           "h": 1125
         },
         {
-          "file": "all-events/2026/2026-01-thaipusam-in-the-bay-area/videos/video-01.mp4",
+          "file": "https://drive.google.com/file/d/1VEBfwuI8Ar77fiM2hOx6bzTyqs6Xv85K/preview#/videos/video-01.mp4",
           "type": "video",
           "title": "A walk past the temple",
           "description": "A slow look along the carved walls, the tower and the golden dome.",
@@ -5272,7 +5273,7 @@
           "h": 900
         },
         {
-          "file": "all-events/2026/2026-01-thaipusam-in-the-bay-area/videos/video-02.mp4",
+          "file": "https://drive.google.com/file/d/1LHkKMUj3Z-7UV8i4991D7oxiHMQuYIpQ/preview#/videos/video-02.mp4",
           "type": "video",
           "title": "Here come the walkers",
           "description": "Group after group coming down the shaded path.",
@@ -5409,7 +5410,7 @@
           "h": 900
         },
         {
-          "file": "all-events/2026/2026-01-nareshs-granddaughters-naming-ceremony/videos/video-01.mp4",
+          "file": "https://drive.google.com/file/d/131p_z-33CO7HWH5DgVISZMQ_TDoG6aEw/preview#/videos/video-01.mp4",
           "type": "video",
           "title": "Dancing with the baby",
           "description": "The circle claps along as she is danced around the patio.",
@@ -5420,7 +5421,7 @@
           "h": 1080
         },
         {
-          "file": "all-events/2026/2026-01-nareshs-granddaughters-naming-ceremony/videos/video-04.mp4",
+          "file": "https://drive.google.com/file/d/1kocMLsZ68le3QMJoFbMz_qJ-C41ApRZF/preview#/videos/video-04.mp4",
           "type": "video",
           "title": "At the music table",
           "description": "A two-second peek at the music corner, with its bright embroidered front.",
@@ -5431,7 +5432,7 @@
           "h": 1920
         },
         {
-          "file": "all-events/2026/2026-01-nareshs-granddaughters-naming-ceremony/videos/video-02.mp4",
+          "file": "https://drive.google.com/file/d/19-Xy81FkhA9Yf4vII2voMN5DqnV63Oll/preview#/videos/video-02.mp4",
           "type": "video",
           "title": "Round the fire pit",
           "description": "Two dancers in teal and red take over the dance floor while friends look on.",
@@ -5472,7 +5473,7 @@
           "h": 1600
         },
         {
-          "file": "all-events/2026/2026-01-nareshs-granddaughters-naming-ceremony/videos/video-03.mp4",
+          "file": "https://drive.google.com/file/d/1vqpvmajOMFB4pTN75Yh1NdZ0p7JwX6ss/preview#/videos/video-03.mp4",
           "type": "video",
           "title": "Everyone joins in",
           "description": "The dance floor fills up under the string lights, Manish among the dancers.",
@@ -5503,7 +5504,7 @@
           "h": 1600
         },
         {
-          "file": "all-events/2026/2026-01-nareshs-granddaughters-naming-ceremony/videos/video-05.mp4",
+          "file": "https://drive.google.com/file/d/1qLVFKkZu1raIsckPI1RXXVsBlKllTjj7/preview#/videos/video-05.mp4",
           "type": "video",
           "title": "A quiet song to finish",
           "description": "A young guitarist in cherry pajamas plays for us after the party.",
@@ -5618,7 +5619,7 @@
           "h": 900
         },
         {
-          "file": "all-events/2025/2025-12-new-year-2026/videos/video-01.mp4",
+          "file": "https://drive.google.com/file/d/1xD2ro--Yy_kyXWiBlTgwtcUYCm7gsRdc/preview#/videos/video-01.mp4",
           "type": "video",
           "title": "Lights over the lawn",
           "description": "Beams of light sweeping over the crowd in front of the stage.",
@@ -5639,7 +5640,7 @@
           "h": 900
         },
         {
-          "file": "all-events/2025/2025-12-new-year-2026/videos/video-02.mp4",
+          "file": "https://drive.google.com/file/d/11f12CSFrh8BPmlFYfoFgCk_atwYmbpJk/preview#/videos/video-02.mp4",
           "type": "video",
           "title": "Cheers",
           "description": "Friends around the table, Raju among them, smiling and waving at the camera.",
@@ -5650,7 +5651,7 @@
           "h": 720
         },
         {
-          "file": "all-events/2025/2025-12-new-year-2026/videos/video-03.mp4",
+          "file": "https://drive.google.com/file/d/1BAQTAoahIf7Blxu8d5aVnoIOCBp5o7oG/preview#/videos/video-03.mp4",
           "type": "video",
           "title": "Hands up",
           "description": "Friends dancing, and the whole lawn dancing behind them.",
@@ -5661,7 +5662,7 @@
           "h": 720
         },
         {
-          "file": "all-events/2025/2025-12-new-year-2026/videos/video-04.mp4",
+          "file": "https://drive.google.com/file/d/1ZTJaNSBykI3SegeN3ExyPuE1C31TRgSv/preview#/videos/video-04.mp4",
           "type": "video",
           "title": "Live on stage",
           "description": "The singer working the crowd in front of a wall of light.",
@@ -5682,7 +5683,7 @@
           "h": 1600
         },
         {
-          "file": "all-events/2025/2025-12-new-year-2026/videos/video-05.mp4",
+          "file": "https://drive.google.com/file/d/1O-dGSIq5IF5vuCgtI7ARYgYsXph3wm8h/preview#/videos/video-05.mp4",
           "type": "video",
           "title": "Sparklers and sequins",
           "description": "Sparklers go off and the singer dances in front of the DJ.",
@@ -5693,7 +5694,7 @@
           "h": 1280
         },
         {
-          "file": "all-events/2025/2025-12-new-year-2026/videos/video-06.mp4",
+          "file": "https://drive.google.com/file/d/16Nqj00_DioHfaxcx-2_f2WqA1Essnuml/preview#/videos/video-06.mp4",
           "type": "video",
           "title": "The DJ takes over",
           "description": "The DJ at the decks with spinning rings of light behind him.",
@@ -5734,7 +5735,7 @@
           "h": 900
         },
         {
-          "file": "all-events/2025/2025-12-new-year-2026/videos/video-07.mp4",
+          "file": "https://drive.google.com/file/d/1v-qIW8NlynSFUGB_JXEg0kCTyQHeh6xL/preview#/videos/video-07.mp4",
           "type": "video",
           "title": "Happy New Year!",
           "description": "The stage erupts just after midnight, with every phone and every hand in the air.",
@@ -5745,7 +5746,7 @@
           "h": 720
         },
         {
-          "file": "all-events/2025/2025-12-new-year-2026/videos/video-08.mp4",
+          "file": "https://drive.google.com/file/d/1B3mJtjtM8Wn2CKQwgJkk0KmAcKcwGTuc/preview#/videos/video-08.mp4",
           "type": "video",
           "title": "First dance of 2026",
           "description": "The crowd dancing in changing colors two minutes into the new year.",
@@ -6565,7 +6566,7 @@
           "h": 1800
         },
         {
-          "file": "all-events/2025/2025-11-787-deodar-housewarming/videos/video-01-1.mp4",
+          "file": "https://drive.google.com/file/d/1gIhyhiNoUzFdZuiVlu1pACVpVySLNru3/preview#/videos/video-01-1.mp4",
           "type": "video",
           "title": "Boiling the milk (part 1 of 4)",
           "description": "The first thing made in the new kitchen: milk, boiled until it rises over the rim.",
@@ -6576,7 +6577,7 @@
           "h": 1280
         },
         {
-          "file": "all-events/2025/2025-11-787-deodar-housewarming/videos/video-01-2.mp4",
+          "file": "https://drive.google.com/file/d/1033cHE9_h68F8O6fYJe9KPwWcMelX7RL/preview#/videos/video-01-2.mp4",
           "type": "video",
           "title": "Boiling the milk (part 2 of 4)",
           "description": "The first thing made in the new kitchen: milk, boiled until it rises over the rim.",
@@ -6587,7 +6588,7 @@
           "h": 1280
         },
         {
-          "file": "all-events/2025/2025-11-787-deodar-housewarming/videos/video-01-3.mp4",
+          "file": "https://drive.google.com/file/d/1YGLjpgq1ijXtYACt12_Kqb9pv9wDnI6E/preview#/videos/video-01-3.mp4",
           "type": "video",
           "title": "Boiling the milk (part 3 of 4)",
           "description": "The first thing made in the new kitchen: milk, boiled until it rises over the rim.",
@@ -6598,7 +6599,7 @@
           "h": 1280
         },
         {
-          "file": "all-events/2025/2025-11-787-deodar-housewarming/videos/video-01-4.mp4",
+          "file": "https://drive.google.com/file/d/1Or_bCbIe8QXIZ3yv4HlSbAKD99s7WZNd/preview#/videos/video-01-4.mp4",
           "type": "video",
           "title": "Boiling the milk (part 4 of 4)",
           "description": "The first thing made in the new kitchen: milk, boiled until it rises over the rim.",
@@ -6874,7 +6875,7 @@
           "location": "Budhanilkantha, Kathmandu"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-0003.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1sVQUr4tuRu8a0-wBEjaPdMb4Am0BFFBD=s2000#/images/photo-0003.jpg",
           "type": "photo",
           "title": "Budhanilkantha's gate",
           "description": "Morning at the temple at the foot of Shivapuri.",
@@ -7028,7 +7029,7 @@
           "location": "Pashupatinath, Kathmandu"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-001.mp4",
+          "file": "https://drive.google.com/file/d/1hQytJOrzDZcsDRZol0JqDPsttCv5CtSM/preview#/videos/video-001.mp4",
           "type": "video",
           "title": "Pashupatinath's crowds",
           "description": "The queue at the temple gate.",
@@ -7491,7 +7492,7 @@
           "location": "Chandragiri cable car"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-002.mp4",
+          "file": "https://drive.google.com/file/d/1O1QGO1twJMPZOysvszNJcjgdTJq-ql39/preview#/videos/video-002.mp4",
           "type": "video",
           "title": "Up the ropeway",
           "description": "The cable car climbing into the cloud.",
@@ -8152,7 +8153,7 @@
           "location": "Bhaleshwor Mahadev, Chandragiri"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-003.mp4",
+          "file": "https://drive.google.com/file/d/1Sxu_0LhBslvjnBrQdt4HXbCBzwuy2YQp/preview#/videos/video-003.mp4",
           "type": "video",
           "title": "On the hilltop",
           "description": "Shiva's hilltop temple, its golden Nandi and trident, and the clouds over the valley.",
@@ -8219,7 +8220,7 @@
           "location": "Chandragiri hilltop"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-0122.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1dQ_ltf9HEH1urwFjr28OeCObYpEXRwxm=s2000#/images/photo-0122.jpg",
           "type": "photo",
           "title": "The green meadow",
           "description": "The grassy hill under the clouds, and the big heart sign.",
@@ -8230,7 +8231,7 @@
           "location": "Chandragiri hilltop"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-0123.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1OvXtuFD9AFnPPFRoqeYBUZE1pH0rkXPH=s2000#/images/photo-0123.jpg",
           "type": "photo",
           "title": "The green meadow",
           "description": "The grassy hill under the clouds, and the big heart sign.",
@@ -8340,7 +8341,7 @@
           "location": "Chandragiri hilltop"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-004.mp4",
+          "file": "https://drive.google.com/file/d/1jS0t7vlvpdu3QiF4CHiIaIX70dxkOC3q/preview#/videos/video-004.mp4",
           "type": "video",
           "title": "The meadow",
           "description": "The wind on the Chandragiri hilltop.",
@@ -8484,7 +8485,7 @@
           "location": "Chandragiri hilltop"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-005.mp4",
+          "file": "https://drive.google.com/file/d/1WaBhDNWXYBbyCjtTvA7vVnm3arMbTP7H/preview#/videos/video-005.mp4",
           "type": "video",
           "title": "Clouds over the valley",
           "description": "The grassy hill under the clouds, and the big heart sign.",
@@ -8496,7 +8497,7 @@
           "location": "Chandragiri hilltop"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-006.mp4",
+          "file": "https://drive.google.com/file/d/1bgPV-FeGipvAJVNvNvldAyLp12_MLRBe/preview#/videos/video-006.mp4",
           "type": "video",
           "title": "Bhaleshwor Mahadev",
           "description": "The grassy hill under the clouds, and the big heart sign.",
@@ -8608,7 +8609,7 @@
           "location": "Chandragiri cable car"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-008.mp4",
+          "file": "https://drive.google.com/file/d/1yXe-cvDy11t72XIRUmY95m_LWl0D3Iwl/preview#/videos/video-008.mp4",
           "type": "video",
           "title": "Above Kathmandu",
           "description": "Back down through the mist to Kathmandu.",
@@ -8653,7 +8654,7 @@
           "location": "Chandragiri cable car"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-009.mp4",
+          "file": "https://drive.google.com/file/d/1nozzQ7fq8aM6nSLOiytuCH7Tr-Uch5dy/preview#/videos/video-009.mp4",
           "type": "video",
           "title": "Chandragiri Hills",
           "description": "Back down through the mist to Kathmandu.",
@@ -8830,7 +8831,7 @@
           "location": "Doleshwor Mahadev, Bhaktapur"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-010.mp4",
+          "file": "https://drive.google.com/file/d/1m9l8uxbOOjCrdSrQi5xSnGCRp9zH_vhH/preview#/videos/video-010.mp4",
           "type": "video",
           "title": "A temple cat",
           "description": "At Doleshwor.",
@@ -8952,7 +8953,7 @@
           "location": "Doleshwor Mahadev, Bhaktapur"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-011.mp4",
+          "file": "https://drive.google.com/file/d/14NMhZSWrlaSSW_2sRFrSltyw5p0llk7J/preview#/videos/video-011.mp4",
           "type": "video",
           "title": "Doleshwor's courtyard",
           "description": "The shrine many pilgrims treat as the head of Kedarnath's Shiva.",
@@ -9195,7 +9196,7 @@
           "location": "Changu Narayan"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-012.mp4",
+          "file": "https://drive.google.com/file/d/1Kz8yxFcUWcZdWBWgerx32VEjA24oZAz_/preview#/videos/video-012.mp4",
           "type": "video",
           "title": "Feeding the pigeons",
           "description": "The valley's oldest temple, on its ridge-top village.",
@@ -9207,7 +9208,7 @@
           "location": "Changu Narayan"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-013.mp4",
+          "file": "https://drive.google.com/file/d/1rCZWnatKtLkczD6o111cpcLkuUBonosL/preview#/videos/video-013.mp4",
           "type": "video",
           "title": "Seeds for the birds",
           "description": "The valley's oldest temple, on its ridge-top village.",
@@ -9924,7 +9925,7 @@
           "location": "Bhaktapur"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-014.mp4",
+          "file": "https://drive.google.com/file/d/1y_7xUV4UyqmdE8WQobFG_aFRMm5vkCT2/preview#/videos/video-014.mp4",
           "type": "video",
           "title": "Bhaktapur square",
           "description": "Squares of brick and carved wood, Nyatapola's five roofs and the potters at work.",
@@ -10200,7 +10201,7 @@
           "location": "Bhaktapur"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-015.mp4",
+          "file": "https://drive.google.com/file/d/1tsHEx_lU-u3eWVP0hUlim-lbCJDlB2pb/preview#/videos/video-015.mp4",
           "type": "video",
           "title": "A potter at work",
           "description": "The wheel spins in Pottery Square.",
@@ -10223,7 +10224,7 @@
           "location": "Bhaktapur"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-016.mp4",
+          "file": "https://drive.google.com/file/d/1KrQSwrk6gVZ2kBasyEnHGomihGUY1C_2/preview#/videos/video-016.mp4",
           "type": "video",
           "title": "Singing bowls",
           "description": "Trying a singing bowl in a Bhaktapur shop.",
@@ -10235,7 +10236,7 @@
           "location": "Bhaktapur"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-017.mp4",
+          "file": "https://drive.google.com/file/d/1m8Y5Inksg_s9poy3NEt-MIrxUJfd3ky2/preview#/videos/video-017.mp4",
           "type": "video",
           "title": "The bowl sings",
           "description": "Squares of brick and carved wood, Nyatapola's five roofs and the potters at work.",
@@ -10280,7 +10281,7 @@
           "location": "Bhaktapur"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-018.mp4",
+          "file": "https://drive.google.com/file/d/1Z97hMpsgUfwjYZBCCNHx0vd_j1P0y4c_/preview#/videos/video-018.mp4",
           "type": "video",
           "title": "Bhaktapur lane",
           "description": "Squares of brick and carved wood, Nyatapola's five roofs and the potters at work.",
@@ -10292,7 +10293,7 @@
           "location": "Bhaktapur"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-019.mp4",
+          "file": "https://drive.google.com/file/d/15UiezlLnYsrEm4WZjnfZOBJ-MV-23ojQ/preview#/videos/video-019.mp4",
           "type": "video",
           "title": "Spice shop",
           "description": "Squares of brick and carved wood, Nyatapola's five roofs and the potters at work.",
@@ -10304,7 +10305,7 @@
           "location": "Bhaktapur"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-020.mp4",
+          "file": "https://drive.google.com/file/d/1GDaavfTLAtQBw4Oy035sZxkP-BQxz-eL/preview#/videos/video-020.mp4",
           "type": "video",
           "title": "Bhaktapur street",
           "description": "Squares of brick and carved wood, Nyatapola's five roofs and the potters at work.",
@@ -10591,7 +10592,7 @@
           "location": "Pashupatinath, Kathmandu"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-021.mp4",
+          "file": "https://drive.google.com/file/d/1PC7k-gNqlDHlWUgJrIOm0CcFZWYl2bS5/preview#/videos/video-021.mp4",
           "type": "video",
           "title": "The evening aarti",
           "description": "Lamps and chants at Pashupatinath.",
@@ -10603,7 +10604,7 @@
           "location": "Pashupatinath, Kathmandu"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-022.mp4",
+          "file": "https://drive.google.com/file/d/1ytNWxD17GIjtbI5HCGO8qHeXqj2U7u3u/preview#/videos/video-022.mp4",
           "type": "video",
           "title": "Aarti on the ghats",
           "description": "Lamps, bells and chants on the Bagmati ghats.",
@@ -10659,7 +10660,7 @@
           "location": "Pashupatinath, Kathmandu"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-023.mp4",
+          "file": "https://drive.google.com/file/d/1JMFYvhT2UXbeYqmjeUfLWFuaNlwcZk22/preview#/videos/video-023.mp4",
           "type": "video",
           "title": "Swayambhu monkeys",
           "description": "The monkey temple: steps, prayer wheels and the watching eyes.",
@@ -11156,7 +11157,7 @@
           "location": "Kathmandu Durbar Square"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-024.mp4",
+          "file": "https://drive.google.com/file/d/1cO6gp_gRQ_QZqL0q0c4EHwyfNfC0M6yc/preview#/videos/video-024.mp4",
           "type": "video",
           "title": "Kathmandu Durbar Square",
           "description": "Tiered temples, Kal Bhairav, the palace courtyards and golden doors.",
@@ -11179,7 +11180,7 @@
           "location": "Kathmandu Durbar Square"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-025.mp4",
+          "file": "https://drive.google.com/file/d/1EtazLoqvpa9k4FbV4cGEdCmHrN8YeRpX/preview#/videos/video-025.mp4",
           "type": "video",
           "title": "By the temple",
           "description": "Tiered temples, Kal Bhairav, the palace courtyards and golden doors.",
@@ -11191,7 +11192,7 @@
           "location": "Kathmandu Durbar Square"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-026.mp4",
+          "file": "https://drive.google.com/file/d/1kv__5_QmuC2RsYITadpmwyI-DCiDwz6N/preview#/videos/video-026.mp4",
           "type": "video",
           "title": "The square from above",
           "description": "Tiered temples, Kal Bhairav, the palace courtyards and golden doors.",
@@ -11247,7 +11248,7 @@
           "location": "Kathmandu Durbar Square"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-027.mp4",
+          "file": "https://drive.google.com/file/d/1bMTy1NqRRraKZQTsI1KuVPnkGAibn-Ht/preview#/videos/video-027.mp4",
           "type": "video",
           "title": "The temple steps",
           "description": "Tiered temples, Kal Bhairav, the palace courtyards and golden doors.",
@@ -11369,7 +11370,7 @@
           "location": "Kathmandu Durbar Square"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-028.mp4",
+          "file": "https://drive.google.com/file/d/1Mnp22wcHQG5hCYAuV-nDGeNJ_kxvABUE/preview#/videos/video-028.mp4",
           "type": "video",
           "title": "Kal Bhairav",
           "description": "Tiered temples, Kal Bhairav, the palace courtyards and golden doors.",
@@ -11381,7 +11382,7 @@
           "location": "Kathmandu Durbar Square"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-029.mp4",
+          "file": "https://drive.google.com/file/d/1a-hPe9qSI4-KiXdqM161khFe0RvDVFnk/preview#/videos/video-029.mp4",
           "type": "video",
           "title": "At Kal Bhairav",
           "description": "Tiered temples, Kal Bhairav, the palace courtyards and golden doors.",
@@ -11404,7 +11405,7 @@
           "location": "Kathmandu Durbar Square"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-030.mp4",
+          "file": "https://drive.google.com/file/d/1fnJC5ZgF7FkKmFRyCa2k6ydD9km6sveS/preview#/videos/video-030.mp4",
           "type": "video",
           "title": "Pigeons",
           "description": "Tiered temples, Kal Bhairav, the palace courtyards and golden doors.",
@@ -11449,7 +11450,7 @@
           "location": "Kathmandu Durbar Square"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-031.mp4",
+          "file": "https://drive.google.com/file/d/1JtJpU8o3ZSr-Xey38cGVXqEO16L1TI0s/preview#/videos/video-031.mp4",
           "type": "video",
           "title": "Pigeons in the square",
           "description": "Tiered temples, Kal Bhairav, the palace courtyards and golden doors.",
@@ -11880,7 +11881,7 @@
           "location": "On the road to Nagarkot"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-0424.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1ARY8dPhIfIzNBEFAu4OrpXnJXvtAoB8r=s2000#/images/photo-0424.jpg",
           "type": "photo",
           "title": "Through the pines",
           "description": "A long swaying bridge over the forest on the road to Nagarkot.",
@@ -11968,7 +11969,7 @@
           "location": "On the road to Nagarkot"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-032.mp4",
+          "file": "https://drive.google.com/file/d/16TEPCSwsiMkeJN7L6j89rC_rafeNsi_h/preview#/videos/video-032.mp4",
           "type": "video",
           "title": "The swaying bridge",
           "description": "Walking the suspension bridge.",
@@ -12024,7 +12025,7 @@
           "location": "On the road to Nagarkot"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-0436.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1L8rUqHNPBeGTLLFMstq-Z_pbwcYQBbnk=s2000#/images/photo-0436.jpg",
           "type": "photo",
           "title": "Forest below",
           "description": "A long swaying bridge over the forest on the road to Nagarkot.",
@@ -12046,7 +12047,7 @@
           "location": "On the road to Nagarkot"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-0438.jpg",
+          "file": "https://lh3.googleusercontent.com/d/19Qne71wrxXMXHWmI0oReDhVJOiL_Bbyg=s2000#/images/photo-0438.jpg",
           "type": "photo",
           "title": "Selfie on the bridge",
           "description": "A long swaying bridge over the forest on the road to Nagarkot.",
@@ -12079,7 +12080,7 @@
           "location": "On the road to Nagarkot"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-033.mp4",
+          "file": "https://drive.google.com/file/d/1Bahd6BiZHdhb9V3XsRjAt_3YxWO33EFB/preview#/videos/video-033.mp4",
           "type": "video",
           "title": "The path to Nagarkot",
           "description": "Terraces, tea and the NAGARKOT letters on the valley's rim.",
@@ -12102,7 +12103,7 @@
           "location": "Nagarkot"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-034.mp4",
+          "file": "https://drive.google.com/file/d/1Gf_PvppKF4srhSDiiX1KsgM32uT4RbUB/preview#/videos/video-034.mp4",
           "type": "video",
           "title": "Nagarkot's terrace",
           "description": "Terraces, tea and the NAGARKOT letters on the valley's rim.",
@@ -12136,7 +12137,7 @@
           "location": "Nagarkot"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-035.mp4",
+          "file": "https://drive.google.com/file/d/1EseDlj0J0aZEU19mCW2zNG2X_1HPBnfW/preview#/videos/video-035.mp4",
           "type": "video",
           "title": "The view from Nagarkot",
           "description": "Terraces, tea and the NAGARKOT letters on the valley's rim.",
@@ -12599,7 +12600,7 @@
           "location": "Araniko Highway, Sindhupalchok"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-036.mp4",
+          "file": "https://drive.google.com/file/d/1t4AsdzZYRAuQl-5YyrWHKVhpoH5qrQ7a/preview#/videos/video-036.mp4",
           "type": "video",
           "title": "On the bus",
           "description": "The Araniko Highway, the river and the gorge to the border.",
@@ -12699,7 +12700,7 @@
           "location": "Araniko Highway, Sindhupalchok"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-037.mp4",
+          "file": "https://drive.google.com/file/d/13aL4IfIqYm-YQnEdzBA83GUrG4AXjNEf/preview#/videos/video-037.mp4",
           "type": "video",
           "title": "Along the Bhote Koshi",
           "description": "The Araniko Highway, the river and the gorge to the border.",
@@ -12832,7 +12833,7 @@
           "location": "Araniko Highway, Sindhupalchok"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-038.mp4",
+          "file": "https://drive.google.com/file/d/1oQQTALAL0g6VEw_yqJGGKt_18m4-Vnz7/preview#/videos/video-038.mp4",
           "type": "video",
           "title": "Morning in the gorge",
           "description": "Past the waterfalls and the container trucks.",
@@ -12844,7 +12845,7 @@
           "location": "Near Kodari"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-039.mp4",
+          "file": "https://drive.google.com/file/d/1ElPlyIngDSZu3WUV8K4QxXBrUdToGptO/preview#/videos/video-039.mp4",
           "type": "video",
           "title": "The gorge",
           "description": "Past the waterfalls and the container trucks.",
@@ -12878,7 +12879,7 @@
           "location": "Near Kodari"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-0506.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1UavVIQHCY6Q8ffDf_yt63bgENu-OamLM=s2000#/images/photo-0506.jpg",
           "type": "photo",
           "title": "A waterfall by the road",
           "description": "Past the waterfalls and the container trucks.",
@@ -12889,7 +12890,7 @@
           "location": "Near Kodari"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-040.mp4",
+          "file": "https://drive.google.com/file/d/1LRCW8NN8D7xtH8aKTtUtIAEBcwjCWi7F/preview#/videos/video-040.mp4",
           "type": "video",
           "title": "Walking to the border",
           "description": "Past the waterfalls and the container trucks.",
@@ -13012,7 +13013,7 @@
           "location": "Near Kodari"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-0517.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1PTZMNAHKic2NHOhTQbo5w2kp0Wn3YX3U=s2000#/images/photo-0517.jpg",
           "type": "photo",
           "title": "Another waterfall",
           "description": "Past the waterfalls and the container trucks.",
@@ -13023,7 +13024,7 @@
           "location": "Near Kodari"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-0518.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1E5AD7OvbnvKsbLpv7OHutVoynCCyHhMA=s2000#/images/photo-0518.jpg",
           "type": "photo",
           "title": "Another waterfall",
           "description": "Past the waterfalls and the container trucks.",
@@ -13045,7 +13046,7 @@
           "location": "Near Kodari"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-0520.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1LHdg51x6bAACxmrb7UYMOi40e99MEOEs=s2000#/images/photo-0520.jpg",
           "type": "photo",
           "title": "Village hens",
           "description": "Past the waterfalls and the container trucks.",
@@ -13056,7 +13057,7 @@
           "location": "Near Kodari"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-041.mp4",
+          "file": "https://drive.google.com/file/d/1TZHxd2A37hn83N8xZFyHu6mQN5oEsH6A/preview#/videos/video-041.mp4",
           "type": "video",
           "title": "Village hens",
           "description": "Past the waterfalls and the container trucks.",
@@ -13068,7 +13069,7 @@
           "location": "Near Kodari"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-0521.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1tP04WONw65zPD1zIlDhHCkkeswX5qifx=s2000#/images/photo-0521.jpg",
           "type": "photo",
           "title": "Past the containers",
           "description": "Cargo trucks queue for the border.",
@@ -13310,7 +13311,7 @@
           "location": "Kodari – Zhangmu"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-042.mp4",
+          "file": "https://drive.google.com/file/d/1PdwCN9WyV2TFNhh1LcmYi_kNLoo0J4XH/preview#/videos/video-042.mp4",
           "type": "video",
           "title": "The river below",
           "description": "Kodari to Zhangmu: the bridge, the queue and the gate.",
@@ -13377,7 +13378,7 @@
           "location": "Zhangmu – Nyalam, Tibet"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-043.mp4",
+          "file": "https://drive.google.com/file/d/1_xZfpC8i1WdicFu7vJL9M90pzwonqZmW/preview#/videos/video-043.mp4",
           "type": "video",
           "title": "Climbing to Nyalam",
           "description": "Lunch at the border town, and the road up out of the gorge.",
@@ -13686,7 +13687,7 @@
           "location": "Nyalam – Saga road"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-044.mp4",
+          "file": "https://drive.google.com/file/d/1WkXglemO7Uf6LYEEdEBg2NUU7r47fJDN/preview#/videos/video-044.mp4",
           "type": "video",
           "title": "Onto the plateau",
           "description": "Onto the plateau: brown hills, low cloud and the first big skies.",
@@ -13962,7 +13963,7 @@
           "location": "Peiku Tso, Tibet"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-045.mp4",
+          "file": "https://drive.google.com/file/d/19L0aH1JkBUWKpNaDlQq5uhI5HwOAj3uE/preview#/videos/video-045.mp4",
           "type": "video",
           "title": "Peiku Tso",
           "description": "A turquoise lake under the snows of an 8,000 m peak.",
@@ -14084,7 +14085,7 @@
           "location": "Peiku Tso, Tibet"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-046.mp4",
+          "file": "https://drive.google.com/file/d/15TQvQeyUsqB5ZQHQIVz3YE6CDRMHewLS/preview#/videos/video-046.mp4",
           "type": "video",
           "title": "A song at the lake",
           "description": "A turquoise lake under the snows of an 8,000 m peak.",
@@ -14151,7 +14152,7 @@
           "location": "Peiku Tso, Tibet"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-047.mp4",
+          "file": "https://drive.google.com/file/d/11jhAYTYdZ4P4emMqJPVq80GdvSrEYd2O/preview#/videos/video-047.mp4",
           "type": "video",
           "title": "At the stone sign",
           "description": "A turquoise lake under the snows of an 8,000 m peak.",
@@ -14361,7 +14362,7 @@
           "location": "Saga, Tibet"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-049.mp4",
+          "file": "https://drive.google.com/file/d/1G75KQk4cd6W9gEj7Zzp2XbG_epBn9gif/preview#/videos/video-049.mp4",
           "type": "video",
           "title": "Sheep on the road",
           "description": "The plain, the snowy range, sheep on the road and dinner in Saga.",
@@ -14406,7 +14407,7 @@
           "location": "Saga, Tibet"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-048.mp4",
+          "file": "https://drive.google.com/file/d/19csrq1YCGTkI_WmyhPBbhaCtSBT2nxH7/preview#/videos/video-048.mp4",
           "type": "video",
           "title": "Dinner in Saga",
           "description": "The plain, the snowy range, sheep on the road and dinner in Saga.",
@@ -14451,7 +14452,7 @@
           "location": "Saga, Tibet"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-050.mp4",
+          "file": "https://drive.google.com/file/d/1jq97uDgmTNtjkHOjotSP5QVkV0A5wrJD/preview#/videos/video-050.mp4",
           "type": "video",
           "title": "Saga",
           "description": "The main street, the market and the hills around town.",
@@ -14871,7 +14872,7 @@
           "location": "Lake Manasarovar"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-051.mp4",
+          "file": "https://drive.google.com/file/d/1nfPJK4M57BlOWrVqjdkORr5GOhsfgOFK/preview#/videos/video-051.mp4",
           "type": "video",
           "title": "Storm over Manasarovar",
           "description": "Storm clouds over the holy lake, and a first touch of its water.",
@@ -14894,7 +14895,7 @@
           "location": "Lake Manasarovar"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-052.mp4",
+          "file": "https://drive.google.com/file/d/1vzaR67vYnxpeCIl6jwzhwNivOVNkwnuf/preview#/videos/video-052.mp4",
           "type": "video",
           "title": "The shore of Manasarovar",
           "description": "Storm clouds over the holy lake, and a first touch of its water.",
@@ -15424,7 +15425,7 @@
           "location": "Lake Manasarovar, south shore"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-053.mp4",
+          "file": "https://drive.google.com/file/d/1A6e3f8ka3dToU4-5fIc9gn2Yg73ueh3j/preview#/videos/video-053.mp4",
           "type": "video",
           "title": "Road works",
           "description": "Holy water, prayers and the lakeside monastery on the south shore.",
@@ -15502,7 +15503,7 @@
           "location": "Rakshastal"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-0729.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1O27F6-HHqo7mMHwSdZ1oNUgp2rGBMBxl=s2000#/images/photo-0729.jpg",
           "type": "photo",
           "title": "By the blue lake",
           "description": "The 'demon lake' in blue, and the viewing deck between the lakes.",
@@ -15524,7 +15525,7 @@
           "location": "Rakshastal"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-0731.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1mS3sxrmp5hBeMNIKZz5QLLCgKlRdj0Ed=s2000#/images/photo-0731.jpg",
           "type": "photo",
           "title": "By the blue lake",
           "description": "The 'demon lake' in blue, and the viewing deck between the lakes.",
@@ -16202,7 +16203,7 @@
           "location": "Yam Dwar, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-054.mp4",
+          "file": "https://drive.google.com/file/d/11XLaid4z_CXLzgUUVN-XM_edEc7B1pzE/preview#/videos/video-054.mp4",
           "type": "video",
           "title": "At the trailhead",
           "description": "Through the gate of Yama, and onto the trail.",
@@ -16335,7 +16336,7 @@
           "location": "Yam Dwar, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-055.mp4",
+          "file": "https://drive.google.com/file/d/15wQwLcxT_nxgCwSWmmEPGWpRXXPL_UkJ/preview#/videos/video-055.mp4",
           "type": "video",
           "title": "Yam Dwar",
           "description": "Pilgrims at the gate of Yama.",
@@ -16347,7 +16348,7 @@
           "location": "Yam Dwar, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-056.mp4",
+          "file": "https://drive.google.com/file/d/1McXPQ49frJ4msSoDgKsI8cToLt1AjN-p/preview#/videos/video-056.mp4",
           "type": "video",
           "title": "Yam Dwar",
           "description": "Through the gate of Yama, and onto the trail.",
@@ -16403,7 +16404,7 @@
           "location": "Yam Dwar, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-057.mp4",
+          "file": "https://drive.google.com/file/d/1kwZX0alKk9w_z0xk_RM3yVe6XQ7RCJz6/preview#/videos/video-057.mp4",
           "type": "video",
           "title": "Offerings at Yam Dwar",
           "description": "Through the gate of Yama, and onto the trail.",
@@ -16415,7 +16416,7 @@
           "location": "Yam Dwar, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-0807.jpg",
+          "file": "https://lh3.googleusercontent.com/d/11qaBfPEgkICKhx9nLYMlYoa-Ke9NUm-a=s2000#/images/photo-0807.jpg",
           "type": "photo",
           "title": "The trail",
           "description": "Through the gate of Yama, and onto the trail.",
@@ -16547,7 +16548,7 @@
           "location": "Lha Chu valley, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-0819.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1sfqnysDCPw4e4Dcan3sdEtzYGaLBS6TW=s2000#/images/photo-0819.jpg",
           "type": "photo",
           "title": "Tents in the valley",
           "description": "Red cliffs, waterfalls and pilgrims along the river.",
@@ -16580,7 +16581,7 @@
           "location": "Lha Chu valley, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-058.mp4",
+          "file": "https://drive.google.com/file/d/17H3X9Q6zQ5YD7EW8nK6z522gXTdhHaVH/preview#/videos/video-058.mp4",
           "type": "video",
           "title": "On the trail",
           "description": "Red cliffs, waterfalls and pilgrims along the river.",
@@ -16680,7 +16681,7 @@
           "location": "Lha Chu valley, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-059.mp4",
+          "file": "https://drive.google.com/file/d/1xbKEjLfWqrHWVsuL9mHY-WEX1CxSipfr/preview#/videos/video-059.mp4",
           "type": "video",
           "title": "The Lha Chu",
           "description": "Red cliffs, waterfalls and pilgrims along the river.",
@@ -16748,7 +16749,7 @@
           "location": "Lha Chu valley, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-060.mp4",
+          "file": "https://drive.google.com/file/d/1-GKFUHF1eGy6zd_tUGc-gxehGV5cY-qU/preview#/videos/video-060.mp4",
           "type": "video",
           "title": "Walking the valley",
           "description": "Red cliffs, waterfalls and pilgrims along the river.",
@@ -16760,7 +16761,7 @@
           "location": "Lha Chu valley, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-061.mp4",
+          "file": "https://drive.google.com/file/d/1Mfp-0V7lMIboA1UQZM_ITkKWPk-_J-r2/preview#/videos/video-061.mp4",
           "type": "video",
           "title": "The valley",
           "description": "Red cliffs, waterfalls and pilgrims along the river.",
@@ -17014,7 +17015,7 @@
           "location": "Lha Chu valley, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-0857.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1aL8_IlQ524xPcYHOYwgNEMHBu2jE6vWM=s2000#/images/photo-0857.jpg",
           "type": "photo",
           "title": "A rest on the rocks",
           "description": "Red cliffs, waterfalls and pilgrims along the river.",
@@ -17025,7 +17026,7 @@
           "location": "Lha Chu valley, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-0858.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1suqJf7zWTIq2JgN1QErldIv4DX6WciqX=s2000#/images/photo-0858.jpg",
           "type": "photo",
           "title": "A rest on the rocks",
           "description": "Red cliffs, waterfalls and pilgrims along the river.",
@@ -17201,7 +17202,7 @@
           "location": "Lha Chu valley, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-0874.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1tCUWIxMmBrsx_kXS6TZGaeZt19vY6slA=s2000#/images/photo-0874.jpg",
           "type": "photo",
           "title": "A sea of flags",
           "description": "Cairns of prayer flags, ponchos and the snowy summit coming into view.",
@@ -17212,7 +17213,7 @@
           "location": "Lha Chu valley, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-0875.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1MMpmEI5nieizkGzws8EvKlRlS063L04t=s2000#/images/photo-0875.jpg",
           "type": "photo",
           "title": "A sea of flags",
           "description": "Cairns of prayer flags, ponchos and the snowy summit coming into view.",
@@ -17234,7 +17235,7 @@
           "location": "Lha Chu valley, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-0877.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1LQXnzORdtMS_M9NiXdxsWiqzi-q6iji1=s2000#/images/photo-0877.jpg",
           "type": "photo",
           "title": "Resting by the flags",
           "description": "Cairns of prayer flags, ponchos and the snowy summit coming into view.",
@@ -17245,7 +17246,7 @@
           "location": "Lha Chu valley, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-0878.jpg",
+          "file": "https://lh3.googleusercontent.com/d/17THj45EDmvf6VMNiQiiugWoBnigWXnuy=s2000#/images/photo-0878.jpg",
           "type": "photo",
           "title": "Resting by the flags",
           "description": "Cairns of prayer flags, ponchos and the snowy summit coming into view.",
@@ -17796,7 +17797,7 @@
           "location": "Dirapuk, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-0928.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1C7s7l_NKE1CLp-wYahwLZWLmWNIR_PmJ=s2000#/images/photo-0928.jpg",
           "type": "photo",
           "title": "Flags by the trail",
           "description": "The last stretch, the guest house and Kailash's north face at sunset.",
@@ -17807,7 +17808,7 @@
           "location": "Dirapuk, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-0929.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1FhontWJce8TxQ-9uyI6cym0eHGGtThMp=s2000#/images/photo-0929.jpg",
           "type": "photo",
           "title": "Flags by the trail",
           "description": "The last stretch, the guest house and Kailash's north face at sunset.",
@@ -17818,7 +17819,7 @@
           "location": "Dirapuk, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-0930.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1vasUSGPl1UijEaV4k1XT67QxsNGGPYY1=s2000#/images/photo-0930.jpg",
           "type": "photo",
           "title": "Flags by the trail",
           "description": "The last stretch, the guest house and Kailash's north face at sunset.",
@@ -17829,7 +17830,7 @@
           "location": "Dirapuk, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-0931.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1NjAibA4OZp9jmIoPb-Hpp_oacvt6-zRn=s2000#/images/photo-0931.jpg",
           "type": "photo",
           "title": "Flags by the trail",
           "description": "The last stretch, the guest house and Kailash's north face at sunset.",
@@ -17874,7 +17875,7 @@
           "location": "Dirapuk, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-062.mp4",
+          "file": "https://drive.google.com/file/d/1jW-PQSbAiaOUBQhQKByr3pk69U_Ce2GJ/preview#/videos/video-062.mp4",
           "type": "video",
           "title": "Clouds and cliffs",
           "description": "The last stretch, the guest house and Kailash's north face at sunset.",
@@ -18008,7 +18009,7 @@
           "collage": false
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-0946.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1gsfviAr-zrkf32oHeWTgBlfbdZPwpcva=s2000#/images/photo-0946.jpg",
           "type": "photo",
           "title": "Kailash's north face",
           "description": "The last stretch, the guest house and Kailash's north face at sunset.",
@@ -18019,7 +18020,7 @@
           "location": "Dirapuk, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-063.mp4",
+          "file": "https://drive.google.com/file/d/1P6RUhYJUDVaMomdr4MRWPfvC75sT6L8G/preview#/videos/video-063.mp4",
           "type": "video",
           "title": "Snow peaks ahead",
           "description": "The last stretch, the guest house and Kailash's north face at sunset.",
@@ -18075,7 +18076,7 @@
           "location": "Dirapuk, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-064.mp4",
+          "file": "https://drive.google.com/file/d/1I_r-4H7yvCyXIzbkZBaaZ4qkWlg7oxK4/preview#/videos/video-064.mp4",
           "type": "video",
           "title": "The flags",
           "description": "The last stretch, the guest house and Kailash's north face at sunset.",
@@ -18087,7 +18088,7 @@
           "location": "Dirapuk, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-065.mp4",
+          "file": "https://drive.google.com/file/d/1MUONmSASiXR_Z_IFdpA1XWS16V7--A60/preview#/videos/video-065.mp4",
           "type": "video",
           "title": "Among the flags",
           "description": "The last stretch, the guest house and Kailash's north face at sunset.",
@@ -18099,7 +18100,7 @@
           "location": "Dirapuk, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-066.mp4",
+          "file": "https://drive.google.com/file/d/1cDSv3bSO7A5l9TmD9YRJ1hoEV67bRGF8/preview#/videos/video-066.mp4",
           "type": "video",
           "title": "The prayer-flag field",
           "description": "The last stretch, the guest house and Kailash's north face at sunset.",
@@ -18111,7 +18112,7 @@
           "location": "Dirapuk, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-0951.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1_W4R8oaC8hHIWJoV8Nj7bDknpekA36rz=s2000#/images/photo-0951.jpg",
           "type": "photo",
           "title": "A trail dog",
           "description": "The last stretch, the guest house and Kailash's north face at sunset.",
@@ -18210,7 +18211,7 @@
           "location": "Dirapuk, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-067.mp4",
+          "file": "https://drive.google.com/file/d/1dLN1ivyduCQ68k0FrqlZf6MvqMhrC6Fg/preview#/videos/video-067.mp4",
           "type": "video",
           "title": "Dirapuk",
           "description": "The last stretch, the guest house and Kailash's north face at sunset.",
@@ -18783,7 +18784,7 @@
           "location": "Dirapuk, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-068.mp4",
+          "file": "https://drive.google.com/file/d/1BtvLxC1izV6O6E6sC0LWSUPZ306kZVsW/preview#/videos/video-068.mp4",
           "type": "video",
           "title": "Morning at Dirapuk",
           "description": "The clouds lift off Kailash in the morning sun.",
@@ -18795,7 +18796,7 @@
           "location": "Dirapuk, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-069.mp4",
+          "file": "https://drive.google.com/file/d/1LRsz2XBb7aF2sWmfFjktIQ6hkTN3HuIA/preview#/videos/video-069.mp4",
           "type": "video",
           "title": "Flags in the wind",
           "description": "The clouds lift off Kailash in the morning sun.",
@@ -18873,7 +18874,7 @@
           "location": "Dirapuk, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-070.mp4",
+          "file": "https://drive.google.com/file/d/1XBQHyvrp5QajmG0hrnXEgtOc0uHvHngR/preview#/videos/video-070.mp4",
           "type": "video",
           "title": "Facing Kailash",
           "description": "The clouds lift off Kailash in the morning sun.",
@@ -19028,7 +19029,7 @@
           "location": "Dirapuk, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-071.mp4",
+          "file": "https://drive.google.com/file/d/1KfayA6Ah6707SWM3swglCFhZcK64SdOC/preview#/videos/video-071.mp4",
           "type": "video",
           "title": "Prayers before Kailash",
           "description": "A long, quiet moment with the north face.",
@@ -19128,7 +19129,7 @@
           "location": "Dirapuk, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-072.mp4",
+          "file": "https://drive.google.com/file/d/1iMPvBUY1OFc0Hr3aLq-LuA4KQAOjgGYv/preview#/videos/video-072.mp4",
           "type": "video",
           "title": "The summit",
           "description": "The clouds lift off Kailash in the morning sun.",
@@ -19445,7 +19446,7 @@
           "location": "Dolma La, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-1065.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1ddTcb56Xm6FzhnE6cIWE8vfveZ-eQNmZ=s2000#/images/photo-1065.jpg",
           "type": "photo",
           "title": "The moraine",
           "description": "Up to the pass of Tara, and the green lake of Parvati below it.",
@@ -19533,7 +19534,7 @@
           "location": "Dolma La, Kailash kora"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-073.mp4",
+          "file": "https://drive.google.com/file/d/1lU2oUvzPbWB4s8m_dnVmYDldR09a1edp/preview#/videos/video-073.mp4",
           "type": "video",
           "title": "The Dolma La",
           "description": "Prayer flags at the top of the pass.",
@@ -19842,7 +19843,7 @@
           "location": "G219 highway, Ngari"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-074.mp4",
+          "file": "https://drive.google.com/file/d/1L83Mo_3wmtcoa8rHbH36g1nTy6ewklV8/preview#/videos/video-074.mp4",
           "type": "video",
           "title": "Darchen",
           "description": "Blue water, white clouds and photos by the shore.",
@@ -19854,7 +19855,7 @@
           "location": "G219 highway, Ngari"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-075.mp4",
+          "file": "https://drive.google.com/file/d/1YBcP7z2-NebtwJTa7TYkBzd0EFM68bBB/preview#/videos/video-075.mp4",
           "type": "video",
           "title": "The lake by the highway",
           "description": "Blue water, white clouds and photos by the shore.",
@@ -19910,7 +19911,7 @@
           "location": "G219 highway, Ngari"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-076.mp4",
+          "file": "https://drive.google.com/file/d/1aNq3_EGJIK7iV8R2VT2F3BD3_EZNV2O3/preview#/videos/video-076.mp4",
           "type": "video",
           "title": "By the lake",
           "description": "Blue water, white clouds and photos by the shore.",
@@ -20406,7 +20407,7 @@
           "location": "Zhongba – Saga road"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-077.mp4",
+          "file": "https://drive.google.com/file/d/1a0z010hWsDFu8dJNpyKlayPz_nz8ZXDy/preview#/videos/video-077.mp4",
           "type": "video",
           "title": "Saga at night",
           "description": "Golden light on the hills on the way to Saga.",
@@ -20440,7 +20441,7 @@
           "location": "Saga – Nyalam road"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-080.mp4",
+          "file": "https://drive.google.com/file/d/1HNSrJJ8LJGLBZZTi2lEKaoC8b4oUFt_P/preview#/videos/video-080.mp4",
           "type": "video",
           "title": "The empty road",
           "description": "A pre-dawn start, and the passes in cloud.",
@@ -20452,7 +20453,7 @@
           "location": "Saga – Nyalam road"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-083.mp4",
+          "file": "https://drive.google.com/file/d/1oFZ0wj0XBe037MT3_qYJqBbqA4_Ww9t1/preview#/videos/video-083.mp4",
           "type": "video",
           "title": "On the high road",
           "description": "A pre-dawn start, and the passes in cloud.",
@@ -20464,7 +20465,7 @@
           "location": "Saga – Nyalam road"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-084.mp4",
+          "file": "https://drive.google.com/file/d/1cPkoZQq5b4cvLvBnT7os8I38ImHQe6nv/preview#/videos/video-084.mp4",
           "type": "video",
           "title": "A pass in the cloud",
           "description": "A pre-dawn start, and the passes in cloud.",
@@ -20498,7 +20499,7 @@
           "location": "Saga – Nyalam road"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-085.mp4",
+          "file": "https://drive.google.com/file/d/1vC49O486BtC4W1BZVcUhfJvtr_rAUF19/preview#/videos/video-085.mp4",
           "type": "video",
           "title": "On the road",
           "description": "A pre-dawn start, and the passes in cloud.",
@@ -20510,7 +20511,7 @@
           "location": "Saga – Nyalam road"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-086.mp4",
+          "file": "https://drive.google.com/file/d/1TTyyiVAsTZqO0M8NcewdIYD3FlgsadvU/preview#/videos/video-086.mp4",
           "type": "video",
           "title": "The plateau",
           "description": "A pre-dawn start, and the passes in cloud.",
@@ -20533,7 +20534,7 @@
           "location": "Saga – Nyalam road"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/images/photo-1153.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1Aqeby4FbpRvrfG14iWU4e-aHoWIlBQaU=s2000#/images/photo-1153.jpg",
           "type": "photo",
           "title": "Wildflowers",
           "description": "A pre-dawn start, and the passes in cloud.",
@@ -20566,7 +20567,7 @@
           "location": "Saga – Nyalam road"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-087.mp4",
+          "file": "https://drive.google.com/file/d/1qd6OBcUCULeb__3QEqOXMyMUWuSHMqqw/preview#/videos/video-087.mp4",
           "type": "video",
           "title": "The plateau",
           "description": "A pre-dawn start, and the passes in cloud.",
@@ -20600,7 +20601,7 @@
           "location": "Saga – Nyalam road"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-088.mp4",
+          "file": "https://drive.google.com/file/d/1FKwc9EqcB3_kpz21PjVJERb8EY94qK-A/preview#/videos/video-088.mp4",
           "type": "video",
           "title": "The high road",
           "description": "A pre-dawn start, and the passes in cloud.",
@@ -20612,7 +20613,7 @@
           "location": "Saga – Nyalam road"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-089.mp4",
+          "file": "https://drive.google.com/file/d/1TS21vX_5azrDhRJ5NrT5XMA69_Lq1xtT/preview#/videos/video-089.mp4",
           "type": "video",
           "title": "Down to Nyalam",
           "description": "A pre-dawn start, and the passes in cloud.",
@@ -20723,7 +20724,7 @@
           "location": "Nyalam – Zhangmu"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-090.mp4",
+          "file": "https://drive.google.com/file/d/1aXRllWx3sAoXX9LrrIpxiUdojFsSIEGj/preview#/videos/video-090.mp4",
           "type": "video",
           "title": "Nyalam",
           "description": "Down from Nyalam into forest, waterfalls and cloud.",
@@ -20735,7 +20736,7 @@
           "location": "Nyalam – Zhangmu"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-091.mp4",
+          "file": "https://drive.google.com/file/d/1A2yZEY2XxOOnwFrSOuTbgPI-D_enspKU/preview#/videos/video-091.mp4",
           "type": "video",
           "title": "A wet road",
           "description": "Down from Nyalam into forest, waterfalls and cloud.",
@@ -20868,7 +20869,7 @@
           "location": "Nyalam – Zhangmu"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-092.mp4",
+          "file": "https://drive.google.com/file/d/1ZKHbAXeSRILn6PFrYqS_dEdw19mGmzJa/preview#/videos/video-092.mp4",
           "type": "video",
           "title": "The river in the gorge",
           "description": "Down from Nyalam into forest, waterfalls and cloud.",
@@ -20957,7 +20958,7 @@
           "location": "Zhangmu – Kodari"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-093.mp4",
+          "file": "https://drive.google.com/file/d/15r_OHtgxvYkrOI5W5W1Wa-CeTiTiwuzW/preview#/videos/video-093.mp4",
           "type": "video",
           "title": "Forest",
           "description": "The group at the crossing, and Kodari again.",
@@ -20980,7 +20981,7 @@
           "location": "Zhangmu – Kodari"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-094.mp4",
+          "file": "https://drive.google.com/file/d/1jY6yv_0SPkzeT2rvh7E0MkGAM6L1bfDh/preview#/videos/video-094.mp4",
           "type": "video",
           "title": "Cloud in the valley",
           "description": "The group at the crossing, and Kodari again.",
@@ -20992,7 +20993,7 @@
           "location": "Zhangmu – Kodari"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-095.mp4",
+          "file": "https://drive.google.com/file/d/19sbXeaGS-d1BllEbAed7VFnzy6INkGzw/preview#/videos/video-095.mp4",
           "type": "video",
           "title": "The Friendship Bridge",
           "description": "Back across to Nepal.",
@@ -21037,7 +21038,7 @@
           "location": "Zhangmu – Kodari"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-078.mp4",
+          "file": "https://drive.google.com/file/d/13hdD3EbiKtZtPWf3_cFJusxGo-0EKwiO/preview#/videos/video-078.mp4",
           "type": "video",
           "title": "The plunge to Zhangmu",
           "description": "The group at the crossing, and Kodari again.",
@@ -21049,7 +21050,7 @@
           "location": "Zhangmu – Kodari"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-079.mp4",
+          "file": "https://drive.google.com/file/d/14Rc9y4XTqgSNexYy8V9qoHk_Cj5YEWey/preview#/videos/video-079.mp4",
           "type": "video",
           "title": "Cloud forest",
           "description": "The group at the crossing, and Kodari again.",
@@ -21072,7 +21073,7 @@
           "location": "Zhangmu – Kodari"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-081.mp4",
+          "file": "https://drive.google.com/file/d/1QhLd4SZYxoO7K9vLkeo2RyTN2haAiKzG/preview#/videos/video-081.mp4",
           "type": "video",
           "title": "Down the gorge",
           "description": "The group at the crossing, and Kodari again.",
@@ -21084,7 +21085,7 @@
           "location": "Zhangmu – Kodari"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-082.mp4",
+          "file": "https://drive.google.com/file/d/1rbIzDbrqYdN2Ukx61kXQEKkYBKLcMPCz/preview#/videos/video-082.mp4",
           "type": "video",
           "title": "Into the green",
           "description": "The group at the crossing, and Kodari again.",
@@ -21096,7 +21097,7 @@
           "location": "Zhangmu – Kodari"
         },
         {
-          "file": "all-events/2025/2025-07-kailash-calling/videos/video-096.mp4",
+          "file": "https://drive.google.com/file/d/1EP31Zhw56sdyXpP2KxdOnTSJT_3iyZzN/preview#/videos/video-096.mp4",
           "type": "video",
           "title": "The river at the border",
           "description": "The group at the crossing, and Kodari again.",
@@ -24264,7 +24265,7 @@
           "time": "7:53 AM"
         },
         {
-          "file": "all-events/2024/2024-10-everest-base-camp-trek/videos/video-005.mp4",
+          "file": "https://drive.google.com/file/d/1Yqui-E9tFk3fbCGI-GwU4K4ZcYwGPEth/preview#/videos/video-005.mp4",
           "type": "video",
           "title": "Morning at Pashupatinath",
           "description": "Pigeons, pilgrims and the temple square in the early light, before we left the valley.",
@@ -24452,7 +24453,7 @@
           "time": "3:58 PM"
         },
         {
-          "file": "all-events/2024/2024-10-everest-base-camp-trek/videos/video-006.mp4",
+          "file": "https://drive.google.com/file/d/1O77Q9UhbkWKmSLCZSDgW5IkBKp2UZ7t9/preview#/videos/video-006.mp4",
           "type": "video",
           "title": "On the road east",
           "description": "The view from the van as the road leaves the valley and starts to climb.",
@@ -24962,7 +24963,7 @@
           "time": "9:08 AM"
         },
         {
-          "file": "all-events/2024/2024-10-everest-base-camp-trek/videos/video-010.mp4",
+          "file": "https://drive.google.com/file/d/1OacFZa1LD5fWANJ8n4a4m8DES0vTBzYQ/preview#/videos/video-010.mp4",
           "type": "video",
           "title": "Roadside cliffs",
           "description": "A rough cut in the hillside beside the jeep road.",
@@ -24974,7 +24975,7 @@
           "time": "9:35 AM"
         },
         {
-          "file": "all-events/2024/2024-10-everest-base-camp-trek/videos/video-011.mp4",
+          "file": "https://drive.google.com/file/d/1WSOJ5Zn0T2QRok0Bqj66Xp4TFpwhfOKT/preview#/videos/video-011.mp4",
           "type": "video",
           "title": "The famous potato",
           "description": "A lodge-sized potato held up for the camera: dinner is sorted.",
@@ -24986,7 +24987,7 @@
           "time": "10:53 AM"
         },
         {
-          "file": "all-events/2024/2024-10-everest-base-camp-trek/videos/video-012.mp4",
+          "file": "https://drive.google.com/file/d/1jXCScv99NqLSCisk4SpXWvPAu24P55Mo/preview#/videos/video-012.mp4",
           "type": "video",
           "title": "Into the mist",
           "description": "Forest and cloud on the ridge above Nunthala.",
@@ -27488,7 +27489,7 @@
           "time": "12:42 PM"
         },
         {
-          "file": "all-events/2024/2024-10-everest-base-camp-trek/videos/video-039.mp4",
+          "file": "https://drive.google.com/file/d/129ilTk9A1Wkyw9iuk5hGhblAiyQZ1pBw/preview#/videos/video-039.mp4",
           "type": "video",
           "title": "A bridge in the trees",
           "description": "A suspension bridge strung high across the valley.",
@@ -35071,7 +35072,7 @@
           "location": "Gorak Shep"
         },
         {
-          "file": "all-events/2024/2024-10-everest-base-camp-trek/videos/video-109-1.mp4",
+          "file": "https://drive.google.com/file/d/11KhhqeKTFGSS8pibk3Y0Epa9Rq3bPdDL/preview#/videos/video-109-1.mp4",
           "type": "video",
           "title": "Boulder field (part 1 of 2)",
           "description": "The moraine near Gorak Shep.",
@@ -39887,7 +39888,7 @@
           "time": "9:35 AM"
         },
         {
-          "file": "all-events/2024/2024-10-everest-base-camp-trek/videos/video-155-1.mp4",
+          "file": "https://drive.google.com/file/d/1zE6jOvKNuBnonmsvCgT4E9gSv08FeS7q/preview#/videos/video-155-1.mp4",
           "type": "video",
           "title": "Plane at Lukla (part 1 of 2)",
           "description": "A plane on the apron behind the fence.",
@@ -39899,7 +39900,7 @@
           "time": "9:41 AM"
         },
         {
-          "file": "all-events/2024/2024-10-everest-base-camp-trek/videos/video-155-2.mp4",
+          "file": "https://drive.google.com/file/d/1wBEae3Pf3qyCIFHQbX2-iHGZlTUyyycg/preview#/videos/video-155-2.mp4",
           "type": "video",
           "title": "Plane at Lukla (part 2 of 2)",
           "description": "A plane on the apron behind the fence.",
@@ -39935,7 +39936,7 @@
           "time": "3:26 PM"
         },
         {
-          "file": "all-events/2024/2024-10-everest-base-camp-trek/videos/video-158.mp4",
+          "file": "https://drive.google.com/file/d/1XFyL0cIuzwBRLhoGWRrPxIc0xPARehGh/preview#/videos/video-158.mp4",
           "type": "video",
           "title": "Take-off",
           "description": "A plane rolling down the runway.",
@@ -39946,7 +39947,7 @@
           "location": "Lukla"
         },
         {
-          "file": "all-events/2024/2024-10-everest-base-camp-trek/videos/video-159.mp4",
+          "file": "https://drive.google.com/file/d/1cF0s8veke4xHC5x0bo34Vq1cza9xf3v6/preview#/videos/video-159.mp4",
           "type": "video",
           "title": "Watching the planes",
           "description": "At the airport fence.",
@@ -40595,7 +40596,7 @@
           "time": "4:01 PM"
         },
         {
-          "file": "all-events/2024/2024-10-everest-base-camp-trek/videos/video-164.mp4",
+          "file": "https://drive.google.com/file/d/1xbY68J34mIEXQLYFW4EGhFqrLIzZsOFT/preview#/videos/video-164.mp4",
           "type": "video",
           "title": "Rough road",
           "description": "The jeep road from the window.",
@@ -40607,7 +40608,7 @@
           "time": "7:18 AM"
         },
         {
-          "file": "all-events/2024/2024-10-everest-base-camp-trek/videos/video-165.mp4",
+          "file": "https://drive.google.com/file/d/18080o-7JeBmm0ySC8YgOYTNkTuVT-ZJg/preview#/videos/video-165.mp4",
           "type": "video",
           "title": "River on the way",
           "description": "The river beside the road.",
@@ -40619,7 +40620,7 @@
           "time": "9:10 AM"
         },
         {
-          "file": "all-events/2024/2024-10-everest-base-camp-trek/videos/video-166.mp4",
+          "file": "https://drive.google.com/file/d/1huuEqBTalwwSGqvnk5qLR5k0IW6bOcvS/preview#/videos/video-166.mp4",
           "type": "video",
           "title": "Bupsa waterfall",
           "description": "A waterfall by the road near Bupsa.",
@@ -40678,7 +40679,7 @@
           "time": "9:01 PM"
         },
         {
-          "file": "all-events/2024/2024-10-everest-base-camp-trek/videos/video-170.mp4",
+          "file": "https://drive.google.com/file/d/1Pe9G7Og6PDdzXmCMOOwrjhVSDHB3ugkR/preview#/videos/video-170.mp4",
           "type": "video",
           "title": "Scarves at the door",
           "description": "Rekha in her red kurta and Sharan with the farewell scarves outside the hotel.",
@@ -40756,7 +40757,7 @@
           "time": "11:25 AM"
         },
         {
-          "file": "all-events/2024/2024-10-everest-base-camp-trek/videos/video-171.mp4",
+          "file": "https://drive.google.com/file/d/1MhXXtnOYget_dEOmmlwccv33J2N5fRHB/preview#/videos/video-171.mp4",
           "type": "video",
           "title": "Festival lanes",
           "description": "Crowds, red dresses and Nepal flags in the old-town lanes near Asan.",
@@ -40911,7 +40912,7 @@
           "time": "12:39 PM"
         },
         {
-          "file": "all-events/2024/2024-10-everest-base-camp-trek/videos/video-172.mp4",
+          "file": "https://drive.google.com/file/d/1XNvTkXefGjQq3hO9c7Xsf3OIDKSnODwi/preview#/videos/video-172.mp4",
           "type": "video",
           "title": "Kal Bhairav",
           "description": "The fierce black Kal Bhairav, his shrine busy with worshippers on the festival day.",
@@ -82119,7 +82120,7 @@
           "location": "Palolem Beach, Goa, India"
         },
         {
-          "file": "all-events/2020/2020-12-goa-with-friends/videos/video-01.mp4",
+          "file": "https://drive.google.com/file/d/1M88N2wiT8XvnYDe1r7QnBOmWs9mZew0p/preview#/videos/video-01.mp4",
           "type": "video",
           "title": "Into the waves",
           "description": "One of the gang in a life jacket, bobbing in the surf.",
@@ -82142,7 +82143,7 @@
           "location": "Palolem Beach, Goa, India"
         },
         {
-          "file": "all-events/2020/2020-12-goa-with-friends/videos/video-02.mp4",
+          "file": "https://drive.google.com/file/d/12MyDcbumN13UVNxGGnE-LAWLTjKreIaJ/preview#/videos/video-02.mp4",
           "type": "video",
           "title": "Palolem from above",
           "description": "The drone's view of the beach: boats, kayaks and two friends walking the sand.",
@@ -82165,7 +82166,7 @@
           "location": "Palolem Beach, Goa, India"
         },
         {
-          "file": "all-events/2020/2020-12-goa-with-friends/videos/video-03.mp4",
+          "file": "https://drive.google.com/file/d/1MHUW1h8aVDtP3apgP6sc5QIa365LGaRZ/preview#/videos/video-03.mp4",
           "type": "video",
           "title": "Drone flyby",
           "description": "The drone sweeps low past the kayaks.",
@@ -82177,7 +82178,7 @@
           "location": "Palolem Beach, Goa, India"
         },
         {
-          "file": "all-events/2020/2020-12-goa-with-friends/videos/video-04.mp4",
+          "file": "https://drive.google.com/file/d/1_6vvFc1Iucna3vH-EnV_QlaWPVwTrxcw/preview#/videos/video-04.mp4",
           "type": "video",
           "title": "Balcony chat",
           "description": "Friends lounging on the balcony, swapping stories in the afternoon.",
@@ -82310,7 +82311,7 @@
           "location": "Palolem Beach, Goa, India"
         },
         {
-          "file": "all-events/2020/2020-12-goa-with-friends/videos/video-05.mp4",
+          "file": "https://drive.google.com/file/d/1vFSq_9pBFBPtkX3SpIm8rD2e3-4vUI-R/preview#/videos/video-05.mp4",
           "type": "video",
           "title": "Fusion concert",
           "description": "Harmonium, guitar and tabla at the fusion music concert, then a look out at the lit-up beach.",
@@ -82322,7 +82323,7 @@
           "location": "Palolem Beach, Goa, India"
         },
         {
-          "file": "all-events/2020/2020-12-goa-with-friends/videos/video-06.mp4",
+          "file": "https://drive.google.com/file/d/1SIqlfhn-rf_0g1306XLq4iWwjYObDTG7/preview#/videos/video-06.mp4",
           "type": "video",
           "title": "Guitar and tabla",
           "description": "Up close with the guitarist at the fusion concert.",
@@ -82334,7 +82335,7 @@
           "location": "Palolem Beach, Goa, India"
         },
         {
-          "file": "all-events/2020/2020-12-goa-with-friends/videos/video-07-1.mp4",
+          "file": "https://drive.google.com/file/d/182ezl5iLtA5G1TWdCsCzYkp3M9GG9E7w/preview#/videos/video-07-1.mp4",
           "type": "video",
           "title": "The concert rolls on, part 1",
           "description": "The fusion band keeps the New Year's Eve crowd swaying.",
@@ -82346,7 +82347,7 @@
           "location": "Palolem Beach, Goa, India"
         },
         {
-          "file": "all-events/2020/2020-12-goa-with-friends/videos/video-07-2.mp4",
+          "file": "https://drive.google.com/file/d/1qr52Og1qXvRE4Fs8g6QKzkrkn_wSnLVP/preview#/videos/video-07-2.mp4",
           "type": "video",
           "title": "The concert rolls on, part 2",
           "description": "Vocals and harmonium lead the next song.",
@@ -82358,7 +82359,7 @@
           "location": "Palolem Beach, Goa, India"
         },
         {
-          "file": "all-events/2020/2020-12-goa-with-friends/videos/video-07-3.mp4",
+          "file": "https://drive.google.com/file/d/1-lFiMh0Ow8bHqK7piP6bievk-VbKc5rd/preview#/videos/video-07-3.mp4",
           "type": "video",
           "title": "The concert rolls on, part 3",
           "description": "Guitar and tabla trade the rhythm.",
@@ -82370,7 +82371,7 @@
           "location": "Palolem Beach, Goa, India"
         },
         {
-          "file": "all-events/2020/2020-12-goa-with-friends/videos/video-07-4.mp4",
+          "file": "https://drive.google.com/file/d/1i_YiJcJmqmPY-K4LukHzhG4S3qXUct3t/preview#/videos/video-07-4.mp4",
           "type": "video",
           "title": "The concert rolls on, part 4",
           "description": "The last stretch of the set before midnight.",
@@ -82673,7 +82674,7 @@
           "location": "Kodachadri, Karnataka, India"
         },
         {
-          "file": "all-events/2020/2020-12-kollur-and-kodachadri-hill/videos/video-01.mp4",
+          "file": "https://drive.google.com/file/d/1fEjY_kqlqyWjBMzQ4ipYSh7yQhKjELva/preview#/videos/video-01.mp4",
           "type": "video",
           "title": "The trail up",
           "description": "Walking the red-earth trail toward the peak.",
@@ -82718,7 +82719,7 @@
           "location": "Kodachadri, Karnataka, India"
         },
         {
-          "file": "all-events/2020/2020-12-kollur-and-kodachadri-hill/videos/video-02.mp4",
+          "file": "https://drive.google.com/file/d/1tYFK9spC-dohWk0V53m8jyCR5iIcpG3P/preview#/videos/video-02.mp4",
           "type": "video",
           "title": "Drone over the peak",
           "description": "The drone circles Shankaracharya's Sarvajna Peetha and the bare ridge around it.",
@@ -82730,7 +82731,7 @@
           "location": "Kodachadri, Karnataka, India"
         },
         {
-          "file": "all-events/2020/2020-12-kollur-and-kodachadri-hill/videos/video-03.mp4",
+          "file": "https://drive.google.com/file/d/1AH6TR2l5axWYDGJlYIzbMVcksomQbZKu/preview#/videos/video-03.mp4",
           "type": "video",
           "title": "Take-off",
           "description": "Launching the drone from the steps of the Peetha, then up and away over the ridge.",
@@ -82808,7 +82809,7 @@
           "location": "Kodachadri, Karnataka, India"
         },
         {
-          "file": "all-events/2020/2020-12-kollur-and-kodachadri-hill/videos/video-04.mp4",
+          "file": "https://drive.google.com/file/d/1unCAb1-6KRV4UksklXn0-3owUvs4SSkZ/preview#/videos/video-04.mp4",
           "type": "video",
           "title": "What a view",
           "description": "A slow pan across the peaks and valleys of the Western Ghats.",
@@ -82897,7 +82898,7 @@
           "location": "Kodachadri, Karnataka, India"
         },
         {
-          "file": "all-events/2020/2020-12-kollur-and-kodachadri-hill/videos/video-05.mp4",
+          "file": "https://drive.google.com/file/d/1q9tqgbEBh2hGvC9wl84yFLJ9WVz-_hc5/preview#/videos/video-05.mp4",
           "type": "video",
           "title": "The jeep ride down",
           "description": "Bumping down the rocky red road. Only experienced drivers take a jeep up here.",
@@ -83028,7 +83029,7 @@
           "location": "Home, San Diego, CA"
         },
         {
-          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/videos/video-01.mp4",
+          "file": "https://drive.google.com/file/d/1DpIVA6gqwUX9_2mgj1PQduRwH8-4-KRG/preview#/videos/video-01.mp4",
           "type": "video",
           "title": "The last stretch",
           "description": "A morning pan over the reef: only a few white holes left.",
@@ -83040,7 +83041,7 @@
           "location": "Home, San Diego, CA"
         },
         {
-          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/videos/video-02.mp4",
+          "file": "https://drive.google.com/file/d/1MN68YWzNxw6vXo2ur9961k3zt5cNVILk/preview#/videos/video-02.mp4",
           "type": "video",
           "title": "Final pieces, together",
           "description": "Hands from both sides of the table pressing in the last pieces.",
@@ -83096,7 +83097,7 @@
           "location": "Home, San Diego, CA"
         },
         {
-          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/images/photo-10.jpg",
+          "file": "https://lh3.googleusercontent.com/d/14ZUTCnnll72qD9avj5KSrCx9m5a1Bnxb=s2000#/images/photo-10.jpg",
           "type": "photo",
           "title": "Box vs. puzzle",
           "description": "The box lid laid on top of the finished reef. A perfect match.",
@@ -83107,7 +83108,7 @@
           "location": "Home, San Diego, CA"
         },
         {
-          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/videos/video-03-1.mp4",
+          "file": "https://drive.google.com/file/d/1WG3rLZCsL3zSTDr4GO3GrcLPQhwGjVHq/preview#/videos/video-03-1.mp4",
           "type": "video",
           "title": "Victory lap, part 1",
           "description": "A slow close-up pan across the finished reef, piece by piece.",
@@ -83119,7 +83120,7 @@
           "location": "Home, San Diego, CA"
         },
         {
-          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/videos/video-03-2.mp4",
+          "file": "https://drive.google.com/file/d/1S2XsikyF30N8TzvC8xDizj3Rd-JSNTqF/preview#/videos/video-03-2.mp4",
           "type": "video",
           "title": "Victory lap, part 2",
           "description": "The rest of the pan: fans of coral and the little striped fish.",
@@ -83142,7 +83143,7 @@
           "location": "Home, San Diego, CA"
         },
         {
-          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/videos/video-04.mp4",
+          "file": "https://drive.google.com/file/d/1XVKvZdaWSfzcEC7FobXgEXTDs_oRYMHt/preview#/videos/video-04.mp4",
           "type": "video",
           "title": "Canyon check-in",
           "description": "A look at the Zion puzzle, a pile of dark pieces still waiting at the side.",
@@ -83209,7 +83210,7 @@
           "location": "Home, San Diego, CA"
         },
         {
-          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/videos/video-05.mp4",
+          "file": "https://drive.google.com/file/d/1LrbpOpD1xPZkqwnaPwHUJvs7y2fhjB3T/preview#/videos/video-05.mp4",
           "type": "video",
           "title": "Floor-side brainstorm",
           "description": "Two puzzlers on the floor holding up pieces and finishing the wizard.",
@@ -83298,7 +83299,7 @@
           "location": "Home, San Diego, CA"
         },
         {
-          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/videos/video-06-1.mp4",
+          "file": "https://drive.google.com/file/d/1xjS_Dx4sG1mWHMxIlmEhBLbWBb_DJ-M9/preview#/videos/video-06-1.mp4",
           "type": "video",
           "title": "The last pieces, part 1",
           "description": "The pyramids nearly done, the last sky pieces lined up in neat rows.",
@@ -83310,7 +83311,7 @@
           "location": "Home, San Diego, CA"
         },
         {
-          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/videos/video-06-2.mp4",
+          "file": "https://drive.google.com/file/d/1_fMmP7SvTp-ozC9Nft7AxedWIsPvYnGn/preview#/videos/video-06-2.mp4",
           "type": "video",
           "title": "The last pieces, part 2",
           "description": "Rows of pale-blue pieces waiting their turn.",
@@ -83322,7 +83323,7 @@
           "location": "Home, San Diego, CA"
         },
         {
-          "file": "all-events/2020/2020-05-the-ultimate-jigsaw-showdown/videos/video-06-3.mp4",
+          "file": "https://drive.google.com/file/d/1BpnfwUkPYC5u2tas0NYUkc5GyikM3QEp/preview#/videos/video-06-3.mp4",
           "type": "video",
           "title": "The last pieces, part 3",
           "description": "Along the board to the box, Pyramids of Giza, Egypt.",
@@ -83482,7 +83483,7 @@
           "location": "UC San Diego, La Jolla, CA"
         },
         {
-          "file": "all-events/2020/2020-02-being-a-mentor-for-tye/videos/video-01.mp4",
+          "file": "https://drive.google.com/file/d/1BgmFe-fyl2AMpZkYea85JU0osJxCuJlf/preview#/videos/video-01.mp4",
           "type": "video",
           "title": "A team pitch",
           "description": "A team on stage pitching AutoFixx: the problem, how it works and the business behind it.",
@@ -83549,7 +83550,7 @@
           "location": "Carlsbad, CA"
         },
         {
-          "file": "all-events/2020/2020-02-being-a-mentor-for-tye/videos/video-02.mp4",
+          "file": "https://drive.google.com/file/d/1AD5q-ws4xYABkk_--ZGC-AeYSePGIZ6g/preview#/videos/video-02.mp4",
           "type": "video",
           "title": "On stage",
           "description": "The program on stage at the finals.",
@@ -83572,7 +83573,7 @@
           "location": "Carlsbad, CA"
         },
         {
-          "file": "all-events/2020/2020-02-being-a-mentor-for-tye/videos/video-03.mp4",
+          "file": "https://drive.google.com/file/d/19cyPSxjkcSjUNlXDrPzQwkgc5EAYpJcN/preview#/videos/video-03.mp4",
           "type": "video",
           "title": "Teams on stage",
           "description": "The young entrepreneurs line up on stage in leis.",
@@ -83584,7 +83585,7 @@
           "location": "Carlsbad, CA"
         },
         {
-          "file": "all-events/2020/2020-02-being-a-mentor-for-tye/videos/video-04-1.mp4",
+          "file": "https://drive.google.com/file/d/1mHSkvHwgEBm588khioulXMnVtWl1yp1A/preview#/videos/video-04-1.mp4",
           "type": "video",
           "title": "The big moment, part 1",
           "description": "Teams on stage for the results.",
@@ -83596,7 +83597,7 @@
           "location": "Carlsbad, CA"
         },
         {
-          "file": "all-events/2020/2020-02-being-a-mentor-for-tye/videos/video-04-2.mp4",
+          "file": "https://drive.google.com/file/d/1SWrr0eBjzi3UomOz85WCZqkxguLW-lxh/preview#/videos/video-04-2.mp4",
           "type": "video",
           "title": "The big moment, part 2",
           "description": "Applause on stage as the evening wraps up.",
@@ -83733,7 +83734,7 @@
           "location": "Mission Bay, San Diego, CA"
         },
         {
-          "file": "all-events/2020/2020-02-big-game-championship-run-at-mission-bay/videos/video-01.mp4",
+          "file": "https://drive.google.com/file/d/1mYuPJyRvSEHn4yhFDmakHeJtvXnzgOpc/preview#/videos/video-01.mp4",
           "type": "video",
           "title": "Hands up at the start",
           "description": "The crowd at the start line, cheering before the gun.",
@@ -83745,7 +83746,7 @@
           "location": "Mission Bay, San Diego, CA"
         },
         {
-          "file": "all-events/2020/2020-02-big-game-championship-run-at-mission-bay/videos/video-02.mp4",
+          "file": "https://drive.google.com/file/d/1cTfy6WyeHIE9piMqy9_3KIoUF-mB02gz/preview#/videos/video-02.mp4",
           "type": "video",
           "title": "Along the water",
           "description": "The course follows the path beside the bay.",
@@ -83886,7 +83887,7 @@
           "location": "Home, San Diego, CA"
         },
         {
-          "file": "all-events/2020/2020-01-snowy-all-over/videos/video-01-1.mp4",
+          "file": "https://drive.google.com/file/d/17C-BgB4_g5WduUe8SxZCKf5VepEUBudR/preview#/videos/video-01-1.mp4",
           "type": "video",
           "title": "Stare-down with the tiger, part 1",
           "description": "On the evening walk Snowy spots a white tiger statue across the street, and he will not back down.",
@@ -83898,7 +83899,7 @@
           "location": "San Diego, CA"
         },
         {
-          "file": "all-events/2020/2020-01-snowy-all-over/videos/video-01-2.mp4",
+          "file": "https://drive.google.com/file/d/18B5WzC3bMRkpqaVjSVNELBnuku_b72PR/preview#/videos/video-01-2.mp4",
           "type": "video",
           "title": "Stare-down with the tiger, part 2",
           "description": "Still staring. The tiger blinks first (it doesn't, but Snowy thinks so).",
@@ -83987,7 +83988,7 @@
           "location": "Home, San Diego, CA"
         },
         {
-          "file": "all-events/2020/2020-01-snowy-all-over/videos/video-02.mp4",
+          "file": "https://drive.google.com/file/d/19EXTmZaVYqNd8Z_6P4xDYHHIFfbpdlj8/preview#/videos/video-02.mp4",
           "type": "video",
           "title": "Getting the rock-star look",
           "description": "Blue and pink hair dye going on, Snowy calm on the bed through the whole makeover.",
@@ -84010,7 +84011,7 @@
           "location": "Home, San Diego, CA"
         },
         {
-          "file": "all-events/2020/2020-01-snowy-all-over/videos/video-03.mp4",
+          "file": "https://drive.google.com/file/d/13bQS_Fo_b4EDUfwLbuYwh0ceI9l2yUT-/preview#/videos/video-03.mp4",
           "type": "video",
           "title": "Mohawk on the couch",
           "description": "Showing off the pink mohawk on the couch and asking for a scratch.",
@@ -84033,7 +84034,7 @@
           "location": "Home, San Diego, CA"
         },
         {
-          "file": "all-events/2020/2020-01-snowy-all-over/videos/video-04-1.mp4",
+          "file": "https://drive.google.com/file/d/10HKV8rKtyMAiV1xrUZ1bVhrLCFkgA-1t/preview#/videos/video-04-1.mp4",
           "type": "video",
           "title": "Popsicle time, part 1",
           "description": "Licking a popsicle, one careful lick at a time.",
@@ -84045,7 +84046,7 @@
           "location": "Home, San Diego, CA"
         },
         {
-          "file": "all-events/2020/2020-01-snowy-all-over/videos/video-04-2.mp4",
+          "file": "https://drive.google.com/file/d/1_l0AWsw_V6tYOBeE94xvmTRlv993st9p/preview#/videos/video-04-2.mp4",
           "type": "video",
           "title": "Popsicle time, part 2",
           "description": "Down to the stick, and still not giving up.",
@@ -84384,7 +84385,7 @@
           "location": "Coronado Ferry Landing, Coronado, CA"
         },
         {
-          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/videos/video-01.mp4",
+          "file": "https://drive.google.com/file/d/1bje1jBjER5AF5U3wKPblZUpEnzfLqs4n/preview#/videos/video-01.mp4",
           "type": "video",
           "title": "Hello from Aunt and Uncle",
           "description": "Aunt and Uncle say hello from the park.",
@@ -84396,7 +84397,7 @@
           "location": "Coronado Ferry Landing, Coronado, CA"
         },
         {
-          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/videos/video-02.mp4",
+          "file": "https://drive.google.com/file/d/1lYVWe2dzfAlTNthmus6T_tiDqF8BSvTR/preview#/videos/video-02.mp4",
           "type": "video",
           "title": "A walk in the sun",
           "description": "Aunt and Uncle by the palms, with the bay behind them.",
@@ -84419,7 +84420,7 @@
           "location": "Coronado Ferry Landing, Coronado, CA"
         },
         {
-          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/videos/video-03.mp4",
+          "file": "https://drive.google.com/file/d/1vs4n_G1VjLQJnOSXVTGTfoqcYHTuWIUS/preview#/videos/video-03.mp4",
           "type": "video",
           "title": "By the water",
           "description": "Uncle and Aunt at the edge of the bay.",
@@ -84453,7 +84454,7 @@
           "location": "Coronado Ferry Landing, Coronado, CA"
         },
         {
-          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/videos/video-04.mp4",
+          "file": "https://drive.google.com/file/d/1QgzOPrHJ4bz1QsyopSKXs9jNSIk41wB1/preview#/videos/video-04.mp4",
           "type": "video",
           "title": "Four by the bay",
           "description": "Aunt and Uncle in the middle, with Jani, posing for the camera.",
@@ -84521,7 +84522,7 @@
           "location": "Coronado Ferry Landing, Coronado, CA"
         },
         {
-          "file": "all-events/2020/2020-01-visit-to-coronado-with-aunt-and-uncle/videos/video-06.mp4",
+          "file": "https://drive.google.com/file/d/1zHadxJn_XEI68zPJ3-fLPsiEeVrkPt1U/preview#/videos/video-06.mp4",
           "type": "video",
           "title": "Walking together",
           "description": "The whole group, strolling home along the bay.",
@@ -84652,7 +84653,7 @@
       "video_count": 39,
       "media": [
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-34-1.mp4",
+          "file": "https://drive.google.com/file/d/1eTXA_BzfkgrjtyXuLWPoCX1WhSUm7DRx/preview#/videos/video-34-1.mp4",
           "type": "video",
           "title": "The whole trip (part 1 of 2)",
           "description": "From the hand-drawn route map and packing night to Saguaro and on to Chiricahua.",
@@ -84664,7 +84665,7 @@
           "location": "San Diego, CA to Arizona, West Texas and New Mexico, and back"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-34-2.mp4",
+          "file": "https://drive.google.com/file/d/1TfglUTbk7MN0uGMwlNYnq43mOpgMEmlC/preview#/videos/video-34-2.mp4",
           "type": "video",
           "title": "The whole trip (part 2 of 2)",
           "description": "Picks up at Chiricahua and keeps rolling down the road.",
@@ -84687,7 +84688,7 @@
           "location": "San Diego, CA"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-01.mp4",
+          "file": "https://drive.google.com/file/d/1Lz3Txqcm7rObSWRBrM8FkFSbpDLlbEsl/preview#/videos/video-01.mp4",
           "type": "video",
           "title": "Sharu's packing crew",
           "description": "Sharu helps fill the roof box and the bins for the road.",
@@ -84754,7 +84755,7 @@
           "location": "Saguaro National Park (west), Tucson, AZ"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/images/photo-07.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1oeQ8pUK35KIQtdVBgdJix0WbDLdUhyp2=s2000#/images/photo-07.jpg",
           "type": "photo",
           "title": "Do not hug",
           "description": "A teddy bear cholla: soft-looking, and anything but.",
@@ -84875,7 +84876,7 @@
           "location": "Saguaro National Park (west), Tucson, AZ"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/images/photo-18.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1iVSZXlIhE0m_iMMox2rjm-A_4J-loMSA=s2000#/images/photo-18.jpg",
           "type": "photo",
           "title": "Barrel cactus",
           "description": "A barrel cactus crowned with yellow fruit.",
@@ -84985,7 +84986,7 @@
           "location": "Willcox, AZ"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-02-1.mp4",
+          "file": "https://drive.google.com/file/d/1bXHvz0kHktP8kpSgcWu8lDF7SbRv8DLh/preview#/videos/video-02-1.mp4",
           "type": "video",
           "title": "The drive up (part 1 of 2)",
           "description": "Up the canyon road into Chiricahua, past cliffs of stacked rock.",
@@ -84997,7 +84998,7 @@
           "location": "Chiricahua National Park, AZ"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-02-2.mp4",
+          "file": "https://drive.google.com/file/d/19MJPKLT7ht2h_z_izVpQXZJkG_wgJLr1/preview#/videos/video-02-2.mp4",
           "type": "video",
           "title": "The drive up (part 2 of 2)",
           "description": "Still climbing, through the oaks and pines.",
@@ -85042,7 +85043,7 @@
           "location": "Chiricahua National Park, AZ"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-03.mp4",
+          "file": "https://drive.google.com/file/d/15TxAT9fQBgb7w8jGX98gpxdWYvEF4PAY/preview#/videos/video-03.mp4",
           "type": "video",
           "title": "Looking around",
           "description": "A slow look around the overlook, with rock spires everywhere.",
@@ -85153,7 +85154,7 @@
           "location": "Chiricahua National Park, AZ"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-04.mp4",
+          "file": "https://drive.google.com/file/d/1yXjgWlAg_jjVpANex3LNqEg-DYtfE5bp/preview#/videos/video-04.mp4",
           "type": "video",
           "title": "Into the night",
           "description": "The road out, under a blue evening sky.",
@@ -85176,7 +85177,7 @@
           "location": "Near Sierra Blanca, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-05-1.mp4",
+          "file": "https://drive.google.com/file/d/14NpNdZmFLSO9b1GRFhj3eHbMpLby3yBj/preview#/videos/video-05-1.mp4",
           "type": "video",
           "title": "Painting the rock (part 1 of 2)",
           "description": "Our letters go on in blue, among everyone else's colors.",
@@ -85188,7 +85189,7 @@
           "location": "Near Sierra Blanca, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-05-2.mp4",
+          "file": "https://drive.google.com/file/d/1HiemQeNUl8Wpgsj4WWXntm_26J8kjKsM/preview#/videos/video-05-2.mp4",
           "type": "video",
           "title": "Painting the rock (part 2 of 2)",
           "description": "A look around the painted mountainside, rock by rock.",
@@ -85200,7 +85201,7 @@
           "location": "Near Sierra Blanca, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/images/photo-42.jpg",
+          "file": "https://lh3.googleusercontent.com/d/14ddHcadI0G_-yp3RrLZTyJdVFPQ0B_Q5=s2000#/images/photo-42.jpg",
           "type": "photo",
           "title": "Our mark",
           "description": "Our blue letters on a rock already covered in paint.",
@@ -85310,7 +85311,7 @@
           "location": "West Texas, on the way to Big Bend"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-06.mp4",
+          "file": "https://drive.google.com/file/d/1Z9DzIyGIK6F16s3k-3CH0-CJSnIhphn9/preview#/videos/video-06.mp4",
           "type": "video",
           "title": "One more throw",
           "description": "Throwing a stone toward the sunset.",
@@ -85322,7 +85323,7 @@
           "location": "West Texas, on the way to Big Bend"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-07.mp4",
+          "file": "https://drive.google.com/file/d/1OYzsbIEozVvPE3Z61hC9RbMN2F69jvH9/preview#/videos/video-07.mp4",
           "type": "video",
           "title": "The whole sky",
           "description": "A slow pan across the sunset over the plain.",
@@ -85334,7 +85335,7 @@
           "location": "West Texas, on the way to Big Bend"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-08.mp4",
+          "file": "https://drive.google.com/file/d/1jNVDm77fUkSO2ROevz9ox6OnBnN79EdM/preview#/videos/video-08.mp4",
           "type": "video",
           "title": "Dinner in the dark",
           "description": "The camp table by lantern light.",
@@ -85500,7 +85501,7 @@
           "location": "A-frame campsite near Big Bend, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/images/photo-66.jpg",
+          "file": "https://lh3.googleusercontent.com/d/15MVam8lhGSnFNPeLk9RK0PeZLbLppyc6=s2000#/images/photo-66.jpg",
           "type": "photo",
           "title": "Painted stones",
           "description": "Brightly painted rocks left around the campsite.",
@@ -85555,7 +85556,7 @@
           "location": "A-frame campsite near Big Bend, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/images/photo-71.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1-DZpA1-GXjvXo_OEFJLjThtS1zavjvZv=s2000#/images/photo-71.jpg",
           "type": "photo",
           "title": "The biggest fan",
           "description": "The bus's owner in his cowboy hat, with his two dogs. The biggest Willie Nelson fan, I'd guess.",
@@ -85786,7 +85787,7 @@
           "location": "Window Trail, Big Bend National Park, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/images/photo-92.jpg",
+          "file": "https://lh3.googleusercontent.com/d/18stFeZDsIAodQ81oFQJlpc_vd7VWFLHk=s2000#/images/photo-92.jpg",
           "type": "photo",
           "title": "Steps in the rock",
           "description": "Stone steps lead down toward the Window.",
@@ -85808,7 +85809,7 @@
           "location": "Window Trail, Big Bend National Park, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/images/photo-94.jpg",
+          "file": "https://lh3.googleusercontent.com/d/13xUJLrWcqR_btBCzMJXjwRPdT_aciclc=s2000#/images/photo-94.jpg",
           "type": "photo",
           "title": "Down the slickrock",
           "description": "The creek runs over smooth rock toward the Window.",
@@ -85819,7 +85820,7 @@
           "location": "Window Trail, Big Bend National Park, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/images/photo-95.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1x6hRtTLWhwhi0L7QruYv7vNpyAtCLTnx=s2000#/images/photo-95.jpg",
           "type": "photo",
           "title": "Between the walls",
           "description": "The walls close in near the end of the trail.",
@@ -85896,7 +85897,7 @@
           "location": "Window Trail, Big Bend National Park, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/images/photo-102.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1FgeV8PBGZfwTF-sZpPmET3FuLmeLZmEA=s2000#/images/photo-102.jpg",
           "type": "photo",
           "title": "The climb back",
           "description": "Vishnu and Sohan on the uphill walk out.",
@@ -86127,7 +86128,7 @@
           "location": "Rio Grande Village, Big Bend National Park, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-09-1.mp4",
+          "file": "https://drive.google.com/file/d/1cYdjgjGrODlBMcSO-75cnkZ06j9lh1Ic/preview#/videos/video-09-1.mp4",
           "type": "video",
           "title": "A coyote on the road (part 1 of 3)",
           "description": "On the way to the Grapevine Hills, a coyote walked right up the road.",
@@ -86139,7 +86140,7 @@
           "location": "Grapevine Hills Road, Big Bend National Park, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-09-2.mp4",
+          "file": "https://drive.google.com/file/d/1jRYdUNH3GsGYMpXa5hQF6aLE7y7-KQwR/preview#/videos/video-09-2.mp4",
           "type": "video",
           "title": "A coyote on the road (part 2 of 3)",
           "description": "It stopped and looked right at us.",
@@ -86151,13 +86152,13 @@
           "location": "Grapevine Hills Road, Big Bend National Park, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-09-3.mp4",
+          "file": "https://drive.google.com/file/d/1lVwJ9F9zRP50H-eF8vuN-JVVpfTBhwcd/preview#/videos/video-09-3.mp4",
           "type": "video",
           "title": "A coyote on the road (part 3 of 3)",
           "description": "Then it trotted off into the brush.",
           "chapter": "balanced",
           "time": "Dec 26, 12:43 PM",
-          "poster": "all-events/2019/2019-12-road-trip-to-southern-national-parks/images/video-09-3-poster.jpg",
+          "poster": "https://lh3.googleusercontent.com/d/1IQeu6wy05G0aa7gk-m-HwLakI0AmjKN5=s2000#/images/video-09-3-poster.jpg",
           "w": 1920,
           "h": 1080,
           "location": "Grapevine Hills Road, Big Bend National Park, TX"
@@ -86218,7 +86219,7 @@
           "location": "Balanced Rock, Grapevine Hills, Big Bend National Park, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-10.mp4",
+          "file": "https://drive.google.com/file/d/1mBdrWvmVhAyP10FAIFKFrgLEahqUT1yj/preview#/videos/video-10.mp4",
           "type": "video",
           "title": "The dirt road",
           "description": "Down the gravel road through the desert.",
@@ -86285,7 +86286,7 @@
           "location": "Ross Maxwell Scenic Drive, Big Bend National Park, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/images/photo-133.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1K6E1jgw3WvfLo9yvQl13yqNTUDCYShzn=s2000#/images/photo-133.jpg",
           "type": "photo",
           "title": "To the canyon",
           "description": "The path in, lined with yellow trees.",
@@ -86340,7 +86341,7 @@
           "location": "Santa Elena Canyon, Big Bend National Park, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/images/photo-138.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1Rel5zpBAbA5m6Is7caYBYjjI2Sy5tNqG=s2000#/images/photo-138.jpg",
           "type": "photo",
           "title": "Vishnu and Sohan",
           "description": "On the trail cut into the canyon wall.",
@@ -86351,7 +86352,7 @@
           "location": "Santa Elena Canyon, Big Bend National Park, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-11.mp4",
+          "file": "https://drive.google.com/file/d/1LDN2oNAv_0U3RfLD6d4ZQkIAYVVElvZp/preview#/videos/video-11.mp4",
           "type": "video",
           "title": "Inside Santa Elena",
           "description": "The Rio Grande, flat and quiet, between the canyon walls.",
@@ -86495,7 +86496,7 @@
           "location": "Rio Grande Village, Big Bend National Park, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-12.mp4",
+          "file": "https://drive.google.com/file/d/1YU7KNbivs0osy9iq7t4RNmyGgwbqQZVo/preview#/videos/video-12.mp4",
           "type": "video",
           "title": "Through the tunnel",
           "description": "Leaving camp: the road through the rock tunnel near Rio Grande Village.",
@@ -86529,7 +86530,7 @@
           "location": "Near Persimmon Gap, Big Bend National Park, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/images/photo-153.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1pc7yItkCMVddmuVGq997eywfQEmDs2uJ=s2000#/images/photo-153.jpg",
           "type": "photo",
           "title": "Ready to go",
           "description": "Vishnu and Sohan by the trail sign.",
@@ -86540,7 +86541,7 @@
           "location": "Near Persimmon Gap, Big Bend National Park, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/images/photo-154.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1PoAIf1fUIm2TPxvwBR-Mz-m38Kcxs-Pe=s2000#/images/photo-154.jpg",
           "type": "photo",
           "title": "Up the wash",
           "description": "Following a dry creek bed.",
@@ -86672,7 +86673,7 @@
           "location": "Near Persimmon Gap, Big Bend National Park, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/images/photo-166.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1ulc27cKSXlsq6RLoqm71uSFz-bCEQcqE=s2000#/images/photo-166.jpg",
           "type": "photo",
           "title": "Plus one",
           "description": "A fellow hiker joins the picture with me, Sohan and Vishnu.",
@@ -86683,7 +86684,7 @@
           "location": "Near Persimmon Gap, Big Bend National Park, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/images/photo-167.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1oDCQU9cAlyygZzJQE6UobT9zcXWQjU5g=s2000#/images/photo-167.jpg",
           "type": "photo",
           "title": "A little cairn",
           "description": "Someone's stack of stones, marking the way.",
@@ -86782,7 +86783,7 @@
           "location": "Carlsbad Caverns National Park, NM"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-13.mp4",
+          "file": "https://drive.google.com/file/d/11Epjxrpt9RttPcM6qtEJg7dc2lu_MWgr/preview#/videos/video-13.mp4",
           "type": "video",
           "title": "Walking into the cave",
           "description": "Down the amphitheater steps and the switchbacks to the natural entrance.",
@@ -86794,7 +86795,7 @@
           "location": "Carlsbad Caverns National Park, NM"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/images/photo-176.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1v8Jcx2-hZPBQSRdfW2unZFnWnhyKLYcH=s2000#/images/photo-176.jpg",
           "type": "photo",
           "title": "The boys at the entrance",
           "description": "Sohan and Vishnu on the switchbacks going in.",
@@ -86937,7 +86938,7 @@
           "location": "Carlsbad Caverns National Park, NM"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-14.mp4",
+          "file": "https://drive.google.com/file/d/1GPw50E0BHtkOCzEW8itjcqv8ZDhPXSbA/preview#/videos/video-14.mp4",
           "type": "video",
           "title": "The view on the way up",
           "description": "Rock walls, pines and mountains, under a cloudy sky.",
@@ -86949,7 +86950,7 @@
           "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-15.mp4",
+          "file": "https://drive.google.com/file/d/1v-Q-h0ih72WKqC3DsBuQWAFHRJ4lAY3A/preview#/videos/video-15.mp4",
           "type": "video",
           "title": "Snow on the trail",
           "description": "Climbing up through the pines, and the snow starts.",
@@ -86961,7 +86962,7 @@
           "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-16.mp4",
+          "file": "https://drive.google.com/file/d/1r44YixRsuQJMGiqM8hEwD1FhfJ5Jpvkj/preview#/videos/video-16.mp4",
           "type": "video",
           "title": "Higher and whiter",
           "description": "Frost on every bush.",
@@ -87105,7 +87106,7 @@
           "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/images/photo-201.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1ThW4RZVqoHuQzjGLE_jQGQ5LIfkTAImY=s2000#/images/photo-201.jpg",
           "type": "photo",
           "title": "Sitting in the snow",
           "description": "A quick rest before the last climb.",
@@ -87127,7 +87128,7 @@
           "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-17.mp4",
+          "file": "https://drive.google.com/file/d/1OvN-i18ixbHw-SZdRTWzbj2tuslpgLFD/preview#/videos/video-17.mp4",
           "type": "video",
           "title": "Up on the ridge",
           "description": "A slow look around the frosted ridge.",
@@ -87172,7 +87173,7 @@
           "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-18.mp4",
+          "file": "https://drive.google.com/file/d/1WngLdLGTVnHEsDOwurJ1D1vWEP-44gfs/preview#/videos/video-18.mp4",
           "type": "video",
           "title": "Nearly at the top",
           "description": "Frosted bushes and a huge view.",
@@ -87184,7 +87185,7 @@
           "location": "Guadalupe Peak, Guadalupe Mountains National Park, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-19.mp4",
+          "file": "https://drive.google.com/file/d/1ji4pC_KnKanxGYNc4LxY-RXL480MFqTl/preview#/videos/video-19.mp4",
           "type": "video",
           "title": "On top of Texas",
           "description": "All the way around the summit, from the pyramid to the desert and back.",
@@ -87284,7 +87285,7 @@
           "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-20.mp4",
+          "file": "https://drive.google.com/file/d/1Fiw4Lpk9lsRebk2LIKVNCOZYBeBUn9OG/preview#/videos/video-20.mp4",
           "type": "video",
           "title": "Down through the forest",
           "description": "Snow, pines and a slippery trail.",
@@ -87296,7 +87297,7 @@
           "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-21.mp4",
+          "file": "https://drive.google.com/file/d/1ZhbHT4r9qNAnxM85lC2QYiB-LkaGNrM6/preview#/videos/video-21.mp4",
           "type": "video",
           "title": "Frozen solid",
           "description": "Even our drink turned to ice.",
@@ -87308,7 +87309,7 @@
           "location": "Guadalupe Peak Trail, Guadalupe Mountains National Park, TX"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/images/photo-214.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1O1fbPQ1oBWZEf-Jq_uJZ8fVaWJxtMYkE=s2000#/images/photo-214.jpg",
           "type": "photo",
           "title": "Nearly down",
           "description": "The snow thins out on the lower trail.",
@@ -87407,7 +87408,7 @@
           "location": "White Sands National Park, NM"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-28.mp4",
+          "file": "https://drive.google.com/file/d/1ObcrgIM9OKAivtB_AySHNIO-_OBR_1UN/preview#/videos/video-28.mp4",
           "type": "video",
           "title": "Driving into the dunes",
           "description": "The road turns white: sand on both sides, as far as you can see.",
@@ -87463,7 +87464,7 @@
           "location": "White Sands National Park, NM"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-30.mp4",
+          "file": "https://drive.google.com/file/d/1Y0So9ZyeN5fY_mb9dSdBX6VfeMtm14Yl/preview#/videos/video-30.mp4",
           "type": "video",
           "title": "Sand to the mountains",
           "description": "A slow look across the dunes.",
@@ -87475,7 +87476,7 @@
           "location": "White Sands National Park, NM"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/images/photo-227.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1HZPnIighyOAOsYHKDPmIbdQlWb5HFg40=s2000#/images/photo-227.jpg",
           "type": "photo",
           "title": "Hearts in the sand",
           "description": "Vishnu, Anitha Subhash, Sohan, and Snowy.",
@@ -87486,7 +87487,7 @@
           "location": "White Sands National Park, NM"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/images/photo-228.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1ciue2YotIj3a4C702OjP_VCY0HEnCyTE=s2000#/images/photo-228.jpg",
           "type": "photo",
           "title": "For Neha",
           "description": "A smiling face and her name, drawn in the sand.",
@@ -87508,7 +87509,7 @@
           "location": "White Sands National Park, NM"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/images/photo-230.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1LACwhHR4sDodwoZh9UKmcvwJr0tryBjl=s2000#/images/photo-230.jpg",
           "type": "photo",
           "title": "For Neil",
           "description": "A sand portrait, with his name across it.",
@@ -87563,7 +87564,7 @@
           "location": "White Sands National Park, NM"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-22.mp4",
+          "file": "https://drive.google.com/file/d/1nkDrW6pyCRFNFkK8rVlFk4H-eAiaQYTZ/preview#/videos/video-22.mp4",
           "type": "video",
           "title": "Playing on the dunes",
           "description": "Kicking up the white sand.",
@@ -87575,7 +87576,7 @@
           "location": "White Sands National Park, NM"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-23.mp4",
+          "file": "https://drive.google.com/file/d/1220COFqdj9tVjGzzWSgyWIA9qBR_YGeD/preview#/videos/video-23.mp4",
           "type": "video",
           "title": "Sand toss",
           "description": "Throwing sand into the air.",
@@ -87587,7 +87588,7 @@
           "location": "White Sands National Park, NM"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-24.mp4",
+          "file": "https://drive.google.com/file/d/1kIa_EINbP4ttP6mVuemVZdUEkh7irqEu/preview#/videos/video-24.mp4",
           "type": "video",
           "title": "One more jump",
           "description": "A run on the dune.",
@@ -87599,7 +87600,7 @@
           "location": "White Sands National Park, NM"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-25.mp4",
+          "file": "https://drive.google.com/file/d/13Y1IlvzFV3NUN6f_AnSyP52VVeY6gOOU/preview#/videos/video-25.mp4",
           "type": "video",
           "title": "And again",
           "description": "Down the dune.",
@@ -87611,7 +87612,7 @@
           "location": "White Sands National Park, NM"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-29.mp4",
+          "file": "https://drive.google.com/file/d/1tDj3YI295qpvzNwLtnG_3coEOK8ln2aB/preview#/videos/video-29.mp4",
           "type": "video",
           "title": "Down the dune",
           "description": "A quick slide down the slope.",
@@ -87722,7 +87723,7 @@
           "location": "White Sands National Park, NM"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-26.mp4",
+          "file": "https://drive.google.com/file/d/15ynGWfpufk-G69Mn0TTpHHbsDHRmywDB/preview#/videos/video-26.mp4",
           "type": "video",
           "title": "Sledding down",
           "description": "Straight down the dune on the orange sled.",
@@ -87734,7 +87735,7 @@
           "location": "White Sands National Park, NM"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-31.mp4",
+          "file": "https://drive.google.com/file/d/1bahXUEzuYKeDGh2WsiQo4l-hSDJMcZ2e/preview#/videos/video-31.mp4",
           "type": "video",
           "title": "Two on a sled",
           "description": "Down the dune together.",
@@ -87746,7 +87747,7 @@
           "location": "White Sands National Park, NM"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-27.mp4",
+          "file": "https://drive.google.com/file/d/1ekZ5AGxWD0qLJtLd9pj4OPtr0kFbG8qF/preview#/videos/video-27.mp4",
           "type": "video",
           "title": "Ripples",
           "description": "Wind ripples on the white sand.",
@@ -87791,7 +87792,7 @@
           "location": "Driving back to California"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/images/photo-247.jpg",
+          "file": "https://lh3.googleusercontent.com/d/1A6DZwaGIdXpd8ca2AIi3rNY4WUNTmb7s=s2000#/images/photo-247.jpg",
           "type": "photo",
           "title": "Me and the hay wall",
           "description": "A stop at a giant stack of hay bales.",
@@ -87857,7 +87858,7 @@
           "location": "Home, San Diego, CA"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-32.mp4",
+          "file": "https://drive.google.com/file/d/1sB7Un_Tom3bZZQ8TTqrenH9QG516Htyr/preview#/videos/video-32.mp4",
           "type": "video",
           "title": "Snowy runs out",
           "description": "The garage opens, and Snowy comes running.",
@@ -87891,7 +87892,7 @@
           "location": "Home, San Diego, CA"
         },
         {
-          "file": "all-events/2019/2019-12-road-trip-to-southern-national-parks/videos/video-33.mp4",
+          "file": "https://drive.google.com/file/d/1uhIEccadUAesjvAjk901IeIAtwXO9s66/preview#/videos/video-33.mp4",
           "type": "video",
           "title": "Snowy and the figure",
           "description": "Snowy checks out the little figure on the floor.",
@@ -88401,7 +88402,7 @@
       "video_count": 4,
       "media": [
         {
-          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/videos/video-03.mp4",
+          "file": "https://drive.google.com/file/d/1raOwBh48jHNaszVPa2nj4VIfVAXqxhov/preview#/videos/video-03.mp4",
           "type": "video",
           "title": "The couple's dance",
           "description": "Karthik and Christine dance for their guests, seen past the tables. The last 15 seconds.",
@@ -88413,7 +88414,7 @@
           "location": "Mission Valley, San Diego, CA"
         },
         {
-          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/videos/video-04.mp4",
+          "file": "https://drive.google.com/file/d/1s_pCDVsA68wrdhtOnUkUQJpe2j0_opcC/preview#/videos/video-04.mp4",
           "type": "video",
           "title": "From our table",
           "description": "The same dance from the crowd, with phones up all around. The first 15 seconds.",
@@ -88447,7 +88448,7 @@
           "location": "Mission Valley, San Diego, CA"
         },
         {
-          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/videos/video-01.mp4",
+          "file": "https://drive.google.com/file/d/13rO76x3Rd9XMtP0pBKhMZVBmW12eL8TT/preview#/videos/video-01.mp4",
           "type": "video",
           "title": "Across the lawn",
           "description": "The walk across the grass at Shelter Island, with palms and the white hotel behind. The first seconds of the video.",
@@ -88470,7 +88471,7 @@
           "location": "Shelter Island, San Diego, CA"
         },
         {
-          "file": "all-events/2017/2017-06-karthik-and-christine-wedding/videos/video-02.mp4",
+          "file": "https://drive.google.com/file/d/1YJx1MrkcukOR-5Bj8RpfrNOtBo5JoGIY/preview#/videos/video-02.mp4",
           "type": "video",
           "title": "Under the floral arch",
           "description": "The ceremony under the flowers, with San Diego Bay behind. The first seconds of the video.",

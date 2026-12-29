@@ -107,11 +107,11 @@
   addEventListener("keydown", ev => { if (ev.key === "Escape") closePm(); });
   if ((P.collage || []).length && window.renderJigsaw) {
     renderJigsaw(document.getElementById("jigsaw"), P.collage, {
-      cols: 3, rows: 3, empty: [2, 2], name: P.name, base: url,
+      cols: 3, rows: 3, empty: [2, 2], name: P.name, base: murl,
       emptyLabel: "Next chapter", emptySub: "still being written",
       onHover: p => { cap.innerHTML = p ? `<b>${esc(p.title)}</b><span>${esc(p.subtitle || "")}</span>` : capDefault; },
       onOpen: p => {
-        document.getElementById("pm-img").src = url(p.file);
+        document.getElementById("pm-img").src = murl(p.file);
         const ev = p.event && (J.events || []).find(x => x.id === p.event);
         document.getElementById("pm-cap").innerHTML = `<b>${esc(p.title)}</b> ${esc(p.subtitle || "")}` +
           (ev ? ` <a class="pm-go" href="${url(ev.page)}">Open event →</a>` : "");
@@ -192,7 +192,7 @@
     const src = m.type === "video" ? m.poster : m.file;
     if (!src) return "";
     return `<a href="${url(e.page)}" title="${esc(m.title || m.description)}">
-      <img src="${url(src)}" alt="${esc(m.title || m.description)}" loading="lazy">
+      <img src="${murl(src)}" alt="${esc(m.title || m.description)}" loading="lazy">
       ${m.type === "video" ? '<span class="play"></span>' : ""}</a>`;
   }
 
@@ -202,7 +202,7 @@
     const max = 6, extra = strip.length - (max - 1);
     const hits = mediaHits(e);
     return `<article class="post" id="ev-${esc(e.id)}">
-      ${e.cover ? `<a class="post-cover" href="${url(e.page)}"><img src="${url(e.cover)}" alt="${esc(e.name)}" loading="lazy"${e.cover_focus ? ` style="object-position:${esc(e.cover_focus)}"` : ""}>
+      ${e.cover ? `<a class="post-cover" href="${url(e.page)}"><img src="${murl(e.cover)}" alt="${esc(e.name)}" loading="lazy"${e.cover_focus ? ` style="object-position:${esc(e.cover_focus)}"` : ""}>
         ${mediaCount(e) ? `<span class="count">${mediaCount(e)}</span>` : ""}</a>` : ""}
       <div class="post-body">
         <div class="post-date">${esc(formatRange(e.date_range))}</div>

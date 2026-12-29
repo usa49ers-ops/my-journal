@@ -7,6 +7,9 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) =>
 // URL-encode each path segment so folder names with spaces or # still load
 // full web addresses (e.g. Google Drive media) pass through unchanged
 const url = (p) => /^https?:\/\//i.test(p || "") ? p : String(p || "").split("/").map(encodeURIComponent).join("/");
+// main-page pictures: their Google Drive copy when journal-config.yaml says main_page_media: gdrive
+// (the build puts the links in J.drive), otherwise the local file
+const murl = (p) => (J.media_source === "gdrive" && J.drive && J.drive[p]) || url(p);
 
 const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const MONTHS_LONG = ["January","February","March","April","May","June","July","August","September","October","November","December"];

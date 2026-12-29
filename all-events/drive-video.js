@@ -3,7 +3,8 @@
    Every <video> whose src is a Drive player address (https://drive.google.com/file/d/<id>/preview)
    keeps its poster and size, without loading anything; clicking it swaps in Drive's player at the
    same size. Opening another video puts the previous one back (one plays at a time).
-   Loaded before the page builds its media, so it sees every video as it is added. */
+   Loaded before the page builds its media, so it sees every video as it is added.
+   Also sends links to the journal's main page to all-events-g/index.html, this copy's main page. */
 (function () {
   const RE = /^https:\/\/drive\.google\.com\/file\/d\//;
   const open = new Map();   // iframe -> the <video> it replaced
@@ -34,6 +35,20 @@
   })).observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ["src"] });
 
   function close(f) { const v = open.get(f); open.delete(f); if (f.isConnected) f.replaceWith(v); }
+
+  /* links to the journal's main page (house button, "back" links) go to this copy's main page instead */
+  const ME = document.currentScript && document.currentScript.src;
+  if (ME) {
+    const G = new URL(".", ME), MAIN = new URL("../index.html", G).pathname;
+    document.addEventListener("click", ev => {
+      const a = ev.composedPath().find(n => n.tagName === "A" && n.href);
+      if (!a || ev.defaultPrevented || ev.button || ev.metaKey || ev.ctrlKey || ev.shiftKey) return;
+      const u = new URL(a.href);
+      if (u.pathname !== MAIN) return;
+      ev.preventDefault();
+      location.href = new URL("index.html" + u.search + u.hash, G).href;
+    }, true);
+  }
 
   document.addEventListener("click", ev => {
     const v = ev.target.closest && ev.target.closest("video[data-drive]");

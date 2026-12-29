@@ -101,7 +101,7 @@
       "h": 900
     },
     {
-      "file": "videos/video-01.mp4",
+      "file": "https://drive.google.com/file/d/12lroH6-8FJt9LihUMXReiHYsMT7BzG4s/preview#/videos/video-01.mp4",
       "type": "video",
       "title": "Live: ready at the trailhead",
       "description": "A few seconds of the same moment, in motion.",
@@ -112,7 +112,7 @@
       "h": 720
     },
     {
-      "file": "videos/video-02.mp4",
+      "file": "https://drive.google.com/file/d/1PtYDTQPpPrkuoauav9LqcLmw3wni8Ckz/preview#/videos/video-02.mp4",
       "type": "video",
       "title": "Live: made it to the top",
       "description": "A few seconds of the same moment, in motion.",
@@ -123,7 +123,7 @@
       "h": 720
     },
     {
-      "file": "videos/video-03.mp4",
+      "file": "https://drive.google.com/file/d/1xlGICmoT-aFxQIOVFvm-IU55v8S7jjbn/preview#/videos/video-03.mp4",
       "type": "video",
       "title": "Live: above the clouds of LA",
       "description": "A few seconds of the same moment, in motion.",
@@ -134,7 +134,7 @@
       "h": 720
     },
     {
-      "file": "videos/video-04.mp4",
+      "file": "https://drive.google.com/file/d/1Y1tjKX0XhtL7x-5-UZiBWLiFtNQRkbkP/preview#/videos/video-04.mp4",
       "type": "video",
       "title": "Live: the view that made the climb worth it",
       "description": "A few seconds of the same moment, in motion.",
@@ -145,7 +145,7 @@
       "h": 720
     },
     {
-      "file": "videos/video-05.mp4",
+      "file": "https://drive.google.com/file/d/1P-qy7Tcv5fv1kLwR0CuumOhJ8IlooSdT/preview#/videos/video-05.mp4",
       "type": "video",
       "title": "Live: back at the bottom",
       "description": "A few seconds of the same moment, in motion.",

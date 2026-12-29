@@ -54,7 +54,7 @@
       "location": "Mission Bay, San Diego, CA"
     },
     {
-      "file": "videos/video-01.mp4",
+      "file": "https://drive.google.com/file/d/1mYuPJyRvSEHn4yhFDmakHeJtvXnzgOpc/preview#/videos/video-01.mp4",
       "type": "video",
       "title": "Hands up at the start",
       "description": "The crowd at the start line, cheering before the gun.",
@@ -66,7 +66,7 @@
       "location": "Mission Bay, San Diego, CA"
     },
     {
-      "file": "videos/video-02.mp4",
+      "file": "https://drive.google.com/file/d/1cTfy6WyeHIE9piMqy9_3KIoUF-mB02gz/preview#/videos/video-02.mp4",
       "type": "video",
       "title": "Along the water",
       "description": "The course follows the path beside the bay.",
