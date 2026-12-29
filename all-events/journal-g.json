@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T00:58:14",
+  "generated": "2026-12-29T01:21:00",
   "media_source": "local",
   "profile": {
     "name": "Subhash",
@@ -8,11 +8,11 @@
     "photo": "profile/subhash.jpg",
     "collage": [
       {
-        "file": "https://lh3.googleusercontent.com/d/1C5XtXz-5Cs5ERfhZyf26ZYaOL_tDveI5=s2000#/images/photo-17.jpg",
-        "title": "A lazy afternoon",
+        "file": "https://lh3.googleusercontent.com/d/1msF-w1ZaZbJ-YqIkDAFantxj3ZmfjzGS=s2000#/images/photo-34.jpg",
+        "title": "Driving into the lake",
         "subtitle": "Reno with Salinas Friends · Jan 1997",
         "w": 2000,
-        "h": 1333,
+        "h": 1339,
         "focus": [
           0.5,
           0.4
@@ -20,8 +20,20 @@
         "event": "1997-01-reno-with-salinas-friends"
       },
       {
-        "file": "https://lh3.googleusercontent.com/d/1oiD8NGkitj8cVPEaoeYBpZ_74FYvi-Cy=s2000#/images/photo-12.jpg",
-        "title": "Fire, food and family",
+        "file": "https://lh3.googleusercontent.com/d/1Z7aG7KPkdF1tbkmzqG8f5XrWAMgUEfKN=s2000#/images/photo-33.jpg",
+        "title": "Late light",
+        "subtitle": "Half Dome Hike with Lawyers · Sep 2024",
+        "w": 1200,
+        "h": 1600,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2024-09-half-dome-hike-with-lawyers"
+      },
+      {
+        "file": "https://lh3.googleusercontent.com/d/1xfPTTNRXbNsGUhDCzcSylhos3gf18JHL=s2000#/images/photo-06.jpg",
+        "title": "Game night by the fire",
         "subtitle": "Subhash's 58th Birthday · Nov 2026",
         "w": 0,
         "h": 0,
@@ -32,11 +44,11 @@
         "event": "2026-11-subhash-58th-birthday"
       },
       {
-        "file": "https://lh3.googleusercontent.com/d/18jSRND9dhQN7KT7gc6SM4c1V7psZJgRk=s2000#/images/photo-05.jpg",
-        "title": "Now that is a fire",
+        "file": "https://lh3.googleusercontent.com/d/1n8TKLWUCJ2_LE6L5wWSqURBkFP9qQgoT=s2000#/images/photo-02.jpg",
+        "title": "Getting the fire going",
         "subtitle": "Camping with the Inder Family at Guajome Regional Park · Feb 2026",
-        "w": 1600,
-        "h": 900,
+        "w": 900,
+        "h": 1600,
         "focus": [
           0.5,
           0.4
@@ -44,64 +56,52 @@
         "event": "2026-02-camping-with-inder-family-at-guajome"
       },
       {
-        "file": "https://lh3.googleusercontent.com/d/1FMRLfHpTAoIbjSnVWJp60s8jrEP3RQ0L=s2000#/images/photo-03.jpg",
-        "title": "The whole team",
-        "subtitle": "Hike with the Intuit Data Team · Jun 2026",
-        "w": 2400,
-        "h": 1275,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-06-hike-with-the-intuit-data-team"
-      },
-      {
-        "file": "https://lh3.googleusercontent.com/d/1iBNIZ6ttYpA00VddGtLfiPM7qMNX7U5v=s2000#/images/photo-19.jpg",
-        "title": "Landing in a tree?",
-        "subtitle": "Mexico City · Apr 2026",
+        "file": "https://lh3.googleusercontent.com/d/1I0bNB9ux2BbmdBAX3QEcx6xvPOfnB5eb=s2000#/images/photo-27.jpg",
+        "title": "Maple on granite",
+        "subtitle": "Yosemite National Park · Nov 2026",
         "w": 900,
         "h": 1600,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2026-04-mexico-city"
+        "event": "2026-11-yosemite-national-park"
       },
       {
-        "file": "https://lh3.googleusercontent.com/d/14mwVbCL-NcHbORG6sX-0xHMF5F7LF3Cm=s2000#/images/photo-16.jpg",
-        "title": "Wave to the drone",
-        "subtitle": "Kollur and Kodachadri Hill · Dec 2020",
+        "file": "https://lh3.googleusercontent.com/d/1-CJgmr2IBNuFexv9yoJDP77KK_-2RTi1=s2000#/images/photo-09.jpg",
+        "title": "Night out",
+        "subtitle": "Visit to Santa Barbara · Apr 1997",
         "w": 2000,
-        "h": 1125,
+        "h": 1374,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2020-12-kollur-and-kodachadri-hill"
+        "event": "1997-04-visit-to-santa-barbara"
       },
       {
-        "file": "https://lh3.googleusercontent.com/d/1f6SyFRE2svJi_7RaCtbLzBpJ1s6Wa2WZ=s2000#/images/photo-03.jpg",
-        "title": "Our table",
-        "subtitle": "New Year 2026 · Dec 2025",
-        "w": 1600,
-        "h": 900,
+        "file": "https://lh3.googleusercontent.com/d/1wzhgu74whnvKZGSFeuaFjQcHOyiupVII=s2000#/images/photo-04.jpg",
+        "title": "My turn",
+        "subtitle": "2020 Big Game Championship Run at Mission Bay · Feb 2020",
+        "w": 2000,
+        "h": 1500,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2025-12-new-year-2026"
+        "event": "2020-02-big-game-championship-run-at-mission-bay"
       },
       {
-        "file": "https://lh3.googleusercontent.com/d/17oWfKRfJYqEbiNuJLjl_9rknHsCIMM07=s2000#/images/photo-07.jpg",
-        "title": "Welcome sign",
-        "subtitle": "LCPO Offsite · Oct 2026",
-        "w": 900,
-        "h": 1600,
+        "file": "https://lh3.googleusercontent.com/d/1kG3_LivOov9sSIKZ5iVjFxP4F-4Co7ed=s2000#/images/photo-01.jpg",
+        "title": "Silk and smiles",
+        "subtitle": "Karthik and Christine Wedding · Jun 2017",
+        "w": 1328,
+        "h": 2000,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2026-10-lcpo-offsite"
+        "event": "2017-06-karthik-and-christine-wedding"
       }
     ]
   },
@@ -39650,7 +39650,8 @@
           "w": 1125,
           "h": 2000,
           "location": "Lukla",
-          "time": "7:49 AM"
+          "time": "7:49 AM",
+          "cover_focus": "50% 22%"
         },
         {
           "file": "https://lh3.googleusercontent.com/d/12_rh7kZsQmAGbyKtRZzMAFGm8bu9Ih41=s2000#/images/photo-1321.jpg",

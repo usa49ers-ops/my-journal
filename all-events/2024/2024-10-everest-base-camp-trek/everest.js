@@ -71,7 +71,8 @@
   const story = t => t.split(/\n{2,}/).filter(Boolean).map(p => `<p>${esc(p)}</p>`).join("");
   const alti = a => a ? `<span class="alti">${MTN}${esc(String(a))}</span>` : "";
   const thumbOf = c => { const m = (c.cover && K.order.find(x => x.file.endsWith("/" + c.cover))) || c.items.find(x => x.type === "photo") || c.items[0];
-    return m ? `<img src="${src(m.type === "video" ? m.poster : m.file)}" alt="" loading="lazy">` : ""; };
+    // optional per-photo "cover_focus" in event.json (CSS object-position) keeps faces in the cropped card
+    return m ? `<img src="${src(m.type === "video" ? m.poster : m.file)}" alt="" loading="lazy"${m.cover_focus ? ` style="object-position:${esc(m.cover_focus)}"` : ""}>` : ""; };
   const count = c => { const v = c.items.filter(m => m.type === "video").length, p = c.items.length - v;
     return [p ? `${p} photo${p > 1 ? "s" : ""}` : "", v ? `${v} video${v > 1 ? "s" : ""}` : ""].filter(Boolean).join(" · "); };
 
