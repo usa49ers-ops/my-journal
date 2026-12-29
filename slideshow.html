@@ -87,7 +87,9 @@ body.idle { cursor:none; }
 
   // ---------- what to show ----------
   const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-  const pools = () => (J.events || []).map(e => shuffle(e.media.filter(m => m.collage !== false).map(m => ({ m, e })))).filter(p => p.length);
+  // videos kept on Google Drive only play in Drive's own player, so the slideshow leaves them out
+  const remoteVideo = m => m.type === "video" && /^https?:\/\//i.test(m.file);
+  const pools = () => (J.events || []).map(e => shuffle(e.media.filter(m => m.collage !== false && !remoteVideo(m)).map(m => ({ m, e })))).filter(p => p.length);
 
   // One full round: pick a random event each time (bigger events a little more often), never the
   // same event twice in a row unless it is the only one left.

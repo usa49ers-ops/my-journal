@@ -351,6 +351,8 @@ def build(verbose: bool = True) -> dict:
                                        next((m.get("poster", "") for m in media if m.get("poster")), ""))
         page = ev.get("page") or ("index.html" if (folder / "index.html").exists() else "")
         base = rel(folder) + "/"
+        # media may be full web addresses (e.g. Google Drive); only local paths get the folder prefix
+        at = lambda p: p if re.match(r"https?://", p) else base + p
         dest = target_folder(folder, ev)
         if dest and dest != folder:
             warnings.append(f"{rel(folder)}: should be {rel(dest)} (run with --organize)")
@@ -368,18 +370,18 @@ def build(verbose: bool = True) -> dict:
             "type": ev.get("type", ""),
             "categories": as_list(ev.get("categories")),
             "tags": as_list(ev.get("tags")),
-            "cover": base + cover if cover else "",
+            "cover": at(cover) if cover else "",
             # optional crop for the master-page cover, e.g. "50% 15%" (CSS object-position)
             **({"cover_focus": ev["cover_focus"]} if ev.get("cover_focus") else {}),
             "page": base + page if page else f"event.html?e={slugify(folder.name)}",
             "photo_count": sum(1 for m in media if m.get("type") == "photo"),
             "video_count": sum(1 for m in media if m.get("type") == "video"),
             "media": [
-                {**m, "file": base + m["file"], **({"poster": base + m["poster"]} if m.get("poster") else {})}
+                {**m, "file": at(m["file"]), **({"poster": at(m["poster"])} if m.get("poster") else {})}
                 for m in media if m.get("file")
             ],
             # optional extras used by custom event pages
-            **({"hero": base + ev["hero"]} if ev.get("hero") else {}),
+            **({"hero": at(ev["hero"])} if ev.get("hero") else {}),
             **({"chapters": ev["chapters"]} if ev.get("chapters") else {}),
             # multi-page events: [{id, title, page, ...}]; chapters name their "section"
             **({"sections": [{**s, **({"home": base + s["home"]} if s.get("home") else {})}

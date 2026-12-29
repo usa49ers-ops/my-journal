@@ -5,7 +5,8 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) =>
   ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
 // URL-encode each path segment so folder names with spaces or # still load
-const url = (p) => String(p || "").split("/").map(encodeURIComponent).join("/");
+// full web addresses (e.g. Google Drive media) pass through unchanged
+const url = (p) => /^https?:\/\//i.test(p || "") ? p : String(p || "").split("/").map(encodeURIComponent).join("/");
 
 const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const MONTHS_LONG = ["January","February","March","April","May","June","July","August","September","October","November","December"];

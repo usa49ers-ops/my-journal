@@ -1,0 +1,299 @@
+{
+  "name": "New Year 2026 (Google Drive)",
+  "description": "One new year, two midnights: an electric carnival night with friends in Bangalore, and the family celebrating at home in San Diego.",
+  "story": "The new year started in Bangalore, India, partying with friends at a fine setup: a carnival arch, a red carpet, tables full of desserts and a stage lit up in every color.\n\nI welcomed 2026 with Jaki, Shankar Dada, Amar, Raju, Rama and Shetty. It was an electric show, with one of the best DJs in town.\n\nWhile I was in India, the family celebrated the new year at home in San Diego with Sohan, Vishnu and Dad.",
+  "location": "Bangalore, India",
+  "date_start": "2025-12-31",
+  "date_end": "2026-01-01",
+  "type": "New Year",
+  "categories": [
+    "Friends",
+    "Family",
+    "Celebration",
+    "Travel"
+  ],
+  "tags": [
+    "new year",
+    "2026",
+    "bangalore",
+    "india",
+    "san diego",
+    "jaki",
+    "shankar dada",
+    "amar",
+    "raju",
+    "rama",
+    "shetty",
+    "sohan",
+    "vishnu",
+    "dad",
+    "dj",
+    "party",
+    "shankar",
+    "uncle"
+  ],
+  "cover": "https://lh3.googleusercontent.com/d/1oAi0Kra0niDGQaFh-izhag5QEK00hhRE=w2000",
+  "cover_focus": "50% 25%",
+  "hero": "https://lh3.googleusercontent.com/d/1hOJtmDMzRn3xz1X7nB9iJN28UTd7F6RD=w2000",
+  "page": "index.html",
+  "closing": "Happy New Year 2026!",
+  "chapters": [
+    {
+      "id": "arrive",
+      "title": "Welcome to the carnival",
+      "time": "8:47 PM",
+      "text": "Desserts by the door, lights over the lawn, and a table full of friends."
+    },
+    {
+      "id": "show",
+      "title": "An electric show",
+      "time": "9:36 PM",
+      "text": "Live singing, sparklers, and one of the best DJs in town."
+    },
+    {
+      "id": "midnight",
+      "title": "Midnight in Bangalore",
+      "time": "12:00 AM",
+      "text": "The stage erupted, and the dancing carried on into 2026."
+    },
+    {
+      "id": "sandiego",
+      "title": "Midnight in San Diego",
+      "time": "13½ hours later",
+      "text": "The family's turn, with Sohan, Vishnu and Dad."
+    }
+  ],
+  "media": [
+    {
+      "file": "https://lh3.googleusercontent.com/d/1BTkpES4UEMmyrHyeuXyxOqB5mzk_liIq=w2000",
+      "type": "photo",
+      "title": "Dessert first",
+      "description": "A tall tower of cream puffs among rows of little cakes and pastries.",
+      "chapter": "arrive",
+      "time": "Dec 31, 8:47 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/10CJ4DuhHSOFyI6_zM5wbAiEiGLN7AGAh=w2000",
+      "type": "photo",
+      "title": "Where do I start?",
+      "description": "Subhash beside the long dessert tables at the entrance.",
+      "chapter": "arrive",
+      "time": "Dec 31, 8:48 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "https://drive.google.com/file/d/188uwFdPFGeblNfmDVlCTHHyVfRaHxVX4/preview",
+      "type": "video",
+      "title": "Lights over the lawn",
+      "description": "Beams of light sweeping over the crowd in front of the stage.",
+      "poster": "https://lh3.googleusercontent.com/d/1bUWUDUeIeFyjtc7e5Go1iu24YFitBCU_=w2000",
+      "chapter": "arrive",
+      "time": "Dec 31, 8:53 PM",
+      "w": 720,
+      "h": 1280
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1u2gYLiwUVY9OLHZ44tGYdN2um9skCJJc=w2000",
+      "type": "photo",
+      "title": "Our table",
+      "description": "Friends around a high table, Raju and Shankar among them, as the lights turn everything orange.",
+      "chapter": "arrive",
+      "time": "Dec 31, 9:01 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "https://drive.google.com/file/d/1p-AVu3ND0LD0Ewei9PfQq_pRoj7jVA9S/preview",
+      "type": "video",
+      "title": "Cheers",
+      "description": "Friends around the table, Raju among them, smiling and waving at the camera.",
+      "poster": "https://lh3.googleusercontent.com/d/1ONLeIW1EwVeAJlVoQfED19nfdmqZNwOy=w2000",
+      "chapter": "arrive",
+      "time": "Dec 31, 9:02 PM",
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "file": "https://drive.google.com/file/d/1eysJCRc_YVKExRhFIYF45i-Vgmb8RpMR/preview",
+      "type": "video",
+      "title": "Hands up",
+      "description": "Friends dancing, and the whole lawn dancing behind them.",
+      "poster": "https://lh3.googleusercontent.com/d/1FHnvTiPFPcGv8OquOAVnaniJqDU1Jdf_=w2000",
+      "chapter": "show",
+      "time": "Dec 31, 9:36 PM",
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "file": "https://drive.google.com/file/d/1vRv6Eeyt7KxNQW4wVcXd58VzahV-nzRU/preview",
+      "type": "video",
+      "title": "Live on stage",
+      "description": "The singer working the crowd in front of a wall of light.",
+      "poster": "https://lh3.googleusercontent.com/d/1gazBTEtUrDeOA5SFNrbeLNSLDSNp2UiT=w2000",
+      "chapter": "show",
+      "time": "Dec 31, 9:55 PM",
+      "w": 720,
+      "h": 1280
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1NCgvzSjt8mLDdTlS38r4YX8QZE06_la4=w2000",
+      "type": "photo",
+      "title": "Center stage",
+      "description": "The singer in a sequined gown against magenta and blue rings.",
+      "chapter": "show",
+      "time": "Dec 31, 9:58 PM",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "https://drive.google.com/file/d/1GHwul6edU1loeceGRL8iH0DCyDS00b4x/preview",
+      "type": "video",
+      "title": "Sparklers and sequins",
+      "description": "Sparklers go off and the singer dances in front of the DJ.",
+      "poster": "https://lh3.googleusercontent.com/d/1lEn5uW_P5urBqa5TcP2NVuilkyKGX11b=w2000",
+      "chapter": "show",
+      "time": "Dec 31, 9:58 PM",
+      "w": 720,
+      "h": 1280
+    },
+    {
+      "file": "https://drive.google.com/file/d/1OUTx6l0QDwgboUns1Fkjp9amgfLmsR_n/preview",
+      "type": "video",
+      "title": "The DJ takes over",
+      "description": "The DJ at the decks with spinning rings of light behind him.",
+      "poster": "https://lh3.googleusercontent.com/d/1uipIqTYG1OGKoMYHpmaK21saGwEiUjWs=w2000",
+      "chapter": "show",
+      "time": "Dec 31, 10:01 PM",
+      "w": 720,
+      "h": 1280
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1oAi0Kra0niDGQaFh-izhag5QEK00hhRE=w2000",
+      "type": "photo",
+      "title": "Three of us",
+      "description": "Subhash with Raju and a friend, arms around each other.",
+      "chapter": "show",
+      "time": "New Year's Eve",
+      "w": 1280,
+      "h": 1032
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1r_BmMpQOBELtd8eyE27SkzqGALTg0Nqw=w2000",
+      "type": "photo",
+      "title": "Old friends",
+      "description": "Subhash and a friend under the palms.",
+      "chapter": "show",
+      "time": "New Year's Eve",
+      "w": 736,
+      "h": 1163
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1VeZNraqEiAQ7yIu0TGs0b-65UbftlPjj=w2000",
+      "type": "photo",
+      "title": "One hour to go",
+      "description": "Amar and a friend clapping along under red light and palm trees.",
+      "chapter": "show",
+      "time": "Dec 31, 11:04 PM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "https://drive.google.com/file/d/1UDv0ex7_p8uQLS9-B4eBXLmAssll45bp/preview",
+      "type": "video",
+      "title": "Happy New Year!",
+      "description": "The stage erupts just after midnight, with every phone and every hand in the air.",
+      "poster": "https://lh3.googleusercontent.com/d/1NHhCpgsovLhcTV6UUA3z5fAkc-pRURBs=w2000",
+      "chapter": "midnight",
+      "time": "Jan 1, 12:00 AM",
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "file": "https://drive.google.com/file/d/1FsO3W0oAd5NEZaphVHGj5n88edsl7lxG/preview",
+      "type": "video",
+      "title": "First dance of 2026",
+      "description": "The crowd dancing in changing colors two minutes into the new year.",
+      "poster": "https://lh3.googleusercontent.com/d/1GauD-6wFvrcr5gJcxGtc7N4sCSwE-RXX=w2000",
+      "chapter": "midnight",
+      "time": "Jan 1, 12:02 AM",
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1NgedjaEmhqsN_qlBCFJI8lQ4L_baMlIb=w2000",
+      "type": "photo",
+      "title": "Front row",
+      "description": "Friends right by the stage, with the drummer and DJs behind them.",
+      "chapter": "midnight",
+      "time": "Jan 1, 12:17 AM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1FK28Ca2igVbWk55-Cyfx14zeoRZNxxF5=w2000",
+      "type": "photo",
+      "title": "At the decks",
+      "description": "A performer in black sequins gives a thumbs up behind the New Year DJ booth.",
+      "chapter": "midnight",
+      "time": "Jan 1, 12:19 AM",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1DPYeM-xRQ19jZWGVbhDPz-LYbv5o-EMx=w2000",
+      "type": "photo",
+      "title": "Masks on",
+      "description": "Two friends fooling around, one wearing a feathered gold mask.",
+      "chapter": "midnight",
+      "time": "Jan 1, 12:43 AM",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1hOJtmDMzRn3xz1X7nB9iJN28UTd7F6RD=w2000",
+      "type": "photo",
+      "title": "Carnival",
+      "description": "Subhash on the red carpet under the purple Carnival arch.",
+      "chapter": "midnight",
+      "time": "Jan 1, 12:44 AM",
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1gH9_rB5CCKuT3-BJng9sS24AFBLqIXP_=w2000",
+      "type": "photo",
+      "title": "Midnight at home",
+      "description": "Three of the family, Sohan among them, in front of gold streamers and a Happy New Year banner.",
+      "chapter": "sandiego",
+      "time": "Jan 1, 12:02 AM in San Diego",
+      "w": 1200,
+      "h": 1600,
+      "location": "San Diego, CA"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1gXlWSkIKbVsOt3-3X5-oYRFks2OZWkZe=w2000",
+      "type": "photo",
+      "title": "All together",
+      "description": "The family, Sohan and Uncle included, under the Happy New Year banner.",
+      "chapter": "sandiego",
+      "time": "Jan 1, 12:03 AM in San Diego",
+      "w": 1044,
+      "h": 1600,
+      "location": "San Diego, CA"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1RxMc-gOn6HAeVyx4tf8FmO8gWjIdX7hd=w2000",
+      "type": "photo",
+      "title": "A New Year cuddle",
+      "description": "A happy armful of fluffy white dog in a red sweater.",
+      "chapter": "sandiego",
+      "time": "Jan 1, 12:56 AM in San Diego",
+      "w": 1200,
+      "h": 1600,
+      "location": "San Diego, CA"
+    }
+  ]
+}

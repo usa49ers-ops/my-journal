@@ -11,7 +11,8 @@
   const ROOT = "../../../";  // all-events/<yyyy>/<event>/ -> journal root
   const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const src = p => ROOT + String(p || "").split("/").map(encodeURIComponent).join("/");
+  // full web addresses (e.g. Google Drive media) pass through unchanged
+  const src = p => /^https?:\/\//i.test(p || "") ? p : ROOT + String(p || "").split("/").map(encodeURIComponent).join("/");
   const day = v => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v || ""); return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null; };
 
   function init() {
@@ -94,7 +95,10 @@
     function show(k) {
       cur = (k + order.length) % order.length;
       const m = order[cur], ch = K.chapterOf(m);
-      stage.innerHTML = m.type === "video"
+      // videos kept on Google Drive play only in Drive's own player
+      stage.innerHTML = m.type === "video" && /^https:\/\/drive\.google\.com\/file\//.test(m.file)
+        ? `<iframe src="${esc(m.file)}" allow="autoplay; fullscreen" allowfullscreen style="width:min(90vw,1100px);aspect-ratio:${K.ratio(m)};max-height:calc(100vh - 160px);border:0"></iframe>`
+        : m.type === "video"
         ? `<video src="${src(m.file)}" ${m.poster ? `poster="${src(m.poster)}"` : ""} controls autoplay playsinline></video>`
         : `<img src="${src(m.file)}" alt="${esc(m.description || m.title)}">`;
       side.innerHTML = `<div class="t">${esc([ch && ch.id !== "all" && ch.title, m.time].filter(Boolean).join(" · "))}</div>

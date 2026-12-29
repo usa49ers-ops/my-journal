@@ -47,6 +47,7 @@
       (e.sections || []).forEach(s => {
         if (!s.page) return;
         list.push(e.folder + s.page); // the section's overview page
+        if (s.one_page) return; // a one-page section (all its stops on one page) is visited once
         (e.chapters || []).filter(c => c.section === s.id).forEach(c => list.push(e.folder + s.page + "#" + c.id));
       });
       return list;
