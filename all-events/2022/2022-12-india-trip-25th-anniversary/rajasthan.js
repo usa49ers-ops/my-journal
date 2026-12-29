@@ -1,0 +1,217 @@
+/* India Trip for Our 25th Wedding Anniversary · "Forts & Pagris"
+   Renders the hub (body data-section="") and each city page (data-section="<id>") from event.json (via journal.js).
+   Every city is one page (a one_page section): its story, an optional city guide, then every stop in order with a
+   sticky strip to jump between them. All text comes from event.json: sections, chapters, media, hub. */
+(function () {
+  const K = EventKit.init();
+  if (!K) return;
+  const { e, esc, src } = K;
+  const sid = document.body.dataset.section || "";
+  const S = e.sections || [];
+  const sec = S.find(s => s.id === sid);
+  const hubData = e.hub || {};
+  const k = m => K.order.indexOf(m);
+  const stopsOf = s => K.chapters.filter(c => c.section === s.id);
+  const countOf = s => stopsOf(s).reduce((n, c) => n + c.items.length, 0);
+  const cap = t => t ? t[0].toUpperCase() + t.slice(1) : t;
+  if (sec) document.documentElement.style.setProperty("--city", sec.pagri || "#d6457a");
+  if (sec && sec.ink) document.documentElement.style.setProperty("--cityink", sec.ink);
+
+  /* line icons drawn for this page (no logos) */
+  const ICON = {
+    plane: '<path d="M2 14l20-7-3 5-9 3-2 5-2-1 1-4-4 1z"/>',
+    bag: '<rect x="4" y="8" width="16" height="12" rx="2"/><path d="M9 8V5h6v3M4 13h16"/>',
+    mask: '<path d="M4 9c3-1 13-1 16 0v5c-3 3-13 3-16 0z"/><path d="M4 10H2v3l2 1M20 10h2v3l-2 1M8 11h8M8 13.5h8"/>',
+    car: '<path d="M3 16v-4l2-5h12l3 5h1v4z"/><path d="M5.5 12h14"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/>',
+    chai: '<path d="M5 9h11v4a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"/><path d="M16 10h2a2 2 0 0 1 0 4h-2M8 3c0 2 2 2 2 4M12 3c0 2 2 2 2 4M4 21h14"/>',
+    temple: '<path d="M12 2l3 5H9zM8 7h8v3H8zM6 10h12v11H6zM3 21h18M10 21v-5h4v5"/>',
+    sun: '<circle cx="12" cy="13" r="4"/><path d="M12 4v2M4 13H2M22 13h-2M6 7l1.5 1.5M18 7l-1.5 1.5M3 19h18"/>',
+    dog: '<path d="M6 9c0-3 2-5 5-5h2c3 0 5 2 5 5v4a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5z"/><path d="M6 9L4 14M18 9l2 5M10 10h.01M14 10h.01M11 14h2"/>',
+    ticket: '<path d="M3 7h18v4a2 2 0 0 0 0 3v4H3v-4a2 2 0 0 0 0-3z"/><path d="M14 7v11" stroke-dasharray="2 2"/>',
+    minaret: '<path d="M10 22V8h4v14M9 8h6M10 13h4M10 18h4M12 8V5M11 5h2a1 1 0 0 0-2 0M7 22h10"/>',
+    river: '<path d="M2 8c3-2 5 2 8 0s5-2 8 0 3 1 4 0M2 13c3-2 5 2 8 0s5-2 8 0 3 1 4 0M2 18c3-2 5 2 8 0s5-2 8 0 3 1 4 0"/>',
+    camera: '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7l2-3h4l2 3"/><circle cx="12" cy="13.5" r="3.5"/>',
+    thali: '<circle cx="12" cy="12" r="9"/><circle cx="8" cy="9" r="2"/><circle cx="14" cy="8" r="2"/><circle cx="16.5" cy="13" r="2"/><circle cx="9" cy="15" r="2.5"/>',
+    fire: '<path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-3 2-4 2-7 2 1 3 3 3 5 1-1 1-3 0-8z"/><path d="M5 21l14-3M5 18l14 3"/>',
+    leaf: '<path d="M12 21C5 17 4 10 6 4c4 0 10 2 12 7 1 4-2 8-6 10z"/><path d="M12 21c-1-5-2-9-5-13"/>',
+    carrot: '<path d="M4 20l6-14 8 8z"/><path d="M14 8l3-5M16 10l5-2M15 9l4-4M8 12l2 2M7 15l2 2"/>',
+    onion: '<path d="M12 4c-1 3-7 6-7 11a7 6 0 0 0 14 0c0-5-6-8-7-11z"/><path d="M12 4V2M10 20c-2-3-2-8 2-12M14 20c2-3 2-8-2-12"/>',
+    rickshaw: '<path d="M3 16V8l3-3h9l2 5h3v6z"/><path d="M6 5v5h11M3 12h6"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/>',
+    earring: '<path d="M12 2v4"/><circle cx="12" cy="8" r="2"/><path d="M7 15c0-3 2-5 5-5s5 2 5 5z"/><path d="M8 15l-1 4M12 15v5M16 15l1 4"/>',
+    bird: '<path d="M3 14c3 0 5-2 6-5 1-2 3-3 5-3 2 0 3 1 3 2l3 1-3 1c0 4-3 7-8 7H5z"/><path d="M13 9h.01M9 17l-2 4M12 17v4"/>',
+    elephant: '<path d="M4 18v-6a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v3c0 2-1 3-2 3"/><path d="M8 18v-3M12 18v-3M16 18v-3M20 12c0 4 1 7-1 9M7 9a3 3 0 0 0-3 3M15 10h.01"/>',
+    clapper: '<path d="M3 10h18v10H3z"/><path d="M3 10l2-5 16-1 -1 5M8 5l-1 5M13 4.5l-1 5.5M18 4l-1 6"/>',
+    star: '<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>',
+    arch: '<path d="M4 21V11a8 8 0 0 1 16 0v10"/><path d="M8 21v-9a4 4 0 0 1 8 0v9M2 21h20"/>',
+    mirror: '<path d="M12 2l3 5-3 5-3-5zM12 12l3 5-3 5-3-5zM2 12l5-3 5 3-5 3zM12 12l5-3 5 3-5 3z"/>',
+    turban: '<path d="M4 14c0-6 4-9 8-9s8 3 8 9z"/><path d="M4 14c3-3 13-3 16 0M5 11c4-2 10-2 14 0M7 7c3 1 7 4 9 7M12 5c1-2 3-3 5-2"/><path d="M8 14v3a4 4 0 0 0 8 0v-3"/>',
+    spice: '<path d="M6 9h12l-1 11H7z"/><path d="M8 9c0-3 2-5 4-5s4 2 4 5M9 13h6M9.5 16h5"/>',
+    fabric: '<path d="M4 4h12l4 4v12H4z"/><path d="M16 4v4h4M8 9l2 2-2 2-2-2zM14 13l2 2-2 2-2-2zM8 16h.01M14 9h.01"/>',
+    gem: '<path d="M6 4h12l4 6-10 11L2 10z"/><path d="M2 10h20M9 4l-2 6 5 11 5-11-2-6"/>',
+    ring: '<circle cx="12" cy="15" r="6"/><path d="M9 5h6l-3 4zM12 9v0"/><circle cx="12" cy="15" r="3.5"/>',
+    rat: '<path d="M3 16c0-4 4-7 9-7 4 0 6 2 7 4l2 1-2 1c-1 2-3 3-6 3H6"/><path d="M6 17c-3 0-4 2-3 4M16 12h.01M13 9.5a2 2 0 0 1 3-1"/>',
+    nope: '<circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/>',
+    shoe: '<path d="M3 17v-6l5 1 4 3 6 1c2 0 3 1 3 2v1H3z"/><path d="M8 12l1-4M3 20h18"/>',
+    pin: '<path d="M12 21s-7-6-7-12a7 7 0 0 1 14 0c0 6-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/>'
+  };
+  const ic = n => ICON[n] ? `<svg viewBox="0 0 24 24" aria-hidden="true">${ICON[n]}</svg>` : "";
+
+  /* a fort wall with merlons, two bastions and a chhatri, along the bottom of each header */
+  const fort = `<svg class="fort" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#b9743e" d="M0 120V70h30v-12h20v12h30v-12h20v12h30v-12h20v12h30v-12h20v12h40V40l10-10h50l10 10v30h40v-12h20v12h30v-12h20v12h30v-12h20v12h30v-12h20v12h40V54l12-14h12l-2-8a18 18 0 0 1 36 0l-2 8h12l12 14v16h40v-12h20v12h30v-12h20v12h30v-12h20v12h40V36l10-10h50l10 10v34h30v-12h20v12h30v-12h20v12h30v-12h20v12h30v-12h20v12h20v50z"/>
+    <path fill="#8a4f27" d="M0 120V92h1200v28z"/>
+    <g fill="#5e3216"><path d="M195 70a8 8 0 0 1 16 0v10h-16zM945 66a8 8 0 0 1 16 0v14h-16zM590 74a8 8 0 0 1 16 0v8h-16z"/></g>
+    <path fill="var(--city)" d="M0 120v-10h1200v10z"/></svg>`;
+
+  const media = m => m.type === "video"
+    ? `<video src="${src(m.file)}" poster="${src(m.poster)}" width="${m.w}" height="${m.h}" controls playsinline preload="none" aria-label="${esc(m.description)}"></video>`
+    : `<div data-k="${k(m)}" tabindex="0" role="button" aria-label="Open photo: ${esc(m.title)}"><img src="${src(m.file)}" width="${m.w}" height="${m.h}" alt="${esc(m.description)}" loading="lazy"></div>`;
+  const photo = m => `<figure class="ph reveal" style="flex:${(K.ratio(m) * 10).toFixed(2)} 1 0"><div class="fr">${media(m)}</div>
+    <figcaption><b>${esc(m.title)}</b>${esc(m.description)}${m.time || m.location ? `<br><span>${esc([m.time, m.location].filter(Boolean).join(" · "))}</span>` : ""}</figcaption></figure>`;
+  const rowsOf = a => { let h = ""; for (let i = 0; i < a.length; i += 2) { const r = a.slice(i, i + 2); h += `<div class="row${r.length === 1 && K.ratio(r[0]) < 1.2 ? " solo" : ""}">${r.map(photo).join("")}</div>`; } return h; };
+  const story = t => t.split(/\n{2,}/).filter(Boolean).map(p => `<p>${esc(p)}</p>`).join("");
+  const count = c => { const v = c.items.filter(m => m.type === "video").length, p = c.items.length - v;
+    return [p ? `${p} photo${p > 1 ? "s" : ""}` : "", v ? `${v} video${v > 1 ? "s" : ""}` : ""].filter(Boolean).join(" · "); };
+  const thumbOf = s => { const m = (s.cover && K.order.find(x => x.file.endsWith("/" + s.cover))) || (stopsOf(s)[0] || { items: [] }).items.find(x => x.type === "photo");
+    return m ? `<img src="${src(m.file)}" alt="" loading="lazy"${m.cover_focus ? ` style="object-position:${esc(m.cover_focus)}"` : ""}>` : ""; };
+
+  /* the leheriya (wave-dyed turban) band with the city gates */
+  const bar = `<div class="band"><div class="leh" aria-hidden="true"></div><div class="row1">
+    <a class="hub" href="index.html">25 <span>Years · India</span></a>
+    <nav class="gates" aria-label="Cities of the trip">${S.map(s => `<a href="${esc(s.page)}" style="--g:${esc(s.pagri)};--gi:${esc(s.ink || "#fff")}" class="${s.id === sid ? "on" : ""}" ${s.id === sid ? 'aria-current="page"' : ""}><i>${esc(s.no)}</i>${esc(s.short)}</a>`).join("")}</nav></div></div>`;
+
+  function guide(a, title) {
+    if (!a) return "";
+    const w = a.web || {}, [head, ...rest] = String(a.known_for || "").split(":");
+    return `<section class="farman reveal" aria-label="About ${esc(a.tag || title)}">
+      <span class="seal" aria-hidden="true">${ic("turban")}</span>
+      <div class="fh"><div><small>Royal route guide · ${esc(a.tag || title)}</small><h3>${esc(rest.length ? head : a.tag || title)}</h3><p>${esc(cap((rest.length ? rest.join(":") : a.known_for).trim()))}</p></div>
+        ${w.img ? `<figure><img src="${esc(w.img)}" alt="${esc(w.label || "")}" loading="lazy"><figcaption>${esc(w.label || "")}</figcaption></figure>` : ""}</div>
+      <ul>${(a.facts || []).map(f => `<li>${esc(f)}</li>`).join("")}</ul>
+      ${a.try ? `<p class="try"><b>Local speciality</b><span>${esc(a.try)}</span></p>` : ""}
+      <p class="src">${w.img ? `Image: <a href="${esc(w.source)}" target="_blank" rel="noopener">${esc(w.label)}</a> by ${esc(w.credit)}, Wikimedia Commons (${esc(w.license)}). ` : ""}${w.wiki ? `<a href="${esc(w.wiki)}" target="_blank" rel="noopener">Read more on Wikipedia →</a>` : ""}</p>
+    </section>`;
+  }
+  const COL = ["var(--pink)", "var(--saffron)", "var(--indigo)", "var(--maroon)", "var(--green)"], ROT = [-5, 4, -2, 6, -4];
+  const stickers = c => (c.stickers || []).length ? `<ul class="stk reveal" aria-label="Trip stickers">${c.stickers.map((x, n) =>
+    `<li style="--r:${ROT[n % 5]}deg;--c:${COL[n % 5]}">${ic(x.i)}<b>${esc(x.t)}</b>${x.s ? `<small>${esc(x.s)}</small>` : ""}</li>`).join("")}</ul>` : "";
+  const news = c => { const n = c.news; if (!n) return "";
+    return `<section class="gazette reveal" aria-label="${esc(n.heading)}"><h2><span>The Royal Route Gazette</span><small>${esc(n.heading)} · ${esc(n.date || "")}</small></h2>
+      <div class="cols">${n.items.map(x => `<article><small>${esc(x.place || "")}</small><h3>${esc(x.head)}</h3><p>${esc(x.text)}</p>${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">Read it at ${esc(x.source || "the source")} ↗</a>` : ""}</article>`).join("")}</div></section>`; };
+
+  /* cartoon: a white rat in a pink turban, and Subhash politely declining the luck */
+  const rat = `<svg viewBox="0 0 320 200" role="img" aria-label="Cartoon of a white rat in a pink turban on a marble floor">
+    <rect x="0" y="150" width="320" height="50" fill="#efe6d6"/><g fill="#cdbfa7"><rect x="0" y="150" width="40" height="25"/><rect x="80" y="150" width="40" height="25"/><rect x="160" y="150" width="40" height="25"/><rect x="240" y="150" width="40" height="25"/><rect x="40" y="175" width="40" height="25"/><rect x="120" y="175" width="40" height="25"/><rect x="200" y="175" width="40" height="25"/><rect x="280" y="175" width="40" height="25"/></g>
+    <g stroke="#3b1f12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M86 128c-30 4-52-4-62-24" fill="none"/>
+      <ellipse cx="150" cy="122" rx="68" ry="34" fill="#fff"/>
+      <path d="M110 152l-6 8M190 152l6 8" fill="none"/>
+      <path d="M196 96c14-10 40-8 52 8l18 18c4 4 2 10-4 10h-36c-18 0-32-8-34-20z" fill="#fff"/>
+      <circle cx="206" cy="90" r="15" fill="#fff"/><circle cx="206" cy="90" r="7" fill="#f2b6c4" stroke="none"/>
+      <circle cx="236" cy="110" r="3.5" fill="#3b1f12" stroke="none"/><circle cx="268" cy="128" r="5" fill="#e5788f"/>
+      <path d="M262 132l30 4M262 128l28-8M260 136l24 14" fill="none" stroke-width="1.6"/>
+      <path d="M212 96c-2-24 14-38 34-36s32 18 26 38c-18-8-40-8-60-2z" fill="#d6457a"/>
+      <path d="M216 86c16-8 36-8 52 0M220 74c12-6 30-6 42 0" fill="none" stroke="#f4a3bf" stroke-width="3"/>
+      <path d="M262 64c10-8 22-6 28 2-8 2-16 4-22 10" fill="#e8a317"/>
+    </g>
+    <g fill="#e8a317"><circle cx="40" cy="40" r="3"/><circle cx="60" cy="24" r="2"/><circle cx="280" cy="30" r="3"/><circle cx="300" cy="56" r="2"/></g></svg>`;
+  const cartoon = () => hubData.cartoon ? `<section class="cartoon reveal" aria-label="Cartoon">${rat}<div><p class="bub">${esc(hubData.cartoon.bubble)}</p><small>${esc(hubData.cartoon.caption)}</small></div></section>` : "";
+
+  /* silver jubilee seal: 25 years, 1997–2022 */
+  const seal25 = `<svg class="s25" viewBox="0 0 200 200" role="img" aria-label="Silver jubilee seal: 25 years, 1997 to 2022">
+    <defs><path id="sr" d="M100 100m-72 0a72 72 0 1 1 144 0a72 72 0 1 1 -144 0"/></defs>
+    <circle cx="100" cy="100" r="96" fill="#c9ccd3"/><circle cx="100" cy="100" r="86" fill="#eef0f4" stroke="#8d929d" stroke-width="2"/>
+    ${Array.from({ length: 24 }, (_, i) => { const a = i / 24 * Math.PI * 2; return `<circle cx="${(100 + Math.cos(a) * 92).toFixed(1)}" cy="${(100 + Math.sin(a) * 92).toFixed(1)}" r="3" fill="#8d929d"/>`; }).join("")}
+    <text font-family="Sarpanch, sans-serif" font-size="15" letter-spacing="3" fill="#5b616c"><textPath href="#sr">SILVER JUBILEE · 1997 · 2022 · SILVER JUBILEE ·</textPath></text>
+    <text x="100" y="122" text-anchor="middle" font-family="Sarpanch, sans-serif" font-weight="800" font-size="64" fill="#3b1f12">25</text>
+    <text x="100" y="142" text-anchor="middle" font-family="Martel, serif" font-size="11" fill="#5b616c">years married</text></svg>`;
+
+  const foot = (next, label) => `<footer class="end"><div class="wrap">
+    ${next ? `<a class="next" href="${esc(next.href)}">${esc(label)}: ${esc(next.title)} →</a>` : ""}
+    ${e.closing ? `<p class="close">${esc(e.closing)}</p>` : ""}
+    <nav>${sid ? `<a href="index.html">All cities</a>` : ""}${K.prev ? `<a href="${src(K.prev.page)}">Earlier: ${esc(K.prev.name)}</a>` : ""}<a href="${K.home}">Back to the journal</a>${K.next ? `<a href="${src(K.next.page)}">Next: ${esc(K.next.name)}</a>` : ""}</nav>
+    <div class="chips">${K.chipLinks().map(c => `<a href="${c.href}">${esc(c.label)}</a>`).join("")}</div></div></footer>`;
+
+  /* hub: the route map, the jubilee seal, a gate card per city, the turban stamp and the cartoon */
+  function hub() {
+    const lon0 = 72.8, lon1 = 78.8, lat0 = 26.4, lat1 = 29.0, Wd = 900, Hd = 420, pad = 50;
+    const X = lo => pad + (lo - lon0) / (lon1 - lon0) * (Wd - 2 * pad), Y = la => pad + (lat1 - la) / (lat1 - lat0) * (Hd - 2 * pad);
+    const pts = S.map(s => [X(s.lon), Y(s.lat)]);
+    const road = pts.map((p, i) => `${i ? "L" : "M"}${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join(" ");
+    const pins = S.map((s, i) => { const [x, y] = pts[i], up = (i === 2 || i === 4) ? 36 : -24;
+      return `<a class="pt" href="${esc(s.page)}" aria-label="${esc(s.title)}"><circle cx="${x}" cy="${y}" r="15" fill="${esc(s.pagri)}" stroke="#3b1f12" stroke-width="3"/>
+        <text x="${x}" y="${y + 5}" text-anchor="middle" class="n" fill="${esc(s.ink || "#fff")}">${esc(s.no)}</text>
+        <text x="${x}" y="${y + up}" text-anchor="middle" class="lab">${esc(s.short)}</text></a>`; }).join("");
+    const map = `<section class="map reveal" aria-label="Route map"><h2>The royal route</h2><p>Five stops in four days, about 800 km by road from Delhi to Bikaner. Tap a city to open it.</p>
+      <svg viewBox="0 0 ${Wd} ${Hd}" role="img" aria-label="Route from Delhi via Agra, Abhaneri and Jaipur to Deshnoke and Bikaner">
+        <rect x="0" y="0" width="${Wd}" height="${Hd}" rx="18" fill="#f6e7c8"/>
+        <path d="M0 ${Hd * 0.55} C ${Wd * 0.15} ${Hd * 0.4}, ${Wd * 0.25} ${Hd * 0.7}, ${Wd * 0.42} ${Hd * 0.62}" stroke="#e7cf9f" stroke-width="60" fill="none" stroke-linecap="round" opacity=".7"/>
+        <text x="${X(73.6)}" y="${Y(28.6)}" class="reg">THAR DESERT</text><text x="${X(74.6)}" y="${Y(26.75)}" class="reg">RAJASTHAN</text><text x="${X(77.9)}" y="${Y(28.75)}" class="reg">UTTAR PRADESH</text>
+        <path d="${road}" stroke="#3b1f12" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".18"/>
+        <path d="${road}" stroke="#7a1f2b" stroke-width="3.5" fill="none" stroke-dasharray="10 8" stroke-linecap="round"/>${pins}</svg>
+      <ul class="legs">${S.slice(1).map((s, i) => `<li><b>${esc(S[i].short)} → ${esc(s.short)}</b><span>≈${s.km - S[i].km} km</span></li>`).join("")}</ul></section>`;
+    const hero = K.order.find(m => src(m.file) === src(e.hero));
+    const cards = S.map(s => `<li class="reveal"><a class="gatecard" href="${esc(s.page)}" style="--g:${esc(s.pagri)};--gi:${esc(s.ink || "#fff")}">
+        <span class="th">${thumbOf(s)}</span><span class="cb"><i>${esc(s.no)}</i><b>${esc(s.title)}</b><em>${esc(s.when)}</em><span>${esc(s.lede || "")}</span>
+        <span class="st">${countOf(s)} photos &amp; videos · ${stopsOf(s).length} stop${stopsOf(s).length === 1 ? "" : "s"}</span></span></a></li>`).join("");
+    const st = hubData.stamp;
+    return `${bar}<header class="top"><div class="wrap"><div class="kick"><span>${esc(K.longDate)}</span><span>·</span><span>${esc(e.location)}</span></div>
+      <h1>${esc(e.name)}</h1><p class="sub">${esc(e.description)}</p></div>${fort}</header>
+      <main class="wrap">
+        <section class="intro reveal">${hero ? `<figure class="archfr"><div data-k="${k(hero)}" tabindex="0" role="button" aria-label="Open photo: ${esc(hero.title)}"><img src="${src(hero.file)}" width="${hero.w}" height="${hero.h}" alt="${esc(hero.description)}"></div><figcaption>${esc(hero.title)} · ${esc(hero.location || "")}</figcaption></figure>` : ""}
+          <div class="story">${seal25}${K.paras.map(p => `<p>${esc(p)}</p>`).join("")}<p><a href="${esc(S[0].page)}">Start in ${esc(S[0].title)} →</a></p></div></section>
+        ${map}
+        <h2 class="bh">City by city <small>${K.order.length} photos &amp; videos</small></h2><ol class="cities">${cards}</ol>
+        ${st ? `<section class="stamp reveal" aria-label="Rajasthani turban stamp"><figure><img src="${esc(st.img)}" alt="${esc(st.label)}" loading="lazy"></figure>
+          <div><small>Theme of the trip</small><h3>Forts and pagris</h3><p>In Rajasthan the turban (pagri or safa) says where you are from and what the day is: saffron and pink for weddings and festivals, leheriya waves for the monsoon. On these pages every city wears its own: marigold for Delhi, marble white for Agra, stepwell indigo for Abhaneri, pink for Jaipur and desert red for Bikaner.</p>
+          <p class="src">Image: <a href="${esc(st.source)}" target="_blank" rel="noopener">${esc(st.label)}</a>, ${esc(st.credit)}, Wikimedia Commons (${esc(st.license)}).</p></div></section>` : ""}
+        ${cartoon()}
+      </main>${foot({ href: S[0].page, title: S[0].title }, "Start")}`;
+  }
+
+  /* a city is one page: the story, an optional city guide, then every stop in order */
+  function cityView() {
+    const st = stopsOf(sec), next = S[S.indexOf(sec) + 1];
+    const nav = `<nav class="stops" aria-label="Stops in ${esc(sec.title)}"><div class="wrap"><a href="#top" class="on"><i>⌂</i>Top</a>${st.map((c, n) =>
+      `<a href="#${esc(c.id)}"><i>${n + 1}</i>${esc(cap(c.title.split(":").pop().trim()))}</a>`).join("")}</div></nav>`;
+    const stop = (c, n) => `<section class="stop" id="${esc(c.id)}" aria-label="${esc(c.title)}">
+      <header class="sh reveal"><span class="jh">${n + 1}</span><div><small>Stop ${n + 1} of ${st.length}${c.about && c.about.tag ? " · " + esc(c.about.tag) : ""}</small>
+        <h2>${esc(c.title)}</h2><p class="meta">${esc([c.time, count(c)].filter(Boolean).join(" · "))}</p>${c.text ? `<p class="lede">${esc(c.text)}</p>` : ""}</div></header>
+      ${guide(c.about, c.title)}${stickers(c)}${news(c)}<div class="photos">${rowsOf(c.items)}</div>${c.id === "karni" ? cartoon() : ""}</section>`;
+    const body = `<header class="top" id="top"><div class="wrap"><div class="kick"><span class="jh">${esc(sec.no)}</span><span>${esc(sec.when)}</span><span>·</span><span>${st.length} stop${st.length === 1 ? "" : "s"}</span><span>·</span><span>${countOf(sec)} photos &amp; videos</span></div>
+        <p class="crumb"><a href="index.html">${esc(e.name)}</a></p><h1>${esc(sec.title)}</h1>${sec.lede ? `<p class="sub">${esc(sec.lede)}</p>` : ""}</div>${fort}</header>
+      ${nav}<main class="wrap">${sec.story ? `<article class="story reveal">${story(sec.story)}</article>` : ""}${guide(sec.guide, sec.title)}${st.map(stop).join("")}</main>`;
+    document.getElementById("app").innerHTML = bar + body + foot(next ? { href: next.page, title: next.title } : { href: "index.html", title: "All cities" }, next ? "Next city" : "Back to");
+    document.title = `${sec.title} · ${e.name} · ${K.journalTitle}`;
+    /* the strip scrolls the page without changing the URL hash, and lights the stop in view */
+    const links = [...document.querySelectorAll(".stops a")];
+    links.forEach(a => a.addEventListener("click", ev => { ev.preventDefault(); const t = document.getElementById(a.getAttribute("href").slice(1));
+      if (t) scrollTo({ top: t.getBoundingClientRect().top + scrollY - (a.getAttribute("href") === "#top" ? 0 : 120), behavior: "smooth" }); }));
+    const spy = () => { let cur = links[0];
+      links.slice(1).forEach(a => { const t = document.getElementById(a.getAttribute("href").slice(1)); if (t && t.getBoundingClientRect().top < 160) cur = a; });
+      links.forEach(a => a.classList.toggle("on", a === cur));
+      const strip = cur.parentNode, r = strip.getBoundingClientRect(), o = cur.getBoundingClientRect();
+      if (o.left < r.left || o.right > r.right) strip.scrollTo({ left: strip.scrollLeft + o.left - r.left - 20, behavior: "smooth" }); };
+    addEventListener("scroll", () => requestAnimationFrame(spy), { passive: true });
+    if (location.hash) { const t = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (t) setTimeout(() => scrollTo({ top: t.getBoundingClientRect().top + scrollY - 120 }), 60); }
+    wire();
+  }
+
+  /* one video at a time; parts roll on; keyboard opens photos */
+  function wire() {
+    const g = document.querySelector(".gates"), on = g && g.querySelector(".on");
+    if (on && g.scrollWidth > g.clientWidth) g.scrollLeft = on.offsetLeft - g.offsetLeft - g.clientWidth / 2 + on.offsetWidth / 2;
+    const vids = [...document.querySelectorAll("video")];
+    vids.forEach((v, i) => {
+      v.addEventListener("play", () => vids.forEach(o => o !== v && o.pause()));
+      v.addEventListener("ended", () => { const nx = vids[i + 1], a = v.getAttribute("src"), b = nx && nx.getAttribute("src");
+        if (b && /-\d+-\d+\.mp4$/.test(a) && /-\d+-\d+\.mp4$/.test(b) && a.replace(/-\d+\.mp4$/, "") === b.replace(/-\d+\.mp4$/, "")) { nx.scrollIntoView({ behavior: "smooth", block: "center" }); nx.play(); } });
+    });
+    document.querySelectorAll("[data-k]").forEach(t => t.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); t.click(); } }));
+    EventKit.reveal();
+  }
+
+  if (!sec) { document.getElementById("app").innerHTML = hub(); document.title = `${e.name} · ${K.journalTitle}`; wire(); }
+  else cityView();
+  EventKit.lightbox(K, { accent: "#e8a317", font: 'Martel, Georgia, serif', titleFont: '800 1.7rem/1.1 Sarpanch, Impact, sans-serif', bg: "rgba(43,20,10,.96)", radius: 10 });
+})();

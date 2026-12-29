@@ -1,0 +1,2246 @@
+{
+  "name": "India Trip for Our 25th Wedding Anniversary",
+  "description": "Twenty-five years married, and a family road trip to celebrate: the boys picked up at Delhi airport, the Taj Mahal at sunrise, the Chand Baori stepwell, Jaipur's palaces, a film shoot with elephants at Amber Fort, and the rat temple at Deshnoke on the way to Bikaner.",
+  "story": "For our 25th wedding anniversary we went on a road trip through North India and Rajasthan, five stops in four days.\n\nWe picked up the kids, Sohan and Vishnu, at Delhi airport, stopped at Anitha's cousin's place, and drove to Agra to see the Taj Mahal at sunrise with Kaushal. On the way to Jaipur we stopped at Abhaneri's Chand Baori, a stepwell with thousands of steps going down to the water: the traditional way to build a lake in Rajasthan.\n\nIn Jaipur we saw all the key sights and ate well at Laxmi Misthan Bhandar. Our hotel was right next to the vegetable market, and at City Palace and Amber Fort we walked straight into a Malayalam film shoot with elephants and Tamannaah Bhatia. Then on to Bikaner via the rat temple at Deshnoke, where Subhash got sick and slept the day away.",
+  "location": "Delhi → Agra → Abhaneri → Jaipur → Deshnoke → Bikaner, India",
+  "date_start": "2022-12-12",
+  "date_end": "2022-12-15",
+  "type": "Travel",
+  "categories": [
+    "Travel",
+    "Family",
+    "Anniversary"
+  ],
+  "tags": [
+    "India",
+    "25th wedding anniversary",
+    "Delhi",
+    "Agra",
+    "Taj Mahal",
+    "Rajasthan",
+    "Abhaneri",
+    "Chand Baori",
+    "Jaipur",
+    "City Palace",
+    "Amber Fort",
+    "Nahargarh",
+    "Hawa Mahal",
+    "Deshnoke",
+    "Karni Mata",
+    "Bikaner"
+  ],
+  "cover": "https://lh3.googleusercontent.com/d/1bbrkGhZDv56rOuAUqEJ5UhonP-fZcnk8=s2000#/images/photo-023.jpg",
+  "cover_focus": "50% 40%",
+  "hero": "https://lh3.googleusercontent.com/d/1bbrkGhZDv56rOuAUqEJ5UhonP-fZcnk8=s2000#/images/photo-023.jpg",
+  "closing": "Delhi to Bikaner in four days, twenty-five years in. Khamma ghani, Rajasthan.",
+  "hub": {
+    "stamp": {
+      "img": "web/w_stamp.jpg",
+      "label": "Rajasthani Turban, India Post stamp, 2017",
+      "credit": "India Post",
+      "license": "GODL-India",
+      "source": "https://commons.wikimedia.org/wiki/File:Stamp_of_India_-_2017_-_Colnect_753868_-_Rajasthani_Turban.jpeg",
+      "wiki": "https://en.wikipedia.org/wiki/Pagri_(turban)"
+    },
+    "cartoon": {
+      "bubble": "A white rat for luck? No thank you. I've had 25 lucky years already.",
+      "caption": "Subhash at Karni Mata, more or less. Cartoon drawn for this page."
+    }
+  },
+  "sections": [
+    {
+      "id": "delhi",
+      "cover": "https://lh3.googleusercontent.com/d/1Z1x8EgXS0nvdVjUhrX_xR742p338p9vd=s2000#/images/photo-006.jpg",
+      "no": "1",
+      "page": "delhi.html",
+      "one_page": true,
+      "title": "Delhi",
+      "short": "Delhi",
+      "when": "Mon 12 Dec 2022",
+      "pagri": "#e8a317",
+      "lat": 28.61,
+      "lon": 77.21,
+      "km": 0,
+      "lede": "Two boys off the plane, lunch with Anitha's cousin's family, and the Yamuna Expressway south.",
+      "story": "The trip began at the kerb outside Delhi airport, where we picked up Sohan and Vishnu off their flight: masks still on, backpacks over the shoulder, a red duffel balanced on Subhash's head.\n\nFrom the airport we went straight to Anitha's cousin's place for lunch and a round of photos, and Kaushal joined us there for the drive to Agra.\n\nBy mid-afternoon we were on the Yamuna Expressway, with a chai and snack stop on the way and the big Prem Mandir billboard telling us Vrindavan was close."
+    },
+    {
+      "id": "agra",
+      "cover": "https://lh3.googleusercontent.com/d/1MeuPZ2CZTX4Q8szLojYUYQEGOpHlOAaj=s2000#/images/photo-017.jpg",
+      "no": "2",
+      "page": "agra.html",
+      "one_page": true,
+      "title": "Agra",
+      "short": "Agra",
+      "when": "Mon 12 – Tue 13 Dec 2022",
+      "pagri": "#f3efe6",
+      "ink": "#7a2a1d",
+      "lat": 27.175,
+      "lon": 78.042,
+      "km": 230,
+      "lede": "Marble inlay at dusk, dinner in Taj Ganj, and the Taj Mahal at sunrise with Kaushal.",
+      "story": "We reached Agra after dark, looked at marble inlay work, and ate dinner near the hotel in Taj Ganj.\n\nThe next morning we were at the West Gate before sunrise. Puppies were curled up asleep on the pavement, the red sandstone Great Gate glowed as the sky turned pink, and then the Taj appeared through the arch.\n\nWe spent the first two hours of daylight there with Kaushal: the long water channel, the famous bench by the reflecting pool, the marble plinth, the minarets and the Yamuna behind. The sun came up right beside the tomb."
+    },
+    {
+      "id": "abhaneri",
+      "cover": "https://lh3.googleusercontent.com/d/1pKD71J-fu0F3z2WxVMSacdd5btME1ipl=s2000#/images/photo-045.jpg",
+      "no": "3",
+      "page": "abhaneri.html",
+      "one_page": true,
+      "title": "Abhaneri",
+      "short": "Abhaneri",
+      "when": "Tue 13 Dec 2022",
+      "pagri": "#2f4f8f",
+      "lat": 27.007,
+      "lon": 76.606,
+      "km": 380,
+      "lede": "On the road from Agra to Jaipur: a breakfast stop and a thousand-year-old stepwell.",
+      "story": "From Agra we drove west into Rajasthan, with breakfast on the way near Fatehpur Sikri.\n\nAround midday we turned off the highway at Abhaneri to see Chand Baori: a deep square well with thousands of steps zig-zagging down all four sides. It is the traditional Rajasthani way of storing water in a dry land, and it is far bigger than any photo makes it look."
+    },
+    {
+      "id": "jaipur",
+      "cover": "https://lh3.googleusercontent.com/d/17d03l1R8YD42PX53OB6MbTxN0up1wWP3=s2000#/images/photo-073.jpg",
+      "no": "4",
+      "page": "jaipur.html",
+      "one_page": true,
+      "title": "Jaipur",
+      "short": "Jaipur",
+      "when": "Tue 13 – Wed 14 Dec 2022",
+      "pagri": "#d6457a",
+      "lat": 26.9124,
+      "lon": 75.7873,
+      "km": 470,
+      "lede": "Pink City bazaars, Jal Mahal, the vegetable market at dawn, City Palace, Amber Fort and a film shoot, and sunset from Nahargarh.",
+      "story": "We reached Jaipur in the late afternoon and went straight into the Pink City: Johari Bazar, where Laxmi Misthan Bhandar serves the best thali you can get, with dal baati churma, Rajasthan's famous staple. Then Jal Mahal at golden hour, earrings from the stalls on the lake front, and Hawa Mahal, Albert Hall and a white marble temple all lit up at night.\n\nOur hotel was right next to the vegetable market. In the morning it was blistering with trade: farmers and sellers on the ground with carrots, cauliflower and onions by the sackful, and everybody trying to get the freshest vegetables first.\n\nThen the big day of sightseeing. At the City Palace we walked through the courtyards and the four painted gates. At Amber Fort a Malayalam movie was being shot, with rows of decorated elephants, a camera crew on rails and, of course, the heroine Tamannaah Bhatia. The kids loved the palaces and Jaipur. We finished with sunset from Nahargarh Fort above the city, and jewellery shopping in Johari Bazar after dark."
+    },
+    {
+      "id": "bikaner",
+      "cover": "https://lh3.googleusercontent.com/d/1Wh6Fzv2TULpaXozInN8RU8HQxsylTQJT=s2000#/images/photo-130.jpg",
+      "no": "5",
+      "page": "bikaner.html",
+      "one_page": true,
+      "title": "Deshnoke & Bikaner",
+      "short": "Bikaner",
+      "when": "Thu 15 Dec 2022",
+      "pagri": "#c0392b",
+      "lat": 27.79,
+      "lon": 73.341,
+      "km": 800,
+      "lede": "The rat temple at Deshnoke, where you hope to see a white rat (Subhash didn't), and a sick day in Bikaner.",
+      "story": "From Jaipur we carried on across Rajasthan to Bikaner. On the way we stopped at Deshnoke, at the Karni Mata temple, where thousands of rats run around with no fear at all. People believe that if you see a white rat it will bring you luck. Subhash's verdict: \"I will never visit this place. I don't want any luck.\"\n\nSubhash got sick on the way to Bikaner. In Bikaner all he could do was sleep until evening, with medicine in his system, so there are no Bikaner photos: just the guide below, for next time.",
+      "guide": {
+        "tag": "Bikaner",
+        "known_for": "Bikaner: a desert city of red sandstone, camels and the crunchy snack the whole of India knows by its name.",
+        "facts": [
+          "Bikaner was founded in 1488 by Rao Bika, a son of Rao Jodha, who founded Jodhpur.",
+          "Junagarh Fort was built between 1589 and 1594 by Raja Rai Singh. Unusually for a big Rajasthani fort, it sits on the plain, not on a hill.",
+          "The city is home to the National Research Centre on Camel, with its camel dairy and camel-milk ice cream."
+        ],
+        "try": "Bikaneri bhujia: thin, spicy gram-flour sev, made in Bikaner and protected with a Geographical Indication tag.",
+        "web": {
+          "img": "web/w_junagarh.jpg",
+          "label": "Junagarh Fort, Bikaner",
+          "credit": "Jakub Hałun",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:20191211_Junagarh_Fort,_Bikaner,_India_1547_8077_DxO.jpg",
+          "wiki": "https://en.wikipedia.org/wiki/Junagarh_Fort"
+        }
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "id": "airport",
+      "section": "delhi",
+      "title": "Pick-up at Delhi airport",
+      "time": "12 Dec · noon",
+      "text": "Sohan and Vishnu land in Delhi. Pillar 8, a trolley of bags, and the first hugs of the trip.",
+      "stickers": [
+        {
+          "i": "plane",
+          "t": "DEL",
+          "s": "kids picked up"
+        },
+        {
+          "i": "bag",
+          "t": "Bags: 6",
+          "s": "one on a head"
+        },
+        {
+          "i": "mask",
+          "t": "Masks on",
+          "s": "for the flight"
+        }
+      ]
+    },
+    {
+      "id": "cousin",
+      "section": "delhi",
+      "title": "Lunch with Anitha's cousin's family",
+      "time": "12 Dec · early afternoon",
+      "text": "A stop at Anitha's cousin's place in Delhi for lunch and family photos before the long drive. Kaushal joins the group here.",
+      "about": {
+        "tag": "Delhi",
+        "known_for": "Delhi: India's capital, with Old Delhi's Mughal lanes and New Delhi's wide British-era avenues side by side.",
+        "facts": [
+          "India Gate, the 42 m arch at the end of Kartavya Path, is a war memorial designed by Edwin Lutyens and completed in 1931.",
+          "More than 13,000 names of soldiers of the British Indian Army are carved on it.",
+          "New Delhi was built as the new capital of British India and inaugurated in 1931."
+        ],
+        "try": "Chole bhature or a plate of aloo tikki chaat from a street stall.",
+        "web": {
+          "img": "web/w_delhi.jpg",
+          "label": "India Gate, New Delhi",
+          "credit": "Mike_fleming",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:India_Gate_-_Delhi_(37282946605).jpg",
+          "wiki": "https://en.wikipedia.org/wiki/India_Gate"
+        }
+      }
+    },
+    {
+      "id": "expressway",
+      "section": "delhi",
+      "title": "Down the Yamuna Expressway",
+      "time": "12 Dec · afternoon",
+      "text": "South towards Agra on the six-lane expressway, with a chai and snack stop on the way.",
+      "stickers": [
+        {
+          "i": "car",
+          "t": "≈230 km",
+          "s": "Delhi to Agra"
+        },
+        {
+          "i": "chai",
+          "t": "Chai stop",
+          "s": "Jewar"
+        },
+        {
+          "i": "temple",
+          "t": "Vrindavan",
+          "s": "billboard only"
+        }
+      ]
+    },
+    {
+      "id": "evening",
+      "section": "agra",
+      "title": "Evening in Agra: marble inlay and dinner",
+      "time": "12 Dec · evening",
+      "text": "Agra at night: a marble table inlaid with semi-precious stones, then a noisy, happy dinner in Taj Ganj."
+    },
+    {
+      "id": "gate",
+      "section": "agra",
+      "title": "Before sunrise at the Great Gate",
+      "time": "13 Dec · 6:30 am",
+      "text": "At the West Gate before the sun: sleeping puppies, the red sandstone Darwaza-i-Rauza, and the first glimpse of the Taj through the arch.",
+      "stickers": [
+        {
+          "i": "sun",
+          "t": "6:30 am",
+          "s": "worth it"
+        },
+        {
+          "i": "dog",
+          "t": "Puppies",
+          "s": "fast asleep"
+        },
+        {
+          "i": "ticket",
+          "t": "West Gate",
+          "s": "tickets in hand"
+        }
+      ]
+    },
+    {
+      "id": "sunrise",
+      "section": "agra",
+      "title": "The Taj at sunrise",
+      "time": "13 Dec · 6:45 – 7:10 am",
+      "text": "The water channel, the cypresses and the reflecting pool, with the Taj turning from grey to pink to white.",
+      "about": {
+        "tag": "Taj Mahal",
+        "known_for": "Taj Mahal: the white marble tomb Shah Jahan built for his wife Mumtaz Mahal, and the best-known building in India.",
+        "facts": [
+          "Building started in about 1632 and the whole complex took around twenty years to finish.",
+          "The white marble came from Makrana in Rajasthan, the same quarries used for many Rajasthani palaces.",
+          "The flowers on the walls are pietra dura (parchin kari): semi-precious stones cut and set into the marble, the same craft as the inlaid table we saw the night before.",
+          "It became a UNESCO World Heritage Site in 1983, and it is closed on Fridays."
+        ],
+        "try": "Agra ka petha: translucent candied ash gourd, sold in every flavour from plain to paan.",
+        "web": {
+          "img": "web/w_taj.jpg",
+          "label": "Taj Mahal at sunrise",
+          "credit": "MarcBW",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_Tomb_at_sunrise.JPG",
+          "wiki": "https://en.wikipedia.org/wiki/Taj_Mahal"
+        }
+      }
+    },
+    {
+      "id": "plinth",
+      "section": "agra",
+      "title": "On the marble plinth",
+      "time": "13 Dec · 7:10 – 8:00 am",
+      "text": "Up on the plinth: the sun rising beside the tomb, the inlaid floors, the Yamuna behind, and a group photo through a hexagonal window.",
+      "stickers": [
+        {
+          "i": "minaret",
+          "t": "4 minarets",
+          "s": "they lean out a little"
+        },
+        {
+          "i": "river",
+          "t": "Yamuna",
+          "s": "right behind"
+        },
+        {
+          "i": "camera",
+          "t": "Photo ops",
+          "s": "countless"
+        }
+      ]
+    },
+    {
+      "id": "garden",
+      "section": "agra",
+      "title": "Last look from the garden",
+      "time": "13 Dec · 8:00 – 8:40 am",
+      "text": "Bench photos in the Mughal garden with the Taj behind, one last long view down the path, and the puppies on the way out."
+    },
+    {
+      "id": "breakfast",
+      "section": "abhaneri",
+      "title": "Breakfast on the Jaipur road",
+      "time": "13 Dec · 10 am",
+      "text": "A roadside hotel near Fatehpur Sikri, on the highway from Agra into Rajasthan.",
+      "stickers": [
+        {
+          "i": "car",
+          "t": "Agra → Jaipur",
+          "s": "≈240 km"
+        },
+        {
+          "i": "chai",
+          "t": "Breakfast",
+          "s": "Fatehpur Sikri"
+        }
+      ]
+    },
+    {
+      "id": "baori",
+      "section": "abhaneri",
+      "title": "Chand Baori, the stepwell of Abhaneri",
+      "time": "13 Dec · 1 pm",
+      "text": "Thousands of steps down to the water: the traditional way to build a lake in Rajasthan.",
+      "about": {
+        "tag": "Chand Baori",
+        "known_for": "Chand Baori: one of the deepest and largest stepwells in India, a square pit lined with about 3,500 steps.",
+        "facts": [
+          "It was built in the 8th–9th century and is traditionally credited to King Chanda of the Nikumbha dynasty.",
+          "It goes down 13 storeys, about 30 m, to the water. The air at the bottom is noticeably cooler than at the top.",
+          "Stepwells stored rainwater through the dry months and were places to meet and rest in the shade.",
+          "Next to it is the Harshat Mata temple, for the goddess of joy and happiness."
+        ],
+        "try": "Pyaaz kachori, the onion kachori of the region, best had hot.",
+        "web": {
+          "img": "web/w_baori.jpg",
+          "label": "Chand Baori, Abhaneri",
+          "credit": "Gerd Eichmann",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Abhaneri-Chand_Baori-12-Stufenbrunnen-2018-gje.jpg",
+          "wiki": "https://en.wikipedia.org/wiki/Chand_Baori"
+        }
+      }
+    },
+    {
+      "id": "johari",
+      "section": "jaipur",
+      "title": "Into the Pink City",
+      "time": "13 Dec · 5 pm",
+      "text": "Johari Bazar, the jewellers' market, under the pink-orange arcades, and the thali at Laxmi Misthan Bhandar.",
+      "about": {
+        "tag": "Laxmi Misthan Bhandar",
+        "known_for": "Laxmi Misthan Bhandar (LMB): Johari Bazar's sweet shop and restaurant, famous for its Rajasthani thali.",
+        "facts": [
+          "LMB traces its roots to 1727, the year Jaipur was founded, though its present name dates from the 1950s.",
+          "Dal baati churma is the classic Rajasthani meal: hard baked wheat balls (baati) broken into spicy dal and ghee, with sweet crumbled churma on the side.",
+          "Baati keeps for days without spoiling, which made it a favourite food for desert travellers and soldiers."
+        ],
+        "try": "Dal baati churma, and ghewar, the honeycomb sweet of Jaipur's winter.",
+        "web": {
+          "img": "web/w_dbc.jpg",
+          "label": "Dal baati churma",
+          "credit": "Harshmander Rastogi",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Dal_Baati_Churma.jpg",
+          "wiki": "https://en.wikipedia.org/wiki/Dal_baati"
+        }
+      },
+      "news": {
+        "heading": "From the papers",
+        "date": "Background",
+        "items": [
+          {
+            "place": "Jaipur",
+            "head": "Centuries of princely treats",
+            "text": "Business Standard on the halwais of Johari Bazar and how their sweet shop became Laxmi Misthan Bhandar.",
+            "url": "https://www.business-standard.com/article/beyond-business/centuries-of-princely-treats-108061401031_1.html",
+            "source": "Business Standard"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jalmahal",
+      "section": "jaipur",
+      "title": "Jal Mahal at golden hour",
+      "time": "13 Dec · 5:15 pm",
+      "text": "The water palace floating in Man Sagar Lake, pigeons in the air, and earrings from the stalls along the promenade.",
+      "about": {
+        "tag": "Jal Mahal",
+        "known_for": "Jal Mahal: the 'Water Palace' in the middle of Man Sagar Lake, on the road from Jaipur to Amber.",
+        "facts": [
+          "When the lake is full, four of its five floors are under water, so only the top floor shows.",
+          "It was rebuilt and enlarged in the 18th century by Maharaja Madho Singh I as a pleasure palace for duck-shooting parties.",
+          "The lake itself is man-made: a dam built in the 1500s across the Darbhawati river."
+        ],
+        "try": "Bargain for silver-look jhumka earrings on the promenade: Anitha did.",
+        "web": {
+          "img": "web/w_jal.jpg",
+          "label": "Jal Mahal, Man Sagar Lake",
+          "credit": "Jakub Hałun",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Jal_Mahal_Palace_in_Jaipur,_20191218_1427_9226.jpg",
+          "wiki": "https://en.wikipedia.org/wiki/Jal_Mahal"
+        }
+      },
+      "stickers": [
+        {
+          "i": "earring",
+          "t": "Jhumkas",
+          "s": "bargained"
+        },
+        {
+          "i": "bird",
+          "t": "Pigeons",
+          "s": "hundreds"
+        }
+      ]
+    },
+    {
+      "id": "lights",
+      "section": "jaipur",
+      "title": "The Pink City by night",
+      "time": "13 Dec · evening",
+      "text": "Hawa Mahal and Albert Hall lit up, then a white marble temple glowing on its hill.",
+      "about": {
+        "tag": "Hawa Mahal",
+        "known_for": "Hawa Mahal, the 'Palace of Winds': a five-storey honeycomb of windows built so the royal women could watch street life unseen.",
+        "facts": [
+          "It was built in 1799 by Maharaja Sawai Pratap Singh, and has 953 small windows (jharokhas).",
+          "It is only one room deep in places: really a giant screen on the front of the City Palace's women's quarters.",
+          "Jaipur was founded in 1727 by Sawai Jai Singh II. The old city was painted pink in 1876 to welcome the Prince of Wales, and is a UNESCO World Heritage city since 2019."
+        ],
+        "try": "Paan from a pan bhandar after dinner: sweet meetha paan, or a chocolate one.",
+        "web": {
+          "img": "web/w_hawa.jpg",
+          "label": "Hawa Mahal, Jaipur",
+          "credit": "Chainwit.",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_(July_2022)_-_img_01.jpg",
+          "wiki": "https://en.wikipedia.org/wiki/Hawa_Mahal"
+        }
+      }
+    },
+    {
+      "id": "dinner",
+      "section": "jaipur",
+      "title": "Thali night and a roadside bonfire",
+      "time": "13 Dec · 7:45 – 9 pm",
+      "text": "A big thali dinner, a winter bonfire on the pavement, and the paan menu.",
+      "stickers": [
+        {
+          "i": "thali",
+          "t": "Thali",
+          "s": "all-you-can-eat"
+        },
+        {
+          "i": "fire",
+          "t": "Bonfire",
+          "s": "December nights"
+        },
+        {
+          "i": "leaf",
+          "t": "Paan",
+          "s": "meetha, please"
+        }
+      ]
+    },
+    {
+      "id": "mandi",
+      "section": "jaipur",
+      "title": "Morning at the vegetable market",
+      "time": "14 Dec · 7 am",
+      "text": "Our hotel was right next to the vegetable market, and by 7 am it was blistering with trade: carrots, cauliflower, radish, tomatoes and onions by the sack, and everyone after the freshest pick.",
+      "stickers": [
+        {
+          "i": "carrot",
+          "t": "Red carrots",
+          "s": "winter only"
+        },
+        {
+          "i": "onion",
+          "t": "Onions",
+          "s": "by the sack"
+        },
+        {
+          "i": "rickshaw",
+          "t": "E-rickshaw",
+          "s": "fully loaded"
+        }
+      ]
+    },
+    {
+      "id": "citypalace",
+      "section": "jaipur",
+      "title": "City Palace and the four gates",
+      "time": "14 Dec · 10:30 am – noon",
+      "text": "Mubarak Mahal, dancers in pink, miniature painters, Chandra Mahal, and the painted gates of Pritam Niwas Chowk. A school group was performing in the courtyard.",
+      "about": {
+        "tag": "City Palace",
+        "known_for": "City Palace, Jaipur: the palace complex at the heart of the Pink City, part museum and part still the home of Jaipur's royal family.",
+        "facts": [
+          "Sawai Jai Singh II began it when he founded Jaipur in 1727.",
+          "Pritam Niwas Chowk has four small gates for the four seasons: the Peacock Gate (autumn), Lotus Gate (summer), Green Gate (spring) and Rose Gate (winter).",
+          "The seven-storey Chandra Mahal is still the royal residence. A flag on top shows when the Maharaja is at home.",
+          "Mubarak Mahal, the reception palace in the first courtyard, was built in 1899 by Madho Singh II."
+        ],
+        "try": "Watch a miniature painter work with a single-hair squirrel brush.",
+        "web": {
+          "img": "web/w_peacock.jpg",
+          "label": "Peacock Gate, City Palace",
+          "credit": "Ninara",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:City_Palace_(Jaipur)_-_Peacock_Gate.jpg",
+          "wiki": "https://en.wikipedia.org/wiki/City_Palace,_Jaipur"
+        }
+      }
+    },
+    {
+      "id": "shoot",
+      "section": "jaipur",
+      "title": "Amber Fort: elephants and a film shoot",
+      "time": "14 Dec · 12:45 – 2:40 pm",
+      "text": "In Jaleb Chowk a Malayalam movie was being shot: rows of decorated elephants, flags, a crew on camera rails, and the heroine Tamannaah Bhatia.",
+      "about": {
+        "tag": "Amber Fort",
+        "known_for": "Amber (Amer) Fort: the hilltop fort-palace of the Kachwaha kings, in pale yellow and pink sandstone above Maota Lake.",
+        "facts": [
+          "Raja Man Singh I began the present fort in 1592. It was the capital until Jaipur was founded in 1727.",
+          "The Sheesh Mahal (mirror palace) is lined with thousands of small mirrors. One candle is said to light the whole room.",
+          "A tunnel links it to Jaigarh Fort on the hill above.",
+          "In 2013 it became a UNESCO World Heritage Site with five other Hill Forts of Rajasthan."
+        ],
+        "try": "Lal maas, the fiery Rajasthani red mutton curry, if you are not vegetarian.",
+        "web": {
+          "img": "web/w_amber.jpg",
+          "label": "Amber Fort and its gardens",
+          "credit": "Diego Delso",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Amber_Fort-Jaipur-India0010.JPG",
+          "wiki": "https://en.wikipedia.org/wiki/Amer_Fort"
+        }
+      },
+      "news": {
+        "heading": "Lights, camera, elephants",
+        "date": "December 2022",
+        "items": [
+          {
+            "place": "Jaipur",
+            "head": "Tamannaah to play a Bollywood actor in her Malayalam debut 'Bandra'",
+            "text": "Dileep and Tamannaah Bhatia's 'Bandra', directed by Arun Gopy, finished its first schedule in Rajasthan in December 2022. Jaipur is among its locations. It released in November 2023.",
+            "url": "https://thesouthfirst.com/entertainment/tamannaah-to-play-bollywood-actor-in-malayalam-debut-bandra/",
+            "source": "The South First"
+          },
+          {
+            "place": "Background",
+            "head": "Bandra (film)",
+            "text": "Cast, schedules and filming locations of the film.",
+            "url": "https://en.wikipedia.org/wiki/Bandra_(film)",
+            "source": "Wikipedia"
+          }
+        ]
+      },
+      "stickers": [
+        {
+          "i": "elephant",
+          "t": "Elephants",
+          "s": "in full dress"
+        },
+        {
+          "i": "clapper",
+          "t": "Action!",
+          "s": "Malayalam film"
+        },
+        {
+          "i": "star",
+          "t": "Tamannaah",
+          "s": "on set"
+        }
+      ]
+    },
+    {
+      "id": "palace",
+      "section": "jaipur",
+      "title": "Amber Fort: mirrors, arches and windows",
+      "time": "14 Dec · 1 – 2 pm",
+      "text": "Maota Lake below, Ganesh Pol, the mirror-work of the Sheesh Mahal, and a photo in every scalloped arch.",
+      "stickers": [
+        {
+          "i": "arch",
+          "t": "Arches",
+          "s": "one photo each"
+        },
+        {
+          "i": "mirror",
+          "t": "Sheesh Mahal",
+          "s": "mirrors everywhere"
+        },
+        {
+          "i": "turban",
+          "t": "Pagri",
+          "s": "pink for Jaipur"
+        }
+      ]
+    },
+    {
+      "id": "amerroad",
+      "section": "jaipur",
+      "title": "Spices, textiles and a street dog",
+      "time": "14 Dec · 4:15 pm",
+      "text": "Shopping on the Amer Road: The Spice World, a wholesale textile shop, and a friendly street dog.",
+      "stickers": [
+        {
+          "i": "spice",
+          "t": "Spices",
+          "s": "bags of them"
+        },
+        {
+          "i": "fabric",
+          "t": "Block prints",
+          "s": "wholesale"
+        }
+      ]
+    },
+    {
+      "id": "nahargarh",
+      "section": "jaipur",
+      "title": "Sunset from Nahargarh",
+      "time": "14 Dec · 5 – 5:30 pm",
+      "text": "Up the hill to Nahargarh Fort, past a monkey with a corn cob, for the sun going down behind the domes and the whole of Jaipur below.",
+      "about": {
+        "tag": "Nahargarh Fort",
+        "known_for": "Nahargarh Fort: the fort on the Aravalli ridge above Jaipur, and the city's favourite sunset point.",
+        "facts": [
+          "Sawai Jai Singh II built it in 1734 to guard the new city.",
+          "Its name is usually read as 'abode of tigers' (nahar means tiger).",
+          "Inside is Madhavendra Bhawan, built by Madho Singh II, with nine matching suites for his queens joined by corridors."
+        ],
+        "try": "Chai and pakoras on the fort wall while the sun goes down.",
+        "web": {
+          "img": "web/w_nahar.jpg",
+          "label": "Nahargarh Fort on its ridge",
+          "credit": "Yoge cool",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Nahargarh_fort_jaipur.jpg",
+          "wiki": "https://en.wikipedia.org/wiki/Nahargarh_Fort"
+        }
+      }
+    },
+    {
+      "id": "bazaar",
+      "section": "jaipur",
+      "title": "Johari Bazar after dark",
+      "time": "14 Dec · 6:30 – 8 pm",
+      "text": "Hawa Mahal lit up once more, and a kundan choker to try on at a jeweller's in Johari Bazar.",
+      "stickers": [
+        {
+          "i": "gem",
+          "t": "Kundan",
+          "s": "Jaipur's jewellery"
+        },
+        {
+          "i": "ring",
+          "t": "25 years",
+          "s": "1997 – 2022"
+        }
+      ]
+    },
+    {
+      "id": "karni",
+      "section": "bikaner",
+      "title": "Karni Mata, the rat temple at Deshnoke",
+      "time": "15 Dec · 2:40 pm",
+      "text": "Thousands of rats running free around the shrine. Seeing a white one is supposed to bring luck. Subhash would rather not.",
+      "about": {
+        "tag": "Karni Mata Temple",
+        "known_for": "Karni Mata Temple, Deshnoke: the temple of the warrior-sage Karni Mata, famous around the world for its holy rats.",
+        "facts": [
+          "About 25,000 black rats, called kabbas, live in the temple, and pilgrims feed them milk, grain and sweets.",
+          "Devotees believe the rats are Karni Mata's descendants, reborn. The rare white rats are said to be Karni Mata herself and her sons.",
+          "Food the rats have nibbled is treated as blessed prasad. Accidentally harming a rat is said to call for a gift of a rat made of gold or silver.",
+          "The present marble temple, with its silver doors, was built in the early 20th century by Maharaja Ganga Singh of Bikaner."
+        ],
+        "try": "Fresh Bikaneri bhujia from the shops outside, after you have found your shoes again.",
+        "web": {
+          "img": "web/w_karni.jpg",
+          "label": "Rats eating prasad at Karni Mata",
+          "credit": "Schwiki",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Karni_Mata_Temple_Bikaner_1.jpg",
+          "wiki": "https://en.wikipedia.org/wiki/Karni_Mata_Temple"
+        }
+      },
+      "news": {
+        "heading": "In the news",
+        "date": "Karni Mata",
+        "items": [
+          {
+            "place": "Deshnoke",
+            "head": "India's temple of rats",
+            "text": "India TV on the Karni Mata temple, its kabbas and the luck of a white rat.",
+            "url": "https://www.indiatvnews.com/news/india/india-s-temple-of-rats-karni-mata-temple-18902.html",
+            "source": "India TV"
+          }
+        ]
+      },
+      "stickers": [
+        {
+          "i": "rat",
+          "t": "Rats: 25,000",
+          "s": "give or take"
+        },
+        {
+          "i": "nope",
+          "t": "White rat?",
+          "s": "no luck, thanks"
+        },
+        {
+          "i": "shoe",
+          "t": "Barefoot",
+          "s": "shoes off at the gate"
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "file": "https://lh3.googleusercontent.com/d/1sGd06aEX2o9fkKR2cgbjTSPQxFqOnMD2=s2000#/images/photo-001.jpg",
+      "type": "photo",
+      "title": "Anitha and Vishnu at Pillar 8",
+      "description": "Anitha with Vishnu, still masked from the flight, outside the arrivals hall at Delhi airport.",
+      "chapter": "airport",
+      "time": "12 Dec · 12:06 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Indira Gandhi International Airport, Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/12zX1m4Qe_PVuJk3_sZzY_6FGVfwCRHGu=s2000#/images/photo-002.jpg",
+      "type": "photo",
+      "title": "Subhash, Sohan and Vishnu",
+      "description": "The welcome committee: Subhash in his blue jacket and white cap, with Sohan and a masked Vishnu behind.",
+      "chapter": "airport",
+      "time": "12 Dec · 12:06 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Indira Gandhi International Airport, Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1ywq-4h2LHo790cSmfYGpqilPMKZyvWyI=s2000#/images/photo-003.jpg",
+      "type": "photo",
+      "title": "Bag on the head",
+      "description": "Sohan with his big backpack, Vishnu, and Subhash carrying the red duffel on his head.",
+      "chapter": "airport",
+      "time": "12 Dec · 12:06 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Indira Gandhi International Airport, Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/120z1slFa4FkOHBwfSG01r2d9PRiPo12W=s2000#/images/photo-004.jpg",
+      "type": "photo",
+      "title": "With Anitha's cousin's family",
+      "description": "Anitha with her cousin's family outside their place in Delhi.",
+      "chapter": "cousin",
+      "time": "12 Dec · 1:52 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/16697xC6rz6DVgA0s0Ziqg9jHWHDvLmWH=s2000#/images/photo-005.jpg",
+      "type": "photo",
+      "title": "Lunch-stop group photo",
+      "description": "Sohan, Vishnu, Anitha's cousin's family, Kaushal and Anitha, before we leave for Agra.",
+      "chapter": "cousin",
+      "time": "12 Dec · 1:52 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1Z1x8EgXS0nvdVjUhrX_xR742p338p9vd=s2000#/images/photo-006.jpg",
+      "type": "photo",
+      "title": "Everyone in one frame",
+      "description": "Sohan, Vishnu, Anitha, Kaushal, the cousin's family and Subhash, all together before the drive.",
+      "chapter": "cousin",
+      "time": "12 Dec · 1:53 pm",
+      "w": 965,
+      "h": 1246,
+      "location": "Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1aLcGk7CGwMk0aSOFoEbSK-AIfLc5nQC-=s2000#/images/photo-007.jpg",
+      "type": "photo",
+      "title": "Chai stop on the expressway",
+      "description": "Kaushal and Anitha with fellow travellers at a snack stop on the Yamuna Expressway.",
+      "chapter": "expressway",
+      "time": "12 Dec · 3:44 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Yamuna Expressway, Uttar Pradesh"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1Esgqy6rS4aqgPpyO77DcXnltM2umd7p6=s2000#/images/photo-008.jpg",
+      "type": "photo",
+      "title": "Stretching our legs",
+      "description": "Sohan and Vishnu in the afternoon sun at the expressway stop.",
+      "chapter": "expressway",
+      "time": "12 Dec · 3:44 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Yamuna Expressway, Uttar Pradesh"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1k0cI7q_tN4bzaPvmM3kSVb_u6N6FiNMv=s2000#/images/photo-009.jpg",
+      "type": "photo",
+      "title": "Prem Mandir, Vrindavan",
+      "description": "A huge billboard for Prem Mandir in Vrindavan, a sign that Mathura and Agra are close.",
+      "chapter": "expressway",
+      "time": "12 Dec · 4:34 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Yamuna Expressway, Uttar Pradesh"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1hQp-3tCVieiNdi7EYaQeFhzoQHsI6SXC=s2000#/images/photo-010.jpg",
+      "type": "photo",
+      "title": "Marble inlay chessboard",
+      "description": "An octagonal marble table inlaid with green stone squares and orange flowers: Agra's pietra dura craft.",
+      "chapter": "evening",
+      "time": "12 Dec · 6:16 pm",
+      "w": 1500,
+      "h": 2000,
+      "location": "Taj Ganj, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1YK9GZGo3Fpn8H-9o8oGtX3MWLWPfx0BO=s2000#/images/photo-011.jpg",
+      "type": "photo",
+      "title": "Vishnu at dinner",
+      "description": "Vishnu waiting for dinner at a busy restaurant in Taj Ganj.",
+      "chapter": "evening",
+      "time": "12 Dec · 7:58 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Taj Ganj, Agra"
+    },
+    {
+      "file": "https://drive.google.com/file/d/1CPhidzCieoNjODS3OHrHSKwrFKr9F-8s/preview#/videos/video-01.mp4",
+      "type": "video",
+      "title": "Dinner in Agra",
+      "description": "Dinner on our first night: Subhash, Anitha, Sohan and the table, all talking at once.",
+      "chapter": "evening",
+      "time": "12 Dec · 8:35 pm",
+      "w": 1280,
+      "h": 720,
+      "poster": "https://lh3.googleusercontent.com/d/1wCFnA8w3p4lf-7eZ-G-Su43e9e3w8KnR=s2000#/images/video-01-poster.jpg",
+      "location": "Taj Ganj, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1qTwWMqjG-C8_eJsu_BiP1A5yd8-zJ6OZ=s2000#/images/photo-012.jpg",
+      "type": "photo",
+      "title": "Puppies at the gate",
+      "description": "Two puppies at the West Gate before sunrise.",
+      "chapter": "gate",
+      "time": "13 Dec · 6:30 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Taj Mahal West Gate, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/11H22D5OAgMTCn60LsKEaeqjbeVCZWmjB=s2000#/images/photo-013.jpg",
+      "type": "photo",
+      "title": "Puppy pile",
+      "description": "Three puppies curled up asleep on the cold pavement.",
+      "chapter": "gate",
+      "time": "13 Dec · 6:31 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Taj Mahal West Gate, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1lClxj5MQLrMGjHCqEZDrejGUTQlvLrMz=s2000#/images/photo-014.jpg",
+      "type": "photo",
+      "title": "Darwaza-i-Rauza",
+      "description": "The Great Gate of red sandstone, glowing in the first light.",
+      "chapter": "gate",
+      "time": "13 Dec · 6:41 am",
+      "w": 1125,
+      "h": 2000,
+      "location": "Taj Mahal West Gate, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1B-pAAAWIBKNt5AP3aIVqFPwuB5xHPTI5=s2000#/images/photo-015.jpg",
+      "type": "photo",
+      "title": "First glimpse",
+      "description": "Silhouettes in the gateway arch, and the Taj Mahal beyond.",
+      "chapter": "gate",
+      "time": "13 Dec · 6:45 am",
+      "w": 1125,
+      "h": 2000,
+      "location": "Taj Mahal West Gate, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/14rxjfFWtJDM2FpyyYdqI2GHtYNnW6kre=s2000#/images/photo-016.jpg",
+      "type": "photo",
+      "title": "The long view",
+      "description": "The Taj Mahal at the end of its water channel and cypress rows.",
+      "chapter": "sunrise",
+      "time": "13 Dec · 6:47 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1MeuPZ2CZTX4Q8szLojYUYQEGOpHlOAaj=s2000#/images/photo-017.jpg",
+      "type": "photo",
+      "title": "Subhash and Anitha at the Taj",
+      "description": "A sunrise selfie: Subhash in his beanie, Anitha in red, the Taj behind.",
+      "chapter": "sunrise",
+      "time": "13 Dec · 6:57 am",
+      "w": 2000,
+      "h": 1333,
+      "location": "Taj Mahal, Agra",
+      "cover_focus": "50% 45%"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1N0DfZ6J8X6a_Nu-AguwSFXtS3UYuvtvq=s2000#/images/photo-018.jpg",
+      "type": "photo",
+      "title": "Looking back at the gate",
+      "description": "The Great Gate from inside the garden, reflected in the water channel.",
+      "chapter": "sunrise",
+      "time": "13 Dec · 6:58 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/18rd4N-pRuNfbGRvPayuKU63qfoiroMDl=s2000#/images/photo-019.jpg",
+      "type": "photo",
+      "title": "Four of us at the Taj",
+      "description": "Sohan with his camera, Anitha, Subhash and Vishnu by the water channel.",
+      "chapter": "sunrise",
+      "time": "13 Dec · 6:58 am",
+      "w": 1333,
+      "h": 2000,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1zyWduyh_3dxz74aT2kn-IkvPcn1Oj-sT=s2000#/images/photo-020.jpg",
+      "type": "photo",
+      "title": "Reflecting pool",
+      "description": "The Taj and its reflection in the pool, with the morning crowd along the edge.",
+      "chapter": "sunrise",
+      "time": "13 Dec · 6:59 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1U0JcqeVGdy2cTSm9ADu8MLS5ABAZbOOq=s2000#/images/photo-021.jpg",
+      "type": "photo",
+      "title": "Bench in the garden",
+      "description": "Subhash, Anitha, Vishnu and Sohan on a garden bench, the Taj behind them.",
+      "chapter": "sunrise",
+      "time": "13 Dec · 7:01 am",
+      "w": 2000,
+      "h": 1333,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1KuWM1Kq7bc7ufmHSepc22n6-osvS8J-6=s2000#/images/photo-022.jpg",
+      "type": "photo",
+      "title": "Down the channel",
+      "description": "The Taj at the far end of the channel, with visitors walking along both sides.",
+      "chapter": "sunrise",
+      "time": "13 Dec · 7:05 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1bbrkGhZDv56rOuAUqEJ5UhonP-fZcnk8=s2000#/images/photo-023.jpg",
+      "type": "photo",
+      "title": "Anniversary at the Taj",
+      "description": "Anitha and Subhash at the reflecting pool, 25 years on.",
+      "chapter": "sunrise",
+      "time": "13 Dec · 7:08 am",
+      "w": 2000,
+      "h": 1333,
+      "location": "Taj Mahal, Agra",
+      "cover_focus": "50% 40%"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1WpxWKR78Zkl4r7gAgbBRgtTG-wAUCW73=s2000#/images/photo-024.jpg",
+      "type": "photo",
+      "title": "Laughing by the pool",
+      "description": "Anitha and Subhash at the reflecting pool, a moment between poses.",
+      "chapter": "sunrise",
+      "time": "13 Dec · 7:08 am",
+      "w": 2000,
+      "h": 1333,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1XgF52nFvpDXIuC48xKFxH8f_PL5c1fIV=s2000#/images/photo-025.jpg",
+      "type": "photo",
+      "title": "The famous bench",
+      "description": "Anitha on the marble bench in front of the Taj.",
+      "chapter": "sunrise",
+      "time": "13 Dec · 7:08 am",
+      "w": 1333,
+      "h": 2000,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1Roa2JWk_WvxpYHqZ1WwgZnFVzoSYN8WY=s2000#/images/photo-026.jpg",
+      "type": "photo",
+      "title": "Anitha by the water",
+      "description": "Anitha with the Taj and its reflection behind her.",
+      "chapter": "sunrise",
+      "time": "13 Dec · 7:08 am",
+      "w": 2000,
+      "h": 1333,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1I-dlGihdgjPDpn8fF8VfSLKmTlY-qP5G=s2000#/images/photo-027.jpg",
+      "type": "photo",
+      "title": "Anitha and Vishnu",
+      "description": "Anitha and Vishnu on the sandstone terrace by a minaret.",
+      "chapter": "plinth",
+      "time": "13 Dec · 7:13 am",
+      "w": 1125,
+      "h": 2000,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/15wGdh7mwRnq2Vs_tZrxn7iYe_TP7QmQt=s2000#/images/photo-028.jpg",
+      "type": "photo",
+      "title": "Up on the terrace",
+      "description": "Sohan, Anitha, Vishnu and Subhash on the red sandstone terrace.",
+      "chapter": "plinth",
+      "time": "13 Dec · 7:13 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/14x9FSjol8YZoZkNEFFzbumpQCGumDPSE=s2000#/images/photo-029.jpg",
+      "type": "photo",
+      "title": "Sunrise beside the Taj",
+      "description": "The sun coming up right beside the tomb, seen from the terrace.",
+      "chapter": "plinth",
+      "time": "13 Dec · 7:19 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1jGsstWuhXLMokZYWrO0BrSKqvWx-VuAQ=s2000#/images/photo-030.jpg",
+      "type": "photo",
+      "title": "Inlaid floor",
+      "description": "Sohan on the plinth's geometric marble and sandstone floor.",
+      "chapter": "plinth",
+      "time": "13 Dec · 7:28 am",
+      "w": 1125,
+      "h": 2000,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1C1Hyxa-jrb3VbqarenkmpGKmfsQA1yIB=s2000#/images/photo-031.jpg",
+      "type": "photo",
+      "title": "Doorway to the river",
+      "description": "Looking out from the mausoleum to the marble plinth and the Yamuna.",
+      "chapter": "plinth",
+      "time": "13 Dec · 7:47 am",
+      "w": 1125,
+      "h": 2000,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1p3hHDyF2bdlNGZcnWQV8VbyCwoMNGdTr=s2000#/images/photo-032.jpg",
+      "type": "photo",
+      "title": "Through a hexagon",
+      "description": "Kaushal, Subhash, Vishnu, Sohan and Anitha framed by a six-sided window.",
+      "chapter": "plinth",
+      "time": "13 Dec · 7:47 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1FEX17g8zFl_aAige9isA_7ZJvEJVWWTC=s2000#/images/photo-033.jpg",
+      "type": "photo",
+      "title": "Minaret",
+      "description": "One of the four minarets against a clear blue sky.",
+      "chapter": "plinth",
+      "time": "13 Dec · 7:53 am",
+      "w": 1125,
+      "h": 2000,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1cuJ9KXbI7wQvyAQZ3Kd1xEZiKbHOa78V=s2000#/images/photo-034.jpg",
+      "type": "photo",
+      "title": "The Yamuna",
+      "description": "The river and a red sandstone pavilion of the mosque, from the plinth.",
+      "chapter": "plinth",
+      "time": "13 Dec · 7:54 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1CS8aoV4O8s1I6WrP5BFSRWSw4HmdA8kk=s2000#/images/photo-035.jpg",
+      "type": "photo",
+      "title": "Walking the plinth",
+      "description": "Sohan, Anitha and Vishnu by a minaret, the river behind.",
+      "chapter": "plinth",
+      "time": "13 Dec · 7:54 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/14OIJEnit7edsTjTN2HoP-cXzAGb72DuZ=s2000#/images/photo-036.jpg",
+      "type": "photo",
+      "title": "Morning stroll",
+      "description": "Vishnu, Anitha and Sohan walking along the marble railing.",
+      "chapter": "plinth",
+      "time": "13 Dec · 7:56 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/19b_m08ETQW1Edn7IGRXwHecqckOKBrpJ=s2000#/images/photo-037.jpg",
+      "type": "photo",
+      "title": "The gate from the garden",
+      "description": "The Great Gate seen across the Mughal garden.",
+      "chapter": "garden",
+      "time": "13 Dec · 8:00 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Taj Mahal garden, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1eEltz_ZAanwAUaK4EnB19L91o-elG7jr=s2000#/images/photo-038.jpg",
+      "type": "photo",
+      "title": "Taj from below",
+      "description": "The dome and a minaret from the foot of the plinth.",
+      "chapter": "garden",
+      "time": "13 Dec · 8:02 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Taj Mahal garden, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1oBpyP4bjkaMSu9vMAYOuYMMNlwbDnYYH=s2000#/images/photo-039.jpg",
+      "type": "photo",
+      "title": "Vishnu and Subhash",
+      "description": "Vishnu and Subhash on a garden bench with the Taj behind.",
+      "chapter": "garden",
+      "time": "13 Dec · 8:09 am",
+      "w": 1125,
+      "h": 2000,
+      "location": "Taj Mahal garden, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1cDB6Pvj5VQnxUBODzQSowk78J56P1hyw=s2000#/images/photo-040.jpg",
+      "type": "photo",
+      "title": "Sohan and Vishnu",
+      "description": "Sohan and Vishnu on the same bench.",
+      "chapter": "garden",
+      "time": "13 Dec · 8:10 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Taj Mahal garden, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1zEFv_4M9aSlZ97t-xj0jgq2byHVEJxGz=s2000#/images/photo-041.jpg",
+      "type": "photo",
+      "title": "Sohan and Subhash",
+      "description": "Sohan and Subhash take their turn on the bench.",
+      "chapter": "garden",
+      "time": "13 Dec · 8:11 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Taj Mahal garden, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1cOMst1LLdw4JTbOYeJu88IpJ3TetFVwX=s2000#/images/photo-042.jpg",
+      "type": "photo",
+      "title": "Leaving the Taj",
+      "description": "One last look down the path at the Taj in full morning sun.",
+      "chapter": "garden",
+      "time": "13 Dec · 8:14 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Taj Mahal garden, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1hL_ideobQf_DwPOj8OFQGh94Pg4I-E1B=s2000#/images/photo-043.jpg",
+      "type": "photo",
+      "title": "Still asleep",
+      "description": "The puppies, still curled up together on our way out.",
+      "chapter": "garden",
+      "time": "13 Dec · 8:37 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Taj Mahal garden, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1EA5bdcQUlG531FKxO8UH6dbByBUKKxEq=s2000#/images/photo-044.jpg",
+      "type": "photo",
+      "title": "Breakfast stop",
+      "description": "A roadside hotel near Fatehpur Sikri, on the highway to Jaipur.",
+      "chapter": "breakfast",
+      "time": "13 Dec · 9:54 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Near Fatehpur Sikri, Agra–Jaipur highway"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1pKD71J-fu0F3z2WxVMSacdd5btME1ipl=s2000#/images/photo-045.jpg",
+      "type": "photo",
+      "title": "Chand Baori",
+      "description": "The stepwell from the gallery, with steps falling away on three sides.",
+      "chapter": "baori",
+      "time": "13 Dec · 1:03 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Chand Baori, Abhaneri"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1Hqs_P29JsDeDE9Fl6n2xt5dk3P9DsYoI=s2000#/images/photo-046.jpg",
+      "type": "photo",
+      "title": "Down to the water",
+      "description": "The pavilion side of the stepwell, with the water at the bottom.",
+      "chapter": "baori",
+      "time": "13 Dec · 1:07 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Chand Baori, Abhaneri"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1wTElsad4zI4fPD_hWJk-4AGHgScsgPSj=s2000#/images/photo-047.jpg",
+      "type": "photo",
+      "title": "Zig-zag steps",
+      "description": "The stepped walls seen from the corner, thousands of steps deep.",
+      "chapter": "baori",
+      "time": "13 Dec · 1:10 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Chand Baori, Abhaneri"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/17DE6bbSYB3Q6ibmSdrXdIv3tPSoNr0TD=s2000#/images/photo-048.jpg",
+      "type": "photo",
+      "title": "Geometry",
+      "description": "The criss-cross flights of steps, from top to bottom.",
+      "chapter": "baori",
+      "time": "13 Dec · 1:12 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Chand Baori, Abhaneri"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1CxnA9op9BKw3ExoQxQB8eDqS-Rv8M2Ut=s2000#/images/photo-049.jpg",
+      "type": "photo",
+      "title": "Harshat Mata temple",
+      "description": "The temple of the goddess of joy, next to the stepwell.",
+      "chapter": "baori",
+      "time": "13 Dec · 1:20 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Chand Baori, Abhaneri"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1FZaMAVh60vR7AwP-GQs0DdtflN3TptYu=s2000#/images/photo-050.jpg",
+      "type": "photo",
+      "title": "The ASI board",
+      "description": "The Archaeological Survey of India's board for Chand Baori and the Harshat Mata Temple.",
+      "chapter": "baori",
+      "time": "13 Dec · 1:21 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Chand Baori, Abhaneri"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1dPutXGXxcOOdjLWMXPCisS0gSpLfYa0i=s2000#/images/photo-051.jpg",
+      "type": "photo",
+      "title": "Johari Bazar",
+      "description": "Jaipur traffic in front of the bazaar's pink-orange buildings.",
+      "chapter": "johari",
+      "time": "13 Dec · 4:57 pm",
+      "w": 2000,
+      "h": 1500,
+      "location": "Johari Bazar, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/14uou77--Db2JjCgKWq5d0U-m64oRxx9J=s2000#/images/photo-052.jpg",
+      "type": "photo",
+      "title": "Pigeons over the lake",
+      "description": "A small pavilion in Man Sagar Lake, with pigeons all around it.",
+      "chapter": "jalmahal",
+      "time": "13 Dec · 5:15 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Jal Mahal, Amer Road, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1qIBhBLFVDOA3CLmNqhNwhO6U8pmiMEO_=s2000#/images/photo-053.jpg",
+      "type": "photo",
+      "title": "Jal Mahal",
+      "description": "The water palace floating on Man Sagar Lake in the evening light.",
+      "chapter": "jalmahal",
+      "time": "13 Dec · 5:15 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Jal Mahal, Amer Road, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1n0gLuc9OjQJG3fLnZ1s_OJd_l1pPoDNo=s2000#/images/photo-054.jpg",
+      "type": "photo",
+      "title": "Jal Mahal photo",
+      "description": "Sohan, Vishnu and Subhash on the lake front, Jal Mahal behind.",
+      "chapter": "jalmahal",
+      "time": "13 Dec · 5:15 pm",
+      "w": 2000,
+      "h": 1500,
+      "location": "Jal Mahal, Amer Road, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/18pYU0RQD-Gcc5TItLcfhx1zC9SRvb4Rm=s2000#/images/photo-055.jpg",
+      "type": "photo",
+      "title": "Jhumkas",
+      "description": "Silver-look jhumka earrings at a stall on the promenade.",
+      "chapter": "jalmahal",
+      "time": "13 Dec · 5:19 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Jal Mahal, Amer Road, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1xcf7LicgQjggeOltNgez8qPrs0_vFyne=s2000#/images/photo-056.jpg",
+      "type": "photo",
+      "title": "Trying one on",
+      "description": "A green and red earring held up to the light.",
+      "chapter": "jalmahal",
+      "time": "13 Dec · 5:19 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Jal Mahal, Amer Road, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1EdLDjTVim70zBW9NP7yGPsUMdjNtBUe8=s2000#/images/photo-057.jpg",
+      "type": "photo",
+      "title": "New necklace",
+      "description": "A new silver-look necklace.",
+      "chapter": "jalmahal",
+      "time": "13 Dec · 5:36 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Jal Mahal, Amer Road, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1YVb9fKudbvEkTymHeKSSQrJ7KYgu83Xl=s2000#/images/photo-058.jpg",
+      "type": "photo",
+      "title": "Hawa Mahal at night",
+      "description": "The Palace of Winds lit up, with a row of rickshaws below.",
+      "chapter": "lights",
+      "time": "13 Dec · 6:11 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Hawa Mahal, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1uZVb4tjyl_AiC3ZnjapeNtsXZyL-99fg=s2000#/images/photo-059.jpg",
+      "type": "photo",
+      "title": "Albert Hall",
+      "description": "Albert Hall Museum lit up in Ram Niwas Garden.",
+      "chapter": "lights",
+      "time": "13 Dec · 6:21 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Albert Hall Museum, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1dubjql3jh8JR-n9JAD3mhqzpwPWj7e_m=s2000#/images/photo-060.jpg",
+      "type": "photo",
+      "title": "White marble temple",
+      "description": "Sohan and Vishnu, barefoot, in front of a white marble temple lit up at night.",
+      "chapter": "lights",
+      "time": "13 Dec · 6:44 pm",
+      "w": 2000,
+      "h": 1500,
+      "location": "Jaipur (probably Birla Mandir)"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1NSn2x8__UDkW8fjfgVGa7LQYSmPir_a6=s2000#/images/photo-061.jpg",
+      "type": "photo",
+      "title": "Inside the temple",
+      "description": "A quiet moment on the cool marble floor inside the temple.",
+      "chapter": "lights",
+      "time": "13 Dec · 6:47 pm",
+      "w": 2000,
+      "h": 1500,
+      "location": "Jaipur (probably Birla Mandir)"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1vKIeMAkLC3y8l9QDyzrmotFNsagqXP3j=s2000#/images/photo-062.jpg",
+      "type": "photo",
+      "title": "The thali menu",
+      "description": "Choosing between the Maha-Prasadam and the Shree Nath Bhog thalis.",
+      "chapter": "dinner",
+      "time": "13 Dec · 7:45 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1rlel8O9K6zIp7SHvKOP43cImgGeNfUbO=s2000#/images/photo-063.jpg",
+      "type": "photo",
+      "title": "Thali",
+      "description": "A big steel thali with more bowls than we could count.",
+      "chapter": "dinner",
+      "time": "13 Dec · 7:50 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1_Bhju6phxMxDNjXofQ4xUHdX2fJpY96b=s2000#/images/photo-064.jpg",
+      "type": "photo",
+      "title": "Roadside bonfire",
+      "description": "Locals warming up around a small fire on a December night in Jaipur.",
+      "chapter": "dinner",
+      "time": "13 Dec · 8:50 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1aDNyi1QnoeCTuLa0Dn-jRSXKMzmNrSCI=s2000#/images/photo-065.jpg",
+      "type": "photo",
+      "title": "Paan menu",
+      "description": "The menu at Raghukul Pan Bhandar, from meetha to chocolate paan.",
+      "chapter": "dinner",
+      "time": "13 Dec · 8:51 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1jAizRkkt45Cw0lSAWzh0lnjPEYVmGHme=s2000#/images/photo-066.jpg",
+      "type": "photo",
+      "title": "Radish and greens",
+      "description": "Bundles of radish and leafy greens, with white sacks behind.",
+      "chapter": "mandi",
+      "time": "14 Dec · 7:04 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Vegetable market by our hotel, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/12Idw7StNkzNipauYXBqZSs7dCbRW5O-j=s2000#/images/photo-067.jpg",
+      "type": "photo",
+      "title": "Loaded e-rickshaw",
+      "description": "An e-rickshaw piled with sacks of onions.",
+      "chapter": "mandi",
+      "time": "14 Dec · 7:04 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Vegetable market by our hotel, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/16OEmFih7yuPLFHXUETaT6rOiUtliGrd7=s2000#/images/photo-068.jpg",
+      "type": "photo",
+      "title": "Cauliflower and carrots",
+      "description": "Cauliflower and red winter carrots laid out on sacks.",
+      "chapter": "mandi",
+      "time": "14 Dec · 7:05 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Vegetable market by our hotel, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1Pq39pI_eyTBEfSPCfnPw-1EorDqeg-Nh=s2000#/images/photo-069.jpg",
+      "type": "photo",
+      "title": "Tomatoes and carrots",
+      "description": "Sellers and buyers between piles of tomatoes and carrots.",
+      "chapter": "mandi",
+      "time": "14 Dec · 7:06 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Vegetable market by our hotel, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1yZZ5v4sClj5xbsWbLbXIGZRU8RGfdZhx=s2000#/images/photo-070.jpg",
+      "type": "photo",
+      "title": "Spring onions",
+      "description": "Spring onions, coriander and more greens on the ground.",
+      "chapter": "mandi",
+      "time": "14 Dec · 7:06 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Vegetable market by our hotel, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1GR_jQaiDVcvEjHeEy9VkOWlqc0UaDEyI=s2000#/images/photo-071.jpg",
+      "type": "photo",
+      "title": "Onion sacks",
+      "description": "Pink net sacks of onions stacked high under the market roof.",
+      "chapter": "mandi",
+      "time": "14 Dec · 7:14 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Vegetable market by our hotel, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1EW0UbPLzYTQcXi9F99Ow4FbynalNrc9_=s2000#/images/photo-072.jpg",
+      "type": "photo",
+      "title": "Onions by the crate",
+      "description": "A crate of red onions, with the morning trade all around.",
+      "chapter": "mandi",
+      "time": "14 Dec · 7:14 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Vegetable market by our hotel, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/17d03l1R8YD42PX53OB6MbTxN0up1wWP3=s2000#/images/photo-073.jpg",
+      "type": "photo",
+      "title": "City Palace",
+      "description": "Sohan, Anitha, Subhash and Vishnu in front of the palace, the sun right behind it.",
+      "chapter": "citypalace",
+      "time": "14 Dec · 10:33 am",
+      "w": 1125,
+      "h": 2000,
+      "location": "City Palace, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1PIDxSm2cxOxsBr-sptJzZBOC-dbpRHtT=s2000#/images/photo-074.jpg",
+      "type": "photo",
+      "title": "Anitha and Subhash at the gate",
+      "description": "Anitha and Subhash at a carved gateway of the City Palace.",
+      "chapter": "citypalace",
+      "time": "14 Dec · 10:34 am",
+      "w": 1125,
+      "h": 2000,
+      "location": "City Palace, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1LoQXiDIX7ADFDiy68_cf6weVBPPK02xq=s2000#/images/photo-075.jpg",
+      "type": "photo",
+      "title": "Mubarak Mahal",
+      "description": "The reception palace in the first courtyard.",
+      "chapter": "citypalace",
+      "time": "14 Dec · 10:34 am",
+      "w": 1125,
+      "h": 2000,
+      "location": "City Palace, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1e5Q2hgQ8f1S3aK0qRTuYOYwPQGA308fR=s2000#/images/photo-076.jpg",
+      "type": "photo",
+      "title": "Dancers in pink",
+      "description": "Anitha and Subhash with a troupe of Rajasthani dancers in pink and orange.",
+      "chapter": "citypalace",
+      "time": "14 Dec · 10:37 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "City Palace, Jaipur"
+    },
+    {
+      "file": "https://drive.google.com/file/d/1zRpZZeZOhr1zzcxIMiLURkOsm2w8aqRo/preview#/videos/video-02-1.mp4",
+      "type": "video",
+      "title": "School show at the City Palace (part 1 of 3)",
+      "description": "Students perform in front of Mubarak Mahal, with microphones, a painted storyboard and a crowd of classmates.",
+      "chapter": "citypalace",
+      "time": "14 Dec · 10:49 am",
+      "w": 1280,
+      "h": 720,
+      "poster": "https://lh3.googleusercontent.com/d/1Uq2FYubCbpIZJ0mVoJyg_Y9fC1IpnGVL=s2000#/images/video-02-1-poster.jpg",
+      "location": "City Palace, Jaipur"
+    },
+    {
+      "file": "https://drive.google.com/file/d/19h3QexzEYO8baxtRR4tEHrA-Xr71pbFS/preview#/videos/video-02-2.mp4",
+      "type": "video",
+      "title": "School show at the City Palace (part 2 of 3)",
+      "description": "The performance carries on in the courtyard.",
+      "chapter": "citypalace",
+      "time": "14 Dec · 10:49 am",
+      "w": 1280,
+      "h": 720,
+      "poster": "https://lh3.googleusercontent.com/d/1yP0iOOpMKxNhopEI4j-Mx-Uilt1RdOBq=s2000#/images/video-02-2-poster.jpg",
+      "location": "City Palace, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1Z3Ne3x6ejXjJNcnsJOp4jzMgKkwAmW47=s2000#/images/photo-077.jpg",
+      "type": "photo",
+      "title": "Painter at work",
+      "description": "An artist painting at a table in the palace courtyard.",
+      "chapter": "citypalace",
+      "time": "14 Dec · 10:50 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "City Palace, Jaipur"
+    },
+    {
+      "file": "https://drive.google.com/file/d/1mqtydzwrMRHCVZGiVLO40qP9yyr6GDpZ/preview#/videos/video-02-3.mp4",
+      "type": "video",
+      "title": "School show at the City Palace (part 3 of 3)",
+      "description": "The last part of the courtyard show.",
+      "chapter": "citypalace",
+      "time": "14 Dec · 10:50 am",
+      "w": 1280,
+      "h": 720,
+      "poster": "https://lh3.googleusercontent.com/d/1BJgmCyDMj1-AANf0hUuGPGUWBZCD_CH3=s2000#/images/video-02-3-poster.jpg",
+      "location": "City Palace, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/16I2Z1F0cQVtJgBvyNuyteG9cZmDnw0ek=s2000#/images/photo-078.jpg",
+      "type": "photo",
+      "title": "Miniature painter",
+      "description": "A miniature painter at his stall, surrounded by framed work.",
+      "chapter": "citypalace",
+      "time": "14 Dec · 10:59 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "City Palace, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/18Jeqe-zSFl-Z6bdtBALqhOgqnXZCwlfk=s2000#/images/photo-079.jpg",
+      "type": "photo",
+      "title": "Chandra Mahal",
+      "description": "Vishnu, Subhash and Sohan in front of the seven-storey Chandra Mahal.",
+      "chapter": "citypalace",
+      "time": "14 Dec · 11:40 am",
+      "w": 1125,
+      "h": 2000,
+      "location": "City Palace, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/16XqN_qmZ1CwBjZeeb4KiVQr6s2F0XmMt=s2000#/images/photo-080.jpg",
+      "type": "photo",
+      "title": "Green Gate",
+      "description": "Sohan, Subhash, Anitha and Vishnu at the Green Gate, the gate of spring.",
+      "chapter": "citypalace",
+      "time": "14 Dec · 11:41 am",
+      "w": 1125,
+      "h": 2000,
+      "location": "City Palace, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1oDVDXRD4y38fUgIILXnN5wUvOzsGxACg=s2000#/images/photo-081.jpg",
+      "type": "photo",
+      "title": "Anitha at the Green Gate",
+      "description": "Anitha in front of the Green Gate's carved door.",
+      "chapter": "citypalace",
+      "time": "14 Dec · 11:42 am",
+      "w": 1125,
+      "h": 2000,
+      "location": "City Palace, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/18upA27LleyJH1VI4qyRteSeeElqD7YKW=s2000#/images/photo-082.jpg",
+      "type": "photo",
+      "title": "Pigeons",
+      "description": "A flock of pigeons over the palace rooftops.",
+      "chapter": "citypalace",
+      "time": "14 Dec · 11:43 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "City Palace, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1DbM-Fg_LzqWai5sCkJEHP6PwlVgjjRCG=s2000#/images/photo-083.jpg",
+      "type": "photo",
+      "title": "Peacock Gate",
+      "description": "The Peacock Gate, the gate of autumn, with visitors walking through.",
+      "chapter": "citypalace",
+      "time": "14 Dec · 11:44 am",
+      "w": 1125,
+      "h": 2000,
+      "location": "City Palace, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1dLUeHM1pVwcaQjIPxWH95MZuZ8Ku0yp6=s2000#/images/photo-084.jpg",
+      "type": "photo",
+      "title": "Vishnu and Sohan at the Peacock Gate",
+      "description": "Vishnu and Sohan under the painted peacocks.",
+      "chapter": "citypalace",
+      "time": "14 Dec · 11:46 am",
+      "w": 1125,
+      "h": 2000,
+      "location": "City Palace, Jaipur"
+    },
+    {
+      "file": "https://drive.google.com/file/d/15u5pfzHbbTa-VANgiwDWWY4bYtGw9hGW/preview#/videos/video-03-1.mp4",
+      "type": "video",
+      "title": "Film shoot at Amber Fort (part 1 of 3)",
+      "description": "The film crew in Jaleb Chowk: camera rails, umbrellas, and the crowd watching.",
+      "chapter": "shoot",
+      "time": "14 Dec · 12:49 pm",
+      "w": 1280,
+      "h": 720,
+      "poster": "https://lh3.googleusercontent.com/d/19CXaAB-y3Vhu6wewOQZJt-ExG_5YIPGV=s2000#/images/video-03-1-poster.jpg",
+      "location": "Jaleb Chowk, Amber Fort"
+    },
+    {
+      "file": "https://drive.google.com/file/d/1Z3LXe_dBSMK31KYDSbRUJrf2t0k2lcfj/preview#/videos/video-03-2.mp4",
+      "type": "video",
+      "title": "Film shoot at Amber Fort (part 2 of 3)",
+      "description": "The crew sets up the next shot while the elephants wait in line.",
+      "chapter": "shoot",
+      "time": "14 Dec · 12:49 pm",
+      "w": 1280,
+      "h": 720,
+      "poster": "https://lh3.googleusercontent.com/d/1IvjlKhcvC_0_dwnoYCjJrL4qwpwfjEza=s2000#/images/video-03-2-poster.jpg",
+      "location": "Jaleb Chowk, Amber Fort"
+    },
+    {
+      "file": "https://drive.google.com/file/d/14JBXT1sLOmlJ96OvqhO4hrWeA4m3g7sx/preview#/videos/video-03-3.mp4",
+      "type": "video",
+      "title": "Film shoot at Amber Fort (part 3 of 3)",
+      "description": "Still rolling under the courtyard's yellow domes.",
+      "chapter": "shoot",
+      "time": "14 Dec · 12:50 pm",
+      "w": 1280,
+      "h": 720,
+      "poster": "https://lh3.googleusercontent.com/d/1uK-bCiF7sIP2-3ApvHTHp2pPZrn849Cu=s2000#/images/video-03-3-poster.jpg",
+      "location": "Jaleb Chowk, Amber Fort"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1eeZhD7Sgdn0fcX0vulhfgy5phvhFg6sK=s2000#/images/photo-086.jpg",
+      "type": "photo",
+      "title": "A turban in pink",
+      "description": "A man in a pink turban and pink robes on the steps at Amber.",
+      "chapter": "shoot",
+      "time": "14 Dec · 12:57 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Jaleb Chowk, Amber Fort"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1AhybI-_MJuJq9wNff8Z2Hu-74whuMfEj=s2000#/images/photo-087.jpg",
+      "type": "photo",
+      "title": "Elephants lined up",
+      "description": "Decorated elephants in a long row in Jaleb Chowk, with flags flying.",
+      "chapter": "shoot",
+      "time": "14 Dec · 12:58 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Jaleb Chowk, Amber Fort"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1yhZJV_y24mkk346rQXzrU-C-lDTuRJkv=s2000#/images/photo-088.jpg",
+      "type": "photo",
+      "title": "Sohan and Vishnu at the shoot",
+      "description": "Sohan and Vishnu walk past the line of elephants waiting for the shot.",
+      "chapter": "shoot",
+      "time": "14 Dec · 12:58 pm",
+      "w": 1500,
+      "h": 2000,
+      "location": "Jaleb Chowk, Amber Fort"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1FoKwJPBp8RzymqTL8uIlGrTYZCxxnMRT=s2000#/images/photo-089.jpg",
+      "type": "photo",
+      "title": "On set",
+      "description": "The elephants and crew in costume across the courtyard.",
+      "chapter": "shoot",
+      "time": "14 Dec · 12:58 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Jaleb Chowk, Amber Fort"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1jGE9dkAyRHmHBRz8AsLFhLQ5NsZmTreG=s2000#/images/photo-090.jpg",
+      "type": "photo",
+      "title": "Jaleb Chowk from above",
+      "description": "The courtyard from the palace steps: elephants, crew and crowds, with the hills behind.",
+      "chapter": "shoot",
+      "time": "14 Dec · 12:59 pm",
+      "w": 1600,
+      "h": 900,
+      "location": "Jaleb Chowk, Amber Fort"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1VXg1pVhLIx2r2JMgvRdQt-Dvc3XgVQ3x=s2000#/images/photo-111.jpg",
+      "type": "photo",
+      "title": "Black puppy",
+      "description": "A black puppy resting on the fort's stone floor.",
+      "chapter": "shoot",
+      "time": "14 Dec · 2:35 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Jaleb Chowk, Amber Fort"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1HWpI3EJXSwUwGkR2w938WIE8TFeQhO_d=s2000#/images/photo-112.jpg",
+      "type": "photo",
+      "title": "Camera rolling",
+      "description": "The film crew with their camera beside the line of painted elephants.",
+      "chapter": "shoot",
+      "time": "14 Dec · 2:38 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Jaleb Chowk, Amber Fort"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1SzAUjG-Yju8W0XKn_yirDEATlKwcabkn=s2000#/images/photo-113.jpg",
+      "type": "photo",
+      "title": "Painted elephants",
+      "description": "Two elephants with painted faces, waiting for their scene.",
+      "chapter": "shoot",
+      "time": "14 Dec · 2:38 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Jaleb Chowk, Amber Fort"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/18UxUe31fJqFI8mQiXp-vCGJd0rqfYRTs=s2000#/images/photo-091.jpg",
+      "type": "photo",
+      "title": "Maota Lake",
+      "description": "Maota Lake and the Kesar Kyari garden, with Jaigarh's walls running up the hill.",
+      "chapter": "palace",
+      "time": "14 Dec · 1:06 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Amber Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1Zh8Ccy7V5cSTcSolOM6tzzg4CDMpcsjI=s2000#/images/photo-092.jpg",
+      "type": "photo",
+      "title": "Anitha and Vishnu in an arch",
+      "description": "Anitha and Vishnu framed by an arched window.",
+      "chapter": "palace",
+      "time": "14 Dec · 1:07 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Amber Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1WuCYVnPXYeyyKBoxrq36mBT4x_--MoMS=s2000#/images/photo-093.jpg",
+      "type": "photo",
+      "title": "Vishnu among the pillars",
+      "description": "Vishnu in a hall of carved pillars and arches.",
+      "chapter": "palace",
+      "time": "14 Dec · 1:09 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Amber Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1qv5lw_tvrwHw35Ik8P-lvBfTxBM1tDRv=s2000#/images/photo-094.jpg",
+      "type": "photo",
+      "title": "Anitha and Subhash in an arch",
+      "description": "Anitha and Subhash at an arched window over the hills.",
+      "chapter": "palace",
+      "time": "14 Dec · 1:09 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Amber Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1ycR233_KQChMrhHrDFONakks9rufPP9b=s2000#/images/photo-095.jpg",
+      "type": "photo",
+      "title": "Ganesh Pol",
+      "description": "The group in front of Ganesh Pol, the painted gate to the royal quarters.",
+      "chapter": "palace",
+      "time": "14 Dec · 1:14 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Amber Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1KHiRwpaSKovEi-BwzINMi51-SisyxI91=s2000#/images/photo-096.jpg",
+      "type": "photo",
+      "title": "Vishnu in the archway",
+      "description": "Vishnu standing in a sandstone arch above the courtyard.",
+      "chapter": "palace",
+      "time": "14 Dec · 1:16 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Amber Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1Nyn0-7X0p-3rZBNb0xAwbshaTc9jTlVS=s2000#/images/photo-097.jpg",
+      "type": "photo",
+      "title": "Palace garden",
+      "description": "The clipped hedges of the garden between the palaces.",
+      "chapter": "palace",
+      "time": "14 Dec · 1:17 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Amber Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1uRf-WxwlU2LBD6UKsvidWYKReWKVmWGF=s2000#/images/photo-098.jpg",
+      "type": "photo",
+      "title": "Painted vases",
+      "description": "Painted vase and flower panels on a palace wall.",
+      "chapter": "palace",
+      "time": "14 Dec · 1:18 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Amber Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1WCiq9ZTMNTX5C4TRrItvlBecUdMEHhDA=s2000#/images/photo-099.jpg",
+      "type": "photo",
+      "title": "Sheesh Mahal",
+      "description": "The mirror palace with its painted domes.",
+      "chapter": "palace",
+      "time": "14 Dec · 1:19 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Amber Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1moZqmw_3m5nG7fjkl9Nf-p_QrErIaVFV=s2000#/images/photo-100.jpg",
+      "type": "photo",
+      "title": "Mirror-work",
+      "description": "Looking out through the Sheesh Mahal's mirror and glass inlay.",
+      "chapter": "palace",
+      "time": "14 Dec · 1:25 pm",
+      "w": 2000,
+      "h": 1500,
+      "location": "Amber Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1D7xybkvw8V2GQH5ALtYHN68IOlWmkGBh=s2000#/images/photo-101.jpg",
+      "type": "photo",
+      "title": "In the mirror hall",
+      "description": "Vishnu, Sohan and Anitha under the Sheesh Mahal's carved arches.",
+      "chapter": "palace",
+      "time": "14 Dec · 1:28 pm",
+      "w": 1500,
+      "h": 2000,
+      "location": "Amber Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1lsHP6H7SLpXAf9NtWuUd-W57CNwKu0GR=s2000#/images/photo-102.jpg",
+      "type": "photo",
+      "title": "Painted domes",
+      "description": "The painted domes of the palace roof.",
+      "chapter": "palace",
+      "time": "14 Dec · 1:33 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Amber Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1BJCJmv78Qs6Yp67FISEkyDUNI4Zs3LM2=s2000#/images/photo-103.jpg",
+      "type": "photo",
+      "title": "Subhash over Amer",
+      "description": "Subhash at a scalloped arch, with Amer town and the hills behind.",
+      "chapter": "palace",
+      "time": "14 Dec · 1:38 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Amber Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1awCJvTgEfzVtNdHXsjQTOFUkNVgtcoWi=s2000#/images/photo-104.jpg",
+      "type": "photo",
+      "title": "Window-seat break",
+      "description": "Anitha and Vishnu at a window seat, with Sohan and his camera beside them.",
+      "chapter": "palace",
+      "time": "14 Dec · 1:39 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Amber Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1uujUeaO8sUiD2aYXdsxmMl7iNyQC7UtY=s2000#/images/photo-105.jpg",
+      "type": "photo",
+      "title": "Anitha and Vishnu",
+      "description": "Anitha leans in over Vishnu at the window seat.",
+      "chapter": "palace",
+      "time": "14 Dec · 1:39 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Amber Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1T1R0NaG5IVwwYlHGUBYRbN65ahUziRR9=s2000#/images/photo-106.jpg",
+      "type": "photo",
+      "title": "Vishnu in the pavilion",
+      "description": "Vishnu leaning on the railing of a scalloped pavilion.",
+      "chapter": "palace",
+      "time": "14 Dec · 1:44 pm",
+      "w": 1500,
+      "h": 2000,
+      "location": "Amber Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1ljUng56m5ntkME0PojEM43joZp5avF8v=s2000#/images/photo-107.jpg",
+      "type": "photo",
+      "title": "Anitha and Subhash in the pavilion",
+      "description": "Anitha and Subhash under a scalloped arch, with the hills of Amer behind.",
+      "chapter": "palace",
+      "time": "14 Dec · 1:44 pm",
+      "w": 1500,
+      "h": 2000,
+      "location": "Amber Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1KAs0AFDNC1qZOAIRDZXfvFPPLNmje1qG=s2000#/images/photo-108.jpg",
+      "type": "photo",
+      "title": "All four in the pavilion",
+      "description": "Anitha, Vishnu, Sohan and Subhash in a marble pavilion.",
+      "chapter": "palace",
+      "time": "14 Dec · 1:45 pm",
+      "w": 1500,
+      "h": 2000,
+      "location": "Amber Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1jPigjQZMGiVBM0Ua3NhMJMVTqmAvvsXj=s2000#/images/photo-109.jpg",
+      "type": "photo",
+      "title": "Subhash and Vishnu",
+      "description": "Subhash sitting and Vishnu behind, in a stone window on the ramparts.",
+      "chapter": "palace",
+      "time": "14 Dec · 1:53 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Amber Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1snJrJmdUTlIH6b9sq1L91ETiPMw3NY2o=s2000#/images/photo-110.jpg",
+      "type": "photo",
+      "title": "Subhash in the window",
+      "description": "Subhash sitting in an old stone window on the ramparts.",
+      "chapter": "palace",
+      "time": "14 Dec · 1:53 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Amber Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1jD78-1b0qYQlfqr6FcXyvV7MZjpCVCfd=s2000#/images/photo-114.jpg",
+      "type": "photo",
+      "title": "The Spice World",
+      "description": "A spice shop on the Amer Road with a painted elephant sign.",
+      "chapter": "amerroad",
+      "time": "14 Dec · 4:15 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Amer Road, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1yh3ybWhG_HbuCxBCedM4NDDEGHiUo6DP=s2000#/images/photo-115.jpg",
+      "type": "photo",
+      "title": "India Art Textile",
+      "description": "Subhash outside a wholesale textile shop on the Amer Road.",
+      "chapter": "amerroad",
+      "time": "14 Dec · 4:16 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Amer Road, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1dS7ZlyxzrGLKtBfe3h2liKmsaNRdn54e=s2000#/images/photo-116.jpg",
+      "type": "photo",
+      "title": "Subhash and a street dog",
+      "description": "Subhash stops to pet a friendly street dog.",
+      "chapter": "amerroad",
+      "time": "14 Dec · 4:21 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Amer Road, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1uY3ja3JNR_9lQluf984qFw6o8l40GT3W=s2000#/images/photo-117.jpg",
+      "type": "photo",
+      "title": "Monkey with a corn cob",
+      "description": "A monkey enjoying a corn cob on the road up to Nahargarh.",
+      "chapter": "nahargarh",
+      "time": "14 Dec · 5:08 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Road to Nahargarh, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/12r_zB4ZLCkxAqLdeYtbfMK0ojwsVFReY=s2000#/images/photo-118.jpg",
+      "type": "photo",
+      "title": "Painted wall",
+      "description": "Painted flower motifs on a wall at Nahargarh.",
+      "chapter": "nahargarh",
+      "time": "14 Dec · 5:12 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Nahargarh Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1iV03s314DClLXgJALOBjuVXpJxQMUjNT=s2000#/images/photo-119.jpg",
+      "type": "photo",
+      "title": "Vishnu and Anitha over Jaipur",
+      "description": "Vishnu and Anitha on the fort wall, with the whole city below.",
+      "chapter": "nahargarh",
+      "time": "14 Dec · 5:19 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Nahargarh Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1CKmxd5zrSaW9oTEWm00gJF3O2LSP4n0h=s2000#/images/photo-120.jpg",
+      "type": "photo",
+      "title": "Domes at sunset",
+      "description": "The sun sliding down between the fort's domes.",
+      "chapter": "nahargarh",
+      "time": "14 Dec · 5:21 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Nahargarh Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1d-If9yWE8E21RD76KzZUFNPYa4HLOY9F=s2000#/images/photo-121.jpg",
+      "type": "photo",
+      "title": "Golden hour",
+      "description": "The sun over the rooftops and domes of Nahargarh.",
+      "chapter": "nahargarh",
+      "time": "14 Dec · 5:22 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Nahargarh Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1SaMIwQwvu0tDBZ3SQ1JxNxTuUq76I61G=s2000#/images/photo-122.jpg",
+      "type": "photo",
+      "title": "Subhash at sunset",
+      "description": "Subhash on the fort wall in his hat, with the sun going down behind.",
+      "chapter": "nahargarh",
+      "time": "14 Dec · 5:24 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Nahargarh Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1TlO_Ztw10Qna1RcPJ0AGOsE4qd9uctdq=s2000#/images/photo-123.jpg",
+      "type": "photo",
+      "title": "Orange sky",
+      "description": "Domes and the crowd in silhouette against an orange sky.",
+      "chapter": "nahargarh",
+      "time": "14 Dec · 5:26 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Nahargarh Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1sjQqI0FP_wKSGxAIbl88ZBHdLAFoIYXd=s2000#/images/photo-124.jpg",
+      "type": "photo",
+      "title": "Last of the sun",
+      "description": "Everyone on the terrace watching the sun go down.",
+      "chapter": "nahargarh",
+      "time": "14 Dec · 5:26 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Nahargarh Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1IlpguictTkDE8fc25SPp1D51ZAK7uM9_=s2000#/images/photo-125.jpg",
+      "type": "photo",
+      "title": "Vishnu at sunset",
+      "description": "Vishnu on the terrace with the sunset and the city behind.",
+      "chapter": "nahargarh",
+      "time": "14 Dec · 5:28 pm",
+      "w": 1500,
+      "h": 2000,
+      "location": "Nahargarh Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1REQ3XThfJgqYVwn06uKXRzQYE5EsIZkK=s2000#/images/photo-126.jpg",
+      "type": "photo",
+      "title": "Sun over the city",
+      "description": "The setting sun over the haze of Jaipur.",
+      "chapter": "nahargarh",
+      "time": "14 Dec · 5:28 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Nahargarh Fort, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/15NDZh-nCkFwhO3GrTw1zqYQC_u_IrU2O=s2000#/images/photo-127.jpg",
+      "type": "photo",
+      "title": "Hawa Mahal again",
+      "description": "Hawa Mahal lit up one more time, on our last night in Jaipur.",
+      "chapter": "bazaar",
+      "time": "14 Dec · 6:35 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Hawa Mahal, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1pnmjfYeMRnKZ6O52ougFlGmV8ippfcnN=s2000#/images/photo-128.jpg",
+      "type": "photo",
+      "title": "Kundan choker",
+      "description": "Anitha trying on a kundan choker at a jeweller's in Johari Bazar.",
+      "chapter": "bazaar",
+      "time": "14 Dec · 8:02 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Johari Bazar, Jaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1IueZvafUKMofvR9yhAM8ZxrQcknMZFRz=s2000#/images/photo-129.jpg",
+      "type": "photo",
+      "title": "Deshnoke",
+      "description": "The road to the Karni Mata temple, lined with stalls.",
+      "chapter": "karni",
+      "time": "15 Dec · 2:38 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Karni Mata Temple, Deshnoke"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1Wh6Fzv2TULpaXozInN8RU8HQxsylTQJT=s2000#/images/photo-130.jpg",
+      "type": "photo",
+      "title": "The rats of Karni Mata",
+      "description": "Rats eating grain from a tray on the temple floor.",
+      "chapter": "karni",
+      "time": "15 Dec · 2:46 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Karni Mata Temple, Deshnoke"
+    }
+  ]
+}
