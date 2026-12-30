@@ -67,7 +67,11 @@
     tank: '<path d="M3 15h18v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M6 15v-3h10v3M9 12V9h5v3M14 10h8"/><circle cx="7" cy="17" r="1"/><circle cx="12" cy="17" r="1"/><circle cx="17" cy="17" r="1"/>',
     flag: '<path d="M5 21V3"/><path d="M5 4h14v4H5M5 8h14v4H5"/><circle cx="12" cy="8" r="1.5"/>',
     razor: '<path d="M4 20l9-9"/><path d="M11 9l4-6 6 6-6 4z"/><path d="M13 11l-2-2"/>',
-    packet: '<path d="M6 3h12l-1 3v12l1 3H6l1-3V6z"/><path d="M8 9h8M8 13h8M10 16h4"/>'
+    packet: '<path d="M6 3h12l-1 3v12l1 3H6l1-3V6z"/><path d="M8 9h8M8 13h8M10 16h4"/>',
+    clock: '<path d="M9 22V9h6v13M7 22h10M9 9l3-6 3 6"/><circle cx="12" cy="13" r="2.2"/><path d="M12 13v-1.2M12 13h1"/>',
+    ball: '<circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 4.5h-5L8 10z"/><path d="M12 7V3M16 10l4-1.5M14.5 14.5l2.5 3.5M9.5 14.5L7 18M8 10L4 8.5"/>',
+    trophy: '<path d="M8 3h8v6a4 4 0 0 1-8 0z"/><path d="M8 5H5a3 3 0 0 0 3 4M16 5h3a3 3 0 0 1-3 4M12 13v4M8 21h8M9 17h6v4H9z"/>',
+    bike: '<circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 17l4-6h5l3 6M10 11l-1-3H7M15 11l1-3h2M12 14h3"/>'
   };
   const ic = n => ICON[n] ? `<svg viewBox="0 0 24 24" aria-hidden="true">${ICON[n]}</svg>` : "";
 
@@ -149,7 +153,7 @@
 
   /* hub: the route map, the jubilee seal, a gate card per city, the turban stamp and the cartoon */
   function hub() {
-    const lon0 = 70.3, lon1 = 78.8, lat0 = 26.4, lat1 = 29.0, Wd = 900, Hd = 420, pad = 50;
+    const lon0 = 70.3, lon1 = 78.8, lat0 = 26.0, lat1 = 29.0, Wd = 900, Hd = 420, pad = 50;
     const X = lo => pad + (lo - lon0) / (lon1 - lon0) * (Wd - 2 * pad), Y = la => pad + (lat1 - la) / (lat1 - lat0) * (Hd - 2 * pad);
     const pts = S.map(s => [X(s.lon), Y(s.lat)]);
     const road = pts.map((p, i) => `${i ? "L" : "M"}${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join(" ");
@@ -157,11 +161,11 @@
       return `<a class="pt" href="${esc(s.page)}" aria-label="${esc(s.title)}"><circle cx="${x}" cy="${y}" r="15" fill="${esc(s.pagri)}" stroke="#3b1f12" stroke-width="3"/>
         <text x="${x}" y="${y + 5}" text-anchor="middle" class="n" fill="${esc(s.ink || "#fff")}">${esc(s.no)}</text>
         <text x="${x}" y="${y + up}" text-anchor="middle" class="lab">${esc(s.short)}</text></a>`; }).join("");
-    const map = `<section class="map reveal" aria-label="Route map"><h2>The royal route</h2><p>Six stops in a week, about 1,130 km by road from Delhi to Jaisalmer and the Thar. Tap a city to open it.</p>
-      <svg viewBox="0 0 ${Wd} ${Hd}" role="img" aria-label="Route from Delhi via Agra, Abhaneri, Jaipur, Deshnoke and Bikaner to Jaisalmer">
+    const map = `<section class="map reveal" aria-label="Route map"><h2>The royal route</h2><p>Seven stops in eight days, about 1,415 km by road from Delhi through the Thar to Jodhpur. Tap a city to open it.</p>
+      <svg viewBox="0 0 ${Wd} ${Hd}" role="img" aria-label="Route from Delhi via Agra, Abhaneri, Jaipur, Deshnoke and Bikaner to Jaisalmer and Jodhpur">
         <rect x="0" y="0" width="${Wd}" height="${Hd}" rx="18" fill="#f6e7c8"/>
         <path d="M0 ${Hd * 0.55} C ${Wd * 0.15} ${Hd * 0.4}, ${Wd * 0.25} ${Hd * 0.7}, ${Wd * 0.42} ${Hd * 0.62}" stroke="#e7cf9f" stroke-width="60" fill="none" stroke-linecap="round" opacity=".7"/>
-        <text x="${X(72.0)}" y="${Y(28.3)}" class="reg">THAR DESERT</text><text x="${X(73.6)}" y="${Y(26.6)}" text-anchor="middle" class="reg">RAJASTHAN</text><text x="${X(78.75)}" y="${Y(26.5)}" text-anchor="end" class="reg">UTTAR PRADESH</text>
+        <text x="${X(72.0)}" y="${Y(28.3)}" class="reg">THAR DESERT</text><text x="${X(74.9)}" y="${Y(26.2)}" text-anchor="middle" class="reg">RAJASTHAN</text><text x="${X(78.75)}" y="${Y(26.5)}" text-anchor="end" class="reg">UTTAR PRADESH</text>
         <path d="${road}" stroke="#3b1f12" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".18"/>
         <path d="${road}" stroke="#7a1f2b" stroke-width="3.5" fill="none" stroke-dasharray="10 8" stroke-linecap="round"/>${pins}</svg>
       <ul class="legs">${S.slice(1).map((s, i) => `<li><b>${esc(S[i].short)} → ${esc(s.short)}</b><span>≈${s.km - S[i].km} km</span></li>`).join("")}</ul></section>`;
@@ -178,7 +182,7 @@
         ${map}
         <h2 class="bh">City by city <small>${K.order.length} photos &amp; videos</small></h2><ol class="cities">${cards}</ol>
         ${st ? `<section class="stamp reveal" aria-label="Rajasthani turban stamp"><figure><img src="${esc(st.img)}" alt="${esc(st.label)}" loading="lazy"></figure>
-          <div><small>Theme of the trip</small><h3>Forts and pagris</h3><p>In Rajasthan the turban (pagri or safa) says where you are from and what the day is: saffron and pink for weddings and festivals, leheriya waves for the monsoon. On these pages every city wears its own: marigold for Delhi, marble white for Agra, stepwell indigo for Abhaneri, pink for Jaipur, desert red for Bikaner and golden sand for Jaisalmer.</p>
+          <div><small>Theme of the trip</small><h3>Forts and pagris</h3><p>In Rajasthan the turban (pagri or safa) says where you are from and what the day is: saffron and pink for weddings and festivals, leheriya waves for the monsoon. On these pages every city wears its own: marigold for Delhi, marble white for Agra, stepwell indigo for Abhaneri, pink for Jaipur, desert red for Bikaner, golden sand for Jaisalmer and Brahmin blue for Jodhpur.</p>
           <p class="src">Image: <a href="${esc(st.source)}" target="_blank" rel="noopener">${esc(st.label)}</a>, ${esc(st.credit)}, Wikimedia Commons (${esc(st.license)}).</p></div></section>` : ""}
         ${cartoon()}
       </main>${foot({ href: S[0].page, title: S[0].title }, "Start")}`;
