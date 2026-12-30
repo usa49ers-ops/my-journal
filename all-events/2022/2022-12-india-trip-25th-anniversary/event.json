@@ -1,10 +1,10 @@
 {
   "name": "India Trip for Our 25th Wedding Anniversary",
-  "description": "Twenty-five years married, and a family road trip to celebrate: the boys picked up at Delhi airport, the Taj Mahal at sunrise, the Chand Baori stepwell, Jaipur's palaces, a film shoot with elephants at Amber Fort, the rat temple at Deshnoke, a desert camp, the golden fort and the War Museum in Jaisalmer, and Mehrangarh and the World Cup final in Jodhpur.",
-  "story": "For our 25th wedding anniversary we went on a road trip through North India and Rajasthan, seven stops in eight days.\n\nWe picked up the kids, Sohan and Vishnu, at Delhi airport, stopped at Anitha's cousin's place, and drove to Agra to see the Taj Mahal at sunrise with Kaushal. On the way to Jaipur we stopped at Abhaneri's Chand Baori, a stepwell with thousands of steps going down to the water: the traditional way to build a lake in Rajasthan.\n\nIn Jaipur we saw all the key sights and ate well at Laxmi Misthan Bhandar. Our hotel was right next to the vegetable market, and at City Palace and Amber Fort we walked straight into a Malayalam film shoot with elephants and Tamannaah Bhatia. Then on to Bikaner via the rat temple at Deshnoke, where Subhash got sick and slept the day away.\n\nWe carried on to Jaisalmer and stayed in a desert camp on the Sam dunes: camels and a folk dance at sunset, a show around the fire at night, and an early-morning tour of the dunes. Later we visited the colourful Jaisalmer Fort, and the highlight was the Indian Army's Jaisalmer War Museum.\n\nThe next city was Jodhpur, on World Cup final day: Mehrangarh Fort in the afternoon, sunset over the blue city, and Argentina beating France on penalties that night. The next morning we saw Mandore Gardens and the Om Banna shrine.",
-  "location": "Delhi → Agra → Abhaneri → Jaipur → Deshnoke → Bikaner → Jaisalmer → Jodhpur, India",
+  "description": "Twenty-five years married, and a family road trip to celebrate: the boys picked up at Delhi airport, the Taj Mahal at sunrise, the Chand Baori stepwell, Jaipur's palaces, a film shoot with elephants at Amber Fort, the rat temple at Deshnoke, a desert camp, the golden fort and the War Museum in Jaisalmer, Mehrangarh and the World Cup final in Jodhpur, and sunset boat rides and a zip line in Udaipur.",
+  "story": "For our 25th wedding anniversary we went on a road trip through North India and Rajasthan, eight stops in ten days.\n\nWe picked up the kids, Sohan and Vishnu, at Delhi airport, stopped at Anitha's cousin's place, and drove to Agra to see the Taj Mahal at sunrise with Kaushal. On the way to Jaipur we stopped at Abhaneri's Chand Baori, a stepwell with thousands of steps going down to the water: the traditional way to build a lake in Rajasthan.\n\nIn Jaipur we saw all the key sights and ate well at Laxmi Misthan Bhandar. Our hotel was right next to the vegetable market, and at City Palace and Amber Fort we walked straight into a Malayalam film shoot with elephants and Tamannaah Bhatia. Then on to Bikaner via the rat temple at Deshnoke, where Subhash got sick and slept the day away.\n\nWe carried on to Jaisalmer and stayed in a desert camp on the Sam dunes: camels and a folk dance at sunset, a show around the fire at night, and an early-morning tour of the dunes. Later we visited the colourful Jaisalmer Fort, and the highlight was the Indian Army's Jaisalmer War Museum.\n\nThe next city was Jodhpur, on World Cup final day: Mehrangarh Fort in the afternoon, sunset over the blue city, and Argentina beating France on penalties that night. The next morning we saw Mandore Gardens and the Om Banna shrine.\n\nThen Udaipur, the city of lakes and palaces: a fantastic sunset boat ride with views of the City Palace and the Lake Palace in the middle of the lake, Jag Mandir, and a zip line our driver talked us into. After Udaipur we continued our journey towards Pushkar.",
+  "location": "Delhi → Agra → Abhaneri → Jaipur → Deshnoke → Bikaner → Jaisalmer → Jodhpur → Udaipur, India",
   "date_start": "2022-12-12",
-  "date_end": "2022-12-19",
+  "date_end": "2022-12-21",
   "type": "Travel",
   "categories": [
     "Travel",
@@ -39,12 +39,22 @@
     "Mehrangarh",
     "Mandore",
     "Om Banna",
-    "FIFA World Cup 2022"
+    "FIFA World Cup 2022",
+    "Udaipur",
+    "Lake Pichola",
+    "Lake Palace",
+    "City Palace Udaipur",
+    "Jag Mandir",
+    "Jagdish Temple",
+    "Saheliyon ki Bari",
+    "Nathdwara",
+    "Statue of Belief",
+    "Zip line"
   ],
   "cover": "https://lh3.googleusercontent.com/d/1bbrkGhZDv56rOuAUqEJ5UhonP-fZcnk8=s2000#/images/photo-023.jpg",
   "cover_focus": "50% 40%",
   "hero": "https://lh3.googleusercontent.com/d/1bbrkGhZDv56rOuAUqEJ5UhonP-fZcnk8=s2000#/images/photo-023.jpg",
-  "closing": "Delhi to Jodhpur in eight days, twenty-five years in. Khamma ghani, Rajasthan.",
+  "closing": "Delhi to the lakes of Udaipur in ten days, twenty-five years in. Khamma ghani, Rajasthan.",
   "hub": {
     "stamp": {
       "img": "web/w_stamp.jpg",
@@ -221,6 +231,41 @@
         ],
         "try": "Mirchi bada (a big green chilli stuffed with potato and fried in batter) and a makhaniya lassi near the clock tower.",
         "web": null
+      }
+    },
+    {
+      "id": "udaipur",
+      "cover": "https://lh3.googleusercontent.com/d/1FMSgCvo5a71Ijj9SSuvXE5_IGejDDB1s=s2000#/images/photo-321.jpg",
+      "no": "8",
+      "page": "udaipur.html",
+      "one_page": true,
+      "title": "Udaipur, City of Lakes",
+      "short": "Udaipur",
+      "when": "Mon 19 – Wed 21 Dec 2022",
+      "pagri": "#138f8a",
+      "lat": 24.5854,
+      "lon": 73.7125,
+      "km": 1690,
+      "lede": "Two sunsets on Lake Pichola, the Lake Palace floating in the middle, the City Palace glowing gold, Jag Mandir by boat, and a zip line over the Chirwa valley.",
+      "story": "From Om Banna we drove south into Mewar, past the giant new Shiva statue at Nathdwara and through the Chirwa tunnel, and reached Udaipur, the city of lakes and palaces, just in time for sunset on Lake Pichola.\n\nThe sunset boat rides were fantastic: the City Palace turning gold along the shore, the white Lake Palace in the middle of the lake, the hills going blue behind. After dark we took the ropeway up the hill for the lights of the city.\n\nNext morning we climbed the steps of the Jagdish Temple and walked the fountains of Saheliyon ki Bari. Our driver suggested the famous zip line at Chirwa Ghata, so we tried it. It was worth it, I guess, but I still question the safety: there were hardly any safety measures.\n\nIn the afternoon we walked through the City Palace, then took the boat out again at sunset, this time to Jag Mandir, the island palace, and stayed until the lights came on. Chaat for dinner, and next morning we continued our journey towards Pushkar.",
+      "guide": {
+        "tag": "Udaipur",
+        "known_for": "Udaipur: the 'City of Lakes' and 'Venice of the East', capital of the old kingdom of Mewar, built around Lake Pichola with the Aravalli hills all round.",
+        "facts": [
+          "Maharana Udai Singh II founded the city in 1559 and named it after himself; Mewar's capital moved here from Chittorgarh.",
+          "Lake Pichola is older than the city. It is a man-made lake, traditionally said to have been dammed in 1362 by a grain trader called Pichhu Banjara, and Udai Singh enlarged it.",
+          "The Maharanas of Mewar called themselves Suryavanshi, descendants of the sun, so a golden sun face appears all over the City Palace.",
+          "The Lake Palace and the Monsoon Palace both appear in the 1983 James Bond film Octopussy."
+        ],
+        "try": "Dal baati churma: baked wheat balls dunked in ghee, with dal and sweet crumbled churma.",
+        "web": {
+          "img": "web/w_pichola.jpg",
+          "label": "Lake Pichola and the City Palace",
+          "credit": "Jakub Hałun",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:20191207_Lake_Pichola,_City_Palace,_Udaipur,_1516_7254.jpg",
+          "wiki": "https://en.wikipedia.org/wiki/Udaipur"
+        }
       }
     }
   ],
@@ -1659,6 +1704,398 @@
           "i": "car",
           "t": "Safe road",
           "s": "on we go"
+        }
+      ]
+    },
+    {
+      "id": "uroad",
+      "section": "udaipur",
+      "title": "Into Mewar: Nathdwara and the Chirwa tunnel",
+      "time": "19 Dec · 1:25 – 3:25 pm",
+      "text": "Langurs by the road, the giant seated Shiva watching over Nathdwara, and the tunnel through the Aravalli hills into Udaipur.",
+      "about": {
+        "tag": "Statue of Belief, Nathdwara",
+        "known_for": "Statue of Belief (Vishwas Swaroopam): a 369-foot (112 m) seated Shiva on Ganesh Tekri hill at Nathdwara, billed as the tallest Shiva statue in the world.",
+        "facts": [
+          "It had been unveiled on 29 October 2022, less than two months before we drove past.",
+          "It took about ten years to build. It was first planned at 251 feet, and the Ganga flowing from Shiva's hair took it to 369.",
+          "Nathdwara itself is famous for the Shrinathji temple, where Krishna is worshipped as a seven-year-old child."
+        ],
+        "try": "A Pichwai: Nathdwara's painted cloth hangings of Shrinathji, made for the temple.",
+        "web": {
+          "img": "web/w_belief.jpg",
+          "label": "The Statue of Belief at Nathdwara",
+          "credit": "Kunwar Nadaan",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Vishwas_Swaroopam_after_completion_of_work.jpg",
+          "wiki": "https://en.wikipedia.org/wiki/Statue_of_Belief"
+        }
+      },
+      "news": {
+        "heading": "Fresh off the press",
+        "date": "October 2022",
+        "items": [
+          {
+            "place": "Nathdwara, Rajsamand",
+            "head": "Statue of Belief: world's 'tallest' Shiva statue unveiled in Rajasthan's Rajsamand",
+            "text": "India.com on the unveiling, seven weeks before our drive past.",
+            "url": "https://www.india.com/rajasthan/statue-of-belief-worlds-tallest-shiva-statue-unveiled-in-rajasthans-rajsamand-details-inside-5712369/",
+            "source": "India.com"
+          }
+        ]
+      },
+      "stickers": [
+        {
+          "i": "trishul",
+          "t": "369 ft",
+          "s": "seated Shiva"
+        },
+        {
+          "i": "monkey",
+          "t": "Langurs",
+          "s": "roadside welcome"
+        },
+        {
+          "i": "car",
+          "t": "≈275 km",
+          "s": "Jodhpur to Udaipur"
+        }
+      ]
+    },
+    {
+      "id": "picholadusk",
+      "section": "udaipur",
+      "title": "First sunset on Lake Pichola",
+      "time": "19 Dec · 5:20 – 5:45 pm",
+      "text": "Straight onto the water: the sun going down behind the Aravallis, the City Palace turning gold along the shore, the Lake Palace in the middle and Jag Mandir at the far end.",
+      "about": {
+        "tag": "Lake Palace",
+        "known_for": "Lake Palace (Jag Niwas): a white marble palace that covers its whole island in Lake Pichola, so it seems to float.",
+        "facts": [
+          "Maharana Jagat Singh II built it between 1743 and 1746 as a summer palace.",
+          "Since 1963 it has been a hotel, today the Taj Lake Palace; guests arrive by boat.",
+          "In Octopussy (1983) it was the home of the title character."
+        ],
+        "try": "Watching the sun go down from a boat, with the palace lit gold.",
+        "web": {
+          "img": "web/w_lakepal.jpg",
+          "label": "Taj Lake Palace on Lake Pichola",
+          "credit": "Mr. Debapriya Hore",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Taj_Lake_Palace,_Udaipur,_India.jpg",
+          "wiki": "https://en.wikipedia.org/wiki/Lake_Palace"
+        }
+      },
+      "stickers": [
+        {
+          "i": "boat",
+          "t": "Sunset ride",
+          "s": "Lake Pichola"
+        },
+        {
+          "i": "sun",
+          "t": "5:40 pm",
+          "s": "behind the hills"
+        },
+        {
+          "i": "palace",
+          "t": "Floating palace",
+          "s": "Jag Niwas"
+        }
+      ]
+    },
+    {
+      "id": "ropeway",
+      "section": "udaipur",
+      "title": "Up the ropeway for the city lights",
+      "time": "19 Dec · 7:30 – 9:15 pm",
+      "text": "A cable car up the hill above the lake: Udaipur glittering below, the Lake Palace lit up like a lantern on the water, then the lights of the old city mirrored in the lake.",
+      "about": {
+        "tag": "Karni Mata ropeway",
+        "known_for": "Karni Mata ropeway: cable cars from the Deendayal Park by Doodh Talai up Machla Magra hill to the Mansapurna Karni Mata temple.",
+        "facts": [
+          "The ride takes only a few minutes, and the top is one of the best views of Lake Pichola, the City Palace and the Lake Palace.",
+          "The temple at the top is to Karni Mata, the same goddess whose rat temple we visited at Deshnoke.",
+          "The cabins are a cheerful yellow and green, as in the photo of Subhash and Vishnu."
+        ],
+        "try": "The view at dusk, when the palaces light up one by one.",
+        "web": {
+          "img": "web/w_ropeway.jpg",
+          "label": "A Karni Mata ropeway cabin",
+          "credit": "Gannu03",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Karni_Mata_Ropeway_Udaipur_(1).jpg",
+          "wiki": "https://en.wikipedia.org/wiki/Udaipur"
+        }
+      },
+      "stickers": [
+        {
+          "i": "gondola",
+          "t": "Ropeway",
+          "s": "up Machla Magra"
+        },
+        {
+          "i": "star",
+          "t": "City lights",
+          "s": "from the top"
+        }
+      ]
+    },
+    {
+      "id": "jagdish",
+      "section": "udaipur",
+      "title": "Jagdish Temple in the morning",
+      "time": "20 Dec · 8:20 – 8:55 am",
+      "text": "Up the steep steps guarded by stone elephants to the carved marble temple of Jagannath, in the middle of the old city.",
+      "about": {
+        "tag": "Jagdish Temple",
+        "known_for": "Jagdish Temple: Udaipur's biggest temple, to Vishnu as Jagannath, lord of the universe, just north of the City Palace.",
+        "facts": [
+          "Maharana Jagat Singh I built it in 1651.",
+          "A bronze Garuda, Vishnu's eagle mount, sits in a shrine facing the main door.",
+          "The tower and walls are covered with carved dancers, musicians and elephants; the inner image of Vishnu is carved from a single black stone."
+        ],
+        "try": "Poha and a kulhad chai at a stall at the foot of the temple steps.",
+        "web": {
+          "img": "web/w_jagdish.jpg",
+          "label": "Jagdish Temple, Udaipur",
+          "credit": "Ingo Mehling",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Jagdish_Temple_Udaipur.jpg",
+          "wiki": "https://en.wikipedia.org/wiki/Jagdish_Temple,_Udaipur"
+        }
+      },
+      "stickers": [
+        {
+          "i": "temple",
+          "t": "1651",
+          "s": "Jagat Singh I"
+        },
+        {
+          "i": "elephant",
+          "t": "Stone elephants",
+          "s": "on the steps"
+        },
+        {
+          "i": "dog",
+          "t": "Temple dog",
+          "s": "fast asleep"
+        }
+      ]
+    },
+    {
+      "id": "saheli",
+      "section": "udaipur",
+      "title": "Saheliyon ki Bari, the garden of the maidens",
+      "time": "20 Dec · 11:15 – 11:50 am",
+      "text": "Marble kiosks, lotus pools and fountains that need no pumps, in the garden the Maharana made for the ladies of the court.",
+      "about": {
+        "tag": "Saheliyon ki Bari",
+        "known_for": "Saheliyon ki Bari: the 'courtyard of the maidens', an 18th-century garden of fountains, kiosks and lotus pools below Fateh Sagar lake.",
+        "facts": [
+          "Maharana Sangram Singh II laid it out for the royal ladies. The story goes that it was for the 48 maids who came with a princess as part of her dowry.",
+          "The fountains work by gravity, fed from Fateh Sagar, with no pumps.",
+          "Each fountain pool has its own style: elephant trunks, birds and a rain fountain meant to sound like the monsoon."
+        ],
+        "try": "A cold glass of chaas (spiced buttermilk) in the shade.",
+        "web": {
+          "img": "web/w_saheli.jpg",
+          "label": "A fountain kiosk at Saheliyon ki Bari",
+          "credit": "Kshitiz Sikka",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Saheliyon-ki-Bari_(Udaipur).jpg",
+          "wiki": "https://en.wikipedia.org/wiki/Saheliyon-ki-Bari"
+        }
+      },
+      "stickers": [
+        {
+          "i": "fountain",
+          "t": "No pumps",
+          "s": "gravity-fed"
+        },
+        {
+          "i": "leaf",
+          "t": "Lotus pool",
+          "s": "and roses"
+        }
+      ]
+    },
+    {
+      "id": "zipline",
+      "section": "udaipur",
+      "title": "The zip line at Chirwa Ghata",
+      "time": "20 Dec · 1:10 – 1:35 pm",
+      "text": "Our driver's suggestion: a long zip line across the valley by the Chirwa tunnel. Worth it, I guess, but I still question the safety. There were hardly any safety measures.",
+      "news": {
+        "heading": "Local news",
+        "date": "Udaipur Times",
+        "items": [
+          {
+            "place": "Chirwa, Udaipur",
+            "head": "Zip line before Chirwa tunnel attracts public",
+            "text": "The Udaipur Times on the zip line in the flower valley by the Chirwa tunnel, run with the Forest Department's Nagar Van park.",
+            "url": "https://udaipurtimes.com/entertainment-our-lifestyle/zip-line-before-chirwa-tunnel-attracts-public/c74416-w2859-cid130547-s10801.htm",
+            "source": "Udaipur Times"
+          }
+        ]
+      },
+      "cartoon": {
+        "art": "zip",
+        "bubble": "Helmet? Safety net? \"No problem, sir, very safe.\" Twenty-five years married, and this is how I go?",
+        "caption": "Subhash on the Chirwa zip line, more or less. Cartoon drawn for this page."
+      },
+      "stickers": [
+        {
+          "i": "zip",
+          "t": "Zip line",
+          "s": "across the valley"
+        },
+        {
+          "i": "nope",
+          "t": "Safety?",
+          "s": "hardly any"
+        },
+        {
+          "i": "mountain",
+          "t": "Aravallis",
+          "s": "below your feet"
+        }
+      ]
+    },
+    {
+      "id": "ucitypalace",
+      "section": "udaipur",
+      "title": "The City Palace",
+      "time": "20 Dec · 3:25 – 4:55 pm",
+      "text": "Up the ramp to the palace on the lake: a Marwari horse by the portraits of the Maharanas, carved courtyards, the golden sun of Mewar, glass-mosaic balconies and the triple-arched Tripolia gate.",
+      "about": {
+        "tag": "City Palace, Udaipur",
+        "known_for": "City Palace: a palace complex rising from the east bank of Lake Pichola, built by one Maharana after another over about 400 years from 1559.",
+        "facts": [
+          "It is said to be the largest palace complex in Rajasthan, about 244 m long and 30 m high.",
+          "The Tripolia, the triple-arched gate, was built in 1725. Tradition says the Maharana was weighed here against gold and silver, which was given to the poor.",
+          "Mor Chowk, the peacock courtyard, has peacocks made of coloured glass mosaic.",
+          "Part of the palace is still the home of the Mewar royal family; much of the rest is the City Palace Museum."
+        ],
+        "try": "Paying respects to Chetak, Maharana Pratap's horse at the battle of Haldighati in 1576, whose story is told all over the palace.",
+        "web": {
+          "img": "web/w_citypal.jpg",
+          "label": "City Palace, Udaipur",
+          "credit": "Hirumon",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:City_Palace_Udaipur_Rajasthan_India.JPG",
+          "wiki": "https://en.wikipedia.org/wiki/City_Palace,_Udaipur"
+        }
+      },
+      "stickers": [
+        {
+          "i": "horse",
+          "t": "Chetak",
+          "s": "Mewar's hero horse"
+        },
+        {
+          "i": "sun",
+          "t": "Surya",
+          "s": "sun of Mewar"
+        },
+        {
+          "i": "mirror",
+          "t": "Glass mosaic",
+          "s": "Mor Chowk"
+        }
+      ]
+    },
+    {
+      "id": "sunsetboat",
+      "section": "udaipur",
+      "title": "Sunset boat ride",
+      "time": "20 Dec · 5:15 – 5:40 pm",
+      "text": "Out on Lake Pichola again: pleasant views of the City Palace along the shore and the Lake Palace in the middle of the lake as the sun went down.",
+      "stickers": [
+        {
+          "i": "boat",
+          "t": "Fantastic",
+          "s": "sunset ride"
+        },
+        {
+          "i": "palace",
+          "t": "City Palace",
+          "s": "gold at sunset"
+        },
+        {
+          "i": "lake",
+          "t": "Pichola",
+          "s": "since 1362"
+        }
+      ]
+    },
+    {
+      "id": "jagmandir",
+      "section": "udaipur",
+      "title": "Jag Mandir, the island palace",
+      "time": "20 Dec · 5:50 – 6:45 pm",
+      "text": "The boat dropped us at Jag Mandir: a walk under the bougainvillea, the City Palace far across the water, the last of the sun, and the island lit up when we left.",
+      "about": {
+        "tag": "Jag Mandir",
+        "known_for": "Jag Mandir: a palace on an island at the south end of Lake Pichola, also called the 'Lake Garden Palace'.",
+        "facts": [
+          "It was begun by Maharana Amar Singh, continued by Karan Singh and finished by Jagat Singh I (r. 1628–1652), who gave it his name.",
+          "The young Mughal prince Khurram, later Shah Jahan, sheltered here in 1623–24 after rebelling against his father Jahangir.",
+          "A popular story says its domes and inlay gave Shah Jahan ideas for the Taj Mahal, which we saw at the start of this trip. It is a nice story, not proven history."
+        ],
+        "try": "A drink on the island terrace as the City Palace lights come on across the water.",
+        "web": {
+          "img": "web/w_jagmandir.jpg",
+          "label": "An old painting of Jag Mandir",
+          "credit": "an unknown artist",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Jag_Mandir_Palace.jpg",
+          "wiki": "https://en.wikipedia.org/wiki/Jag_Mandir"
+        }
+      },
+      "stickers": [
+        {
+          "i": "palace",
+          "t": "Island palace",
+          "s": "Jag Mandir"
+        },
+        {
+          "i": "elephant",
+          "t": "Stone elephants",
+          "s": "at the water gate"
+        },
+        {
+          "i": "star",
+          "t": "Lights on",
+          "s": "time to go"
+        }
+      ]
+    },
+    {
+      "id": "chaat",
+      "section": "udaipur",
+      "title": "Chaat for dinner",
+      "time": "20 Dec · 8:20 pm",
+      "text": "Kachori, samosa and pani puri at a busy chaat corner in town.",
+      "stickers": [
+        {
+          "i": "thali",
+          "t": "Chaat",
+          "s": "spicy and tangy"
+        }
+      ]
+    },
+    {
+      "id": "upushkar",
+      "section": "udaipur",
+      "title": "Last morning, on towards Pushkar",
+      "time": "21 Dec · 8 am",
+      "text": "A white marble temple in the morning sun, then back on the road, north towards Pushkar.",
+      "stickers": [
+        {
+          "i": "car",
+          "t": "Next stop",
+          "s": "Pushkar"
         }
       ]
     }
@@ -5065,6 +5502,762 @@
       "w": 1125,
       "h": 2000,
       "location": "Om Banna shrine, Chotila, Pali"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1GLKEnpOe4hMXyYmLcnEOzTyoKxuPDzxH=s2000#/images/photo-274.jpg",
+      "type": "photo",
+      "title": "Langurs by the road",
+      "description": "A troop of grey langurs sitting by the crash barrier on the road south.",
+      "chapter": "uroad",
+      "time": "19 Dec · 1:27 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "On the road to Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1-J8HuUhbu1OidUkCY8s1QcjBGMhukNAV=s2000#/images/photo-275.jpg",
+      "type": "photo",
+      "title": "The Statue of Belief",
+      "description": "The giant seated Shiva towering over the road at Nathdwara.",
+      "chapter": "uroad",
+      "time": "19 Dec · 2:57 pm",
+      "w": 1500,
+      "h": 2000,
+      "location": "On the road to Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1HdxInlkhjb-1n07w2tb0SUGy-Yg283lM=s2000#/images/photo-276.jpg",
+      "type": "photo",
+      "title": "Chirwa tunnel",
+      "description": "The road heading into the tunnel through the Aravalli hills, just before Udaipur.",
+      "chapter": "uroad",
+      "time": "19 Dec · 3:22 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "On the road to Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1V_EIj4Tfcs6mx_SM-sjad-duFXyxEaiQ=s2000#/images/photo-277.jpg",
+      "type": "photo",
+      "title": "Sun over Pichola",
+      "description": "The sun sinking towards the hills across Lake Pichola.",
+      "chapter": "picholadusk",
+      "time": "19 Dec · 5:22 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Lake Pichola, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1TADAdseCo8P8i8sdhdyakIvVpInTA9gn=s2000#/images/photo-278.jpg",
+      "type": "photo",
+      "title": "Boat into the sun",
+      "description": "A boat heading out on the golden water.",
+      "chapter": "picholadusk",
+      "time": "19 Dec · 5:22 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Lake Pichola, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1RrXsYwBm6henaq1ZdydRFHUqVGDSpr2x=s2000#/images/photo-279.jpg",
+      "type": "photo",
+      "title": "A boat at sunset",
+      "description": "A tourist boat on the lake, the sun just above the hills.",
+      "chapter": "picholadusk",
+      "time": "19 Dec · 5:26 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Lake Pichola, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1_DTANqXfKiMOKiEJmVsYUFQXN4VQEUl0=s2000#/images/photo-280.jpg",
+      "type": "photo",
+      "title": "Across the lake",
+      "description": "The far shore of Lake Pichola with boats and palaces.",
+      "chapter": "picholadusk",
+      "time": "19 Dec · 5:26 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Lake Pichola, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1qbgZkBuDAX61Zh3Lb4CurEBwg-QIAbT7=s2000#/images/photo-281.jpg",
+      "type": "photo",
+      "title": "Ghats and havelis",
+      "description": "Old havelis and a ghat along the lake shore.",
+      "chapter": "picholadusk",
+      "time": "19 Dec · 5:30 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Lake Pichola, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1anZLpUly06JkcvRlQidrj914Oq64Y9iq=s2000#/images/photo-282.jpg",
+      "type": "photo",
+      "title": "The City Palace from the water",
+      "description": "The City Palace stretched along the shore above the trees.",
+      "chapter": "picholadusk",
+      "time": "19 Dec · 5:31 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Lake Pichola, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/12-95b5KwAv2uFKvG8fivKUcVbMh0wnUA=s2000#/images/photo-283.jpg",
+      "type": "photo",
+      "title": "City Palace in gold",
+      "description": "The towers of the City Palace glowing in the last light.",
+      "chapter": "picholadusk",
+      "time": "19 Dec · 5:32 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Lake Pichola, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1ekGiZ_sMLU8JFIHFHKnDgBcyKXhzuQ5T=s2000#/images/photo-284.jpg",
+      "type": "photo",
+      "title": "Golden reflections",
+      "description": "The City Palace and its reflection in the lake.",
+      "chapter": "picholadusk",
+      "time": "19 Dec · 5:32 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Lake Pichola, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1N7VZAfN1rQdBQVuAiDa5lwWb0A4s-7LC=s2000#/images/photo-285.jpg",
+      "type": "photo",
+      "title": "The Lake Palace",
+      "description": "The white Lake Palace floating in the middle of the lake.",
+      "chapter": "picholadusk",
+      "time": "19 Dec · 5:36 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Lake Pichola, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1bueqbp9F2T8RIcClWuWbQzebmcP6KEts=s2000#/images/photo-286.jpg",
+      "type": "photo",
+      "title": "Palace on the shore",
+      "description": "A white palace hotel with domes on the lake shore.",
+      "chapter": "picholadusk",
+      "time": "19 Dec · 5:37 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Lake Pichola, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1Nywzxy968S1qYz4jUWUtosiMEzMLB0uX=s2000#/images/photo-287.jpg",
+      "type": "photo",
+      "title": "The sun goes down",
+      "description": "The sun touching the hills, Lake Pichola gone orange.",
+      "chapter": "picholadusk",
+      "time": "19 Dec · 5:38 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Lake Pichola, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1mtnN813rPsSmQKRGBjLym77YXukWYHjW=s2000#/images/photo-288.jpg",
+      "type": "photo",
+      "title": "Blue hills",
+      "description": "The Aravalli hills going blue across the water after sunset.",
+      "chapter": "picholadusk",
+      "time": "19 Dec · 5:42 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Lake Pichola, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1v1Twn3BFslozyZUW21G0xuJqR61k4PRU=s2000#/images/photo-289.jpg",
+      "type": "photo",
+      "title": "Jag Mandir",
+      "description": "The island palace of Jag Mandir with its palm trees.",
+      "chapter": "picholadusk",
+      "time": "19 Dec · 5:44 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Lake Pichola, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1GjAkAS3AmXSRxi58jNKZlcdqqwi18AAY=s2000#/images/photo-290.jpg",
+      "type": "photo",
+      "title": "Jag Mandir at dusk",
+      "description": "Jag Mandir under an evening sky.",
+      "chapter": "picholadusk",
+      "time": "19 Dec · 5:45 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Lake Pichola, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1qqqyJu1L_4_ira8arbM0hivXVwizWT4B=s2000#/images/photo-291.jpg",
+      "type": "photo",
+      "title": "Udaipur by night",
+      "description": "The city glittering below the hill, the lake dark in the middle.",
+      "chapter": "ropeway",
+      "time": "19 Dec · 7:32 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Machla Magra hill, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1BXBeciK8mEV_oVEyzGkEz4v4j4UdeSXc=s2000#/images/photo-292.jpg",
+      "type": "photo",
+      "title": "Lights round the lake",
+      "description": "The lit-up shore of Lake Pichola from the hilltop.",
+      "chapter": "ropeway",
+      "time": "19 Dec · 7:33 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Machla Magra hill, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1EPGXiN8w9aa4JXs8fOvhC6Cpj8mBzmj5=s2000#/images/photo-293.jpg",
+      "type": "photo",
+      "title": "The Lake Palace lit up",
+      "description": "The Lake Palace glowing gold on the black water.",
+      "chapter": "ropeway",
+      "time": "19 Dec · 7:34 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Machla Magra hill, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1RgyVeF3rJZd-RtG2qKbb0uszjGJv7ohN=s2000#/images/photo-294.jpg",
+      "type": "photo",
+      "title": "Subhash and Vishnu in the cable car",
+      "description": "Subhash and Vishnu in a yellow-and-green ropeway cabin.",
+      "chapter": "ropeway",
+      "time": "19 Dec · 8:31 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Machla Magra hill, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1IUyGE5rHUz4YVF5d_oIsIjqAwMEjcPLq=s2000#/images/photo-295.jpg",
+      "type": "photo",
+      "title": "Night reflections",
+      "description": "The lights of the old city mirrored in the still lake.",
+      "chapter": "ropeway",
+      "time": "19 Dec · 9:16 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Machla Magra hill, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1xK4SbyXwFxrEOs7F2N1KyQJ84HK1go-G=s2000#/images/photo-296.jpg",
+      "type": "photo",
+      "title": "The temple steps",
+      "description": "The steep steps up to the Jagdish Temple, with stone elephants on each side.",
+      "chapter": "jagdish",
+      "time": "20 Dec · 8:20 am",
+      "w": 1125,
+      "h": 2000,
+      "location": "Jagdish Temple, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1QtOaopBD3jMaKrcHJyLrIiWhvNBUIfhT=s2000#/images/photo-297.jpg",
+      "type": "photo",
+      "title": "Jagdish Temple",
+      "description": "The carved marble shrine in the temple courtyard.",
+      "chapter": "jagdish",
+      "time": "20 Dec · 8:28 am",
+      "w": 1125,
+      "h": 2000,
+      "location": "Jagdish Temple, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/15Sk25tMyDBDOhdfP80ij_i-Vx68fcR5b=s2000#/images/photo-298.jpg",
+      "type": "photo",
+      "title": "Masked figure",
+      "description": "A garlanded figure in a red robe and a silver mask at a small shrine.",
+      "chapter": "jagdish",
+      "time": "20 Dec · 8:29 am",
+      "w": 1500,
+      "h": 2000,
+      "location": "Jagdish Temple, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1dqAi85R1ztw1xErsbx7mmLNlFS5AojEN=s2000#/images/photo-299.jpg",
+      "type": "photo",
+      "title": "Stone elephants",
+      "description": "A frieze of carved elephants along the temple base.",
+      "chapter": "jagdish",
+      "time": "20 Dec · 8:32 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Jagdish Temple, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1eqi7CBu1L3eS-Hau0iVTvQP2-LeLh48h=s2000#/images/photo-300.jpg",
+      "type": "photo",
+      "title": "Subhash and Anitha at Jagdish Temple",
+      "description": "Subhash and Anitha in the temple courtyard.",
+      "chapter": "jagdish",
+      "time": "20 Dec · 8:54 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Jagdish Temple, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1ZVFTN_pb4A5YPLbhU4B5EHQHPEM_G_s1=s2000#/images/photo-301.jpg",
+      "type": "photo",
+      "title": "Temple dog",
+      "description": "A black dog asleep on the warm temple steps.",
+      "chapter": "jagdish",
+      "time": "20 Dec · 8:55 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Jagdish Temple, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/13pcHRuaygoY0ucHz-UqMCdeHy6wATNVC=s2000#/images/photo-302.jpg",
+      "type": "photo",
+      "title": "Fountain kiosk",
+      "description": "A marble kiosk in the middle of a turquoise fountain pool.",
+      "chapter": "saheli",
+      "time": "20 Dec · 11:16 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Saheliyon ki Bari, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1gAUWRYfG8U9YUu43zsufCbOlOtx4DQDk=s2000#/images/photo-303.jpg",
+      "type": "photo",
+      "title": "Anitha in the kiosk",
+      "description": "Anitha under a carved black-stone kiosk beside the pool.",
+      "chapter": "saheli",
+      "time": "20 Dec · 11:17 am",
+      "w": 1125,
+      "h": 2000,
+      "location": "Saheliyon ki Bari, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1FVOgCyIu-mRqjOZxSGhbJbHvp9eNlE99=s2000#/images/photo-304.jpg",
+      "type": "photo",
+      "title": "Sohan by the pool",
+      "description": "Sohan standing in a kiosk by the fountain pool.",
+      "chapter": "saheli",
+      "time": "20 Dec · 11:27 am",
+      "w": 1500,
+      "h": 2000,
+      "location": "Saheliyon ki Bari, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1K7fylzBCIGlEfEJtSNlnMJotr5F1eWur=s2000#/images/photo-305.jpg",
+      "type": "photo",
+      "title": "Vishnu and Subhash in the garden",
+      "description": "Vishnu and Subhash walking through the garden, Sohan with his camera behind.",
+      "chapter": "saheli",
+      "time": "20 Dec · 11:34 am",
+      "w": 2000,
+      "h": 1500,
+      "location": "Saheliyon ki Bari, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1uVUuK7p5NSkeek8hsGhMtIFrPBTD-VpV=s2000#/images/photo-306.jpg",
+      "type": "photo",
+      "title": "Lotus pool",
+      "description": "A pool full of lotus leaves, with a fountain and white pavilions.",
+      "chapter": "saheli",
+      "time": "20 Dec · 11:35 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Saheliyon ki Bari, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1REQnkijgyYK323ePs1Kumwq_GSznolWT=s2000#/images/photo-307.jpg",
+      "type": "photo",
+      "title": "Fountain walk",
+      "description": "The long fountain channel through the garden.",
+      "chapter": "saheli",
+      "time": "20 Dec · 11:47 am",
+      "w": 2000,
+      "h": 1125,
+      "location": "Saheliyon ki Bari, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1jl93susgJndlwKg219IgAfdxUC1rKb6Q=s2000#/images/photo-308.jpg",
+      "type": "photo",
+      "title": "The Chirwa valley",
+      "description": "The highway winding through the hills, seen from the zip line platform.",
+      "chapter": "zipline",
+      "time": "20 Dec · 1:11 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Chirwa Ghata, Udaipur"
+    },
+    {
+      "file": "https://drive.google.com/file/d/1dd8Tr21O61Iw2RvLHQ9uT7yZPjAMnkif/preview#/videos/video-20-1.mp4",
+      "type": "video",
+      "title": "At the launch platform (part 1 of 4)",
+      "description": "On the zip line platform above the Chirwa valley, getting clipped in.",
+      "chapter": "zipline",
+      "time": "20 Dec · 1:14 pm",
+      "w": 1280,
+      "h": 720,
+      "poster": "https://lh3.googleusercontent.com/d/1q-tc7RoYbOJWHxvjJUMiSQfA2rI35T7w=s2000#/images/video-20-1-poster.jpg",
+      "location": "Chirwa Ghata, Udaipur"
+    },
+    {
+      "file": "https://drive.google.com/file/d/1HYPoZ5OKr2xoMDgCMoXTJFQ3ui2_F2TH/preview#/videos/video-20-2.mp4",
+      "type": "video",
+      "title": "At the launch platform (part 2 of 4)",
+      "description": "The harness checks continue.",
+      "chapter": "zipline",
+      "time": "20 Dec · 1:14 pm",
+      "w": 1280,
+      "h": 720,
+      "poster": "https://lh3.googleusercontent.com/d/1T-dEJ53sEwEsKw4geNHO4A3uHBj_7OUJ=s2000#/images/video-20-2-poster.jpg",
+      "location": "Chirwa Ghata, Udaipur"
+    },
+    {
+      "file": "https://drive.google.com/file/d/1u586ienj8VFg7LO4dk3XpHNrFrznRPek/preview#/videos/video-20-3.mp4",
+      "type": "video",
+      "title": "At the launch platform (part 3 of 4)",
+      "description": "Ready to go.",
+      "chapter": "zipline",
+      "time": "20 Dec · 1:15 pm",
+      "w": 1280,
+      "h": 720,
+      "poster": "https://lh3.googleusercontent.com/d/1f4DiDa_QBrZufuJi2yYruOi8sHcYcVhe=s2000#/images/video-20-3-poster.jpg",
+      "location": "Chirwa Ghata, Udaipur"
+    },
+    {
+      "file": "https://drive.google.com/file/d/1TADSNa6gQUioPGmYk1ubxItdqdotzKNh/preview#/videos/video-20-4.mp4",
+      "type": "video",
+      "title": "At the launch platform (part 4 of 4)",
+      "description": "The cable stretching away across the valley.",
+      "chapter": "zipline",
+      "time": "20 Dec · 1:16 pm",
+      "w": 1280,
+      "h": 720,
+      "poster": "https://lh3.googleusercontent.com/d/1mVeaML5fUdR9kFtyHB1__DkdEY3yvBkE=s2000#/images/video-20-4-poster.jpg",
+      "location": "Chirwa Ghata, Udaipur"
+    },
+    {
+      "file": "https://drive.google.com/file/d/1jq5accN_hnkOZ0kB4zyJhVMnc9hF0Cmd/preview#/videos/video-21.mp4",
+      "type": "video",
+      "title": "Across the valley",
+      "description": "Looking along the cable across the green valley.",
+      "chapter": "zipline",
+      "time": "20 Dec · 1:19 pm",
+      "w": 720,
+      "h": 1280,
+      "poster": "https://lh3.googleusercontent.com/d/1IysM3scFIxQRU6EmnLVjlJjM0yONC9z3=s2000#/images/video-21-poster.jpg",
+      "location": "Chirwa Ghata, Udaipur"
+    },
+    {
+      "file": "https://drive.google.com/file/d/1QnGpFPUWgJrTRHadhJxZpER4HGmnbbgV/preview#/videos/video-22-1.mp4",
+      "type": "video",
+      "title": "Next rider (part 1 of 2)",
+      "description": "The cable over the valley, waiting for the next rider.",
+      "chapter": "zipline",
+      "time": "20 Dec · 1:26 pm",
+      "w": 720,
+      "h": 1280,
+      "poster": "https://lh3.googleusercontent.com/d/17GNelbIB_ViLSPSBBDUNHUbIPrRVCUdd=s2000#/images/video-22-1-poster.jpg",
+      "location": "Chirwa Ghata, Udaipur"
+    },
+    {
+      "file": "https://drive.google.com/file/d/1Qi3MKy4xPPM0RKY5etZhA92iPA25jSrc/preview#/videos/video-22-2.mp4",
+      "type": "video",
+      "title": "Next rider (part 2 of 2)",
+      "description": "Subhash getting his harness checked at the platform.",
+      "chapter": "zipline",
+      "time": "20 Dec · 1:26 pm",
+      "w": 720,
+      "h": 1280,
+      "poster": "https://lh3.googleusercontent.com/d/1NXKT4zEICaaPlNkxgo2Y-FwIvkvtW2aA=s2000#/images/video-22-2-poster.jpg",
+      "location": "Chirwa Ghata, Udaipur"
+    },
+    {
+      "file": "https://drive.google.com/file/d/1CXgL5D95dzj9jbCuHDjiWJJkMXhNl7nv/preview#/videos/video-23.mp4",
+      "type": "video",
+      "title": "The twin tunnels",
+      "description": "The Chirwa tunnels and the highway from the hill.",
+      "chapter": "zipline",
+      "time": "20 Dec · 1:35 pm",
+      "w": 720,
+      "h": 1280,
+      "poster": "https://lh3.googleusercontent.com/d/1RvPo6-qXQeYuHSwwH-aZBNrw7VUhVhh0=s2000#/images/video-23-poster.jpg",
+      "location": "Chirwa Ghata, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1tKi0E7CpPUZ7XvhS3f8sfBIzHosI2k7H=s2000#/images/photo-309.jpg",
+      "type": "photo",
+      "title": "Off to the City Palace",
+      "description": "Sohan, Vishnu and Anitha walking up towards the City Palace.",
+      "chapter": "ucitypalace",
+      "time": "20 Dec · 3:28 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "City Palace, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1n3A3t2h5C905NbomqUEPMJPyGZPDg1Ik=s2000#/images/photo-310.jpg",
+      "type": "photo",
+      "title": "Afternoon on Pichola",
+      "description": "Clouds over Lake Pichola and the hills from the palace side.",
+      "chapter": "ucitypalace",
+      "time": "20 Dec · 3:39 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "City Palace, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1fWqemceylYqOqp9YOPFFrTmqMKJku_Je=s2000#/images/photo-311.jpg",
+      "type": "photo",
+      "title": "The palace ramp",
+      "description": "Visitors walking up the ramp below the palace walls.",
+      "chapter": "ucitypalace",
+      "time": "20 Dec · 3:39 pm",
+      "w": 1500,
+      "h": 2000,
+      "location": "City Palace, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1YNv9hHuEFdgG1zJtBFHrF8CviWJWBTR3=s2000#/images/photo-312.jpg",
+      "type": "photo",
+      "title": "A Marwari horse",
+      "description": "A dark Marwari horse led past the portraits of the Maharanas of Mewar.",
+      "chapter": "ucitypalace",
+      "time": "20 Dec · 3:51 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "City Palace, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1NOemawHLYG7D1qtuT80k4j_xffpqn1Xq=s2000#/images/photo-313.jpg",
+      "type": "photo",
+      "title": "Carved pavilion",
+      "description": "Visitors in a carved pavilion in a palace courtyard.",
+      "chapter": "ucitypalace",
+      "time": "20 Dec · 4:07 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "City Palace, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1goPr2K1o7zoT2x_rGisFigRdiQL2d7Yl=s2000#/images/photo-314.jpg",
+      "type": "photo",
+      "title": "Palace domes",
+      "description": "Domes and arches of the palace against a blue sky.",
+      "chapter": "ucitypalace",
+      "time": "20 Dec · 4:16 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "City Palace, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1EzesldRcO_y_Tle2gbyE9stXlkPkzBIj=s2000#/images/photo-315.jpg",
+      "type": "photo",
+      "title": "Subhash and the sun of Mewar",
+      "description": "Subhash in front of the golden sun face, the emblem of the Mewar Maharanas.",
+      "chapter": "ucitypalace",
+      "time": "20 Dec · 4:34 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "City Palace, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1tUq9K0HoCxabo1V2cwM5jGpMMw5suVYc=s2000#/images/photo-316.jpg",
+      "type": "photo",
+      "title": "Glass mosaic balcony",
+      "description": "A jharokha balcony and painted panels covered in glass mosaic.",
+      "chapter": "ucitypalace",
+      "time": "20 Dec · 4:36 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "City Palace, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1NXINrUEM39kHTekvCj0eJ7Q4MLdqli3L=s2000#/images/photo-317.jpg",
+      "type": "photo",
+      "title": "Manek Chowk",
+      "description": "The great lawn courtyard in front of the City Palace.",
+      "chapter": "ucitypalace",
+      "time": "20 Dec · 4:43 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "City Palace, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1M9-PFVLi8hJqT8muu2N8ppPsSc9IOqNp=s2000#/images/photo-318.jpg",
+      "type": "photo",
+      "title": "Tripolia",
+      "description": "The triple-arched Tripolia gate.",
+      "chapter": "ucitypalace",
+      "time": "20 Dec · 4:54 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "City Palace, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1Ulvi744ycd9leoFVFg2dfERXcukfFR79=s2000#/images/photo-319.jpg",
+      "type": "photo",
+      "title": "Ghats in the evening",
+      "description": "The lake shore lined with white havelis.",
+      "chapter": "sunsetboat",
+      "time": "20 Dec · 5:17 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Lake Pichola, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1sxJDfz6EI0154JZb0wqjek6YNWLIyMWY=s2000#/images/photo-320.jpg",
+      "type": "photo",
+      "title": "Boat at sunset",
+      "description": "A boat with a red canopy on the golden lake.",
+      "chapter": "sunsetboat",
+      "time": "20 Dec · 5:17 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Lake Pichola, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1FMSgCvo5a71Ijj9SSuvXE5_IGejDDB1s=s2000#/images/photo-321.jpg",
+      "type": "photo",
+      "title": "City Palace at sunset",
+      "description": "The City Palace golden along the shore.",
+      "chapter": "sunsetboat",
+      "time": "20 Dec · 5:28 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Lake Pichola, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1Q7yfEkyfXe_ZbtSM5Op9gTunWOeZQdyK=s2000#/images/photo-322.jpg",
+      "type": "photo",
+      "title": "Palace and water",
+      "description": "The City Palace and its jetty from the boat.",
+      "chapter": "sunsetboat",
+      "time": "20 Dec · 5:33 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Lake Pichola, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1tNV-e2DF3sWVitdFICprdi2gqgMUHpu8=s2000#/images/photo-323.jpg",
+      "type": "photo",
+      "title": "Sunset over Pichola",
+      "description": "The sun setting behind the hills across the lake.",
+      "chapter": "sunsetboat",
+      "time": "20 Dec · 5:37 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Lake Pichola, Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1YsX12-OMuDSKx7Rb3tcwongLE5e2ORMT=s2000#/images/photo-324.jpg",
+      "type": "photo",
+      "title": "Jag Mandir courtyard",
+      "description": "The courtyard of Jag Mandir with its domed pavilions.",
+      "chapter": "jagmandir",
+      "time": "20 Dec · 5:50 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Jag Mandir, Lake Pichola"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1S6P_kRIaR1aroGOoclNcSdtA40Ik9OJV=s2000#/images/photo-325.jpg",
+      "type": "photo",
+      "title": "Sohan on the island",
+      "description": "Sohan walking along the bougainvillea path.",
+      "chapter": "jagmandir",
+      "time": "20 Dec · 6:05 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Jag Mandir, Lake Pichola"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/15NjUeqava5qtc_qZ6ZKLtlFsyd7VFy27=s2000#/images/photo-326.jpg",
+      "type": "photo",
+      "title": "Anitha and Vishnu",
+      "description": "Anitha and Vishnu by a wall of bougainvillea on Jag Mandir.",
+      "chapter": "jagmandir",
+      "time": "20 Dec · 6:05 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Jag Mandir, Lake Pichola"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1pFbpSzqqPc_041e7h0hLmtGF_WK0cnz_=s2000#/images/photo-327.jpg",
+      "type": "photo",
+      "title": "City Palace across the water",
+      "description": "The City Palace far across the lake from Jag Mandir.",
+      "chapter": "jagmandir",
+      "time": "20 Dec · 6:08 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Jag Mandir, Lake Pichola"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1u8mmUlMzhPD6qEq0LNiL3gcbajWuiBKv=s2000#/images/photo-328.jpg",
+      "type": "photo",
+      "title": "Boat at dusk",
+      "description": "A boat on the lake with the hills behind.",
+      "chapter": "jagmandir",
+      "time": "20 Dec · 6:08 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Jag Mandir, Lake Pichola"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1zlwscJroY3GzxcbHYHp44aRuTFqtEZHF=s2000#/images/photo-329.jpg",
+      "type": "photo",
+      "title": "Lamps along the jetty",
+      "description": "Lamps along the Jag Mandir promenade, the sky going orange.",
+      "chapter": "jagmandir",
+      "time": "20 Dec · 6:15 pm",
+      "w": 1125,
+      "h": 2000,
+      "location": "Jag Mandir, Lake Pichola"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1sry5qXNtBd5JwXI-b3eUZch8zonCa4ZS=s2000#/images/photo-330.jpg",
+      "type": "photo",
+      "title": "Jag Mandir lit up",
+      "description": "The island's pavilions lit up on the water.",
+      "chapter": "jagmandir",
+      "time": "20 Dec · 6:39 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Jag Mandir, Lake Pichola"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1_1P0HLnYkI6Mzy45OvVrma3oWQCpwg-1=s2000#/images/photo-331.jpg",
+      "type": "photo",
+      "title": "Sohan, Vishnu and Subhash",
+      "description": "Sohan, Vishnu and Subhash at the Jag Mandir gate at night.",
+      "chapter": "jagmandir",
+      "time": "20 Dec · 6:41 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Jag Mandir, Lake Pichola"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1YLZ1zm2jrGa1_6N-vFDIJS85chn1jkz4=s2000#/images/photo-332.jpg",
+      "type": "photo",
+      "title": "Bhavani Chaat Corner",
+      "description": "Cooks at a busy chaat stall.",
+      "chapter": "chaat",
+      "time": "20 Dec · 8:19 pm",
+      "w": 2000,
+      "h": 1125,
+      "location": "Udaipur"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/12VwGyLUHmcxRI9kpB-v5IOpZJzlahL0T=s2000#/images/photo-333.jpg",
+      "type": "photo",
+      "title": "Morning temple",
+      "description": "A white marble temple in the morning sun.",
+      "chapter": "upushkar",
+      "time": "21 Dec · 8:04 am",
+      "w": 1125,
+      "h": 2000,
+      "location": "Udaipur"
     }
   ]
 }
