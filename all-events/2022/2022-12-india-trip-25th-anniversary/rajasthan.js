@@ -79,7 +79,10 @@
     horse: '<path d="M5 21l1-7 3-3h6l2-4 1-3 2 3 1 3-2 1-1 2v8M9 21v-5M15 21v-5M5 14c-2 0-3 1-3 3"/>',
     fountain: '<path d="M12 14V5M12 5c-3 0-5 2-6 5M12 5c3 0 5 2 6 5M12 2v3"/><path d="M4 14h16l-2 6H6z"/>',
     monkey: '<circle cx="12" cy="10" r="5"/><circle cx="6" cy="9" r="1.8"/><circle cx="18" cy="9" r="1.8"/><path d="M10 9h.01M14 9h.01M10 12.5c1 1 3 1 4 0M8 15l-2 6h12l-2-6M18 19c3 0 4-2 3-4"/>',
-    mountain: '<path d="M2 20l6-10 4 6 3-4 7 8z"/><path d="M8 10l2 3"/>'
+    mountain: '<path d="M2 20l6-10 4 6 3-4 7 8z"/><path d="M8 10l2 3"/>',
+    diya: '<path d="M3 14h18c-1 4-5 6-9 6s-8-2-9-6z"/><path d="M12 11c-2-2-1-5 0-7 1 2 2 5 0 7zM18 14l3-2"/>',
+    lotus: '<path d="M12 20c-3-3-3-9 0-13 3 4 3 10 0 13z"/><path d="M12 20c-5 0-8-4-8-8 4 0 7 3 8 8zM12 20c5 0 8-4 8-8-4 0-7 3-8 8zM3 20h18"/>',
+    bat: '<path d="M14 3l3 3-9 9-3-1-1-3z"/><path d="M4 17l-2 2 3 3 2-2M4.5 16.5l3 3"/><circle cx="18" cy="17" r="2.5"/>'
   };
   const ic = n => ICON[n] ? `<svg viewBox="0 0 24 24" aria-hidden="true">${ICON[n]}</svg>` : "";
 
@@ -159,7 +162,32 @@
       <path d="M155 89h.01M165 89h.01" stroke-width="4"/><ellipse cx="160" cy="95" rx="2.6" ry="3.4" fill="#3b1f12"/>
     </g>
     <g fill="#3b1f12" font-family="Sarpanch, sans-serif" font-size="22" font-weight="800"><text x="190" y="104">?!</text><text x="118" y="98">!</text></g></svg>`;
-  const ART = { rat, zip };
+  /* cartoon: a Ratnagiri langur with designs on our snacks */
+  const langur = `<svg viewBox="0 0 320 200" role="img" aria-label="Cartoon of a grey langur on temple steps eyeing a banana">
+    <rect x="0" y="0" width="320" height="200" fill="#dfe8f2"/><path d="M0 150h320v50H0z" fill="#b8573f"/><path d="M0 170h320M0 188h320" stroke="#8f3f2c" stroke-width="3"/>
+    <g stroke="#3b1f12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M118 150c-40 0-60-30-46-70 6-16 24-10 18 6-8 22 2 46 30 48" fill="none" stroke-width="5"/>
+      <ellipse cx="150" cy="122" rx="36" ry="34" fill="#c9c4b8"/>
+      <path d="M126 150l-6 6h14M172 150l6 6h-14" fill="#3b1f12"/>
+      <circle cx="150" cy="70" r="30" fill="#c9c4b8"/>
+      <path d="M132 64c4-14 32-14 36 0 2 10-4 24-18 24s-20-14-18-24z" fill="#2b2b2b"/>
+      <circle cx="142" cy="66" r="3.5" fill="#fff" stroke="none"/><circle cx="158" cy="66" r="3.5" fill="#fff" stroke="none"/>
+      <path d="M144 79c4 2 8 2 12 0" fill="none" stroke="#fff" stroke-width="2"/>
+      <path d="M134 106c14 8 32 8 44-4l18-18" fill="none" stroke-width="6"/>
+    </g>
+    <path d="M214 76c14 2 26 12 26 28-8-12-18-16-30-16z" fill="#f2c94c" stroke="#3b1f12" stroke-width="3" stroke-linejoin="round"/>
+    <g fill="#3b1f12" font-family="Sarpanch, sans-serif" font-size="20" font-weight="800"><text x="236" y="70">!!</text></g></svg>`;
+  /* cartoon: a glass of chai with a cricket bat and ball, for Chai Pe Charcha */
+  const chai = `<svg viewBox="0 0 320 200" role="img" aria-label="Cartoon of a glass of chai next to a cricket bat and ball">
+    <rect x="0" y="0" width="320" height="200" fill="#fbecd3"/><path d="M0 160h320v40H0z" fill="#e0b27a"/>
+    <g stroke="#3b1f12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M96 70h64l-8 90h-48z" fill="#fff" fill-opacity=".6"/><path d="M100 96h56l-6 64h-44z" fill="#c68a4c"/>
+      <path d="M112 58c-6-10 6-14 0-24M128 58c-6-10 6-14 0-24M144 58c-6-10 6-14 0-24" fill="none" stroke="#a48b6a"/>
+      <path d="M226 30l16 10-38 106-14 4-8-10z" fill="#e8c992"/><path d="M190 150l-10 22 10 6 10-22" fill="#7a4a2a"/>
+      <circle cx="252" cy="152" r="12" fill="#c0392b"/><path d="M243 145c6 4 12 10 16 16" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="3 3"/>
+    </g>
+    <g font-family="Sarpanch, sans-serif" font-weight="800" fill="#7a1f2b"><text x="40" y="188" font-size="16">CHAI PE CHARCHA</text><text x="180" y="26" font-size="12" fill="#3b1f12">JAIPUR · SAN DIEGO</text></g></svg>`;
+  const ART = { rat, zip, langur, chai };
   const cartoonOf = cn => cn ? `<section class="cartoon reveal" aria-label="Cartoon">${ART[cn.art] || rat}<div><p class="bub">${esc(cn.bubble)}</p><small>${esc(cn.caption)}</small></div></section>` : "";
   const cartoon = () => cartoonOf(hubData.cartoon);
 
@@ -183,18 +211,22 @@
     const lon0 = 70.3, lon1 = 78.8, lat0 = 24.2, lat1 = 29.0, Wd = 900, Hd = 520, pad = 50;
     const X = lo => pad + (lo - lon0) / (lon1 - lon0) * (Wd - 2 * pad), Y = la => pad + (lat1 - la) / (lat1 - lat0) * (Hd - 2 * pad);
     const pts = S.map(s => [X(s.lon), Y(s.lat)]);
+    /* the drive back to the airport, and the flight out */
+    const endS = S[S.length - 1], endAt = endS && endS.end_at && S.find(s => s.id === endS.end_at);
+    const back = endAt ? `<path d="M${X(endS.lon).toFixed(1)} ${Y(endS.lat).toFixed(1)} L${X(endAt.lon).toFixed(1)} ${Y(endAt.lat).toFixed(1)}" stroke="${esc(endS.pagri)}" stroke-width="3" fill="none" stroke-dasharray="3 7" stroke-linecap="round"/>
+        <g transform="translate(${(X(endAt.lon) - 62).toFixed(1)} ${(Y(endAt.lat) + 40).toFixed(1)})"><svg x="0" y="0" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#3b1f12" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICON.plane}</svg><text x="30" y="19" class="reg">TO GOA</text></g>` : "";
     const road = pts.map((p, i) => `${i ? "L" : "M"}${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join(" ");
     const pins = S.map((s, i) => { const [x, y] = pts[i], up = (i === 2 || i === 4) ? 36 : -24;
       return `<a class="pt" href="${esc(s.page)}" aria-label="${esc(s.title)}"><circle cx="${x}" cy="${y}" r="15" fill="${esc(s.pagri)}" stroke="#3b1f12" stroke-width="3"/>
         <text x="${x}" y="${y + 5}" text-anchor="middle" class="n" fill="${esc(s.ink || "#fff")}">${esc(s.no)}</text>
         ${s.id === "udaipur" ? `<text x="${x + 22}" y="${y + 6}" text-anchor="start" class="lab">${esc(s.short)}</text>` : `<text x="${x}" y="${y + up}" text-anchor="middle" class="lab">${esc(s.short)}</text>`}</a>`; }).join("");
-    const map = `<section class="map reveal" aria-label="Route map"><h2>The royal route</h2><p>Eight stops in ten days, about 1,690 km by road from Delhi through the Thar to the lakes of Udaipur. Tap a city to open it.</p>
-      <svg viewBox="0 0 ${Wd} ${Hd}" role="img" aria-label="Route from Delhi via Agra, Abhaneri, Jaipur, Deshnoke and Bikaner to Jaisalmer, Jodhpur and Udaipur">
+    const map = `<section class="map reveal" aria-label="Route map"><h2>The royal route</h2><p>Nine stops in eleven days, about 2,125 km by road: from Delhi through the Thar to the lakes of Udaipur and holy Pushkar, then back to Jaipur for the flight to Goa. Tap a city to open it.</p>
+      <svg viewBox="0 0 ${Wd} ${Hd}" role="img" aria-label="Route from Delhi via Agra, Abhaneri, Jaipur, Deshnoke and Bikaner to Jaisalmer, Jodhpur, Udaipur and Pushkar, then back to Jaipur">
         <rect x="0" y="0" width="${Wd}" height="${Hd}" rx="18" fill="#f6e7c8"/>
         <path d="M0 ${Hd * 0.55} C ${Wd * 0.15} ${Hd * 0.4}, ${Wd * 0.25} ${Hd * 0.7}, ${Wd * 0.42} ${Hd * 0.62}" stroke="#e7cf9f" stroke-width="60" fill="none" stroke-linecap="round" opacity=".7"/>
         <text x="${X(72.0)}" y="${Y(28.3)}" class="reg">THAR DESERT</text><text x="${X(75.6)}" y="${Y(25.6)}" text-anchor="middle" class="reg">RAJASTHAN</text><text x="${X(72.6)}" y="${Y(24.75)}" text-anchor="middle" class="reg">MEWAR</text><text x="${X(78.75)}" y="${Y(25.95)}" text-anchor="end" class="reg">UTTAR PRADESH</text>
         <path d="${road}" stroke="#3b1f12" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".18"/>
-        <path d="${road}" stroke="#7a1f2b" stroke-width="3.5" fill="none" stroke-dasharray="10 8" stroke-linecap="round"/>${pins}</svg>
+        <path d="${road}" stroke="#7a1f2b" stroke-width="3.5" fill="none" stroke-dasharray="10 8" stroke-linecap="round"/>${back}${pins}</svg>
       <ul class="legs">${S.slice(1).map((s, i) => `<li><b>${esc(S[i].short)} → ${esc(s.short)}</b><span>≈${s.km - S[i].km} km</span></li>`).join("")}</ul></section>`;
     const hero = K.order.find(m => src(m.file) === src(e.hero));
     const cards = S.map(s => `<li class="reveal"><a class="gatecard" href="${esc(s.page)}" style="--g:${esc(s.pagri)};--gi:${esc(s.ink || "#fff")}">
@@ -209,7 +241,7 @@
         ${map}
         <h2 class="bh">City by city <small>${K.order.length} photos &amp; videos</small></h2><ol class="cities">${cards}</ol>
         ${st ? `<section class="stamp reveal" aria-label="Rajasthani turban stamp"><figure><img src="${esc(st.img)}" alt="${esc(st.label)}" loading="lazy"></figure>
-          <div><small>Theme of the trip</small><h3>Forts and pagris</h3><p>In Rajasthan the turban (pagri or safa) says where you are from and what the day is: saffron and pink for weddings and festivals, leheriya waves for the monsoon. On these pages every city wears its own: marigold for Delhi, marble white for Agra, stepwell indigo for Abhaneri, pink for Jaipur, desert red for Bikaner, golden sand for Jaisalmer, Brahmin blue for Jodhpur and lake green for Udaipur.</p>
+          <div><small>Theme of the trip</small><h3>Forts and pagris</h3><p>In Rajasthan the turban (pagri or safa) says where you are from and what the day is: saffron and pink for weddings and festivals, leheriya waves for the monsoon. On these pages every city wears its own: marigold for Delhi, marble white for Agra, stepwell indigo for Abhaneri, pink for Jaipur, desert red for Bikaner, golden sand for Jaisalmer, Brahmin blue for Jodhpur, lake green for Udaipur and rose for Pushkar.</p>
           <p class="src">Image: <a href="${esc(st.source)}" target="_blank" rel="noopener">${esc(st.label)}</a>, ${esc(st.credit)}, Wikimedia Commons (${esc(st.license)}).</p></div></section>` : ""}
         ${cartoon()}
       </main>${foot({ href: S[0].page, title: S[0].title }, "Start")}`;
