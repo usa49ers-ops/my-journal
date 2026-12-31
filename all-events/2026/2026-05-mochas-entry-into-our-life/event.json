@@ -1,7 +1,7 @@
 {
   "name": "Mocha's Entry into Our Life",
   "description": "Gotcha Day! Anitha and I picked up Mocha, a little pup from Napa Valley, in Berkeley, CA. From the very first moment we knew she was a bundle of joy and trouble.",
-  "story": "On May 31, Anitha and I drove up to Berkeley, CA to pick up Mocha, a tiny black-and-white pup from Napa Valley.\n\nThe moment we picked her up, we knew: she is a bundle of joy and trouble :) She sniffed every crack in the pavement, sat still for exactly one photo, and then wanted to explore everything all over again.\n\nBefore the long drive home, Mocha was thoroughly pampered by Neha and Neil in Pleasanton, with cuddles, belly rubs and playtime on the lawn.\n\nThen we drove her all the way from the Bay Area down to San Diego, to her new home and her new life with us.",
+  "story": "On May 31, Anitha and I drove up to Berkeley, CA to pick up Mocha, a tiny black-and-white pup from Napa Valley. First we got to meet her family: her mom and dad, and her brothers tumbling around the back of the car.\n\nThe moment we picked her up, we knew: she is a bundle of joy and trouble :) She sniffed every crack in the pavement, sat still for exactly one photo, and then wanted to explore everything all over again.\n\nBefore the long drive home, Mocha was thoroughly pampered by Neha and Neil in Pleasanton, with cuddles, belly rubs and playtime on the lawn.\n\nThen we drove her all the way from the Bay Area down to San Diego, to her new home and her new life with us.",
   "location": "Berkeley, CA",
   "date_start": "2026-05-31",
   "date_end": "2026-05-31",
@@ -24,7 +24,9 @@
     "bay area",
     "pleasanton",
     "road trip",
-    "san diego"
+    "san diego",
+    "Mocha's family",
+    "Puppy siblings"
   ],
   "cover": "https://lh3.googleusercontent.com/d/1bmBDqXwHXvvJfK9LYu-Bc78Z0oIpCXZn=s2000#/images/photo-02.jpg",
   "cover_focus": "50% 5%",
@@ -32,6 +34,12 @@
   "page": "index.html",
   "closing": "Welcome home, Mocha. Our bundle of joy (and trouble).",
   "chapters": [
+    {
+      "id": "family",
+      "title": "Meet the Family",
+      "time": "Berkeley · before we left",
+      "text": "Before she came home with us, Mocha with her brothers and her parents."
+    },
     {
       "id": "gotcha",
       "title": "Gotcha!",
@@ -52,6 +60,39 @@
     }
   ],
   "media": [
+    {
+      "file": "https://lh3.googleusercontent.com/d/1OGIxB8C3U493NZ5K0jlKm_nZGSDoO2d2=s2000#/images/photo-13.jpg",
+      "type": "photo",
+      "title": "Mom, Dad and a little one",
+      "description": "Mocha's parents: a curly, dark-coated dog and a black, white and tan Bernese-type dog, with one of their pups at their feet.",
+      "chapter": "family",
+      "time": "May 31",
+      "w": 1200,
+      "h": 1600,
+      "location": "Berkeley, CA"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1Kb-Ot_vpWf4Ch9HiAmvwH3VI--Jhnmzs=s2000#/images/photo-14.jpg",
+      "type": "photo",
+      "title": "Which one is Mocha?",
+      "description": "A black-and-white pup with Mocha's white chest and paws in the back of the car, a littermate curled up beside her.",
+      "chapter": "family",
+      "time": "May 31",
+      "w": 1200,
+      "h": 1600,
+      "location": "Berkeley, CA"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1N-IBZ-N_Xvj5sHskp_poE4FrrHpVOhC4=s2000#/images/photo-15.jpg",
+      "type": "photo",
+      "title": "Big brother in tri-colour",
+      "description": "One of Mocha's brothers, black with tan eyebrows and a white chest, lounging on the car blanket.",
+      "chapter": "family",
+      "time": "May 31",
+      "w": 1200,
+      "h": 1600,
+      "location": "Berkeley, CA"
+    },
     {
       "file": "https://lh3.googleusercontent.com/d/17dhwtZE5n9e0LhNpbYYgjoC_R_kVXQBq=s2000#/images/photo-01.jpg",
       "type": "photo",

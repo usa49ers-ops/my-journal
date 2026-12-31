@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T21:48:34",
+  "generated": "2026-12-31T13:53:01",
   "media_source": "local",
   "profile": {
     "name": "Subhash",
@@ -8,23 +8,83 @@
     "photo": "profile/subhash.jpg",
     "collage": [
       {
-        "file": "https://lh3.googleusercontent.com/d/1Ob2Q7uCdHblS1cVXEDXShwVR6xNoYbqX=s2000#/images/photo-12.jpg",
-        "title": "Follow the leader",
-        "subtitle": "Mocha's Entry into Our Life · May 2026",
-        "w": 900,
-        "h": 1600,
+        "file": "https://lh3.googleusercontent.com/d/1FMRLfHpTAoIbjSnVWJp60s8jrEP3RQ0L=s2000#/images/photo-03.jpg",
+        "title": "The whole team",
+        "subtitle": "Hike with the Intuit Data Team · Jun 2026",
+        "w": 2400,
+        "h": 1275,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2026-05-mochas-entry-into-our-life"
+        "event": "2026-06-hike-with-the-intuit-data-team"
       },
       {
-        "file": "https://lh3.googleusercontent.com/d/1pA5PLPHTVxS7_tfOJCfE7hGj8mBnXASq=s2000#/images/photo-08.jpg",
-        "title": "Sparks fly",
-        "subtitle": "Diwali at Rajesh's Home · Oct 2017",
-        "w": 1325,
+        "file": "https://lh3.googleusercontent.com/d/1EPGXiN8w9aa4JXs8fOvhC6Cpj8mBzmj5=s2000#/images/photo-293.jpg",
+        "title": "The Lake Palace lit up",
+        "subtitle": "India Trip for Our 25th Wedding Anniversary · Dec 2022",
+        "w": 2000,
+        "h": 1125,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2022-12-india-trip-25th-anniversary"
+      },
+      {
+        "file": "https://lh3.googleusercontent.com/d/15_9DvVEFDKvDAjfBslIIS8pkbYWSTWnu=s2000#/images/photo-06.jpg",
+        "title": "Blessing the door",
+        "subtitle": "787 Deodar Housewarming · Nov 2025",
+        "w": 841,
+        "h": 1800,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2025-11-787-deodar-housewarming"
+      },
+      {
+        "file": "https://lh3.googleusercontent.com/d/1lc2ZPKmGzRgvX54esbV2bgvvePpAwEmd=s2000#/images/photo-22.jpg",
+        "title": "Tucking in",
+        "subtitle": "Hiking with Mocha in Julian · Dec 2026",
+        "w": 1125,
         "h": 2000,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-12-hiking-with-mocha-in-julian"
+      },
+      {
+        "file": "https://lh3.googleusercontent.com/d/1nXyuSP2tm6S_Y9EHd_wW6otg9jiKS30W=s2000#/images/photo-03.jpg",
+        "title": "Around the fire pit",
+        "subtitle": "Thanksgiving · Nov 2026",
+        "w": 2000,
+        "h": 934,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-11-thanksgiving"
+      },
+      {
+        "file": "https://lh3.googleusercontent.com/d/1Ryw0ZQoBCW6lKsa4oUdcuq8FrzOj1-iU=s2000#/images/photo-02.jpg",
+        "title": "Front-row seats",
+        "subtitle": "Maya Rao's Wedding · Aug 2026",
+        "w": 1600,
+        "h": 900,
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "event": "2026-08-maya-rao-wedding"
+      },
+      {
+        "file": "https://lh3.googleusercontent.com/d/1Z1hTVX8hnlw7-qEtPosVnptIwRaVBJKU=s2000#/images/photo-01.jpg",
+        "title": "Ready for Lakshmi",
+        "subtitle": "Diwali at Rajesh's Home · Oct 2017",
+        "w": 2000,
+        "h": 1500,
         "focus": [
           0.5,
           0.4
@@ -32,76 +92,16 @@
         "event": "2017-10-diwali-at-rajeshs-home"
       },
       {
-        "file": "https://lh3.googleusercontent.com/d/1xyF_RmekpJwHYeV63VCe6el517Q9gavj=s2000#/images/photo-1171.jpg",
-        "title": "Cloud in the valley",
-        "subtitle": "Kailash Calling – A Journey of Faith and Discovery 🕉️ · Jul 2025",
-        "w": 1500,
-        "h": 2000,
+        "file": "https://lh3.googleusercontent.com/d/11uWI4CrPbQ8nvCoDr72qpTBE9qE-Fwyn=s2000#/images/photo-06.jpg",
+        "title": "Under the string lights",
+        "subtitle": "Naresh's Granddaughter's Naming Ceremony · Jan 2026",
+        "w": 900,
+        "h": 1600,
         "focus": [
           0.5,
           0.4
         ],
-        "event": "2025-07-kailash-calling"
-      },
-      {
-        "file": "https://lh3.googleusercontent.com/d/1M8nLqv0geoI7nSHDl1mCoAJEbMZg4Pqu=s2000#/images/photo-05.jpg",
-        "title": "Big sky",
-        "subtitle": "Visit to Coronado with Aunt and Uncle · Jan 2020",
-        "w": 2000,
-        "h": 1500,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2020-01-visit-to-coronado-with-aunt-and-uncle"
-      },
-      {
-        "file": "https://lh3.googleusercontent.com/d/1cM-Vtjs70fyaewQvOup65V1lR0p3b33z=s2000#/images/photo-239.jpg",
-        "title": "Carving our names",
-        "subtitle": "Road Trip to Southern National Parks · Dec 2019",
-        "w": 1500,
-        "h": 2000,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2019-12-road-trip-to-southern-national-parks"
-      },
-      {
-        "file": "https://lh3.googleusercontent.com/d/1APv9qYigcXQW55-xicwygxsdjZTn063Z=s2000#/images/photo-27.jpg",
-        "title": "Hilltop shrine",
-        "subtitle": "Kollur and Kodachadri Hill · Dec 2020",
-        "w": 2000,
-        "h": 1500,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2020-12-kollur-and-kodachadri-hill"
-      },
-      {
-        "file": "https://lh3.googleusercontent.com/d/1Tj8I0LF3qxzTo78RsKORX9KPdOznzeK3=s2000#/images/photo-04.jpg",
-        "title": "I made it here",
-        "subtitle": "Thaipusam in the Bay Area · Jan 2026",
-        "w": 1600,
-        "h": 900,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2026-01-thaipusam-in-the-bay-area"
-      },
-      {
-        "file": "https://lh3.googleusercontent.com/d/1s61rlWYO_JYhA8agM623B1nzuq94Bnyh=s2000#/images/photo-1342.jpg",
-        "title": "Sheepdog",
-        "subtitle": "Everest Base Camp Trek – A Journey to the Foot of the World's Highest Mountain 🏔️ · Oct 2024",
-        "w": 1125,
-        "h": 2000,
-        "focus": [
-          0.5,
-          0.4
-        ],
-        "event": "2024-10-everest-base-camp-trek"
+        "event": "2026-01-nareshs-granddaughters-naming-ceremony"
       }
     ]
   },
@@ -184,8 +184,10 @@
     "Bhaktapur",
     "Bikaner",
     "Brahma Temple",
+    "Calangute",
     "Chai Pe Charcha",
     "Chand Baori",
+    "Christmas in Goa",
     "City Palace",
     "City Palace Udaipur",
     "Darchen",
@@ -198,7 +200,10 @@
     "Everest",
     "Everest Base Camp",
     "FIFA World Cup 2022",
+    "Fontainhas",
     "Gadisar Lake",
+    "Goa",
+    "Goan food",
     "Hawa Mahal",
     "India",
     "Indian Army",
@@ -221,11 +226,14 @@
     "Lake Palace",
     "Lake Pichola",
     "Lukla",
+    "Madgaon",
     "Madurai",
     "Manasarovar",
     "Mandore",
+    "Mandrem",
     "Meenakshi Temple",
     "Mehrangarh",
+    "Mocha's family",
     "Nahargarh",
     "Namche Bazaar",
     "Nathdwara",
@@ -233,9 +241,11 @@
     "New Year's Eve",
     "Om Banna",
     "Pamban Bridge",
+    "Panjim",
     "Pashupatinath",
     "Patrika Gate",
     "Phaplu",
+    "Puppy siblings",
     "Pushkar",
     "Pushkar Lake",
     "Rajasthan",
@@ -3458,7 +3468,7 @@
       "name": "Mocha's Entry into Our Life",
       "folder": "all-events/2026/2026-05-mochas-entry-into-our-life/",
       "description": "Gotcha Day! Anitha and I picked up Mocha, a little pup from Napa Valley, in Berkeley, CA. From the very first moment we knew she was a bundle of joy and trouble.",
-      "story": "On May 31, Anitha and I drove up to Berkeley, CA to pick up Mocha, a tiny black-and-white pup from Napa Valley.\n\nThe moment we picked her up, we knew: she is a bundle of joy and trouble :) She sniffed every crack in the pavement, sat still for exactly one photo, and then wanted to explore everything all over again.\n\nBefore the long drive home, Mocha was thoroughly pampered by Neha and Neil in Pleasanton, with cuddles, belly rubs and playtime on the lawn.\n\nThen we drove her all the way from the Bay Area down to San Diego, to her new home and her new life with us.",
+      "story": "On May 31, Anitha and I drove up to Berkeley, CA to pick up Mocha, a tiny black-and-white pup from Napa Valley. First we got to meet her family: her mom and dad, and her brothers tumbling around the back of the car.\n\nThe moment we picked her up, we knew: she is a bundle of joy and trouble :) She sniffed every crack in the pavement, sat still for exactly one photo, and then wanted to explore everything all over again.\n\nBefore the long drive home, Mocha was thoroughly pampered by Neha and Neil in Pleasanton, with cuddles, belly rubs and playtime on the lawn.\n\nThen we drove her all the way from the Bay Area down to San Diego, to her new home and her new life with us.",
       "location": "Berkeley, CA",
       "date_range": {
         "start": "2026-05-31",
@@ -3483,14 +3493,49 @@
         "bay area",
         "pleasanton",
         "road trip",
-        "san diego"
+        "san diego",
+        "Mocha's family",
+        "Puppy siblings"
       ],
       "cover": "https://lh3.googleusercontent.com/d/1bmBDqXwHXvvJfK9LYu-Bc78Z0oIpCXZn=s2000#/images/photo-02.jpg",
       "cover_focus": "50% 5%",
       "page": "all-events/2026/2026-05-mochas-entry-into-our-life/index.html",
-      "photo_count": 12,
+      "photo_count": 15,
       "video_count": 5,
       "media": [
+        {
+          "file": "https://lh3.googleusercontent.com/d/1OGIxB8C3U493NZ5K0jlKm_nZGSDoO2d2=s2000#/images/photo-13.jpg",
+          "type": "photo",
+          "title": "Mom, Dad and a little one",
+          "description": "Mocha's parents: a curly, dark-coated dog and a black, white and tan Bernese-type dog, with one of their pups at their feet.",
+          "chapter": "family",
+          "time": "May 31",
+          "w": 1200,
+          "h": 1600,
+          "location": "Berkeley, CA"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1Kb-Ot_vpWf4Ch9HiAmvwH3VI--Jhnmzs=s2000#/images/photo-14.jpg",
+          "type": "photo",
+          "title": "Which one is Mocha?",
+          "description": "A black-and-white pup with Mocha's white chest and paws in the back of the car, a littermate curled up beside her.",
+          "chapter": "family",
+          "time": "May 31",
+          "w": 1200,
+          "h": 1600,
+          "location": "Berkeley, CA"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1N-IBZ-N_Xvj5sHskp_poE4FrrHpVOhC4=s2000#/images/photo-15.jpg",
+          "type": "photo",
+          "title": "Big brother in tri-colour",
+          "description": "One of Mocha's brothers, black with tan eyebrows and a white chest, lounging on the car blanket.",
+          "chapter": "family",
+          "time": "May 31",
+          "w": 1200,
+          "h": 1600,
+          "location": "Berkeley, CA"
+        },
         {
           "file": "https://lh3.googleusercontent.com/d/17dhwtZE5n9e0LhNpbYYgjoC_R_kVXQBq=s2000#/images/photo-01.jpg",
           "type": "photo",
@@ -3679,6 +3724,12 @@
       ],
       "hero": "https://lh3.googleusercontent.com/d/1zE32YxuKfODe_019UPmV5sKUTDJZOafd=s2000#/images/photo-06.jpg",
       "chapters": [
+        {
+          "id": "family",
+          "title": "Meet the Family",
+          "time": "Berkeley · before we left",
+          "text": "Before she came home with us, Mocha with her brothers and her parents."
+        },
         {
           "id": "gotcha",
           "title": "Gotcha!",
@@ -82411,12 +82462,12 @@
       "id": "2022-12-india-trip-25th-anniversary",
       "name": "India Trip for Our 25th Wedding Anniversary",
       "folder": "all-events/2022/2022-12-india-trip-25th-anniversary/",
-      "description": "Twenty-five years married, and a family road trip to celebrate: the boys picked up at Delhi airport, the Taj Mahal at sunrise, the Chand Baori stepwell, Jaipur's palaces, a film shoot with elephants at Amber Fort, the rat temple at Deshnoke, a desert camp, the golden fort and the War Museum in Jaisalmer, Mehrangarh and the World Cup final in Jodhpur, sunset boat rides and a zip line in Udaipur, and Brahma's holy lake and the langurs of Pushkar.",
-      "story": "For our 25th wedding anniversary we went on a road trip through North India and Rajasthan, nine stops in eleven days.\n\nWe picked up the kids, Sohan and Vishnu, at Delhi airport, stopped at Anitha's cousin's place, and drove to Agra to see the Taj Mahal at sunrise with Kaushal. On the way to Jaipur we stopped at Abhaneri's Chand Baori, a stepwell with thousands of steps going down to the water: the traditional way to build a lake in Rajasthan.\n\nIn Jaipur we saw all the key sights and ate well at Laxmi Misthan Bhandar. Our hotel was right next to the vegetable market, and at City Palace and Amber Fort we walked straight into a Malayalam film shoot with elephants and Tamannaah Bhatia. Then on to Bikaner via the rat temple at Deshnoke, where Subhash got sick and slept the day away.\n\nWe carried on to Jaisalmer and stayed in a desert camp on the Sam dunes: camels and a folk dance at sunset, a show around the fire at night, and an early-morning tour of the dunes. Later we visited the colourful Jaisalmer Fort, and the highlight was the Indian Army's Jaisalmer War Museum.\n\nThe next city was Jodhpur, on World Cup final day: Mehrangarh Fort in the afternoon, sunset over the blue city, and Argentina beating France on penalties that night. The next morning we saw Mandore Gardens and the Om Banna shrine.\n\nThen Udaipur, the city of lakes and palaces: a fantastic sunset boat ride with views of the City Palace and the Lake Palace in the middle of the lake, Jag Mandir, and a zip line our driver talked us into. After Udaipur we continued our journey towards Pushkar.\n\nIn Pushkar we saw the holy lake, the Brahma Temple and the langurs on the way up to the Savitri temple, did some purchases and met a few locals. From Pushkar we drove back to Jaipur for our flight to Goa, with a stop at a tea shop called Chai Pe Charcha, the same name as our cricket club in San Diego.",
-      "location": "Delhi → Agra → Abhaneri → Jaipur → Deshnoke → Bikaner → Jaisalmer → Jodhpur → Udaipur → Pushkar → Jaipur, India",
+      "description": "Twenty-five years married, and a family road trip to celebrate: the boys picked up at Delhi airport, the Taj Mahal at sunrise, the Chand Baori stepwell, Jaipur's palaces, a film shoot with elephants at Amber Fort, the rat temple at Deshnoke, a desert camp, the golden fort and the War Museum in Jaisalmer, Mehrangarh and the World Cup final in Jodhpur, sunset boat rides and a zip line in Udaipur, Brahma's holy lake and the langurs of Pushkar, and Christmas on the beaches of Goa.",
+      "story": "For our 25th wedding anniversary we went on a road trip through North India and Rajasthan, ten stops in fifteen days.\n\nWe picked up the kids, Sohan and Vishnu, at Delhi airport, stopped at Anitha's cousin's place, and drove to Agra to see the Taj Mahal at sunrise with Kaushal. On the way to Jaipur we stopped at Abhaneri's Chand Baori, a stepwell with thousands of steps going down to the water: the traditional way to build a lake in Rajasthan.\n\nIn Jaipur we saw all the key sights and ate well at Laxmi Misthan Bhandar. Our hotel was right next to the vegetable market, and at City Palace and Amber Fort we walked straight into a Malayalam film shoot with elephants and Tamannaah Bhatia. Then on to Bikaner via the rat temple at Deshnoke, where Subhash got sick and slept the day away.\n\nWe carried on to Jaisalmer and stayed in a desert camp on the Sam dunes: camels and a folk dance at sunset, a show around the fire at night, and an early-morning tour of the dunes. Later we visited the colourful Jaisalmer Fort, and the highlight was the Indian Army's Jaisalmer War Museum.\n\nThe next city was Jodhpur, on World Cup final day: Mehrangarh Fort in the afternoon, sunset over the blue city, and Argentina beating France on penalties that night. The next morning we saw Mandore Gardens and the Om Banna shrine.\n\nThen Udaipur, the city of lakes and palaces: a fantastic sunset boat ride with views of the City Palace and the Lake Palace in the middle of the lake, Jag Mandir, and a zip line our driver talked us into. After Udaipur we continued our journey towards Pushkar.\n\nIn Pushkar we saw the holy lake, the Brahma Temple and the langurs on the way up to the Savitri temple, did some purchases and met a few locals. From Pushkar we drove back to Jaipur for our flight to Goa, with a stop at a tea shop called Chai Pe Charcha, the same name as our cricket club in San Diego.\n\nNext stop was Goa: immaculate beaches at Mandrem, the colourful quarters and Portuguese churches of Panjim, seafood, and Christmas by the sea. On 26 December we caught the train from Madgaon to Mangalore, planning a stop at Murdeshwar to visit the Idagunji Ganesha and the Yakshini temple, with Azhar Bhai (Praveen) waiting to pick us up at Mangalore station.",
+      "location": "Delhi → Agra → Abhaneri → Jaipur → Deshnoke → Bikaner → Jaisalmer → Jodhpur → Udaipur → Pushkar → Jaipur → Goa, India",
       "date_range": {
         "start": "2022-12-12",
-        "end": "2022-12-22"
+        "end": "2022-12-26"
       },
       "type": "Travel",
       "categories": [
@@ -82469,13 +82520,21 @@
         "Savitri Mata temple",
         "Karma kriya",
         "Chai Pe Charcha",
-        "Patrika Gate"
+        "Patrika Gate",
+        "Goa",
+        "Mandrem",
+        "Panjim",
+        "Fontainhas",
+        "Calangute",
+        "Goan food",
+        "Christmas in Goa",
+        "Madgaon"
       ],
       "cover": "https://lh3.googleusercontent.com/d/1bbrkGhZDv56rOuAUqEJ5UhonP-fZcnk8=s2000#/images/photo-023.jpg",
       "cover_focus": "50% 40%",
       "page": "all-events/2022/2022-12-india-trip-25th-anniversary/index.html",
-      "photo_count": 397,
-      "video_count": 56,
+      "photo_count": 484,
+      "video_count": 65,
       "media": [
         {
           "file": "https://lh3.googleusercontent.com/d/1sGd06aEX2o9fkKR2cgbjTSPQxFqOnMD2=s2000#/images/photo-001.jpg",
@@ -87517,6 +87576,1071 @@
           "w": 1125,
           "h": 2000,
           "location": "Jawahar Circle, Jaipur"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1W9TBAsDC675SbMaK69WF-uJAG9UHLu7R=s2000#/images/photo-399.jpg",
+          "type": "photo",
+          "title": "Off the plane",
+          "description": "A young traveller in a mask and a Yosemite T-shirt walking across the tarmac at Dabolim.",
+          "chapter": "garrive",
+          "time": "23 Dec · 1:45 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Dabolim airport, Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1zuA4PUbmv_phQixhZr9gVoZVBUbMg07G=s2000#/images/photo-400.jpg",
+          "type": "photo",
+          "title": "Arriving in the night",
+          "description": "Passengers coming down the steps of the plane at 1:45 am.",
+          "chapter": "garrive",
+          "time": "23 Dec · 1:45 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Dabolim airport, Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1AnRwdxySfkNjuaksZTh9PjZjWQZJFC25=s2000#/images/photo-401.jpg",
+          "type": "photo",
+          "title": "A church lit for Christmas",
+          "description": "A white church glowing in the dark on the drive north, probably St Anthony's at Siolim.",
+          "chapter": "garrive",
+          "time": "23 Dec · 3:05 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Dabolim airport, Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1IlEL3Uop2maxtg1EyMhdyU9wr8Aso6gU=s2000#/images/photo-402.jpg",
+          "type": "photo",
+          "title": "Morning on Mandrem beach",
+          "description": "An almost empty beach and a headland, first thing in the morning.",
+          "chapter": "mandrem",
+          "time": "23 Dec · 8:10 am",
+          "w": 2000,
+          "h": 1125,
+          "location": "Mandrem, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1pmKFFGCkpxEfVu_GRCs8i-VuPJr65A6U=s2000#/images/photo-403.jpg",
+          "type": "photo",
+          "title": "The headland",
+          "description": "The beach curving away to a palm-covered point.",
+          "chapter": "mandrem",
+          "time": "23 Dec · 8:15 am",
+          "w": 2000,
+          "h": 1125,
+          "location": "Mandrem, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1FRcR9HIogxfP1RaVOI00iB457AfiC5R-=s2000#/images/photo-404.jpg",
+          "type": "photo",
+          "title": "First paddle",
+          "description": "Wading into the Arabian Sea.",
+          "chapter": "mandrem",
+          "time": "23 Dec · 12:59 pm",
+          "w": 1500,
+          "h": 2000,
+          "location": "Mandrem, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1mX1wmLqh5wr364W3Hg1Q-VXwm7LsB0vk=s2000#/images/photo-405.jpg",
+          "type": "photo",
+          "title": "All is Love",
+          "description": "A green shuttered shop with an 'All is Love' sign.",
+          "chapter": "mandrem",
+          "time": "23 Dec · 2:19 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Mandrem, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1Ainr3fg0j3WCVC-MypycKMnRoSmzk9CZ=s2000#/images/photo-406.jpg",
+          "type": "photo",
+          "title": "Vishnu Guest House",
+          "description": "A sign for Vishnu Guest House and a parking sign in Russian.",
+          "chapter": "mandrem",
+          "time": "23 Dec · 2:21 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Mandrem, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/11MeAFqdXC2J43Wad2rGlDSXiL0D0OD9U=s2000#/images/photo-407.jpg",
+          "type": "photo",
+          "title": "Satpurush Hotel",
+          "description": "The sign for a local restaurant: meals available, veg and non-veg.",
+          "chapter": "mandrem",
+          "time": "23 Dec · 2:22 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Mandrem, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1RllPSc062UCiFqbtbmaPOCZZaeq9H6MU=s2000#/images/photo-408.jpg",
+          "type": "photo",
+          "title": "Sunset through the palms",
+          "description": "The sun low over the sea behind the palms.",
+          "chapter": "gsunset1",
+          "time": "23 Dec · 5:34 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Mandrem beach, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1y2j7DgLLPivyNrmX_bUig5OY_4PgyBcf=s2000#/images/photo-409.jpg",
+          "type": "photo",
+          "title": "Beach shacks",
+          "description": "Shacks and a lifeguard hut at the top of the beach.",
+          "chapter": "gsunset1",
+          "time": "23 Dec · 5:44 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Mandrem beach, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1kGWmuxZRFQ3mzGSO4bJfpVHVxuYfFIp_=s2000#/images/photo-410.jpg",
+          "type": "photo",
+          "title": "Sun on the water",
+          "description": "The setting sun reflected in the wet sand.",
+          "chapter": "gsunset1",
+          "time": "23 Dec · 5:49 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Mandrem beach, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1uv1uyGa9RiBDip4NNUMb_EDw1LSjimBP=s2000#/images/photo-411.jpg",
+          "type": "photo",
+          "title": "Orange sun",
+          "description": "The sun dropping towards the sea.",
+          "chapter": "gsunset1",
+          "time": "23 Dec · 5:51 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Mandrem beach, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1N3qXOMBfRxVbFEceLgiIGmx5WOa8ykAZ=s2000#/images/photo-412.jpg",
+          "type": "photo",
+          "title": "Vishnu on the beach",
+          "description": "Vishnu barefoot on the wet sand at sunset.",
+          "chapter": "gsunset1",
+          "time": "23 Dec · 5:55 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Mandrem beach, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/16QHryUL_mhrB_trlOhan_ZFiQC1z6rmt=s2000#/images/photo-413.jpg",
+          "type": "photo",
+          "title": "Shacks under the palms",
+          "description": "A beach restaurant among the palms.",
+          "chapter": "gsunset1",
+          "time": "23 Dec · 5:58 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Mandrem beach, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1PEoAfaf1JIeKmc7MgEUURgaHWe0Uwak5=s2000#/images/photo-414.jpg",
+          "type": "photo",
+          "title": "Last light",
+          "description": "The beach after the sun has gone.",
+          "chapter": "gsunset1",
+          "time": "23 Dec · 6:03 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Mandrem beach, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1E0g1mYytWehHAiZiCEpuTcoLo5_t7mWT=s2000#/images/photo-415.jpg",
+          "type": "photo",
+          "title": "Drum circle",
+          "description": "Djembes set out in a circle on the sand, and the drumming begins.",
+          "chapter": "gsunset1",
+          "time": "23 Dec · 6:06 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Mandrem beach, North Goa"
+        },
+        {
+          "file": "https://drive.google.com/file/d/196Z1vAagrdDEJBVhOAgGLinjyoRuoyVs/preview#/videos/video-34-1.mp4",
+          "type": "video",
+          "title": "The drum circle (part 1 of 2)",
+          "description": "Drummers gathering on the sand in front of the shacks.",
+          "chapter": "gsunset1",
+          "time": "23 Dec · 6:06 pm",
+          "w": 1280,
+          "h": 720,
+          "poster": "https://lh3.googleusercontent.com/d/1aYV-w1Law2Bt4u2mNUBhpSjdxhs4b-q2=s2000#/images/video-34-1-poster.jpg",
+          "location": "Mandrem beach, North Goa"
+        },
+        {
+          "file": "https://drive.google.com/file/d/1JoPR8quWMhC9oY6dSJH-1uCDCK30NbVW/preview#/videos/video-34-2.mp4",
+          "type": "video",
+          "title": "The drum circle (part 2 of 2)",
+          "description": "The drumming gets going.",
+          "chapter": "gsunset1",
+          "time": "23 Dec · 6:06 pm",
+          "w": 1280,
+          "h": 720,
+          "poster": "https://lh3.googleusercontent.com/d/1lyi2wAt5sEIbfEPM0ShP_lMAXqno4POK=s2000#/images/video-34-2-poster.jpg",
+          "location": "Mandrem beach, North Goa"
+        },
+        {
+          "file": "https://drive.google.com/file/d/1mYHvk-0ddFXYe4IK_dhk4SBoQejJwIy4/preview#/videos/video-35-1.mp4",
+          "type": "video",
+          "title": "Drumming after dark (part 1 of 3)",
+          "description": "The drum circle on the beach in the dark.",
+          "chapter": "gsunset1",
+          "time": "23 Dec · 6:44 pm",
+          "w": 1280,
+          "h": 720,
+          "poster": "https://lh3.googleusercontent.com/d/1Mp_jJy6BcPcwDQZ-79J_J1ojMsB_nsoZ=s2000#/images/video-35-1-poster.jpg",
+          "location": "Mandrem beach, North Goa"
+        },
+        {
+          "file": "https://drive.google.com/file/d/1mt5b3-fZBtl-LCfGpwtrULhn2haB7cQj/preview#/videos/video-35-2.mp4",
+          "type": "video",
+          "title": "Drumming after dark (part 2 of 3)",
+          "description": "The drum circle, continued.",
+          "chapter": "gsunset1",
+          "time": "23 Dec · 6:45 pm",
+          "w": 1280,
+          "h": 720,
+          "poster": "https://lh3.googleusercontent.com/d/1rM-b7yNT0o2wKLf6E1rDxrvung3SF6Er=s2000#/images/video-35-2-poster.jpg",
+          "location": "Mandrem beach, North Goa"
+        },
+        {
+          "file": "https://drive.google.com/file/d/1QTG49hkBTdnbNO0fwgmp1SzbuhqO1gAV/preview#/videos/video-35-3.mp4",
+          "type": "video",
+          "title": "Drumming after dark (part 3 of 3)",
+          "description": "The last of the drumming.",
+          "chapter": "gsunset1",
+          "time": "23 Dec · 6:45 pm",
+          "w": 1280,
+          "h": 720,
+          "poster": "https://lh3.googleusercontent.com/d/1LdDHm_vpFnFDwtJYJlqnCuOhB-20VZLn=s2000#/images/video-35-3-poster.jpg",
+          "location": "Mandrem beach, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1n36KC9E7D4bhOd_AvtMPh3C-KYvRI0cH=s2000#/images/photo-416.jpg",
+          "type": "photo",
+          "title": "Subhash on a scooter",
+          "description": "Subhash on a scooter on a lane lined with palms.",
+          "chapter": "gmorning",
+          "time": "24 Dec · 8:22 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Morjim and Mandrem, North Goa"
+        },
+        {
+          "file": "https://drive.google.com/file/d/1YOgLK5V_BKla8U4gh2r4Z0eyFXyBetgf/preview#/videos/video-36.mp4",
+          "type": "video",
+          "title": "The hotel dog",
+          "description": "A black dog stretched out asleep on the lawn.",
+          "chapter": "gmorning",
+          "time": "24 Dec · 10:25 am",
+          "w": 720,
+          "h": 1280,
+          "poster": "https://lh3.googleusercontent.com/d/122u4HxdO_SGVjA62oqrjv7R9RRFNGU19=s2000#/images/video-36-poster.jpg",
+          "location": "Mandrem, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1e-bWjYjRzsb0R3jC_YFvQFydnv9c_7xU=s2000#/images/photo-417.jpg",
+          "type": "photo",
+          "title": "Subhash in the garden",
+          "description": "Subhash under the palms at the hotel.",
+          "chapter": "gmorning",
+          "time": "24 Dec · 10:35 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Morjim and Mandrem, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1HJZxmPcr5HdLX-RU5wIIQQCUiI5tfENZ=s2000#/images/photo-418.jpg",
+          "type": "photo",
+          "title": "The white church",
+          "description": "Our Lady of the Immaculate Conception above its zig-zag stairs.",
+          "chapter": "panjimch",
+          "time": "24 Dec · 12:33 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Immaculate Conception Church, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1jZDtzemSEeZi9vyp0sl4nWKPnG0JrHTB=s2000#/images/photo-419.jpg",
+          "type": "photo",
+          "title": "Anitha and Vishnu on the church steps",
+          "description": "Anitha and Vishnu on the stairs below the church.",
+          "chapter": "panjimch",
+          "time": "24 Dec · 12:34 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Immaculate Conception Church, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1vdceAluoZwsjcqTmJezN8lZCYV1M_kNA=s2000#/images/photo-420.jpg",
+          "type": "photo",
+          "title": "Ready for Christmas",
+          "description": "The church with chairs set out in front for the Christmas masses.",
+          "chapter": "panjimch",
+          "time": "24 Dec · 12:35 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Immaculate Conception Church, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1zHyTGyu1XlDI6b4AJGnGbSudeN5vPRg5=s2000#/images/photo-421.jpg",
+          "type": "photo",
+          "title": "Old Panjim",
+          "description": "An old red building near the church square.",
+          "chapter": "panjimch",
+          "time": "24 Dec · 12:35 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Immaculate Conception Church, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1lrxWIRjmS6otFStll7Z5DvIzkdgHXw45=s2000#/images/photo-422.jpg",
+          "type": "photo",
+          "title": "Subhash, Anitha and Sohan",
+          "description": "Subhash, Anitha and Sohan in front of the church.",
+          "chapter": "panjimch",
+          "time": "24 Dec · 12:36 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Immaculate Conception Church, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1QTbq6j6UV3NUAcGnbKS-qTMmWwLfVR07=s2000#/images/photo-423.jpg",
+          "type": "photo",
+          "title": "Church square",
+          "description": "The square and the streets of central Panjim.",
+          "chapter": "panjimch",
+          "time": "24 Dec · 12:36 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Immaculate Conception Church, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1CtZ0G_NYMTPB2LaW2dvfX2RPZSt4m4tB=s2000#/images/photo-424.jpg",
+          "type": "photo",
+          "title": "Into Fontainhas",
+          "description": "A lane of colourful houses in the Latin Quarter.",
+          "chapter": "fontainhas",
+          "time": "24 Dec · 12:41 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Fontainhas, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1Y-2zZ4IIT-lqF1n0-d1NIsuRJSbuPz8i=s2000#/images/photo-425.jpg",
+          "type": "photo",
+          "title": "Yellow walls",
+          "description": "Yellow and green houses along a narrow lane.",
+          "chapter": "fontainhas",
+          "time": "24 Dec · 12:42 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Fontainhas, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1gNfW8-e-ZBPx9IzgmrNn1j6hHFt-5AXI=s2000#/images/photo-426.jpg",
+          "type": "photo",
+          "title": "Anitha in Fontainhas",
+          "description": "Anitha in a lane of yellow Portuguese houses.",
+          "chapter": "fontainhas",
+          "time": "24 Dec · 12:42 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Fontainhas, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1KVNg_of7wWHf2Y139FjgvZZlSn057Ofh=s2000#/images/photo-427.jpg",
+          "type": "photo",
+          "title": "Ourem creek",
+          "description": "The creek at the edge of Fontainhas.",
+          "chapter": "fontainhas",
+          "time": "24 Dec · 12:47 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Fontainhas, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1dHIu0e6Wg6yEcPVaJBRFxsWNwxKGHLo1=s2000#/images/photo-428.jpg",
+          "type": "photo",
+          "title": "Christmas stars",
+          "description": "Paper stars hanging across the street.",
+          "chapter": "fontainhas",
+          "time": "24 Dec · 12:57 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Fontainhas, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1_OJhgrmONYDFRgHvyfWcI3Seag5b2itx=s2000#/images/photo-429.jpg",
+          "type": "photo",
+          "title": "Blue house",
+          "description": "A blue house at the end of the lane.",
+          "chapter": "fontainhas",
+          "time": "24 Dec · 12:57 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Fontainhas, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1JkNT7Ya9MmKgH4pmY2UZ5VeLs0Cgw6Ho=s2000#/images/photo-430.jpg",
+          "type": "photo",
+          "title": "Red house",
+          "description": "A red Portuguese house with a tiled roof.",
+          "chapter": "fontainhas",
+          "time": "24 Dec · 12:57 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Fontainhas, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1Ja6S-wVrRgGsM1cOzixWgCeaWLApKHWl=s2000#/images/photo-431.jpg",
+          "type": "photo",
+          "title": "Fontainhas cat",
+          "description": "A ginger cat curled up on the pavement.",
+          "chapter": "fontainhas",
+          "time": "24 Dec · 12:59 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Fontainhas, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1VY4NimgfSXaMVg9bLdzDdXVQCvuL-aY1=s2000#/images/photo-432.jpg",
+          "type": "photo",
+          "title": "The sweet signpost",
+          "description": "A signpost to bolo sans rival, bebinca, pastéis de nata and doce de grão.",
+          "chapter": "fontainhas",
+          "time": "24 Dec · 12:59 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Fontainhas, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1C-VVWclSiKhpdJQBeFpEqYMjweMMyuNa=s2000#/images/photo-433.jpg",
+          "type": "photo",
+          "title": "Another cat",
+          "description": "A ginger cat taking it easy by a doorway.",
+          "chapter": "fontainhas",
+          "time": "24 Dec · 1:00 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Fontainhas, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1iJ_CjAS4S9VcpZ2HTqaMWT3ab9__oo0k=s2000#/images/photo-434.jpg",
+          "type": "photo",
+          "title": "Casa San Antonio",
+          "description": "A lime-green house with a blue door.",
+          "chapter": "fontainhas",
+          "time": "24 Dec · 1:02 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Fontainhas, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1gfsDeERLe8VuhqHKRcOWphLFtWC5jku7=s2000#/images/photo-435.jpg",
+          "type": "photo",
+          "title": "Yellow door",
+          "description": "A tall wooden door in a yellow wall.",
+          "chapter": "fontainhas",
+          "time": "24 Dec · 1:02 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Fontainhas, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1t1ERPguxZjpfBK_weHCY6dFRK1mhIDuG=s2000#/images/photo-436.jpg",
+          "type": "photo",
+          "title": "A narrow lane",
+          "description": "A narrow lane with balconies and stars overhead.",
+          "chapter": "fontainhas",
+          "time": "24 Dec · 1:03 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Fontainhas, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1b86R7DoJGb_HepKb40UlOEo5N4AMPoCa=s2000#/images/photo-437.jpg",
+          "type": "photo",
+          "title": "Paper lanterns",
+          "description": "Paper lanterns strung over the street for Christmas.",
+          "chapter": "fontainhas",
+          "time": "24 Dec · 1:10 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Fontainhas, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1Knjl7Lzv-mPeO-hHBvMSYFWXDV2bebQH=s2000#/images/photo-438.jpg",
+          "type": "photo",
+          "title": "Lanterns and the church",
+          "description": "Lanterns in the trees near the church square.",
+          "chapter": "fontainhas",
+          "time": "24 Dec · 1:10 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Fontainhas, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1-aZPY9Hp_kYbqxHycfKfCzEPTR37OSK6=s2000#/images/photo-439.jpg",
+          "type": "photo",
+          "title": "Ritz Classic",
+          "description": "The fish mural at Ritz Classic.",
+          "chapter": "ritz",
+          "time": "24 Dec · 2:16 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Ritz Classic, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1qclFcdXyHS4vMdNrh1lJEm2qlNOaMbfQ=s2000#/images/photo-440.jpg",
+          "type": "photo",
+          "title": "Goa's favourite",
+          "description": "The Ritz Classic sign: Goa's favourite restaurant since 1976.",
+          "chapter": "ritz",
+          "time": "24 Dec · 2:17 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Ritz Classic, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1Y07ho_ufawpX1ov0-o2R4z6zrlPzeVI4=s2000#/images/photo-441.jpg",
+          "type": "photo",
+          "title": "Up to lunch",
+          "description": "The sign pointing to the family restaurant on the first floor.",
+          "chapter": "ritz",
+          "time": "24 Dec · 2:17 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Ritz Classic, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1UfgDw3GYRWtbPZID7hW6H4KC8j-GH7in=s2000#/images/photo-442.jpg",
+          "type": "photo",
+          "title": "Subhash on the drums",
+          "description": "Subhash jamming with two street drummers.",
+          "chapter": "ritz",
+          "time": "24 Dec · 2:33 pm",
+          "w": 1500,
+          "h": 2000,
+          "location": "Ritz Classic, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1H8_0hzOTg1ZFZbT3RbGacqdXyVYHE-aw=s2000#/images/photo-443.jpg",
+          "type": "photo",
+          "title": "Arched windows",
+          "description": "Arched windows in an ochre wall.",
+          "chapter": "fontainhas2",
+          "time": "24 Dec · 3:02 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Fontainhas, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1ZaZ4oL3zw1hAG8SxdvdD3Pv0Cwk0Vc9n=s2000#/images/photo-444.jpg",
+          "type": "photo",
+          "title": "Subhash by the yellow house",
+          "description": "Subhash in front of a yellow house with planters.",
+          "chapter": "fontainhas2",
+          "time": "24 Dec · 3:03 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Fontainhas, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1Ufe-nJAew-T8e6N8g7DTdCCDxyQcjSNJ=s2000#/images/photo-445.jpg",
+          "type": "photo",
+          "title": "Anitha at the green door",
+          "description": "Anitha in the doorway of a green house.",
+          "chapter": "fontainhas2",
+          "time": "24 Dec · 3:04 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Fontainhas, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1Jq4_ydaS8OkAfIiO_nK1XQ1bY2A3xBYZ=s2000#/images/photo-446.jpg",
+          "type": "photo",
+          "title": "St Sebastian's chapel",
+          "description": "The white Chapel of St Sebastian at the end of the lane.",
+          "chapter": "fontainhas2",
+          "time": "24 Dec · 3:05 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Fontainhas, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1UYLmr6XnmswuR0eWAY4thVwaXpqePpOJ=s2000#/images/photo-447.jpg",
+          "type": "photo",
+          "title": "Anitha under the wreath",
+          "description": "Anitha in a doorway with a Christmas wreath.",
+          "chapter": "fontainhas2",
+          "time": "24 Dec · 3:05 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Fontainhas, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1KC1Gi4U9QtppAhYvoyfpFl2JGLK9w52a=s2000#/images/photo-448.jpg",
+          "type": "photo",
+          "title": "A tilted doorway",
+          "description": "The same doorway, with the camera tilted.",
+          "chapter": "fontainhas2",
+          "time": "24 Dec · 3:06 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Fontainhas, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1q72Ur5u9qJtAnE2clDcKLmv-enie5ymY=s2000#/images/photo-449.jpg",
+          "type": "photo",
+          "title": "Ochre lane",
+          "description": "An ochre house and a balcony along the lane.",
+          "chapter": "fontainhas2",
+          "time": "24 Dec · 3:06 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Fontainhas, Panjim"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1Gqn2zknHywXtvOU91yStle8Rg0TJZew9=s2000#/images/photo-450.jpg",
+          "type": "photo",
+          "title": "Santa hat on the beach",
+          "description": "A beachgoer in a Santa hat on the sand.",
+          "chapter": "calangute",
+          "time": "24 Dec · 5:10 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Calangute–Baga beach"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1s3e4etb2CBdlhSLapOIpdhnjidrB1HKI=s2000#/images/photo-451.jpg",
+          "type": "photo",
+          "title": "Shacks of Calangute",
+          "description": "Shacks and sunbeds all along the beach.",
+          "chapter": "calangute",
+          "time": "24 Dec · 5:21 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Calangute–Baga beach"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1yXNCl1hcbzybHFFOpEfYAeCL5borin4E=s2000#/images/photo-452.jpg",
+          "type": "photo",
+          "title": "Baga headland",
+          "description": "Crowds on the sand towards the Baga headland.",
+          "chapter": "calangute",
+          "time": "24 Dec · 5:34 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Calangute–Baga beach"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/18qG-4OioOhgfPIGGf8BjNYzpG9mJS8uk=s2000#/images/photo-453.jpg",
+          "type": "photo",
+          "title": "Calangute sunset",
+          "description": "The sun going down over the busy beach.",
+          "chapter": "calangute",
+          "time": "24 Dec · 5:37 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Calangute–Baga beach"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1Yoa-0QvTPyX6AGsizPsQ05Rz_tLTh32v=s2000#/images/photo-454.jpg",
+          "type": "photo",
+          "title": "Christmas Eve crowds",
+          "description": "Silhouettes at the water's edge at sunset.",
+          "chapter": "calangute",
+          "time": "24 Dec · 5:48 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Calangute–Baga beach"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1Nphg3FmcBUWRAQDQQtSHID0B1i-SIpl1=s2000#/images/photo-455.jpg",
+          "type": "photo",
+          "title": "Heart arch",
+          "description": "A heart-shaped arch on the sand framing the sunset.",
+          "chapter": "calangute",
+          "time": "24 Dec · 5:50 pm",
+          "w": 1500,
+          "h": 2000,
+          "location": "Calangute–Baga beach"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1auW_Xdw0SLpYUc4nkCOh_TdkhPQwUM6A=s2000#/images/photo-456.jpg",
+          "type": "photo",
+          "title": "On the sand",
+          "description": "Beach life in the last of the sun.",
+          "chapter": "calangute",
+          "time": "24 Dec · 5:59 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Calangute–Baga beach"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1hHKqWMHITvgyZAr_l9PIoOQ1jNHl5SEk=s2000#/images/photo-457.jpg",
+          "type": "photo",
+          "title": "Anitha at the shack",
+          "description": "Anitha at an orange table at a beach shack.",
+          "chapter": "calangute",
+          "time": "24 Dec · 6:05 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Calangute–Baga beach"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1Nyc_FIhs0a5Aj4_K3IoZ8KWDRGuNTVq-=s2000#/images/photo-458.jpg",
+          "type": "photo",
+          "title": "Sohan by the tree",
+          "description": "Sohan relaxing on the cushions by the Christmas tree.",
+          "chapter": "xmaseve",
+          "time": "24 Dec · 7:26 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Calangute"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1TqLmVGBOEjRbN6FgOPYXZPe8V_icNq7Y=s2000#/images/photo-459.jpg",
+          "type": "photo",
+          "title": "Vishnu and Sohan",
+          "description": "Vishnu and Sohan sprawled on the cushions under a wreath.",
+          "chapter": "xmaseve",
+          "time": "24 Dec · 7:27 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Calangute"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1XjvSlHPeiMBLUcXngiULVvDolQ7c14Kj=s2000#/images/photo-460.jpg",
+          "type": "photo",
+          "title": "Subhash and Anitha",
+          "description": "Subhash and Anitha at the table on Christmas Eve.",
+          "chapter": "xmaseve",
+          "time": "24 Dec · 7:30 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Calangute"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1cmYF80ma2qUp1uAw0I9PLokvCa4BDrun=s2000#/images/photo-461.jpg",
+          "type": "photo",
+          "title": "Coloured windows",
+          "description": "Lit coloured panels and cushioned seats.",
+          "chapter": "xmaseve",
+          "time": "24 Dec · 7:35 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Calangute"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1VZ7g1A3-wq11oaSD4RBTr8muG5W2hlMW=s2000#/images/photo-462.jpg",
+          "type": "photo",
+          "title": "Santa hats",
+          "description": "Santa hats and lights in the window.",
+          "chapter": "xmaseve",
+          "time": "24 Dec · 7:35 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Calangute"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1RynvoW-DsdtYtsebhBsofHF9PkvgCU_N=s2000#/images/photo-463.jpg",
+          "type": "photo",
+          "title": "Christmas corner",
+          "description": "A corner of the restaurant dressed for Christmas.",
+          "chapter": "xmaseve",
+          "time": "24 Dec · 7:36 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Calangute"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1UXF2e-bZvQFeC3DrPDAcEUaaa_egH6Fx=s2000#/images/photo-464.jpg",
+          "type": "photo",
+          "title": "Souza Lobo",
+          "description": "Souza Lobo's terrace on the beach at night.",
+          "chapter": "xmaseve",
+          "time": "24 Dec · 8:08 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Calangute"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1-gJ0QgobelrzaoLontEwF5EXz3XuNRGK=s2000#/images/photo-465.jpg",
+          "type": "photo",
+          "title": "Since 1932",
+          "description": "The Souza Lobo sign, lit up.",
+          "chapter": "xmaseve",
+          "time": "24 Dec · 8:26 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Calangute"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1BeKI2Fk4VI__jbdmeK9HuJluLoX_VwdU=s2000#/images/photo-466.jpg",
+          "type": "photo",
+          "title": "Beach dog",
+          "description": "A fluffy white dog resting on the sand.",
+          "chapter": "xmaseve",
+          "time": "24 Dec · 8:53 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Calangute"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1jEqoGVbCN1q0UiknSDWovX_WL5vuC6ki=s2000#/images/photo-467.jpg",
+          "type": "photo",
+          "title": "Glowing stall",
+          "description": "A food stall outlined in orange light.",
+          "chapter": "gnight",
+          "time": "24 Dec · 9:41 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1dMiw9OGl8I6YY7g9SClcAT-j_-1wWKnJ=s2000#/images/photo-468.jpg",
+          "type": "photo",
+          "title": "Christmas Eve church",
+          "description": "The church on the road north, lit up for midnight mass.",
+          "chapter": "gnight",
+          "time": "24 Dec · 9:59 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1AOPUBj0DR4mTYFOwcZYaQAqpIMNN90le=s2000#/images/photo-469.jpg",
+          "type": "photo",
+          "title": "Christmas morning",
+          "description": "A quiet beach on Christmas morning.",
+          "chapter": "xmasday",
+          "time": "25 Dec · 8:01 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Mandrem beach, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1aOHs12kpjkSybCk0DLj2XdQ699rPxFVU=s2000#/images/photo-470.jpg",
+          "type": "photo",
+          "title": "Subhash on the swing",
+          "description": "Subhash cross-legged on a beach swing.",
+          "chapter": "xmasday",
+          "time": "25 Dec · 8:10 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Mandrem beach, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1MfcLoYN1dWSEmZHBkyWKP9Lii8ScP-eS=s2000#/images/photo-471.jpg",
+          "type": "photo",
+          "title": "Subhash at the signpost",
+          "description": "Subhash at a signpost for surfing, kayaking and showers.",
+          "chapter": "xmasday",
+          "time": "25 Dec · 8:11 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Mandrem beach, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1Ueb1LUZob9KI7oXSO8jTzRlrfZHTDAh-=s2000#/images/photo-472.jpg",
+          "type": "photo",
+          "title": "Subhash and the dogs",
+          "description": "Subhash on the steps of a little shrine, with the local dogs.",
+          "chapter": "xmasday",
+          "time": "25 Dec · 8:18 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Mandrem beach, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1KKXx00rG0wuBlDyNbUxoz_JBsFkzcVlf=s2000#/images/photo-473.jpg",
+          "type": "photo",
+          "title": "Making friends",
+          "description": "Subhash greeting a black-and-white dog.",
+          "chapter": "xmasday",
+          "time": "25 Dec · 8:18 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Mandrem beach, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1_czlMQSt97_5BV2aEDsieOYXonGlv7Ga=s2000#/images/photo-474.jpg",
+          "type": "photo",
+          "title": "Kayaker",
+          "description": "A kayaker paddling out on the sea.",
+          "chapter": "xmasday",
+          "time": "25 Dec · 12:14 pm",
+          "w": 1500,
+          "h": 2000,
+          "location": "Mandrem beach, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/15O-QVimAF5zZY0812GWSoa3whaoVkKb6=s2000#/images/photo-475.jpg",
+          "type": "photo",
+          "title": "Subhash and the black dog",
+          "description": "Subhash on the grass with the hotel's black dog.",
+          "chapter": "xmasnight",
+          "time": "25 Dec · 5:55 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Mandrem, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1V-SfxGG-e500QaRZUWqh56mYhE0NLTOL=s2000#/images/photo-476.jpg",
+          "type": "photo",
+          "title": "Garden sunset",
+          "description": "The sun setting behind the hotel garden.",
+          "chapter": "xmasnight",
+          "time": "25 Dec · 6:04 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Mandrem, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1ZH3zcIfV_KWfaslr1H6DFh7mUbdONo0g=s2000#/images/photo-477.jpg",
+          "type": "photo",
+          "title": "Sun in the sea",
+          "description": "The last of the sun over Mandrem beach.",
+          "chapter": "xmasnight",
+          "time": "25 Dec · 6:06 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Mandrem, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/10MdpCR_juMaf9mamrdLmwV8LFozNdUal=s2000#/images/photo-478.jpg",
+          "type": "photo",
+          "title": "Afterglow",
+          "description": "The sky glowing orange after sunset.",
+          "chapter": "xmasnight",
+          "time": "25 Dec · 6:38 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Mandrem, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1QmkcaJKCl31TVQLqCcPlbLa7cqB1BTtE=s2000#/images/photo-479.jpg",
+          "type": "photo",
+          "title": "A lit shrine",
+          "description": "A small shrine lit up for the evening.",
+          "chapter": "xmasnight",
+          "time": "25 Dec · 6:40 pm",
+          "w": 1125,
+          "h": 2000,
+          "location": "Mandrem, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/12Muvc5miyEUel282xl1AdMcC_tpJwfre=s2000#/images/photo-480.jpg",
+          "type": "photo",
+          "title": "Fairy lights",
+          "description": "Palm trees wrapped in fairy lights.",
+          "chapter": "xmasnight",
+          "time": "25 Dec · 8:47 pm",
+          "w": 2000,
+          "h": 1125,
+          "location": "Mandrem, North Goa"
+        },
+        {
+          "file": "https://drive.google.com/file/d/1hnMUQrRiwwudsgtuCIn3RJgpDnPoiOta/preview#/videos/video-37.mp4",
+          "type": "video",
+          "title": "Christmas party",
+          "description": "The hotel's Christmas night party under red paper stars.",
+          "chapter": "xmasnight",
+          "time": "25 Dec · 9:48 pm",
+          "w": 1280,
+          "h": 720,
+          "poster": "https://lh3.googleusercontent.com/d/13DcZI74jW8ItVQ-UhGsds2BlyJXtDSQE=s2000#/images/video-37-poster.jpg",
+          "location": "Mandrem, North Goa"
+        },
+        {
+          "file": "https://drive.google.com/file/d/1xWtIEx6oxdZjM6gxVYHXS8dxrcJH3t6n/preview#/videos/video-38-1.mp4",
+          "type": "video",
+          "title": "Christmas night (part 1 of 2)",
+          "description": "The party and the garden lights.",
+          "chapter": "xmasnight",
+          "time": "25 Dec · 9:50 pm",
+          "w": 720,
+          "h": 1280,
+          "poster": "https://lh3.googleusercontent.com/d/1mS0kPFiuOim5A7wiC5WZUA2FodXMFEG1=s2000#/images/video-38-1-poster.jpg",
+          "location": "Mandrem, North Goa"
+        },
+        {
+          "file": "https://drive.google.com/file/d/1S3vL_IkQ7vr59RJc1Z1bUflyNB8BkyjP/preview#/videos/video-38-2.mp4",
+          "type": "video",
+          "title": "Christmas night (part 2 of 2)",
+          "description": "The party, continued.",
+          "chapter": "xmasnight",
+          "time": "25 Dec · 9:51 pm",
+          "w": 720,
+          "h": 1280,
+          "poster": "https://lh3.googleusercontent.com/d/1344ByYj2r3FnGd-RUZ2013YrrVpiWWMb=s2000#/images/video-38-2-poster.jpg",
+          "location": "Mandrem, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1A0yU5hfw0SE9T_2lW8pCrvWG1M-cIeDR=s2000#/images/photo-485.jpg",
+          "type": "photo",
+          "title": "Silhouette at sunset",
+          "description": "A silhouette in a hat against the setting sun.",
+          "chapter": "xmasnight",
+          "time": "Goa",
+          "w": 1039,
+          "h": 2000,
+          "location": "Mandrem, North Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1JetSORNUSpZZLZnmIWG__hgU_lv5GMzh=s2000#/images/photo-481.jpg",
+          "type": "photo",
+          "title": "Madgaon morning",
+          "description": "A bus outside the station in the early light.",
+          "chapter": "madgaon",
+          "time": "26 Dec · 7:24 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Madgaon station, South Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1d6poAsiAZ1CjdU-hp7D5k_owy6Wq6eUy=s2000#/images/photo-482.jpg",
+          "type": "photo",
+          "title": "Anitha and Amanda",
+          "description": "Amanda, Anitha's college classmate and a good friend, came to see us off with plenty of Goan food for the trip.",
+          "chapter": "madgaon",
+          "time": "26 Dec · 8:08 am",
+          "w": 1125,
+          "h": 2000,
+          "location": "Madgaon station, South Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1pnXpx6F1R5RRMVMUUf5__nxfunmqW_Q7=s2000#/images/photo-483.jpg",
+          "type": "photo",
+          "title": "Waiting with the bags",
+          "description": "Waiting on a bench with the luggage, Sohan behind.",
+          "chapter": "madgaon",
+          "time": "26 Dec · 8:08 am",
+          "w": 2000,
+          "h": 1125,
+          "location": "Madgaon station, South Goa"
+        },
+        {
+          "file": "https://lh3.googleusercontent.com/d/1uOPmppGtzpOjjuP9_KTwAN42CCpl_MFF=s2000#/images/photo-484.jpg",
+          "type": "photo",
+          "title": "The train to Mangalore",
+          "description": "The train waiting at the platform, bound for Mangalore.",
+          "chapter": "madgaon",
+          "time": "26 Dec · 8:10 am",
+          "w": 2000,
+          "h": 1125,
+          "location": "Madgaon station, South Goa"
         }
       ],
       "hero": "https://lh3.googleusercontent.com/d/1bbrkGhZDv56rOuAUqEJ5UhonP-fZcnk8=s2000#/images/photo-023.jpg",
@@ -89596,6 +90720,429 @@
               "s": "Goa"
             }
           ]
+        },
+        {
+          "id": "garrive",
+          "section": "goa",
+          "title": "Touchdown in Goa",
+          "time": "23 Dec · 1:45 – 3:05 am",
+          "text": "Down the steps of the plane at Dabolim in the middle of the night, then the long drive north past a church lit up for Christmas.",
+          "news": {
+            "heading": "Airport news",
+            "date": "Dec 2022 – Jan 2023",
+            "items": [
+              {
+                "place": "Mopa, North Goa",
+                "head": "First flight lands at new Manohar International Airport in Goa",
+                "text": "Goa's second airport, at Mopa in the north, had been inaugurated on 11 December 2022 and took its first passengers on 5 January 2023, a fortnight after we flew into the old airport at Dabolim.",
+                "url": "https://www.outlookindia.com/national/first-flight-lands-at-manohar-international-airport-in-goa-news-250992",
+                "source": "Outlook"
+              },
+              {
+                "place": "New Delhi",
+                "head": "Manohar International Airport, Goa commences operations",
+                "text": "The Ministry of Civil Aviation's note on the opening of the new airport.",
+                "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1888899",
+                "source": "PIB"
+              }
+            ]
+          },
+          "stickers": [
+            {
+              "i": "plane",
+              "t": "1:45 am",
+              "s": "Jaipur to Goa"
+            },
+            {
+              "i": "church",
+              "t": "Lit for Christmas",
+              "s": "on the drive north"
+            }
+          ]
+        },
+        {
+          "id": "mandrem",
+          "section": "goa",
+          "title": "Mandrem: the first morning",
+          "time": "23 Dec · 8:10 am – 2:25 pm",
+          "text": "An immaculate, almost empty beach outside the door, the first paddle in the Arabian Sea, and the signboards of the beach lanes: All is Love, Vishnu Guest House (no relation) and a parking sign in Russian.",
+          "about": {
+            "tag": "Mandrem and Ashwem",
+            "known_for": "Mandrem: a quiet beach village in the far north of Goa, between Ashwem and Arambol, with a creek running behind the sand.",
+            "facts": [
+              "North Goa's northern beaches, Morjim, Ashwem, Mandrem and Arambol, are calmer than the busy Calangute–Baga strip.",
+              "Morjim, next door, is a nesting beach for Olive Ridley sea turtles in the winter months.",
+              "So many Russian visitors come to this stretch that it is nicknamed 'Little Russia', and some signs are in Russian too."
+            ],
+            "try": "Breakfast at a beach shack: a pao (Goan bread roll) with chorizo or bhaji, and a fresh lime soda.",
+            "web": {
+              "img": "web/w_mandrem.jpg",
+              "label": "Mandrem beach and the Mandrem river",
+              "credit": "Original: Vyacheslav Argenberg Derivative work: UnpetitproleX",
+              "license": "CC BY 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Mandrem_Beach_and_Mandrem_River,_Mandrem,_Goa,_India_(edit).jpg",
+              "wiki": "https://en.wikipedia.org/wiki/Mandrem"
+            }
+          },
+          "stickers": [
+            {
+              "i": "wave",
+              "t": "Arabian Sea",
+              "s": "first paddle"
+            },
+            {
+              "i": "palm",
+              "t": "Mandrem",
+              "s": "quiet and clean"
+            },
+            {
+              "i": "heart",
+              "t": "All is love",
+              "s": "says the sign"
+            }
+          ]
+        },
+        {
+          "id": "gsunset1",
+          "section": "goa",
+          "title": "Sunset and the drum circle",
+          "time": "23 Dec · 5:30 – 6:45 pm",
+          "text": "The sun dropping into the sea, Vishnu barefoot on the wet sand, and then a drum circle in front of the beach shacks as it got dark.",
+          "stickers": [
+            {
+              "i": "sun",
+              "t": "5:50 pm",
+              "s": "into the sea"
+            },
+            {
+              "i": "drum",
+              "t": "Drum circle",
+              "s": "on the sand"
+            }
+          ]
+        },
+        {
+          "id": "gmorning",
+          "section": "goa",
+          "title": "Christmas Eve morning",
+          "time": "24 Dec · 8:20 – 10:40 am",
+          "text": "Subhash on a scooter on the lanes of Morjim, a stroll in the hotel garden, and the hotel dog asleep in the sun.",
+          "stickers": [
+            {
+              "i": "scooter",
+              "t": "Scooty",
+              "s": "the Goan way"
+            },
+            {
+              "i": "dog",
+              "t": "Hotel dog",
+              "s": "susegad"
+            }
+          ]
+        },
+        {
+          "id": "panjimch",
+          "section": "goa",
+          "title": "Panjim: Our Lady of the Immaculate Conception",
+          "time": "24 Dec · 12:30 – 12:40 pm",
+          "text": "The brilliant white church above its zig-zag stairs in the middle of Panjim, dressed for Christmas, with chairs set out in the square for the midnight mass.",
+          "about": {
+            "tag": "Immaculate Conception Church",
+            "known_for": "Our Lady of the Immaculate Conception: Panjim's landmark church, white Portuguese Baroque, at the top of a grand double staircase.",
+            "facts": [
+              "A chapel was first built here in 1541 for Portuguese sailors, who stopped at Panjim before sailing on to Old Goa. The church was completed in 1609.",
+              "Its great bell came from a ruined Augustinian church in Old Goa. It is said to be the second largest in Goa, after the Golden Bell of Old Goa's Sé Cathedral.",
+              "Its feast is the Immaculate Conception on 8 December, when the square fills with a fair."
+            ],
+            "try": "A cutting of plum cake or a slice of bolo de rulão (Goan Christmas cake) from a bakery near the square.",
+            "web": {
+              "img": "web/w_panjimch.jpg",
+              "label": "Immaculate Conception Church, Panjim",
+              "credit": "iMahesh",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Immaculate_Conception_Church,_Panaji.jpg",
+              "wiki": "https://en.wikipedia.org/wiki/Our_Lady_of_the_Immaculate_Conception_Church,_Goa"
+            }
+          },
+          "stickers": [
+            {
+              "i": "church",
+              "t": "1541",
+              "s": "first chapel"
+            },
+            {
+              "i": "star",
+              "t": "Christmas Eve",
+              "s": "chairs out for mass"
+            }
+          ]
+        },
+        {
+          "id": "fontainhas",
+          "section": "goa",
+          "title": "Fontainhas, the Latin Quarter",
+          "time": "24 Dec · 12:40 – 1:10 pm",
+          "text": "Narrow lanes of yellow, blue and green Portuguese houses with red-tiled roofs, Christmas stars strung across the streets, sleepy cats, and a signpost to every Goan sweet.",
+          "about": {
+            "tag": "Fontainhas",
+            "known_for": "Fontainhas: Panjim's old Latin Quarter, at the foot of Altinho hill, a maze of colourful Portuguese-era houses, chapels and bakeries.",
+            "facts": [
+              "It grew up in the early 1800s, as people moved down from Old Goa, and its name comes from the springs (fontes) in the hill behind it.",
+              "Under Portuguese rule, people had to repaint their houses every year after the monsoon. Many still do, in bright yellow, blue, green and ochre.",
+              "The small white Chapel of St Sebastian, at the end of one lane, is the heart of the quarter."
+            ],
+            "try": "Bebinca or pastéis de nata from a Fontainhas bakery, as the signpost on the corner suggests.",
+            "web": {
+              "img": "web/w_fontainhas.jpg",
+              "label": "A street in Fontainhas, Panjim",
+              "credit": "iMahesh",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Streets_of_Fontainhas,_Panaji_(03).jpg",
+              "wiki": "https://en.wikipedia.org/wiki/Fontainhas"
+            }
+          },
+          "stickers": [
+            {
+              "i": "house",
+              "t": "Colour by law",
+              "s": "repainted yearly"
+            },
+            {
+              "i": "cake",
+              "t": "Bebinca",
+              "s": "this way →"
+            },
+            {
+              "i": "star",
+              "t": "Paper stars",
+              "s": "across the lanes"
+            }
+          ]
+        },
+        {
+          "id": "ritz",
+          "section": "goa",
+          "title": "Fish thali at Ritz Classic",
+          "time": "24 Dec · 2:15 – 2:35 pm",
+          "text": "Lunch at Ritz Classic, 'Goa's favourite restaurant since 1976', for a Goan seafood thali, then Subhash jamming with two street drummers outside.",
+          "about": {
+            "tag": "Goan fish thali",
+            "known_for": "The Goan fish thali: fish curry rice, Goa's everyday meal, served with all the extras on one big plate.",
+            "facts": [
+              "Goans say 'xit kodi nustem', rice, curry and fish: the three things a Goan meal cannot do without.",
+              "The curry is made with coconut, red chillies and kokum or tamarind for sourness, and the fish is often kingfish, pomfret or mackerel.",
+              "A thali also brings fried fish in rava (semolina), a prawn or clam dish, sol kadhi (a pink kokum and coconut drink) and pickle."
+            ],
+            "try": "A glass of sol kadhi to cool the chillies.",
+            "web": null
+          },
+          "stickers": [
+            {
+              "i": "fish",
+              "t": "Fish thali",
+              "s": "since 1976"
+            },
+            {
+              "i": "drum",
+              "t": "Street drums",
+              "s": "Subhash joins in"
+            }
+          ]
+        },
+        {
+          "id": "fontainhas2",
+          "section": "goa",
+          "title": "Back through the lanes",
+          "time": "24 Dec · 3 – 3:10 pm",
+          "text": "One more walk after lunch: arched windows, ochre walls, the Chapel of St Sebastian, and Anitha in doorways hung with Christmas wreaths.",
+          "stickers": [
+            {
+              "i": "church",
+              "t": "St Sebastian",
+              "s": "Fontainhas chapel"
+            },
+            {
+              "i": "camera",
+              "t": "Doorways",
+              "s": "one photo each"
+            }
+          ]
+        },
+        {
+          "id": "calangute",
+          "section": "goa",
+          "title": "Christmas Eve sunset at Calangute",
+          "time": "24 Dec · 5:10 – 6:05 pm",
+          "text": "Calangute and Baga on Christmas Eve: shacks all along the sand, a Santa hat or two, crowds at the water's edge, a heart-shaped arch and the sun going down.",
+          "about": {
+            "tag": "Calangute and Baga",
+            "known_for": "Calangute: Goa's biggest and busiest beach, nicknamed the 'Queen of Beaches', running north into Baga.",
+            "facts": [
+              "In the 1960s and 70s hippies on the road from Europe made Calangute and its neighbours famous, and Goa's tourism grew from here.",
+              "The beach is lined with shacks, seasonal beach restaurants that are put up after the monsoon and taken down before it.",
+              "Souza Lobo, on Calangute beach, has been serving Goan food since 1932."
+            ],
+            "try": "Prawn balchão or a fish recheado at a beach shack, with the sun going down.",
+            "web": {
+              "img": "web/w_calangute.jpg",
+              "label": "Sunset at Calangute",
+              "credit": "Aditya Mandke",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Calangute.jpg",
+              "wiki": "https://en.wikipedia.org/wiki/Calangute"
+            }
+          },
+          "stickers": [
+            {
+              "i": "sun",
+              "t": "Christmas Eve",
+              "s": "sunset"
+            },
+            {
+              "i": "heart",
+              "t": "Heart arch",
+              "s": "on the sand"
+            },
+            {
+              "i": "palm",
+              "t": "Shacks",
+              "s": "all along the beach"
+            }
+          ]
+        },
+        {
+          "id": "xmaseve",
+          "section": "goa",
+          "title": "Christmas Eve dinner",
+          "time": "24 Dec · 7:25 – 9 pm",
+          "text": "A cosy restaurant hung with wreaths and a Christmas tree, the boys sprawled on the cushions, Subhash and Anitha at the table, then Souza Lobo on the beach.",
+          "about": {
+            "tag": "Christmas in Goa",
+            "known_for": "Christmas in Goa: the state's biggest celebration, from paper star lanterns and cribs to midnight mass and parties on the beach.",
+            "facts": [
+              "Families hang a big paper or bamboo star outside the house, and build a crib (a nativity scene) in the front garden.",
+              "Kuswar is the tray of Christmas sweets shared with neighbours: bebinca, dodol, neureos (fried pastries), kulkuls, marzipan and doce.",
+              "Churches hold a midnight mass on Christmas Eve, often in Konkani, and Christmas parties go on for days, into the New Year."
+            ],
+            "try": "Kulkuls: little curled, fried dough shells, a must on every kuswar tray.",
+            "web": null
+          },
+          "cartoon": {
+            "art": "crab",
+            "bubble": "Merry Christmas, men! Here in Goa nobody rushes. Susegad!",
+            "caption": "A beach crab in a Santa hat on Calangute beach, more or less. Cartoon drawn for this page."
+          },
+          "stickers": [
+            {
+              "i": "star",
+              "t": "Merry Christmas",
+              "s": "from Goa"
+            },
+            {
+              "i": "fish",
+              "t": "Souza Lobo",
+              "s": "since 1932"
+            },
+            {
+              "i": "dog",
+              "t": "Beach dog",
+              "s": "fluffy and calm"
+            }
+          ]
+        },
+        {
+          "id": "gnight",
+          "section": "goa",
+          "title": "Night lights on the drive back",
+          "time": "24 Dec · 9:40 – 10 pm",
+          "text": "A glowing food stall, and the church on the road north lit up for Christmas Eve mass.",
+          "stickers": [
+            {
+              "i": "church",
+              "t": "Midnight mass",
+              "s": "lights on"
+            }
+          ]
+        },
+        {
+          "id": "xmasday",
+          "section": "goa",
+          "title": "Christmas Day at Mandrem",
+          "time": "25 Dec · 8 am – 12:15 pm",
+          "text": "A Christmas morning on the beach: a swing between the poles, a signpost for surfing and kayaking, Subhash making friends with the local dogs at a little shrine, and a kayaker out on the sea.",
+          "stickers": [
+            {
+              "i": "palm",
+              "t": "Christmas Day",
+              "s": "on the beach"
+            },
+            {
+              "i": "boat",
+              "t": "Kayaks",
+              "s": "on the sea"
+            },
+            {
+              "i": "dog",
+              "t": "Beach dogs",
+              "s": "new friends"
+            }
+          ]
+        },
+        {
+          "id": "xmasnight",
+          "section": "goa",
+          "title": "Christmas sunset and the party",
+          "time": "25 Dec · 5:55 – 9:50 pm",
+          "text": "Subhash with the hotel's black dog, one last sunset over Mandrem, a lit-up shrine and fairy lights in the garden, and the Christmas party at the hotel.",
+          "stickers": [
+            {
+              "i": "sun",
+              "t": "Last sunset",
+              "s": "in Goa"
+            },
+            {
+              "i": "star",
+              "t": "Fairy lights",
+              "s": "Christmas night"
+            }
+          ]
+        },
+        {
+          "id": "madgaon",
+          "section": "goa",
+          "title": "Madgaon station: goodbye Goa",
+          "time": "26 Dec · 7:20 – 8:10 am",
+          "text": "An early start for Madgaon station, bags piled on the benches, and the train waiting at the platform. Amanda, Anitha's college classmate and a good friend, met us at the station with plenty of Goan food for the journey. The train was headed south to Mangalore, with a stop planned at Murdeshwar to visit the Idagunji Ganesha and the Yakshini temple, and Azhar Bhai (Praveen) would be picking us up at Mangalore station.",
+          "about": {
+            "tag": "Madgaon and the Konkan Railway",
+            "known_for": "Madgaon (Margao) Junction: South Goa's main railway station, on the Konkan Railway along the west coast.",
+            "facts": [
+              "The Konkan Railway runs about 740 km between Roha in Maharashtra and Thokur near Mangaluru, and opened fully in 1998.",
+              "It crosses some 2,000 bridges and runs through about 90 tunnels, through the hills of the Western Ghats.",
+              "Many people call it one of the most scenic train journeys in India, especially in the monsoon."
+            ],
+            "try": "A cup of tea and a plate of bhaji-pao on the platform before the train leaves.",
+            "web": {
+              "img": "web/w_madgaon.jpg",
+              "label": "Madgaon railway station",
+              "credit": "iMahesh",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Madgaon_Railway_station_Entrance.jpg",
+              "wiki": "https://en.wikipedia.org/wiki/Madgaon_Junction_railway_station"
+            }
+          },
+          "stickers": [
+            {
+              "i": "train",
+              "t": "Konkan Railway",
+              "s": "Madgaon → Mangalore"
+            },
+            {
+              "i": "heart",
+              "t": "Amanda's Goan food",
+              "s": "for the train"
+            }
+          ]
         }
       ],
       "sections": [
@@ -89832,9 +91379,46 @@
               "wiki": "https://en.wikipedia.org/wiki/Pushkar"
             }
           }
+        },
+        {
+          "id": "goa",
+          "cover": "https://lh3.googleusercontent.com/d/1lrxWIRjmS6otFStll7Z5DvIzkdgHXw45=s2000#/images/photo-422.jpg",
+          "no": "10",
+          "page": "goa.html",
+          "one_page": true,
+          "title": "Goa: Beaches, Bebinca and Christmas",
+          "short": "Goa",
+          "when": "Fri 23 – Mon 26 Dec 2022",
+          "pagri": "#f2785c",
+          "ink": "#3b1f12",
+          "lat": 15.4909,
+          "lon": 73.8278,
+          "km": 2125,
+          "offmap": true,
+          "lede": "Immaculate beaches at Mandrem, the colourful Latin Quarter and the white church of Panjim, a fish thali, Christmas Eve on Calangute beach and Christmas Day by the sea.",
+          "story": "Next stop was Goa. We flew in from Jaipur in the middle of the night and drove north to Mandrem, and woke up to an immaculate, almost empty beach.\n\nWe spent the days on the beaches and the evenings watching the sun drop into the Arabian Sea, once with a drum circle on the sand.\n\nOn Christmas Eve we drove down to Panjim: the white Church of Our Lady of the Immaculate Conception, the colourful quarters of Fontainhas with their Portuguese houses, lanes and Christmas stars, and a seafood thali at Ritz Classic. Then sunset on Calangute beach and Christmas Eve dinner.\n\nChristmas Day was slow and sunny in Mandrem: swings and signposts on the beach, the local dogs, kayaks on the sea, one more sunset and a Christmas party at the hotel. On the morning of the 26th we caught the train at Madgaon.",
+          "guide": {
+            "tag": "Goa",
+            "known_for": "Goa: India's smallest state by area, on the Konkan coast of the Arabian Sea, famous for its beaches, its Portuguese past, its churches and its food.",
+            "facts": [
+              "The Portuguese took Goa in 1510 and ruled it for 451 years. Indian forces ended Portuguese rule on 19 December 1961, now Goa Liberation Day, four days before we landed.",
+              "Goa became a state in 1987. Its official language is Konkani, and you still hear Portuguese words, names and greetings.",
+              "Goans call their easy, unhurried way of life 'susegad', from the Portuguese 'sossegado', meaning quiet or calm.",
+              "Christmas is Goa's biggest festival: paper stars hang outside homes, cribs go up in front gardens, and families make kuswar, trays of Christmas sweets."
+            ],
+            "try": "Bebinca: Goa's queen of desserts, baked layer by layer from coconut milk, egg yolks, sugar and ghee. Also a fish curry rice thali, and xacuti, cafreal and vindaloo.",
+            "web": {
+              "img": "web/w_bebinca.jpg",
+              "label": "Bebinca with ice cream",
+              "credit": "Warren Noronha",
+              "license": "CC BY 2.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Bebinca_com_gelado.jpg",
+              "wiki": "https://en.wikipedia.org/wiki/Bebinca"
+            }
+          }
         }
       ],
-      "closing": "Delhi to Pushkar and back to Jaipur in eleven days, twenty-five years in. Khamma ghani, Rajasthan.",
+      "closing": "Delhi to the beaches of Goa in fifteen days, twenty-five years in. Khamma ghani, Rajasthan.",
       "hub": {
         "stamp": {
           "img": "web/w_stamp.jpg",
