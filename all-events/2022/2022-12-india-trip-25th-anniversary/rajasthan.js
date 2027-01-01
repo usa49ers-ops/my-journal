@@ -19,6 +19,8 @@
 
   /* line icons drawn for this page (no logos) */
   const ICON = {
+    bean: '<ellipse cx="12" cy="12" rx="6.5" ry="9" transform="rotate(30 12 12)"/><path d="M15.5 4.5c-4 3-3 9-7 15"/>',
+    bottle: '<path d="M10 2h4v5l2 3v11a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V10l2-3z"/><path d="M8 13h8v5H8z"/>',
     plane: '<path d="M2 14l20-7-3 5-9 3-2 5-2-1 1-4-4 1z"/>',
     bag: '<rect x="4" y="8" width="16" height="12" rx="2"/><path d="M9 8V5h6v3M4 13h16"/>',
     mask: '<path d="M4 9c3-1 13-1 16 0v5c-3 3-13 3-16 0z"/><path d="M4 10H2v3l2 1M20 10h2v3l-2 1M8 11h8M8 13.5h8"/>',
@@ -210,7 +212,20 @@
       <path d="M128 96c6-26 52-30 62-6l10 10-6 4z" fill="#d62828"/><path d="M124 100c18-8 52-10 72-2" fill="none" stroke="#fff" stroke-width="8"/>
     </g>
     <circle cx="146" cy="111" r="3" fill="#3b1f12"/><circle cx="178" cy="111" r="3" fill="#3b1f12"/><circle cx="203" cy="104" r="6" fill="#fff" stroke="#3b1f12" stroke-width="2"/></svg>`;
-  const ART = { rat, zip, langur, chai, crab };
+  /* cartoon: a Coorg filter coffee in its davara, steaming among the coffee bushes */
+  const coffee = `<svg viewBox="0 0 320 200" role="img" aria-label="Cartoon of a smiling South Indian filter coffee tumbler and davara among coffee bushes">
+    <rect x="0" y="0" width="320" height="200" fill="#e9f1dc"/><path d="M0 120c50-30 100-20 160-34s110 4 160-10v124H0z" fill="#9cc27a"/><path d="M0 150c60-20 120-6 180-20s100 0 140-8v78H0z" fill="#5f8f3e"/>
+    <g fill="#3f6e2a">${[[38, 132], [74, 120], [262, 118], [290, 136]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="22" ry="12"/><ellipse cx="${x + 6}" cy="${y - 12}" rx="16" ry="9"/>`).join("")}</g>
+    <g fill="#c0392b">${[[44, 124], [50, 128], [80, 112], [268, 110], [296, 128], [290, 124]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="3.5"/>`).join("")}</g>
+    <g stroke="#3b1f12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M96 168h128l-10 18H106z" fill="#c9ccd3"/><path d="M92 166c0-10 136-10 136 0" fill="#e3e5ea"/>
+      <path d="M128 70h64l-8 98h-48z" fill="#d6d9df"/><ellipse cx="160" cy="70" rx="32" ry="7" fill="#b07a4f"/>
+      <path d="M148 58c-8-10 8-16 0-28M172 58c-8-10 8-16 0-28" fill="none" stroke="#a9744a" stroke-width="2.5"/>
+      <circle cx="149" cy="104" r="7" fill="#fff"/><circle cx="171" cy="104" r="7" fill="#fff"/><path d="M148 124c6 8 18 8 24 0" fill="none"/>
+    </g>
+    <circle cx="150" cy="105" r="3" fill="#3b1f12"/><circle cx="172" cy="105" r="3" fill="#3b1f12"/><circle cx="140" cy="118" r="4" fill="#f4a3a3"/><circle cx="180" cy="118" r="4" fill="#f4a3a3"/>
+    <g font-family="Sarpanch, sans-serif" font-weight="800"><text x="16" y="28" font-size="15" fill="#5b3a1e">COORG</text><text x="16" y="44" font-size="11" fill="#3b1f12">FILTER KAAPI</text></g></svg>`;
+  const ART = { rat, zip, langur, chai, crab, coffee };
   const cartoonOf = cn => cn ? `<section class="cartoon reveal" aria-label="Cartoon">${ART[cn.art] || rat}<div><p class="bub">${esc(cn.bubble)}</p><small>${esc(cn.caption)}</small></div></section>` : "";
   const cartoon = () => cartoonOf(hubData.cartoon);
 
@@ -234,6 +249,8 @@
     const lon0 = 70.3, lon1 = 78.8, lat0 = 24.2, lat1 = 29.0, Wd = 900, Hd = 520, pad = 50;
     const X = lo => pad + (lo - lon0) / (lon1 - lon0) * (Wd - 2 * pad), Y = la => pad + (lat1 - la) / (lat1 - lat0) * (Hd - 2 * pad);
     const MS = S.filter(s => !s.offmap), OFF = S.filter(s => s.offmap);
+    /* off-map stops sit in inset cards at the bottom right: left to right along the bottom, then up */
+    const insetXY = i => [[522, 438], [704, 438], [704, 364], [522, 364]][i] || [704, 438 - i * 74];
     const pts = MS.map(s => [X(s.lon), Y(s.lat)]);
     /* the drive back to the airport, and the flight out */
     const endS = MS[MS.length - 1], endAt = endS && endS.end_at && S.find(s => s.id === endS.end_at);
@@ -244,14 +261,14 @@
       return `<a class="pt" href="${esc(s.page)}" aria-label="${esc(s.title)}"><circle cx="${x}" cy="${y}" r="15" fill="${esc(s.pagri)}" stroke="#3b1f12" stroke-width="3"/>
         <text x="${x}" y="${y + 5}" text-anchor="middle" class="n" fill="${esc(s.ink || "#fff")}">${esc(s.no)}</text>
         ${s.id === "udaipur" ? `<text x="${x + 22}" y="${y + 6}" text-anchor="start" class="lab">${esc(s.short)}</text>` : `<text x="${x}" y="${y + up}" text-anchor="middle" class="lab">${esc(s.short)}</text>`}</a>`; }).join("");
-    const map = `<section class="map reveal" aria-label="Route map"><h2>The royal route</h2><p>Ten stops in fifteen days: about 2,125 km by road from Delhi through the Thar to the lakes of Udaipur and holy Pushkar and back to Jaipur, then a flight south to the beaches of Goa. Tap a city to open it.</p>
-      <svg viewBox="0 0 ${Wd} ${Hd}" role="img" aria-label="Route from Delhi via Agra, Abhaneri, Jaipur, Deshnoke and Bikaner to Jaisalmer, Jodhpur, Udaipur and Pushkar, then back to Jaipur and a flight to Goa">
+    const map = `<section class="map reveal" aria-label="Route map"><h2>The royal route</h2><p>Twelve stops in sixteen days: about 2,125 km by road from Delhi through the Thar to the lakes of Udaipur and holy Pushkar and back to Jaipur, then a flight south to the beaches of Goa, the Konkan Railway down the coast, Kukke Subramanya and the coffee hills of Coorg on the way home to Mysore. Tap a city to open it.</p>
+      <svg viewBox="0 0 ${Wd} ${Hd}" role="img" aria-label="Route from Delhi via Agra, Abhaneri, Jaipur, Deshnoke and Bikaner to Jaisalmer, Jodhpur, Udaipur and Pushkar, then back to Jaipur, a flight to Goa, the train to Mangalore and the drive through Kukke and Coorg to Mysore">
         <rect x="0" y="0" width="${Wd}" height="${Hd}" rx="18" fill="#f6e7c8"/>
         <path d="M0 ${Hd * 0.55} C ${Wd * 0.15} ${Hd * 0.4}, ${Wd * 0.25} ${Hd * 0.7}, ${Wd * 0.42} ${Hd * 0.62}" stroke="#e7cf9f" stroke-width="60" fill="none" stroke-linecap="round" opacity=".7"/>
         <text x="${X(72.0)}" y="${Y(28.3)}" class="reg">THAR DESERT</text><text x="${X(75.6)}" y="${Y(25.6)}" text-anchor="middle" class="reg">RAJASTHAN</text><text x="${X(72.6)}" y="${Y(24.75)}" text-anchor="middle" class="reg">MEWAR</text><text x="${X(78.75)}" y="${Y(25.95)}" text-anchor="end" class="reg">UTTAR PRADESH</text>
         <path d="${road}" stroke="#3b1f12" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".18"/>
-        <path d="${road}" stroke="#7a1f2b" stroke-width="3.5" fill="none" stroke-dasharray="10 8" stroke-linecap="round"/>${back}${pins}${OFF.map((s, i) => `<a class="pt" href="${esc(s.page)}" aria-label="${esc(s.title)}"><g transform="translate(${Wd - 250} ${Hd - 96 - i * 80})"><rect width="226" height="72" rx="14" fill="#fff8ec" stroke="#3b1f12" stroke-width="2.5" stroke-dasharray="6 5"/><circle cx="38" cy="36" r="17" fill="${esc(s.pagri)}" stroke="#3b1f12" stroke-width="3"/><text x="38" y="42" text-anchor="middle" class="n" fill="${esc(s.ink || "#fff")}">${esc(s.no)}</text><text x="66" y="34" class="lab">${esc(s.short)}</text><text x="66" y="54" class="reg">✈ FLEW SOUTH</text></g></a>`).join("")}</svg>
-      <ul class="legs">${MS.slice(1).map((s, i) => `<li><b>${esc(MS[i].short)} → ${esc(s.short)}</b><span>≈${s.km - MS[i].km} km</span></li>`).join("")}${OFF.map(s => `<li><b>Jaipur → ${esc(s.short)}</b><span>by air</span></li>`).join("")}</ul></section>`;
+        <path d="${road}" stroke="#7a1f2b" stroke-width="3.5" fill="none" stroke-dasharray="10 8" stroke-linecap="round"/>${back}${pins}${OFF.length > 1 ? `<path d="${OFF.map((s, i) => { const [x, y] = insetXY(i); return `${i ? "L" : "M"}${x + 30} ${y + 32}`; }).join(" ")}" stroke="#3b1f12" stroke-width="2.5" fill="none" stroke-dasharray="3 6" stroke-linecap="round"/>` : ""}${OFF.map((s, i) => { const [ix, iy] = insetXY(i); return `<a class="pt" href="${esc(s.page)}" aria-label="${esc(s.title)}"><g transform="translate(${ix} ${iy})"><rect width="174" height="64" rx="14" fill="#fff8ec" stroke="#3b1f12" stroke-width="2.5" stroke-dasharray="6 5"/><circle cx="30" cy="32" r="16" fill="${esc(s.pagri)}" stroke="#3b1f12" stroke-width="3"/><text x="30" y="38" text-anchor="middle" class="n" fill="${esc(s.ink || "#fff")}">${esc(s.no)}</text><text x="54" y="30" class="lab">${esc(s.short)}</text><text x="54" y="50" class="reg">${esc(s.inset || "")}</text></g></a>`; }).join("")}</svg>
+      <ul class="legs">${MS.slice(1).map((s, i) => `<li><b>${esc(MS[i].short)} → ${esc(s.short)}</b><span>≈${s.km - MS[i].km} km</span></li>`).join("")}${OFF.flatMap(s => s.legs || []).map(([a, b]) => `<li><b>${esc(a)}</b><span>${esc(b)}</span></li>`).join("")}</ul></section>`;
     const hero = K.order.find(m => src(m.file) === src(e.hero));
     const cards = S.map(s => `<li class="reveal"><a class="gatecard" href="${esc(s.page)}" style="--g:${esc(s.pagri)};--gi:${esc(s.ink || "#fff")}">
         <span class="th">${thumbOf(s)}</span><span class="cb"><i>${esc(s.no)}</i><b>${esc(s.title)}</b><em>${esc(s.when)}</em><span>${esc(s.lede || "")}</span>
@@ -265,7 +282,7 @@
         ${map}
         <h2 class="bh">City by city <small>${K.order.length} photos &amp; videos</small></h2><ol class="cities">${cards}</ol>
         ${st ? `<section class="stamp reveal" aria-label="Rajasthani turban stamp"><figure><img src="${esc(st.img)}" alt="${esc(st.label)}" loading="lazy"></figure>
-          <div><small>Theme of the trip</small><h3>Forts and pagris</h3><p>In Rajasthan the turban (pagri or safa) says where you are from and what the day is: saffron and pink for weddings and festivals, leheriya waves for the monsoon. On these pages every city wears its own: marigold for Delhi, marble white for Agra, stepwell indigo for Abhaneri, pink for Jaipur, desert red for Bikaner, golden sand for Jaisalmer, Brahmin blue for Jodhpur, lake green for Udaipur, rose for Pushkar and Fontainhas coral for Goa.</p>
+          <div><small>Theme of the trip</small><h3>Forts and pagris</h3><p>In Rajasthan the turban (pagri or safa) says where you are from and what the day is: saffron and pink for weddings and festivals, leheriya waves for the monsoon. On these pages every city wears its own: marigold for Delhi, marble white for Agra, stepwell indigo for Abhaneri, pink for Jaipur, desert red for Bikaner, golden sand for Jaisalmer, Brahmin blue for Jodhpur, lake green for Udaipur, rose for Pushkar, Fontainhas coral for Goa, areca green for Kukke and coffee brown for Coorg.</p>
           <p class="src">Image: <a href="${esc(st.source)}" target="_blank" rel="noopener">${esc(st.label)}</a>, ${esc(st.credit)}, Wikimedia Commons (${esc(st.license)}).</p></div></section>` : ""}
         ${cartoon()}
       </main>${foot({ href: S[0].page, title: S[0].title }, "Start")}`;
