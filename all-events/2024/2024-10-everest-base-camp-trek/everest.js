@@ -126,6 +126,51 @@
     <nav>${sid ? `<a href="index.html">Everest trek: all days</a>` : ""}${K.prev ? `<a href="${src(K.prev.page)}">Earlier: ${esc(K.prev.name)}</a>` : ""}<a href="${K.home}">Back to the journal</a>${K.next ? `<a href="${src(K.next.page)}">Next: ${esc(K.next.name)}</a>` : ""}</nav>
     <div class="chips">${K.chipLinks().map(c => `<a href="${c.href}">${esc(c.label)}</a>`).join("")}</div></div></footer>`;
 
+  /* hub: route map. A sketch from approximate coordinates (east–west stretched); numbered pins open the days,
+     the ascent is the solid red line, the walk out the dashed blue one, Kathmandu and Manthali sit on cards */
+  function routeMap(rm) {
+    if (!rm) return "";
+    const W = 1000, H = 640, [lo0, lo1, la0, la1] = rm.box;
+    const X = lon => 30 + (lon - lo0) / (lo1 - lo0) * (W - 60), Y = lat => 30 + (la1 - lat) / (la1 - la0) * (H - 60);
+    const byId = {}; rm.places.forEach(p => byId[p.id] = Object.assign({}, p, { x: X(p.lon) + ((p.shift || [])[0] || 0), y: Y(p.lat) + ((p.shift || [])[1] || 0) }));
+    const card = [[40, 430], [40, 530]], CW = 200, CH = 66;
+    rm.insets.forEach((c, i) => byId[c.id] = Object.assign({}, c, { x: card[i][0] + CW, y: card[i][1] + CH / 2, inset: i }));
+    const secOf = id => S.find(s => s.id === id), pageOf = p => { const s = (p.days || []).map(secOf).find(s => s && s.page); return s ? s.page : ""; };
+    const daysTxt = d => { const n = d.map(id => (secOf(id) || {}).no).filter(v => v != null);
+      return n.length ? (n.length === 1 ? "Day " : "Days ") + n.join(", ") : ""; };
+    const path = ids => ids.map((id, i) => `${i ? "L" : "M"}${byId[id].x.toFixed(1)} ${byId[id].y.toFixed(1)}`).join(" ");
+    const shift = (ids, dx, dy) => ids.map((id, i) => `${i ? "L" : "M"}${(byId[id].x + (byId[id].inset != null ? 0 : dx)).toFixed(1)} ${(byId[id].y + (byId[id].inset != null ? 0 : dy)).toFixed(1)}`).join(" ");
+    const inUp = rm.up.filter(id => byId[id].inset == null), inDown = rm.down.filter(id => byId[id].inset == null);
+    let n = 0; const order = [];
+    rm.up.concat(rm.down).forEach(id => { const p = byId[id]; if (p.kind === "pin" && !order.includes(id)) order.push(id); });
+    const pins = order.map(id => { const p = byId[id], no = ++n, [dx, dy, an] = p.lab, href = pageOf(p);
+      const g = `<circle cx="${p.x}" cy="${p.y}" r="13"/><text class="no" x="${p.x}" y="${p.y + 5}" text-anchor="middle">${no}</text>
+        <text class="nm" x="${p.x + dx}" y="${p.y + dy}" text-anchor="${an}">${esc(p.name)}</text><text class="dd" x="${p.x + dx}" y="${p.y + dy + 17}" text-anchor="${an}">${esc(daysTxt(p.days))} · ${fmt(p.alt)} m</text>`;
+      return href ? `<a class="pin" href="${esc(href)}"><title>${esc(p.name)}, ${esc(daysTxt(p.days))}</title>${g}</a>` : `<g class="pin">${g}</g>`; }).join("");
+    const ways = rm.places.filter(p => p.kind === "way").map(p => { const q = byId[p.id], [dx, dy, an] = p.lab;
+      return `<g class="way"><circle cx="${q.x}" cy="${q.y}" r="5"/><text x="${q.x + dx}" y="${q.y + dy}" text-anchor="${an}">${esc(p.name)} <tspan>${fmt(p.alt)} m</tspan></text></g>`; }).join("");
+    const peaks = rm.places.filter(p => p.kind === "peak").map(p => { const q = byId[p.id], [dx, dy, an] = p.lab;
+      return `<g class="peak"><path d="M${q.x - 16} ${q.y + 9}L${q.x} ${q.y - 16}L${q.x + 16} ${q.y + 9}Z"/><path class="snow" d="M${q.x - 6} ${q.y - 6}L${q.x} ${q.y - 16}L${q.x + 6} ${q.y - 6}L${q.x + 2} ${q.y - 8}L${q.x} ${q.y - 5}L${q.x - 3} ${q.y - 8}Z"/><text x="${q.x + dx}" y="${q.y + dy}" text-anchor="${an}">${esc(p.name)} <tspan>${fmt(p.alt)} m</tspan></text></g>`; }).join("");
+    const cards = rm.insets.map((c, i) => { const [x, y] = card[i], href = pageOf(c);
+      const g = `<rect x="${x}" y="${y}" width="${CW}" height="${CH}" rx="10"/><text class="nm" x="${x + 14}" y="${y + 26}">${esc(c.name)} <tspan>${fmt(c.alt)} m</tspan></text><text class="dd" x="${x + 14}" y="${y + 48}">${esc(c.note)}</text>`;
+      return href ? `<a class="inset" href="${esc(href)}"><title>${esc(c.name)}</title>${g}</a>` : `<g class="inset">${g}</g>`; }).join("");
+    const legs = (rm.legs || []).map(([d, r, how]) => `<li><b>${esc(d)}</b><span>${esc(r)}</span><em>${esc(how)}</em></li>`).join("");
+    return `<section class="rmap reveal" aria-label="${esc(rm.title)}"><h2>${esc(rm.title)}</h2><p>${esc(rm.text)}</p>
+      <p class="rswipe">Swipe the map to see Kathmandu and Manthali ‹</p><div class="rscroll"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Sketch map of the trek route from Kathmandu to Everest Base Camp and back">
+        <defs><pattern id="rmgrid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#e7edf6"/></pattern></defs>
+        <rect width="${W}" height="${H}" fill="url(#rmgrid)"/>
+        <g class="comp" transform="translate(60 60)"><path d="M0 -26L8 4L0 -2L-8 4Z"/><text y="22" text-anchor="middle">N</text></g>
+        ${peaks}
+        <path class="link" d="${path(rm.up.slice(0, rm.up.indexOf(inUp[0]) + 1))}"/>
+        <path class="link" d="${path(rm.down.slice(rm.down.indexOf(inDown[inDown.length - 1])))}"/>
+        <path class="down" d="${shift(inDown, 6, 4)}"/>
+        <path class="up" d="${path(inUp)}"/>
+        ${cards}${ways}${pins}
+        <g class="key" transform="translate(720 590)"><path class="up" d="M0 0H36"/><text x="44" y="5">Up to Base Camp</text><path class="down" d="M0 24H36"/><text x="44" y="29">The walk out</text></g>
+      </svg></div>
+      ${legs ? `<ol class="rlegs">${legs}</ol>` : ""}<p class="rnote">${esc(rm.note || "")}</p></section>`;
+  }
+
   /* hub: altitude profile of the whole trip, day cards, Everest guide and the mascot */
   function hub() {
     const W = 1000, H = 300, padL = 50, padR = 30, top = 30, base = 250, maxA = 6000;
@@ -158,7 +203,7 @@
         <section class="intro reveal">${hero ? `<figure><div data-k="${k(hero)}" tabindex="0" role="button" aria-label="Open photo: ${esc(hero.title)}"><img src="${src(hero.file)}" width="${hero.w}" height="${hero.h}" alt="${esc(hero.description)}"></div><figcaption>${esc(hero.title)} · ${esc(hero.location || "")}</figcaption></figure>` : ""}
           <div class="story" style="margin:0">${K.paras.map(p => `<p>${esc(p)}</p>`).join("")}${first ? `<p><a href="${esc(first.page)}">Start with ${esc(first.title)} →</a></p>` : ""}</div></section>
         <h2 class="bh">Day by day <small>${done} of ${S.length} legs logged</small></h2><ol class="days">${cards}</ol>
-        ${trek.route ? `<h2 class="bh">The route we took <small>Kathmandu to Kala Patthar and back</small></h2><ul class="route">${trek.route.map(([n, a]) => `<li>${esc(n)}<b>${fmt(a)} m</b></li>`).join("")}</ul><p class="rnote">${esc(trek.route_note || "")}</p>` : ""}
+        ${trek.route_map ? routeMap(trek.route_map) : trek.route ? `<h2 class="bh">The route we took <small>Kathmandu to Kala Patthar and back</small></h2><ul class="route">${trek.route.map(([n, a]) => `<li>${esc(n)}<b>${fmt(a)} m</b></li>`).join("")}</ul><p class="rnote">${esc(trek.route_note || "")}</p>` : ""}
         ${trek.cartoon ? `<section class="cartoon reveal" aria-label="Cartoon">${yak}<div><p class="bub">${esc(trek.cartoon.bubble)}</p><small>${esc(trek.cartoon.caption)}</small></div></section>` : ""}
         ${guide(trek.everest, "Everest")}
       </main>${foot(first ? { href: first.page, title: first.title } : null, "Start")}`;
@@ -240,7 +285,8 @@
     EventKit.reveal();
   }
 
-  if (!sec) { document.getElementById("app").innerHTML = hub(); document.title = `${e.name} · ${K.journalTitle}`; wire(); }
+  if (!sec) { document.getElementById("app").innerHTML = hub(); document.title = `${e.name} · ${K.journalTitle}`; wire();
+    document.querySelectorAll(".rscroll").forEach(d => { d.scrollLeft = d.scrollWidth; }); }
   else dayView();
   EventKit.lightbox(K, { accent: "#f2c230", font: '"Source Serif 4", Georgia, serif', titleFont: '400 1.8rem/1.1 Anton, Impact, sans-serif', bg: "rgba(14,26,49,.96)", radius: 10 });
 })();

@@ -225,7 +225,21 @@
     </g>
     <circle cx="150" cy="105" r="3" fill="#3b1f12"/><circle cx="172" cy="105" r="3" fill="#3b1f12"/><circle cx="140" cy="118" r="4" fill="#f4a3a3"/><circle cx="180" cy="118" r="4" fill="#f4a3a3"/>
     <g font-family="Sarpanch, sans-serif" font-weight="800"><text x="16" y="28" font-size="15" fill="#5b3a1e">COORG</text><text x="16" y="44" font-size="11" fill="#3b1f12">FILTER KAAPI</text></g></svg>`;
-  const ART = { rat, zip, langur, chai, crab, coffee };
+  /* cartoon: a piece of Mysore Pak in a party hat, in front of the lit-up palace */
+  const pak = `<svg viewBox="0 0 320 200" role="img" aria-label="Cartoon of a smiling piece of Mysore Pak in a party hat in front of the illuminated Mysore Palace">
+    <rect x="0" y="0" width="320" height="200" fill="#1d1a3a"/>
+    <g fill="#ffd36b">${Array.from({ length: 22 }, (_, i) => `<circle cx="${(18 + (i * 53) % 290).toFixed(0)}" cy="${(14 + (i * 37) % 60).toFixed(0)}" r="1.6"/>`).join("")}</g>
+    <g fill="#3a2f55" stroke="#ffd36b" stroke-width="1.5" stroke-dasharray="2 3"><path d="M20 150V104h40v-20h16v-16l8-12 8 12v16h16v20h40v46z"/><path d="M196 150V104h40v-20h16v-16l8-12 8 12v16h16v20h24v46z"/></g>
+    <path d="M0 150h320v50H0z" fill="#2e6b3a"/>
+    <g stroke="#3b1f12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M112 112l96 0 10 56H102z" fill="#e6b54a"/><path d="M112 112l8-10h88l-0 10z" fill="#f2cf74"/>
+      <g fill="#c98f2c" stroke="none"><circle cx="124" cy="150" r="3"/><circle cx="196" cy="156" r="2.5"/><circle cx="182" cy="126" r="2"/><circle cx="132" cy="124" r="2"/></g>
+      <circle cx="146" cy="134" r="7" fill="#fff"/><circle cx="174" cy="134" r="7" fill="#fff"/><path d="M148 150c6 8 18 8 24 0" fill="none"/>
+      <path d="M144 102l16-38 16 38z" fill="#d6457a"/>
+    </g>
+    <circle cx="147" cy="135" r="3" fill="#3b1f12"/><circle cx="175" cy="135" r="3" fill="#3b1f12"/><circle cx="160" cy="62" r="5" fill="#ffd36b"/>
+    <g font-family="Sarpanch, sans-serif" font-weight="800"><text x="236" y="186" font-size="16" fill="#ffd36b">2023</text><text x="14" y="186" font-size="11" fill="#fff">MYSORE PAK</text></g></svg>`;
+  const ART = { rat, zip, langur, chai, crab, coffee, pak };
   const cartoonOf = cn => cn ? `<section class="cartoon reveal" aria-label="Cartoon">${ART[cn.art] || rat}<div><p class="bub">${esc(cn.bubble)}</p><small>${esc(cn.caption)}</small></div></section>` : "";
   const cartoon = () => cartoonOf(hubData.cartoon);
 
@@ -261,7 +275,7 @@
       return `<a class="pt" href="${esc(s.page)}" aria-label="${esc(s.title)}"><circle cx="${x}" cy="${y}" r="15" fill="${esc(s.pagri)}" stroke="#3b1f12" stroke-width="3"/>
         <text x="${x}" y="${y + 5}" text-anchor="middle" class="n" fill="${esc(s.ink || "#fff")}">${esc(s.no)}</text>
         ${s.id === "udaipur" ? `<text x="${x + 22}" y="${y + 6}" text-anchor="start" class="lab">${esc(s.short)}</text>` : `<text x="${x}" y="${y + up}" text-anchor="middle" class="lab">${esc(s.short)}</text>`}</a>`; }).join("");
-    const map = `<section class="map reveal" aria-label="Route map"><h2>The royal route</h2><p>Twelve stops in sixteen days: about 2,125 km by road from Delhi through the Thar to the lakes of Udaipur and holy Pushkar and back to Jaipur, then a flight south to the beaches of Goa, the Konkan Railway down the coast, Kukke Subramanya and the coffee hills of Coorg on the way home to Mysore. Tap a city to open it.</p>
+    const map = `<section class="map reveal" aria-label="Route map"><h2>The royal route</h2><p>Thirteen stops in twenty days: about 2,125 km by road from Delhi through the Thar to the lakes of Udaipur, the dargah at Ajmer and holy Pushkar and back to Jaipur, then a flight south to the beaches of Goa, the Konkan Railway down the coast, Kukke Subramanya and the coffee hills of Coorg, and New Year's week at home in Mysore. Tap a city to open it.</p>
       <svg viewBox="0 0 ${Wd} ${Hd}" role="img" aria-label="Route from Delhi via Agra, Abhaneri, Jaipur, Deshnoke and Bikaner to Jaisalmer, Jodhpur, Udaipur and Pushkar, then back to Jaipur, a flight to Goa, the train to Mangalore and the drive through Kukke and Coorg to Mysore">
         <rect x="0" y="0" width="${Wd}" height="${Hd}" rx="18" fill="#f6e7c8"/>
         <path d="M0 ${Hd * 0.55} C ${Wd * 0.15} ${Hd * 0.4}, ${Wd * 0.25} ${Hd * 0.7}, ${Wd * 0.42} ${Hd * 0.62}" stroke="#e7cf9f" stroke-width="60" fill="none" stroke-linecap="round" opacity=".7"/>
@@ -282,7 +296,7 @@
         ${map}
         <h2 class="bh">City by city <small>${K.order.length} photos &amp; videos</small></h2><ol class="cities">${cards}</ol>
         ${st ? `<section class="stamp reveal" aria-label="Rajasthani turban stamp"><figure><img src="${esc(st.img)}" alt="${esc(st.label)}" loading="lazy"></figure>
-          <div><small>Theme of the trip</small><h3>Forts and pagris</h3><p>In Rajasthan the turban (pagri or safa) says where you are from and what the day is: saffron and pink for weddings and festivals, leheriya waves for the monsoon. On these pages every city wears its own: marigold for Delhi, marble white for Agra, stepwell indigo for Abhaneri, pink for Jaipur, desert red for Bikaner, golden sand for Jaisalmer, Brahmin blue for Jodhpur, lake green for Udaipur, rose for Pushkar, Fontainhas coral for Goa, areca green for Kukke and coffee brown for Coorg.</p>
+          <div><small>Theme of the trip</small><h3>Forts and pagris</h3><p>In Rajasthan the turban (pagri or safa) says where you are from and what the day is: saffron and pink for weddings and festivals, leheriya waves for the monsoon. On these pages every city wears its own: marigold for Delhi, marble white for Agra, stepwell indigo for Abhaneri, pink for Jaipur, desert red for Bikaner, golden sand for Jaisalmer, Brahmin blue for Jodhpur, lake green for Udaipur, rose for Pushkar, Fontainhas coral for Goa, areca green for Kukke, coffee brown for Coorg and silk crimson for Mysore.</p>
           <p class="src">Image: <a href="${esc(st.source)}" target="_blank" rel="noopener">${esc(st.label)}</a>, ${esc(st.credit)}, Wikimedia Commons (${esc(st.license)}).</p></div></section>` : ""}
         ${cartoon()}
       </main>${foot({ href: S[0].page, title: S[0].title }, "Start")}`;

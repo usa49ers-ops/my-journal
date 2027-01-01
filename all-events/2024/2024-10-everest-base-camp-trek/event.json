@@ -278,7 +278,490 @@
         ]
       ],
       "route_note": "Where we actually slept and stopped, from the photos' GPS, with approximate altitudes.",
-      "cover": "photo-0995.jpg"
+      "cover": "photo-0995.jpg",
+      "route_map": {
+        "title": "The route we took",
+        "text": "Kathmandu by jeep to Manthali and Phaplu, then on foot up the Dudh Koshi to Namche Bazaar, Everest Base Camp and Kala Patthar, back down to Lukla, and out by jeep over the Kari La. Tap a place to open its day.",
+        "box": [
+          86.4,
+          86.96,
+          27.45,
+          28.08
+        ],
+        "places": [
+          {
+            "id": "phaplu",
+            "name": "Phaplu",
+            "lat": 27.5167,
+            "lon": 86.5833,
+            "alt": 2470,
+            "days": [
+              "d2",
+              "d16"
+            ],
+            "lab": [
+              0,
+              27,
+              "middle"
+            ],
+            "kind": "pin"
+          },
+          {
+            "id": "jubing",
+            "name": "Jubing",
+            "lat": 27.586,
+            "lon": 86.69,
+            "alt": 1530,
+            "days": [
+              "d2",
+              "d3"
+            ],
+            "lab": [
+              0,
+              27,
+              "middle"
+            ],
+            "kind": "pin"
+          },
+          {
+            "id": "kharikhola",
+            "name": "Kharikhola",
+            "lat": 27.6,
+            "lon": 86.712,
+            "alt": 2010,
+            "days": [
+              "d3"
+            ],
+            "lab": [
+              9,
+              4,
+              "start"
+            ],
+            "kind": "way"
+          },
+          {
+            "id": "karila",
+            "name": "Kari La",
+            "lat": 27.63,
+            "lon": 86.72,
+            "alt": 2890,
+            "days": [
+              "d3",
+              "d16"
+            ],
+            "lab": [
+              -10,
+              4,
+              "end"
+            ],
+            "kind": "way"
+          },
+          {
+            "id": "paiya",
+            "name": "Paiya",
+            "lat": 27.648,
+            "lon": 86.731,
+            "alt": 2730,
+            "days": [
+              "d3",
+              "d15",
+              "d16"
+            ],
+            "lab": [
+              14,
+              5,
+              "start"
+            ],
+            "kind": "pin"
+          },
+          {
+            "id": "surke",
+            "name": "Surke",
+            "lat": 27.667,
+            "lon": 86.737,
+            "alt": 2290,
+            "days": [
+              "d3",
+              "d15"
+            ],
+            "lab": [
+              0,
+              0,
+              "start"
+            ],
+            "kind": "via"
+          },
+          {
+            "id": "lukla",
+            "name": "Lukla",
+            "lat": 27.6878,
+            "lon": 86.7314,
+            "alt": 2860,
+            "days": [
+              "d13",
+              "d14",
+              "d15"
+            ],
+            "lab": [
+              14,
+              5,
+              "start"
+            ],
+            "kind": "pin"
+          },
+          {
+            "id": "chheplung",
+            "name": "Chheplung",
+            "lat": 27.699,
+            "lon": 86.724,
+            "alt": 2660,
+            "days": [
+              "d3",
+              "d13"
+            ],
+            "lab": [
+              0,
+              0,
+              "start"
+            ],
+            "kind": "via"
+          },
+          {
+            "id": "phakding",
+            "name": "Phakding",
+            "lat": 27.74,
+            "lon": 86.713,
+            "alt": 2610,
+            "days": [
+              "d3",
+              "d4",
+              "d13"
+            ],
+            "lab": [
+              -14,
+              5,
+              "end"
+            ],
+            "kind": "pin"
+          },
+          {
+            "id": "namche",
+            "name": "Namche Bazaar",
+            "lat": 27.806,
+            "lon": 86.714,
+            "alt": 3440,
+            "days": [
+              "d4",
+              "d5",
+              "d6",
+              "d12",
+              "d13"
+            ],
+            "lab": [
+              -14,
+              5,
+              "end"
+            ],
+            "kind": "pin"
+          },
+          {
+            "id": "tengboche",
+            "name": "Tengboche",
+            "lat": 27.8364,
+            "lon": 86.7643,
+            "alt": 3860,
+            "days": [
+              "d6",
+              "d7",
+              "d12"
+            ],
+            "lab": [
+              14,
+              18,
+              "start"
+            ],
+            "kind": "pin"
+          },
+          {
+            "id": "pheriche",
+            "name": "Pheriche",
+            "lat": 27.895,
+            "lon": 86.8185,
+            "alt": 4280,
+            "days": [
+              "d9",
+              "d11",
+              "d12"
+            ],
+            "lab": [
+              -19,
+              5,
+              "end"
+            ],
+            "kind": "pin",
+            "shift": [
+              -12,
+              8
+            ]
+          },
+          {
+            "id": "dingboche",
+            "name": "Dingboche",
+            "lat": 27.8925,
+            "lon": 86.8313,
+            "alt": 4410,
+            "days": [
+              "d7",
+              "d8",
+              "d9"
+            ],
+            "lab": [
+              18,
+              2,
+              "start"
+            ],
+            "kind": "pin",
+            "shift": [
+              10,
+              -6
+            ]
+          },
+          {
+            "id": "lobuche",
+            "name": "Lobuche",
+            "lat": 27.948,
+            "lon": 86.81,
+            "alt": 4940,
+            "days": [
+              "d9",
+              "d10"
+            ],
+            "lab": [
+              -18,
+              6,
+              "end"
+            ],
+            "kind": "pin"
+          },
+          {
+            "id": "gorakshep",
+            "name": "Gorak Shep",
+            "lat": 27.9806,
+            "lon": 86.8286,
+            "alt": 5164,
+            "days": [
+              "d10",
+              "d11"
+            ],
+            "lab": [
+              18,
+              6,
+              "start"
+            ],
+            "kind": "pin",
+            "shift": [
+              6,
+              16
+            ]
+          },
+          {
+            "id": "kalapatthar",
+            "name": "Kala Patthar",
+            "lat": 27.9958,
+            "lon": 86.8284,
+            "alt": 5380,
+            "days": [
+              "d11"
+            ],
+            "lab": [
+              -18,
+              6,
+              "end"
+            ],
+            "kind": "pin",
+            "shift": [
+              -22,
+              -8
+            ]
+          },
+          {
+            "id": "ebc",
+            "name": "Everest Base Camp",
+            "lat": 28.0026,
+            "lon": 86.8528,
+            "alt": 5364,
+            "days": [
+              "d10"
+            ],
+            "lab": [
+              0,
+              -38,
+              "middle"
+            ],
+            "kind": "pin",
+            "shift": [
+              22,
+              -6
+            ]
+          },
+          {
+            "id": "everest",
+            "name": "Everest",
+            "lat": 27.9881,
+            "lon": 86.925,
+            "alt": 8849,
+            "days": [],
+            "lab": [
+              0,
+              -24,
+              "middle"
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "amadablam",
+            "name": "Ama Dablam",
+            "lat": 27.8617,
+            "lon": 86.8614,
+            "alt": 6812,
+            "days": [],
+            "lab": [
+              0,
+              22,
+              "middle"
+            ],
+            "kind": "peak"
+          }
+        ],
+        "insets": [
+          {
+            "id": "kathmandu",
+            "name": "Kathmandu",
+            "alt": 1310,
+            "days": [
+              "dm1",
+              "d0",
+              "d1",
+              "d17",
+              "d18"
+            ],
+            "note": "DAYS −1, 0, 17, 18"
+          },
+          {
+            "id": "manthali",
+            "name": "Manthali",
+            "alt": 513,
+            "days": [
+              "d1"
+            ],
+            "note": "DAY 1 · THE AIRSTRIP"
+          }
+        ],
+        "up": [
+          "kathmandu",
+          "manthali",
+          "phaplu",
+          "jubing",
+          "kharikhola",
+          "karila",
+          "paiya",
+          "surke",
+          "chheplung",
+          "phakding",
+          "namche",
+          "tengboche",
+          "dingboche",
+          "lobuche",
+          "gorakshep",
+          "ebc",
+          "gorakshep",
+          "kalapatthar"
+        ],
+        "down": [
+          "kalapatthar",
+          "gorakshep",
+          "lobuche",
+          "pheriche",
+          "tengboche",
+          "namche",
+          "phakding",
+          "chheplung",
+          "lukla",
+          "surke",
+          "paiya",
+          "karila",
+          "phaplu",
+          "kathmandu"
+        ],
+        "legs": [
+          [
+            "Day 1",
+            "Kathmandu → Manthali",
+            "by jeep · ▼797 m"
+          ],
+          [
+            "Day 2",
+            "Manthali → Phaplu → Jubing",
+            "night drive, jeep track, a landslide"
+          ],
+          [
+            "Day 3",
+            "Jubing → Kari La → Phakding",
+            "on foot over the 2,890 m pass"
+          ],
+          [
+            "Day 4",
+            "Phakding → Namche",
+            "▲830 m"
+          ],
+          [
+            "Day 6",
+            "Namche → Tengboche",
+            "▲420 m"
+          ],
+          [
+            "Day 7",
+            "Tengboche → Dingboche",
+            "▲550 m"
+          ],
+          [
+            "Day 9",
+            "Dingboche → Lobuche",
+            "▲530 m"
+          ],
+          [
+            "Day 10",
+            "Lobuche → Gorak Shep → Base Camp",
+            "▲424 m"
+          ],
+          [
+            "Day 11",
+            "Kala Patthar → Pheriche",
+            "▼1,100 m"
+          ],
+          [
+            "Day 12",
+            "Pheriche → Namche",
+            "▼840 m"
+          ],
+          [
+            "Day 13",
+            "Namche → Lukla",
+            "▼580 m"
+          ],
+          [
+            "Day 15",
+            "Lukla → Paiya",
+            "▼130 m"
+          ],
+          [
+            "Day 16",
+            "Paiya → Kari La → Phaplu → Kathmandu",
+            "by jeep, through the night"
+          ]
+        ],
+        "note": "A sketch, not to scale: east–west is stretched so the villages of the Khumbu don't sit on top of each other, and Kathmandu and Manthali, far to the west, are shown as cards."
+      }
     },
     {
       "id": "d11",
