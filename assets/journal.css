@@ -225,3 +225,24 @@ mark { background: #fde7a8; color: inherit; border-radius: 3px; padding: 0 1px; 
   .lb-prev, .lb-next { top: auto; bottom: 16px; transform: none; }
 }
 .photo-modal figcaption a.pm-go { margin-left: 10px; color: #f0c987; white-space: nowrap; }
+
+/* ---------- year index cards (index.html) ---------- */
+.years { margin: 0 0 22px; }
+.ylabel { margin: 0 0 8px; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.yrow { display: flex; gap: 12px; overflow-x: auto; padding: 6px 2px 12px; scroll-snap-type: x proximity; }
+.ycard {
+  position: relative; flex: 0 0 116px; scroll-snap-align: start; display: flex; flex-direction: column; align-items: stretch; gap: 2px;
+  padding: 0 0 10px; border: 1px solid var(--line); border-top: 4px solid #d9a38a; border-radius: 8px; cursor: pointer; text-align: left;
+  background: var(--card) repeating-linear-gradient(transparent 0 19px, #eef2f7 19px 20px); box-shadow: var(--shadow); transition: transform .15s, box-shadow .15s;
+}
+.ycard:hover { transform: translateY(-3px); box-shadow: 0 10px 22px rgba(42, 36, 32, .12); }
+.ycard img, .ycard .yall { width: 100%; height: 64px; object-fit: cover; border-radius: 4px 4px 0 0; }
+.ycard .yall { display: grid; place-items: center; background: var(--accent-soft); color: var(--accent); font: 600 30px/1 var(--serif); }
+.ycard b { padding: 4px 10px 0; font: 600 22px/1.1 var(--serif); }
+.ycard small { padding: 0 10px; color: var(--muted); font-size: 12px; }
+.ycard.on { border-color: var(--accent); border-top-color: var(--accent); box-shadow: 0 0 0 2px var(--accent), var(--shadow); }
+.ycard.on b { color: var(--accent); }
+.ycard.none { opacity: .45; }
+.years.searching .ycard:not(.none) small { color: var(--accent); font-weight: 600; }
+.layout > main { min-width: 0; }
+.years { min-width: 0; max-width: 100%; }

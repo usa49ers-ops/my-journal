@@ -1,0 +1,101 @@
+/* India Trip 2007 · "Kaali-peeli" — shared styles for index.html and the day pages */
+:root{--blk:#151414;--yel:#f7c600;--mari:#f08a00;--pink:#d9356f;--teal:#0f7f88;--green:#2f8a3e;--cream:#fbf3e0;--ink:#231f1b;--muted:#6f6357;
+  --display:"Bakbak One",Impact,system-ui,sans-serif;--body:"Anek Latin",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.55 var(--body);overflow-x:hidden}
+img,video{max-width:100%;display:block}
+a{color:var(--teal)}
+/* taxi roof bar */
+.roof{position:sticky;top:0;z-index:30;background:var(--blk);color:var(--yel);display:flex;align-items:center;gap:14px;padding:8px 68px 8px 16px;
+  border-bottom:10px solid transparent;border-image:repeating-linear-gradient(90deg,var(--yel) 0 10px,var(--blk) 10px 20px) 10}
+.roof .brand{display:flex;align-items:center;gap:8px;color:var(--yel);text-decoration:none;font:400 19px/1 var(--display);white-space:nowrap}
+.roof .brand svg{width:30px;height:20px}
+.roof nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1}
+.roof nav::-webkit-scrollbar{display:none}
+.roof nav a{flex:none;background:var(--yel);color:var(--blk);text-decoration:none;font-weight:700;font-size:14px;padding:4px 11px;border-radius:6px 6px 3px 3px;box-shadow:inset 0 -3px 0 rgba(0,0,0,.18)}
+.roof nav a.on{background:var(--mari);color:#fff}
+/* hero */
+.hero{position:relative;min-height:min(74vh,620px);display:flex;align-items:flex-end;overflow:hidden;background:var(--blk)}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.72}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.78))}
+.hero .in{position:relative;z-index:2;max-width:1120px;margin:0 auto;padding:40px 22px 64px;width:100%;color:#fff}
+.meter{display:inline-flex;align-items:center;gap:10px;background:var(--yel);color:var(--blk);font:400 15px/1 var(--display);letter-spacing:.08em;padding:8px 14px;border-radius:8px 8px 4px 4px;box-shadow:0 4px 0 #a88400}
+.meter b{background:var(--blk);color:var(--yel);padding:3px 7px;border-radius:4px;font-weight:400}
+.hero h1{font:400 clamp(40px,7vw,84px)/.95 var(--display);margin:16px 0 10px;text-shadow:0 3px 0 rgba(0,0,0,.35)}
+.hero p{max-width:640px;font-size:19px;margin:0}
+/* truck-art bunting under the hero */
+.bunting{height:26px;background:
+  linear-gradient(135deg,transparent 50%,var(--cream) 50%) 0 0/26px 26px,
+  linear-gradient(225deg,transparent 50%,var(--cream) 50%) 0 0/26px 26px,
+  repeating-linear-gradient(90deg,var(--pink) 0 26px,var(--yel) 26px 52px,var(--teal) 52px 78px,var(--mari) 78px 104px,var(--green) 104px 130px)}
+main{max-width:1120px;margin:0 auto;padding:10px 20px 40px}
+.story{max-width:780px;margin:26px auto 6px;font-size:18.5px}
+.story p{margin:.5em 0}
+.horn{display:block;text-align:center;font:400 15px/1 var(--display);letter-spacing:.3em;color:var(--pink);margin:22px 0 4px}
+/* stops strip */
+.stops{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:18px 0 8px}
+.stops a{background:#fff;border:2px solid var(--blk);color:var(--blk);text-decoration:none;font-weight:700;font-size:14.5px;padding:4px 12px;border-radius:99px}
+.stops a:hover{background:var(--yel)}
+/* chapter = BEST bus destination board */
+.ch{padding-top:30px}
+.ch>header{display:flex;align-items:center;gap:14px;background:var(--blk);color:var(--yel);border-radius:10px;padding:12px 18px;box-shadow:0 5px 0 var(--mari);margin-bottom:12px}
+.ch>header .n{flex:none;width:46px;height:46px;border-radius:50%;background:var(--yel);color:var(--blk);display:grid;place-items:center;font:400 22px/1 var(--display)}
+.ch>header .t{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#d8cfa8}
+.ch>header h2{margin:0;font:400 clamp(22px,3.2vw,30px)/1.1 var(--display);color:var(--yel)}
+.ch .txt{font-size:18px;margin:6px 2px 16px;max-width:820px}
+.row{display:flex;gap:16px;margin:0 0 18px}
+.row.solo{justify-content:center}.row.solo .item{max-width:480px}
+.item{min-width:0}
+.cell{border-radius:12px;overflow:hidden;background:#ddd;cursor:zoom-in;box-shadow:0 0 0 3px #fff,0 0 0 5px var(--blk)}
+.cell img,.cell video{width:100%;height:100%;object-fit:cover}
+.cap{font-size:15.5px;line-height:1.45;padding:9px 3px 0}
+.cap b{font-weight:700;color:var(--blk)}
+.cap .m{display:block;color:var(--muted);font-size:13.5px;margin-top:3px}
+/* sightseeing card */
+.guide{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr);gap:20px;background:#fff;border:3px solid var(--blk);border-radius:14px;padding:16px;margin:8px 0 22px;position:relative}
+.guide:before{content:"SIGHTSEEING";position:absolute;top:-14px;left:18px;background:var(--yel);color:var(--blk);font:400 13px/1 var(--display);letter-spacing:.18em;padding:6px 10px;border:3px solid var(--blk);border-radius:6px}
+.guide figure{margin:0}
+.guide figure img{width:100%;max-height:320px;object-fit:cover;border-radius:8px}
+.guide figcaption{font-size:12.5px;color:var(--muted);margin-top:6px;line-height:1.4}
+.guide .tag{font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--pink);font-weight:700}
+.guide h3{font:400 24px/1.1 var(--display);margin:4px 0 6px;color:var(--blk)}
+.guide p{margin:.3em 0}.guide ul{margin:.4em 0;padding-left:1.15em}.guide li{margin:.28em 0}
+.guide .try{background:var(--cream);border-left:6px solid var(--mari);padding:6px 10px;border-radius:0 8px 8px 0}
+/* newspaper clipping */
+.news{background:#f3ecd9;border:1px solid #cdbf9c;padding:14px 18px 12px;margin:6px auto 22px;max-width:760px;box-shadow:3px 4px 0 rgba(0,0,0,.12);transform:rotate(-.6deg);
+  clip-path:polygon(0 2%,4% 0,12% 1.5%,22% 0,34% 2%,48% .5%,60% 2%,74% 0,86% 1.5%,100% 0,99% 50%,100% 100%,88% 98.5%,74% 100%,60% 98%,46% 100%,30% 98.5%,16% 100%,0 98%,1% 50%)}
+.news .p{display:flex;justify-content:space-between;font-size:12px;letter-spacing:.14em;text-transform:uppercase;border-bottom:2px solid var(--ink);padding-bottom:4px;color:#4a4034}
+.news h4{font:700 24px/1.15 var(--body);font-stretch:75%;margin:8px 0 4px}
+.news p{margin:.3em 0;font-size:16px}
+/* hub */
+.routebox{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px;align-items:center;margin:26px 0}
+.routebox svg{width:100%;height:auto;background:#fff;border:3px solid var(--blk);border-radius:14px}
+.routebox h2{font:400 32px/1 var(--display);margin:0 0 8px;color:var(--blk)}
+.cartoon{background:#fff;border:3px solid var(--blk);border-radius:14px;padding:12px 12px 8px;margin:8px 0 26px}
+.cartoon svg{width:100%;height:auto;display:block}
+.cartoon p{text-align:center;margin:6px 0 0;font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px;margin:10px 0 24px}
+.card{display:block;background:#fff;text-decoration:none;color:var(--ink);border:3px solid var(--blk);border-radius:14px;overflow:hidden;box-shadow:0 6px 0 var(--yel),0 6px 0 3px var(--blk);transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card .b{padding:10px 14px 14px}
+.card .d{display:inline-block;background:var(--blk);color:var(--yel);font:400 12.5px/1 var(--display);letter-spacing:.08em;padding:5px 8px;border-radius:4px}
+.card h3{font:400 21px/1.15 var(--display);margin:8px 0 4px;color:var(--blk)}
+.card p{margin:0;font-size:15px;color:var(--muted)}
+.foot{margin-top:30px;border-top:10px solid transparent;border-image:repeating-linear-gradient(90deg,var(--yel) 0 10px,var(--blk) 10px 20px) 10;padding-top:20px;text-align:center}
+.foot .close{font-size:20px;max-width:700px;margin:0 auto 14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:0 0 16px}
+.chips a{background:var(--blk);color:var(--yel);text-decoration:none;font-size:13px;font-weight:700;padding:3px 10px;border-radius:99px}
+.foot nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.foot nav a{display:inline-block;background:var(--yel);color:var(--blk);font-weight:700;text-decoration:none;padding:7px 14px;border-radius:8px;border:2px solid var(--blk)}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+@media (max-width:760px){
+  body{font-size:16px}
+  .row{flex-direction:column}.row .item{flex:1 1 auto!important}
+  .guide,.routebox{grid-template-columns:1fr}
+  .hero .in{padding:30px 16px 50px}
+  .roof .brand span{display:none}
+}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}

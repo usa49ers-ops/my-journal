@@ -53,6 +53,7 @@
   </aside>
 
   <main>
+    <nav class="years" id="years" aria-label="Choose a year"></nav>
     <div class="feed-head">
       <span id="result-count"></span>
       <button class="clear" id="clear" hidden>Clear filters</button>
@@ -124,9 +125,17 @@
   }
 
   // ---------- filters ----------
-  const state = { q: "", type: "", cats: new Set() };
+  const state = { q: "", type: "", cats: new Set(), year: "" };
   const params = new URLSearchParams(location.search);
   state.q = params.get("q") || "";
+  // year index cards: the page opens on the latest year; a search always looks through every year
+  const yearOf = e => (e.date_range.start || "").slice(0, 4) || "Undated";
+  const latestYear = years[years.length - 1] || "all";
+  state.year = params.get("year") || latestYear;
+  if (state.year !== "all" && !events.some(e => yearOf(e) === state.year)) state.year = latestYear;
+  // a link to one event (index.html#ev-<id>, e.g. from an event page's home button) opens that event's year
+  const hashEv = location.hash.startsWith("#ev-") && events.find(e => "ev-" + e.id === decodeURIComponent(location.hash.slice(1)));
+  if (hashEv && state.year !== "all") state.year = yearOf(hashEv);
   state.type = params.get("type") || "";
   (params.get("cat") || "").split(",").filter(Boolean).forEach(c => state.cats.add(c));
 
@@ -162,7 +171,12 @@
   }
   const terms = () => state.q.toLowerCase().split(/\s+/).filter(Boolean);
 
+  const searching = () => terms().length > 0;
   function matches(e) {
+    if (!searching() && state.year !== "all" && yearOf(e) !== state.year) return false;
+    return matchesAnyYear(e);
+  }
+  function matchesAnyYear(e) {
     if (state.type && e.type !== state.type) return false;
     if (state.cats.size && !e.categories.some(c => state.cats.has(c))) return false;
     const t = terms(); if (!t.length) return true;
@@ -250,14 +264,43 @@
     if (side) side.click();
   });
 
+  const yearsEl = document.getElementById("years");
+  const yearCovers = {};
+  events.forEach(e => { const y = yearOf(e); if (!yearCovers[y] && e.cover) yearCovers[y] = e; });
+  function renderYears() {
+    const s = searching();
+    const pool = events.filter(matchesAnyYear);
+    const count = y => pool.filter(e => y === "all" || yearOf(e) === y).length;
+    const ys = [...new Set(events.map(yearOf))].sort().reverse();
+    const card = y => {
+      const n = count(y), on = !s && state.year === y, c = y !== "all" && yearCovers[y];
+      return `<button class="ycard${on ? " on" : ""}${n ? "" : " none"}" data-year="${esc(y)}" aria-pressed="${on}"
+          title="${y === "all" ? "Show every year" : "Show " + esc(y)}${s ? " (clears the search)" : ""}">
+        ${c ? `<img src="${murl(c.cover)}" alt="" loading="lazy"${c.cover_focus ? ` style="object-position:${esc(c.cover_focus)}"` : ""}>` : `<span class="yall">∞</span>`}
+        <b>${y === "all" ? "All years" : esc(y)}</b><small>${n} ${s ? (n === 1 ? "match" : "matches") : (n === 1 ? "event" : "events")}</small></button>`;
+    };
+    yearsEl.innerHTML = `<p class="ylabel">${s ? "Searching every year" : "Pick a year"}</p><div class="yrow">${ys.map(card).join("")}${card("all")}</div>`;
+    yearsEl.classList.toggle("searching", s);
+  }
+  yearsEl.addEventListener("click", ev => {
+    const b = ev.target.closest("[data-year]"); if (!b) return;
+    state.year = b.dataset.year;
+    if (searching()) { state.q = ""; qEl.value = ""; }
+    render();
+    document.querySelector(".feed-head").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+
   let observer;
   function render() {
     const list = events.filter(matches);
     const filtered = state.q || state.type || state.cats.size;
+    const scope = searching() ? "across all years" : state.year === "all" ? "in all years" : `in ${state.year}`;
+    const pool = events.filter(e => searching() || state.year === "all" || yearOf(e) === state.year);
     document.getElementById("clear").hidden = !filtered;
     document.getElementById("result-count").textContent = filtered
-      ? `${list.length} of ${events.length} event${events.length === 1 ? "" : "s"}`
-      : `${events.length} event${events.length === 1 ? "" : "s"}, newest first`;
+      ? `${list.length} of ${pool.length} event${pool.length === 1 ? "" : "s"} ${scope}`
+      : `${list.length} event${list.length === 1 ? "" : "s"} ${scope}, newest first`;
+    renderYears();
 
     // keep filters in the URL so a filtered view can be bookmarked
     const p = new URLSearchParams();
@@ -265,6 +308,7 @@
     if (state.q) p.set("q", state.q);
     if (state.type) p.set("type", state.type);
     if (state.cats.size) p.set("cat", [...state.cats].join(","));
+    if (state.year !== latestYear) p.set("year", state.year);
     history.replaceState(null, "", (p.toString() ? "?" + p : location.pathname) + location.hash);
 
     if (!events.length) {

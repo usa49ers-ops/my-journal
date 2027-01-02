@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subhash's Journal</title>
+<!--
+  Mocha Diaries: "Berner's alpine diary" style.
+  A puppy diary dressed as a Bernese Mountain Dog: the whole page wears the breed's tricolour (coal black, rust and
+  snow white) on cream diary paper, under a snow-capped Swiss ridge. The title is a brass collar tag engraved MOCHA.
+  A "pawgress chart" shows one photo per month, each a little bigger than the last, as she grows. A cartoon compares
+  her milk-cart-pulling Bernese ancestors with Mocha's own speciality (pulling the leash). Every month is a diary page
+  with a bone-shaped month tab, a "Dear diary" note in handwriting and a trail of paw prints to the next page.
+  Breed and place guides (Bern, Del Mar, Christmas, Volcan Mountain) are field-guide cards clipped with a red collar.
+  Fonts: Titan One (chunky, round headings) + Mali (friendly handwriting body).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Titan+One&family=Mali:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--coal:#1d1816;--rust:#b3542a;--rust2:#d9843f;--snow:#fffdf8;--paper:#f6efe2;--line:#e4d6bd;--green:#4d6a3b;--ink:#2b2420;--brass:#c9a04c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.02rem/1.6 Mali,"Comic Sans MS",system-ui,sans-serif;overflow-x:hidden}
+img,video{max-width:100%;display:block}
+a{color:var(--rust)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3,h4{font-family:"Titan One",system-ui,sans-serif;font-weight:400;letter-spacing:.01em;margin:0}
+/* top bar: a collar */
+.bar{position:sticky;top:0;z-index:20;display:flex;gap:16px;align-items:center;padding:9px 68px 9px 18px;background:var(--coal);color:var(--snow);border-bottom:5px solid var(--rust);box-shadow:0 3px 0 var(--snow) inset}
+.bar>a{color:var(--snow);text-decoration:none;font-weight:700;white-space:nowrap;font-size:.92rem}
+.bar nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1}
+.bar nav::-webkit-scrollbar{display:none}
+.bar nav a{flex:none;color:var(--coal);background:var(--snow);text-decoration:none;font-size:.8rem;font-weight:700;padding:3px 11px;border-radius:99px}
+.bar nav a:hover{background:var(--rust2)}
+/* hero: night sky, snowy ridge */
+.hero{position:relative;background:linear-gradient(#1d1816 0%,#2d2521 55%,#3b302a 100%);color:var(--snow);padding:54px 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:34px;align-items:center;position:relative;z-index:2;padding-bottom:120px}
+.tag{width:230px;height:230px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f1d792,var(--brass) 55%,#8d6a26);display:grid;place-items:center;text-align:center;color:#4a3410;box-shadow:0 10px 30px rgba(0,0,0,.45),inset 0 0 0 8px rgba(255,255,255,.18),inset 0 0 0 11px rgba(80,55,15,.35);position:relative;transform:rotate(-8deg)}
+.tag:before{content:"";position:absolute;top:-34px;left:50%;width:34px;height:46px;margin-left:-17px;border:7px solid #b8b3a8;border-radius:50%}
+.tag b{display:block;font:400 2.7rem/1 "Titan One";letter-spacing:.05em;text-shadow:0 1px 0 rgba(255,255,255,.4)}
+.tag span{display:block;font-size:.68rem;font-weight:700;letter-spacing:.08em;margin-top:6px}
+.hero .kick{color:var(--rust2);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;margin:26px 0 6px}
+.hero h1{font-size:clamp(2.6rem,6.5vw,4.6rem);line-height:1;color:var(--snow)}
+.hero h1 em{font-style:normal;color:var(--rust2)}
+.hero p.d{font-size:1.08rem;max-width:520px;color:#efe5d6}
+.hero .pic{position:relative}
+.hero .pic img{border-radius:28px;border:7px solid var(--snow);box-shadow:0 18px 40px rgba(0,0,0,.5);transform:rotate(2deg);width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 40%;cursor:zoom-in}
+.hero .pic .bubble{position:absolute;left:-18px;bottom:-22px;background:var(--snow);color:var(--ink);padding:10px 16px;border-radius:18px;font-weight:700;box-shadow:0 6px 16px rgba(0,0,0,.35);max-width:260px;transform:rotate(-3deg)}
+.hero .pic .bubble:after{content:"";position:absolute;right:26px;top:-12px;border:12px solid transparent;border-bottom-color:var(--snow);border-top:0}
+.ridge{position:absolute;left:0;right:0;bottom:-2px;width:100%;height:150px;z-index:1}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.stats div{background:var(--snow);color:var(--coal);border-radius:14px;padding:6px 14px;text-align:center;box-shadow:0 3px 0 var(--rust)}
+.stats b{display:block;font:400 1.5rem/1.1 "Titan One";color:var(--rust)}
+.stats span{font-size:.75rem;font-weight:700}
+/* story + pawgress */
+.story{padding:40px 0 10px}
+.story .grid{display:grid;grid-template-columns:1.1fr 1fr;gap:34px;align-items:start}
+.story h2{font-size:2rem;color:var(--coal);margin-bottom:6px}
+.story p{margin:.5em 0}
+.cartoon{background:var(--snow);border-radius:22px;padding:14px 16px 10px;box-shadow:0 6px 0 var(--line);border:2px solid var(--coal)}
+.cartoon svg{width:100%;height:auto;display:block}
+.cartoon p{margin:6px 2px 0;font-size:.92rem;text-align:center}
+.cartoon small{display:block;text-align:center;font-size:.72rem;color:#8a7a66}
+.chart{margin:34px 0 8px;background:var(--snow);border-radius:22px;padding:18px 18px 12px;border:2px dashed var(--rust)}
+.chart h3{color:var(--coal);font-size:1.35rem}
+.chart .note{font-size:.85rem;color:#7a6a57;margin:0 0 10px}
+.grow{display:flex;align-items:flex-end;gap:10px;overflow-x:auto;padding:10px 10px 4px}
+.grow a{flex:none;text-decoration:none;color:var(--ink);text-align:center;font-weight:700;font-size:.8rem}
+.grow img{border-radius:50%;object-fit:cover;border:4px solid var(--coal);box-shadow:0 0 0 3px var(--snow),0 0 0 5px var(--rust);margin:0 auto 6px;transition:transform .2s}
+.grow a:hover img{transform:translateY(-4px) rotate(-4deg)}
+/* diary pages */
+.page{padding:26px 0 8px}
+.sheet{background:var(--snow);border-radius:6px 26px 26px 6px;padding:26px 26px 22px 46px;position:relative;box-shadow:0 8px 0 var(--line),0 14px 28px rgba(60,40,20,.12);
+  background-image:linear-gradient(90deg,transparent 30px,#f0b9a4 30px,#f0b9a4 32px,transparent 32px),repeating-linear-gradient(transparent 0 31px,#efe6d6 31px 32px)}
+.head{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:6px}
+.bone{position:relative;background:var(--coal);color:var(--snow);font:400 1rem/1 "Titan One";padding:10px 26px;border-radius:10px;letter-spacing:.06em}
+.bone:before,.bone:after{content:"";position:absolute;top:50%;width:22px;height:34px;margin-top:-17px;background:radial-gradient(circle at 50% 28%,var(--coal) 9px,transparent 10px),radial-gradient(circle at 50% 72%,var(--coal) 9px,transparent 10px)}
+.bone:before{left:-12px}.bone:after{right:-12px}
+.head h2{font-size:clamp(1.55rem,3.4vw,2.2rem);color:var(--coal)}
+.head .dt{margin-left:auto;color:var(--rust);font-weight:700;font-style:italic}
+.dear{font-size:1.1rem;font-style:italic;margin:4px 0 16px;color:#4a3d34}
+.dear:before{content:"Dear diary, ";font-weight:700;color:var(--rust);font-style:normal}
+.row{display:flex;gap:16px;margin:0 0 16px}
+.row.solo{justify-content:center}
+.row.solo .ph{max-width:480px}
+.ph{margin:0;min-width:0}
+.ph .fr{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 0 0 2px var(--coal),0 5px 0 2px var(--coal)}
+.ph [data-k]{cursor:zoom-in;overflow:hidden}
+.ph img,.ph video{width:100%;height:auto;background:#222}
+.ph [data-k] img{transition:transform .5s}
+.ph [data-k]:hover img{transform:scale(1.03)}
+.ph figcaption{padding:10px 14px 12px;font-size:.92rem;line-height:1.45}
+.ph figcaption b{display:block;font:400 1.04rem/1.25 "Titan One";color:var(--coal);margin-bottom:2px}
+.ph figcaption .when{display:block;margin-top:4px;font-size:.78rem;color:#8a7762;font-weight:600}
+.vtag{display:inline-block;background:var(--rust);color:#fff;font:700 .66rem/1 Mali;padding:3px 7px;border-radius:99px;margin-right:6px;vertical-align:2px;letter-spacing:.05em}
+.trail{height:46px;margin:4px auto 0;max-width:280px;background-repeat:repeat-x;background-size:88px 44px;opacity:.55}
+.linkout{display:inline-block;margin:2px 0 14px;background:var(--green);color:#fff;text-decoration:none;font-weight:700;padding:7px 16px;border-radius:99px}
+/* field guide card */
+.guide{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:22px;margin:10px 0 6px;background:#fbf6ec;border:2px solid var(--coal);border-radius:20px;padding:18px;position:relative}
+.guide:before{content:"";position:absolute;left:24px;right:24px;top:-9px;height:16px;border-radius:8px;background:linear-gradient(90deg,#c2302a,#e24b3b);box-shadow:0 2px 0 #7e1c18}
+.guide figure{margin:0}
+.guide figure img{width:100%;border-radius:12px;object-fit:cover;max-height:300px;background:#fff}
+.guide figure img.arms{object-fit:contain;padding:10px;background:#fff}
+.guide figcaption{font-size:.74rem;color:#7a6a57;margin-top:6px;line-height:1.4}
+.guide .k{color:var(--rust);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.75rem}
+.guide h3{font-size:1.3rem;color:var(--coal);margin:2px 0 4px}
+.guide p{margin:.3em 0}
+.guide ul{margin:.4em 0;padding-left:1.1em}
+.guide li{margin:.25em 0}
+.guide li::marker{content:"🐾 ";font-size:.8em}
+.guide .try{background:var(--snow);border-left:5px solid var(--rust);padding:6px 10px;border-radius:0 10px 10px 0;font-weight:600}
+/* ending */
+.end{background:var(--coal);color:var(--snow);margin-top:40px;padding:44px 0 60px;text-align:center;border-top:6px solid var(--rust)}
+.end h2{font-size:2rem;color:var(--rust2)}
+.end p{max-width:640px;margin:10px auto 20px;font-size:1.1rem}
+.chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:12px 0 20px}
+.chips a{color:var(--coal);background:var(--snow);text-decoration:none;padding:3px 11px;border-radius:99px;font-size:.8rem;font-weight:700}
+.nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.nav a{color:var(--snow);border:2px solid var(--snow);padding:6px 14px;border-radius:99px;text-decoration:none;font-weight:700}
+.nav a:hover{background:var(--rust);border-color:var(--rust)}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+@media (max-width:820px){
+  .hero .wrap{grid-template-columns:1fr;padding-bottom:110px}
+  .tag{width:170px;height:170px;margin:20px auto 0}.tag b{font-size:2rem}
+  .story .grid{grid-template-columns:1fr}
+  .guide{grid-template-columns:1fr}
+  .row{flex-direction:column}
+  .row .ph{flex:1 1 auto!important}
+  .sheet{padding:20px 14px 16px 30px;background-image:linear-gradient(90deg,transparent 16px,#f0b9a4 16px,#f0b9a4 18px,transparent 18px),repeating-linear-gradient(transparent 0 31px,#efe6d6 31px 32px)}
+  .head .dt{margin-left:0}
+  .bar>a{font-size:.8rem}
+}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../../drive-video.js"></script>
+<script src="../../journal-g.js"></script>
+<script src="../../../assets/event-kit.js"></script>
+<script>
+(function () {
+  const K = EventKit.init(); if (!K) return;
+  const { e, esc, src } = K, k = m => K.order.indexOf(m);
+  const pawData = `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 88 44'><g fill='#1d1816'><g transform='translate(4 18) rotate(-20 10 10)'><circle cx='4' cy='6' r='2.6'/><circle cx='9' cy='2.5' r='2.6'/><circle cx='15' cy='2.5' r='2.6'/><circle cx='20' cy='6' r='2.6'/><ellipse cx='12' cy='13' rx='6' ry='5'/></g><g transform='translate(50 4) rotate(20 10 10)'><circle cx='4' cy='6' r='2.6'/><circle cx='9' cy='2.5' r='2.6'/><circle cx='15' cy='2.5' r='2.6'/><circle cx='20' cy='6' r='2.6'/><ellipse cx='12' cy='13' rx='6' ry='5'/></g></g></svg>`)}")`;
+  const photos = e.media.filter(m => m.type === "photo").length;
+  const videos = new Set(e.media.filter(m => m.type === "video").map(m => (m.file.match(/video-\d+/) || [m.file])[0])).size;
+
+  /* media tiles, two per row */
+  const tile = m => { const vid = m.type === "video";
+    const inner = vid ? `<video src="${src(m.file)}" poster="${src(m.poster)}" controls playsinline preload="none" width="${m.w}" height="${m.h}" aria-label="${esc(m.description)}"></video>`
+      : `<div data-k="${k(m)}" tabindex="0" role="button" aria-label="Open photo: ${esc(m.title)}"><img src="${src(m.file)}" width="${m.w}" height="${m.h}" alt="${esc(m.description)}" loading="lazy"></div>`;
+    return `<figure class="ph reveal" style="flex:${(K.ratio(m) * 10).toFixed(2)} 1 0"><div class="fr">${inner}
+      <figcaption><b>${vid ? '<span class="vtag">VIDEO</span>' : ""}${esc(m.title)}</b>${esc(m.description)}<span class="when">${esc([m.time, m.location].filter(Boolean).join(" · "))}</span></figcaption></div></figure>`; };
+  const rowsOf = a => { let h = ""; for (let i = 0; i < a.length; i += 2) { const r = a.slice(i, i + 2); h += `<div class="row${r.length === 1 && K.ratio(r[0]) < 1.2 ? " solo" : ""}">${r.map(tile).join("")}</div>`; } return h; };
+  const cap = s => s ? s.charAt(0).toUpperCase() + s.slice(1) : "";
+  const guide = a => !a ? "" : `<aside class="guide reveal">
+      ${a.web ? `<figure><img class="${/\.png$/.test(a.web.img) ? "arms" : ""}" src="${esc(a.web.img)}" alt="${esc(a.web.label)}" loading="lazy"><figcaption>${esc(a.web.label)}. Picture: ${esc(a.web.credit)}, <a href="${esc(a.web.source)}" target="_blank" rel="noopener">${esc(a.web.license)}</a>, via Wikimedia Commons</figcaption></figure>` : "<div></div>"}
+      <div><div class="k">Field guide · ${esc(a.tag)}</div><h3>${esc(a.known_for.split(":")[0])}</h3>
+        <p>${esc(cap(a.known_for.split(":").slice(1).join(":").trim()))}</p>
+        <ul>${(a.facts || []).map(f => `<li>${esc(f)}</li>`).join("")}</ul>
+        ${a.try ? `<p class="try">Try: ${esc(a.try)}</p>` : ""}
+        ${a.web && a.web.wiki ? `<a href="${esc(a.web.wiki)}" target="_blank" rel="noopener">Read more on Wikipedia →</a>` : ""}</div></aside>`;
+  const linkOut = l => { if (!l) return ""; const ev = K.all.find(x => x.id === l.id); return ev ? `<a class="linkout" href="${src(ev.page)}">${esc(l.label)} →</a>` : ""; };
+  const page = c => `<section class="page" id="${esc(c.id)}"><div class="wrap"><div class="sheet">
+      <div class="head reveal"><span class="bone">${esc((c.month || "").toUpperCase())}</span><h2>${esc(c.title)}</h2><span class="dt">${esc(c.time)}</span></div>
+      <p class="dear reveal">${esc(c.text)}</p>${linkOut(c.link)}${rowsOf(c.items)}${guide(c.about)}</div>
+      <div class="trail" style="background-image:${pawData}" aria-hidden="true"></div></div></section>`;
+
+  /* pawgress chart: one photo per month, growing */
+  const grow = K.chapters.filter(c => c.items.some(m => m.type === "photo")).map((c, i, a) => {
+    const ps = c.items.filter(x => x.type === "photo"), m = ps[(c.chart || 1) - 1] || ps[0], s = Math.round(58 + i * (70 / Math.max(1, a.length - 1)));
+    return `<a href="#${esc(c.id)}"><img src="${src(m.file)}" width="${s}" height="${s}" style="width:${s}px;height:${s}px" alt="${esc(c.title)}" loading="lazy">${esc(c.time)}</a>`; }).join("");
+
+  /* cartoon: the ancestors pulled milk carts; Mocha pulls the leash */
+  const cartoon = `<svg viewBox="0 0 520 250" role="img" aria-label="Cartoon: a Bernese Mountain Dog pulls a milk cart in the Alps, while Mocha pulls her human along on the leash">
+    <rect width="520" height="250" rx="14" fill="#dfeaf1"/>
+    <path d="M0 150 L70 70 L110 110 L170 40 L240 120 L300 60 L360 130 L420 55 L520 150 V250 H0Z" fill="#8aa0ae"/>
+    <path d="M150 62 L170 40 L190 62 L178 58 L170 66 L160 57Z M282 80 L300 60 L318 80 L306 76 L300 83 L292 75Z M402 75 L420 55 L438 75 L426 71 L420 78 L412 70Z" fill="#fff"/>
+    <path d="M0 190 Q130 160 260 185 T520 180 V250 H0Z" fill="#7ea35a"/>
+    <line x1="260" y1="150" x2="260" y2="250" stroke="#1d1816" stroke-width="2" stroke-dasharray="6 6"/>
+    <text x="130" y="28" text-anchor="middle" font-family="Titan One" font-size="15" fill="#1d1816">Her ancestors, 1900</text>
+    <text x="390" y="28" text-anchor="middle" font-family="Titan One" font-size="15" fill="#b3542a">Mocha, 2026</text>
+    <!-- milk cart -->
+    <g transform="translate(30 150)"><rect x="0" y="10" width="78" height="34" rx="4" fill="#a0672e" stroke="#1d1816" stroke-width="2"/>
+      <rect x="10" y="-14" width="20" height="28" rx="5" fill="#c9ced3" stroke="#1d1816" stroke-width="2"/><rect x="40" y="-14" width="20" height="28" rx="5" fill="#c9ced3" stroke="#1d1816" stroke-width="2"/>
+      <circle cx="18" cy="48" r="13" fill="#fff" stroke="#1d1816" stroke-width="3"/><circle cx="60" cy="48" r="13" fill="#fff" stroke="#1d1816" stroke-width="3"/>
+      <line x1="78" y1="24" x2="118" y2="28" stroke="#1d1816" stroke-width="3"/></g>
+    <!-- big berner -->
+    <g transform="translate(150 150)"><ellipse cx="30" cy="28" rx="36" ry="20" fill="#1d1816"/>
+      <rect x="4" y="38" width="10" height="26" rx="4" fill="#1d1816"/><rect x="44" y="38" width="10" height="26" rx="4" fill="#1d1816"/>
+      <rect x="4" y="56" width="10" height="8" rx="3" fill="#fff"/><rect x="44" y="56" width="10" height="8" rx="3" fill="#fff"/>
+      <circle cx="70" cy="8" r="19" fill="#1d1816"/><path d="M58 14 Q70 34 82 14 Q76 26 70 26 Q64 26 58 14Z" fill="#fff"/>
+      <circle cx="63" cy="4" r="3" fill="#d9843f"/><circle cx="77" cy="4" r="3" fill="#d9843f"/><circle cx="64" cy="3" r="1.5" fill="#fff"/><circle cx="78" cy="3" r="1.5" fill="#fff"/>
+      <path d="M52 -4 Q46 14 56 18" fill="#1d1816"/><path d="M88 -4 Q94 14 84 18" fill="#1d1816"/>
+      <path d="M50 30 Q60 44 70 30" fill="#fff"/><path d="M-6 22 Q-22 10 -18 0" stroke="#1d1816" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+    <!-- human being pulled -->
+    <g transform="translate(300 118)"><circle cx="20" cy="10" r="11" fill="#b07b55"/><path d="M4 4 Q20 -12 36 4 Z" fill="#d8b36a"/><ellipse cx="20" cy="3" rx="24" ry="4" fill="#d8b36a"/>
+      <path d="M12 21 L40 52 L30 58 L8 30Z" fill="#4d6a3b"/><path d="M22 50 L10 84 M34 54 L40 86" stroke="#1d1816" stroke-width="6" stroke-linecap="round"/>
+      <path d="M32 34 L60 40" stroke="#b07b55" stroke-width="5" stroke-linecap="round"/>
+      <text x="-6" y="-8" font-family="Mali" font-size="13" font-weight="700" fill="#1d1816">whoa, Mocha!</text></g>
+    <path d="M360 158 Q400 150 418 170" stroke="#c2302a" stroke-width="3" fill="none"/>
+    <!-- mocha -->
+    <g transform="translate(412 160)"><ellipse cx="30" cy="18" rx="28" ry="14" fill="#1d1816"/>
+      <rect x="8" y="26" width="8" height="20" rx="3" fill="#1d1816" transform="rotate(25 12 26)"/><rect x="40" y="26" width="8" height="20" rx="3" fill="#1d1816" transform="rotate(25 44 26)"/>
+      <rect x="14" y="40" width="8" height="6" rx="3" fill="#fff"/><rect x="48" y="40" width="8" height="6" rx="3" fill="#fff"/>
+      <circle cx="62" cy="2" r="15" fill="#1d1816"/><path d="M54 8 Q62 22 70 8 Z" fill="#fff"/><path d="M62 14 q4 12 10 6" fill="#e06b7b"/>
+      <circle cx="57" cy="-2" r="2.5" fill="#fff"/><circle cx="68" cy="-2" r="2.5" fill="#fff"/>
+      <path d="M50 -8 Q44 8 52 12" fill="#1d1816"/><rect x="48" y="10" width="26" height="6" rx="3" fill="#e0569a"/>
+      <path d="M2 12 Q-10 -6 0 -14" stroke="#1d1816" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <path d="M86 -10 l10 -4 M88 0 l12 0 M86 10 l10 4" stroke="#1d1816" stroke-width="2.5" stroke-linecap="round"/></g>
+  </svg>`;
+
+  const heroM = e.media.find(m => m.file === K.hero) || K.order[0];
+  const kh = k(heroM);
+  document.getElementById("app").innerHTML = `
+  <header class="bar"><a href="${K.home}">← ${esc(K.journalTitle)}</a>
+    <nav aria-label="Months">${K.chapters.map(c => `<a href="#${esc(c.id)}">${esc(c.title)}</a>`).join("")}</nav></header>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <div class="tag" aria-hidden="true"><div><b>MOCHA</b><span>GOOD GIRL<br>EST. 31·05·26</span></div></div>
+        <div class="kick">${esc(K.longDate)} · San Diego County</div>
+        <h1>Mocha <em>Diaries</em></h1>
+        <p class="d">${esc(e.description)}</p>
+        <div class="stats"><div><b>7</b><span>months</span></div><div><b>${photos}</b><span>photos</span></div><div><b>${videos}</b><span>videos</span></div><div><b>1</b><span>cone of shame</span></div><div><b>1</b><span>mountain</span></div></div>
+      </div>
+      <div class="pic"><img src="${src(heroM.file)}" alt="${esc(heroM.description)}" ${kh >= 0 ? `data-k="${kh}"` : ""}>
+        <div class="bubble">"I'd like to thank my human, the treat bag and the Pacific Ocean."</div></div>
+    </div>
+    <svg class="ridge" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 150 L0 96 L120 40 L210 88 L330 18 L450 92 L560 50 L690 104 L820 30 L960 96 L1080 44 L1200 100 L1320 36 L1440 90 L1440 150Z" fill="#4a5a64"/>
+      <path d="M300 38 L330 18 L360 40 L345 36 L330 46 L316 36Z M790 50 L820 30 L850 52 L835 48 L820 58 L806 48Z M1292 56 L1320 36 L1350 58 L1334 54 L1320 62 L1306 54Z M95 52 L120 40 L146 56 L132 53 L120 60 L108 53Z" fill="#fffdf8"/>
+      <path d="M0 150 L0 124 Q360 98 720 122 T1440 116 L1440 150Z" fill="#f6efe2"/>
+    </svg>
+  </section>
+  <section class="story"><div class="wrap">
+    <div class="grid">
+      <div class="reveal"><h2>Who's a good diary?</h2>${K.paras.map(p => `<p>${esc(p)}</p>`).join("")}</div>
+      <figure class="cartoon reveal" style="margin:0">${cartoon}<p>Bernese farm dogs pulled milk carts to the dairy. Mocha has kept the family tradition alive: she pulls humans.</p><small>Cartoon drawn for this page</small></figure>
+    </div>
+    <div class="chart reveal"><h3>The pawgress chart</h3><p class="note">One picture a month, drawn a little bigger each time, because that is what she did too. Tap a month to jump to it.</p><div class="grow">${grow}</div></div>
+  </div></section>
+  ${K.chapters.map(page).join("")}
+  <footer class="end"><div class="wrap">
+    <h2>The end (for now)</h2>
+    <p>${esc(e.closing || "")}</p>
+    <div class="chips">${K.chipLinks().map(c => `<a href="${c.href}">${esc(c.label)}</a>`).join("")}</div>
+    <nav class="nav">${K.prev ? `<a href="${src(K.prev.page)}">← ${esc(K.prev.name)}</a>` : ""}<a href="${K.home}">Back to the journal</a>${K.next ? `<a href="${src(K.next.page)}">${esc(K.next.name)} →</a>` : ""}</nav>
+  </div></footer>`;
+
+  /* one video at a time; chain split parts */
+  const vids = [...document.querySelectorAll("video")];
+  vids.forEach((v, i) => {
+    v.addEventListener("play", () => vids.forEach(o => o !== v && o.pause()));
+    v.addEventListener("ended", () => { const nx = vids[i + 1];
+      if (/-\d+-\d+\.mp4$/.test(v.src) && nx && /-\d+-\d+\.mp4$/.test(nx.src) && !/-1\.mp4$/.test(nx.src)) { nx.scrollIntoView({ behavior: "smooth", block: "center" }); nx.play(); } });
+  });
+  document.querySelectorAll("[data-k]").forEach(t => t.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); t.dispatchEvent(new MouseEvent("click", { bubbles: true })); } }));
+  EventKit.lightbox(K, { accent: "#b3542a", font: "Mali, system-ui, sans-serif", titleFont: "400 1.5rem/1.2 'Titan One', system-ui, sans-serif", bg: "rgba(29,24,22,.96)", radius: 16 });
+  EventKit.reveal();
+})();
+</script>
+<script src="../../../assets/autoscroll.js"></script>
+<script src="../../../assets/home-button.js"></script>
+</body>
+</html>

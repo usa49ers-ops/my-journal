@@ -1,0 +1,1631 @@
+{
+  "name": "India Trip 2007",
+  "description": "Winter in India, December 2006 to January 2007: the Taj Mahal at dawn, a foggy morning at India Gate, the Mumbai sea face and the Gateway of India, and a dawn temple visit at Nanjangud with the Mysore boys.",
+  "story": "We landed in the north first. From Delhi we went to Agra to see the Taj Mahal at sunrise, then spent a cold, foggy day around India Gate, the Indira Gandhi memorial and the Chinmaya Mission, with family in the evening.\n\nNext came Mumbai: a sunset over the creek with Ashok, then a harbour ferry, the tetrapods at Nariman Point and the Gateway of India lit up at dusk.\n\nThe trip ended down south in Mysore, with a dawn visit to the Srikanteshwara temple at Nanjangud with the boys, a temple elephant and a roadside breakdown on the way back.",
+  "location": "Agra, Delhi, Mumbai and Nanjangud (Mysore), India",
+  "date_start": "2006-12-05",
+  "date_end": "2007-01-22",
+  "type": "Trip",
+  "categories": [
+    "Travel",
+    "Family",
+    "India"
+  ],
+  "tags": [
+    "india",
+    "agra",
+    "taj mahal",
+    "delhi",
+    "india gate",
+    "mumbai",
+    "gateway of india",
+    "nariman point",
+    "nanjangud",
+    "mysore",
+    "karnataka",
+    "subhash",
+    "anitha",
+    "sohan",
+    "vishnu",
+    "ashok",
+    "raju",
+    "jaki",
+    "amar"
+  ],
+  "cover_focus": "50% 55%",
+  "closing": "Three cities, one temple, a dozen rickshaw rides and one overheated car. Next stop: home.",
+  "cover": "https://lh3.googleusercontent.com/d/1Fl9TT5TSqiPKu9xGwCb-Ez5XJEs89E9f=s2000#/images/photo-007.jpg",
+  "hero": "https://lh3.googleusercontent.com/d/1EnrObSzYSjevwsdyRtoKsG74t5TEi2hO=s2000#/images/photo-089.jpg",
+  "page": "index.html",
+  "sections": [
+    {
+      "id": "agra",
+      "page": "agra.html",
+      "short": "Agra",
+      "when": "5 Dec 2006",
+      "title": "The Taj Mahal at dawn",
+      "one_page": true,
+      "lede": "Sunrise at the Taj: photographer's prints in the blue before dawn, then family snaps in the morning light.",
+      "leaf": "Dawn portraits and morning poses in front of the Taj.",
+      "story": "The photographer's prints are stamped 'Memorable moments with Taj, dated 05-12-06': the earliest pictures of the trip.",
+      "cover": "https://lh3.googleusercontent.com/d/1Fl9TT5TSqiPKu9xGwCb-Ez5XJEs89E9f=s2000#/images/photo-007.jpg"
+    },
+    {
+      "id": "delhi",
+      "page": "delhi.html",
+      "short": "Delhi",
+      "when": "10 Dec 2006",
+      "title": "Fog, memorials and cricket",
+      "one_page": true,
+      "lede": "A winter morning so foggy that India Gate faded into the sky, then memorials, a market, a cricket ground and an evening with family.",
+      "leaf": "India Gate in the fog, the Indira Gandhi memorial, Chinmaya Mission, cricket and family.",
+      "story": "The camera's clock was still on American time, so its labels say 9 December; the fog and the morning light say it was the next morning in Delhi.",
+      "cover": "https://lh3.googleusercontent.com/d/1UcN447xxTh6X7Xer1379hruChWO_YF3S=s2000#/images/photo-022.jpg"
+    },
+    {
+      "id": "mumbai-1",
+      "page": "mumbai-1.html",
+      "short": "Mumbai I",
+      "when": "11 Dec 2006",
+      "title": "Sunset over the creek",
+      "one_page": true,
+      "lede": "First evening in Mumbai: Ashok, a green canopy of mangroves and a long bridge glowing across the creek.",
+      "leaf": "Ashok and a Mumbai sunset over the mangroves.",
+      "story": "",
+      "cover": "https://lh3.googleusercontent.com/d/1RdB6zqfS217yYx0Jtqkt_iW9YWx_efbV=s2000#/images/photo-057.jpg"
+    },
+    {
+      "id": "mumbai-2",
+      "page": "mumbai-2.html",
+      "short": "Mumbai II",
+      "when": "12 Dec 2006",
+      "title": "Harbour, sea face and the Gateway",
+      "one_page": true,
+      "lede": "A ferry across the harbour, the tetrapods at Nariman Point, a cool lobby to rest in, and the Gateway of India at dusk.",
+      "leaf": "Ferry, tetrapods, towers and the Gateway of India at dusk.",
+      "story": "",
+      "cover": "https://lh3.googleusercontent.com/d/1TyjKGHq5Rg5TIINhZzLzpdxFCMKqAkrn=s2000#/images/photo-084.jpg"
+    },
+    {
+      "id": "dec17",
+      "page": "dec-17.html",
+      "short": "Lookout",
+      "when": "17 Dec 2006",
+      "title": "A hazy lookout",
+      "one_page": true,
+      "lede": "One picture from a different camera: Subhash at a hazy lookout over water and wooded hills.",
+      "leaf": "Subhash at a lookout, as India closed in on a win in Johannesburg.",
+      "story": "",
+      "cover": "https://lh3.googleusercontent.com/d/1Uy2Zg-STJCAw_k5vFHNGJTzq8Gu5dmtm=s2000#/images/photo-092.jpg"
+    },
+    {
+      "id": "nanjangud",
+      "page": "nanjangud.html",
+      "short": "Nanjangud",
+      "when": "21 Jan 2007",
+      "title": "Dawn at the Srikanteshwara temple",
+      "one_page": true,
+      "lede": "Up before sunrise with the Mysore boys for the great temple at Nanjangud: lamps, idols, the temple elephant, and a car that needed a mechanic on the way home.",
+      "leaf": "Temple at dawn, the elephant's blessing, and a breakdown.",
+      "story": "",
+      "cover": "https://lh3.googleusercontent.com/d/15lBMDbtqgQ3F8kwN7sirdyvjGLMD2YJS=s2000#/images/photo-098.jpg"
+    },
+    {
+      "id": "road",
+      "page": "road.html",
+      "short": "On the road",
+      "when": "22 Jan 2007",
+      "title": "The drive",
+      "one_page": true,
+      "lede": "Three phone pictures from the car window: bullocks in a truck, posters on every pole and an open highway.",
+      "leaf": "Bullocks, posters and the open road.",
+      "story": "",
+      "cover": "https://lh3.googleusercontent.com/d/1wDa4uIX7yBgElS-Y9FgjukUwQnal0zSo=s2000#/images/photo-111.jpg"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "taj-dawn",
+      "section": "agra",
+      "title": "Before sunrise",
+      "time": "Dawn",
+      "text": "The Taj photographers set up by the reflecting pool before sunrise; their prints came with a gold frame and the date printed on the edge.",
+      "about": {
+        "tag": "Taj Mahal",
+        "known_for": "The white marble mausoleum on the Yamuna at Agra, built by the Mughal emperor Shah Jahan for his wife Mumtaz Mahal.",
+        "facts": [
+          "Mumtaz Mahal died in 1631; work on the tomb began the next year and the whole complex took about twenty years.",
+          "The marble came from Makrana in Rajasthan and is inlaid with semi-precious stones in flowers and calligraphy.",
+          "The marble changes colour with the light, from grey-blue before sunrise, as in these prints, to bright white at noon.",
+          "It became a UNESCO World Heritage Site in 1983."
+        ],
+        "try": "Agra's petha, the translucent sweet made from ash gourd.",
+        "web": {
+          "img": "web/w_taj.jpg",
+          "label": "The Taj Mahal from the gardens",
+          "license": "CC BY-SA 4.0",
+          "credit": "Yann; edited by Jim Carter",
+          "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg"
+        }
+      },
+      "news": {
+        "paper": "NBC News",
+        "date": "7 July 2007",
+        "head": "New Seven Wonders of the World chosen",
+        "text": "When we visited, the Taj was one of 21 finalists in a worldwide online and text-message vote. Seven months later, in Lisbon, it was named one of the New Seven Wonders, with the Great Wall, Petra, Christ the Redeemer, Machu Picchu, Chichén Itzá and the Colosseum, after about 100 million votes.",
+        "url": "https://www.nbcnews.com/news/amp/wbna19652635"
+      }
+    },
+    {
+      "id": "taj-day",
+      "section": "agra",
+      "title": "Morning poses",
+      "time": "Morning",
+      "text": "Once the sun was up, everyone took turns on the famous bench: cross-legged, reclining, stacked three boys high, and one full backbend."
+    },
+    {
+      "id": "india-gate",
+      "section": "delhi",
+      "title": "India Gate in the fog",
+      "time": "Morning",
+      "text": "Delhi in December: fog so thick the great arch faded into the sky, and everyone in jackets.",
+      "about": {
+        "tag": "India Gate",
+        "known_for": "The 42-metre war memorial arch at the end of Rajpath (now Kartavya Path) in New Delhi.",
+        "facts": [
+          "It was designed by Sir Edwin Lutyens and completed in 1931.",
+          "It carries the names of more than 13,000 soldiers of the British Indian Army who died in the First World War and the Third Anglo-Afghan War.",
+          "The Amar Jawan Jyoti flame was lit under the arch in 1972; in 2022 it was merged with the flame at the new National War Memorial nearby.",
+          "On winter evenings the lawns around it fill with families and ice-cream carts."
+        ],
+        "try": "A cone from one of the ice-cream carts on the lawns, even in December.",
+        "web": {
+          "img": "web/w_indiagate.jpg",
+          "label": "India Gate, New Delhi",
+          "license": "CC BY 4.0",
+          "credit": "Quintin Soloviev",
+          "source": "https://commons.wikimedia.org/wiki/File:India_Gate_(All_India_War_Memorial).jpg"
+        }
+      }
+    },
+    {
+      "id": "rajpath",
+      "section": "delhi",
+      "title": "Up Rajpath",
+      "time": "Morning",
+      "text": "Up the long avenue to the President's house, past North and South Block, with Parliament's round colonnade just visible in the mist.",
+      "about": {
+        "tag": "Rashtrapati Bhavan",
+        "known_for": "The President of India's residence at the top of Raisina Hill, built as the Viceroy's House.",
+        "facts": [
+          "Lutyens designed it too; it was finished in 1929 and first used in 1931.",
+          "With about 340 rooms it is one of the largest residences of any head of state.",
+          "The tall Jaipur Column stands in its forecourt, a gift of the Maharaja of Jaipur.",
+          "Its Mughal-style gardens, renamed Amrit Udyan in 2023, open to the public each spring."
+        ],
+        "try": "A plate of chole bhature to warm up after a foggy morning.",
+        "web": {
+          "img": "web/w_rb.jpg",
+          "label": "Rashtrapati Bhavan, New Delhi",
+          "license": "CC BY 2.0",
+          "credit": "Ankur Panchbudhe",
+          "source": "https://commons.wikimedia.org/wiki/File:Rashtrapati_Bhavan,_New_Delhi_(29473879660).jpg"
+        }
+      }
+    },
+    {
+      "id": "memorial",
+      "section": "delhi",
+      "title": "The Indira Gandhi memorial",
+      "time": "Late morning",
+      "text": "Indira Gandhi's home at 1 Safdarjung Road is now a museum. A crystal-covered path marks her last steps through the garden on 31 October 1984, when she was assassinated on her way to an interview."
+    },
+    {
+      "id": "chinmaya",
+      "section": "delhi",
+      "title": "Chinmaya Mission",
+      "time": "Midday",
+      "text": "A visit to the Chinmaya Mission, founded by Swami Chinmayananda (1916–1993) to teach Vedanta, and a blessing for the boys from one of its swamis."
+    },
+    {
+      "id": "market",
+      "section": "delhi",
+      "title": "Market stop",
+      "time": "Afternoon",
+      "text": "Stalls of woollens and toys, and a tailor with shawls piled to the ceiling."
+    },
+    {
+      "id": "cricket",
+      "section": "delhi",
+      "title": "A day at the cricket",
+      "time": "Afternoon",
+      "text": "Crowds on the steps of a Delhi ground for a cricket match, and a big group photo with the players in their whites."
+    },
+    {
+      "id": "family",
+      "section": "delhi",
+      "title": "Evening with family",
+      "time": "Evening",
+      "text": "The evening at home with family: cousins, a baby to pass around and the boys taking over the bedroom."
+    },
+    {
+      "id": "creek",
+      "section": "mumbai-1",
+      "title": "Sunset over the creek",
+      "time": "Evening",
+      "text": "Looking out over a green sea of mangroves to a long bridge across the water as the sun went down.",
+      "about": {
+        "tag": "Mumbai",
+        "known_for": "India's biggest city and money capital, built on seven islands joined together by land reclamation.",
+        "facts": [
+          "The city's official name changed from Bombay to Mumbai in 1995.",
+          "Marine Drive, the curving sea face, is about 3.6 km long; at night its street lights earn it the name 'Queen's Necklace'.",
+          "Mangrove forests still line its creeks, among the largest left in any big city.",
+          "It is home to Bollywood, the Hindi film industry."
+        ],
+        "try": "A vada pav, Mumbai's potato-fritter burger, from any street stall.",
+        "web": {
+          "img": "web/w_marine.jpg",
+          "label": "Marine Drive from Malabar Hill",
+          "license": "Free Art License",
+          "credit": "A.Savin",
+          "source": "https://commons.wikimedia.org/wiki/File:Mumbai_03-2016_27_skyline_at_Marine_Drive.jpg"
+        }
+      }
+    },
+    {
+      "id": "ferry",
+      "section": "mumbai-2",
+      "title": "Across the harbour",
+      "time": "Afternoon",
+      "text": "A ferry ride across Mumbai harbour, past the naval dockyard cranes, with the skyline hazy across the water."
+    },
+    {
+      "id": "seaface",
+      "section": "mumbai-2",
+      "title": "Tetrapods at Nariman Point",
+      "time": "Late afternoon",
+      "text": "The sea face at Nariman Point, where giant concrete tetrapods hold back the waves and make the best climbing frame in the city."
+    },
+    {
+      "id": "lobby",
+      "section": "mumbai-2",
+      "title": "Towers and a cool lobby",
+      "time": "Evening",
+      "text": "A break in a cool lobby, then a walk under the towers of Nariman Point."
+    },
+    {
+      "id": "gateway",
+      "section": "mumbai-2",
+      "title": "The Gateway of India",
+      "time": "Dusk",
+      "text": "The Gateway at dusk, glowing gold as the crowds came out along the harbour wall.",
+      "about": {
+        "tag": "Gateway of India",
+        "known_for": "The basalt arch on Mumbai's harbour front, the city's best-known landmark.",
+        "facts": [
+          "It commemorates the landing of King George V and Queen Mary in 1911; when they arrived, only a cardboard model stood here.",
+          "Designed by George Wittet in the Indo-Saracenic style, it was completed in 1924.",
+          "The last British troops left India through the Gateway in February 1948.",
+          "Ferries to the Elephanta Caves leave from the jetties beside it."
+        ],
+        "try": "Bhel puri and a cutting chai from the harbour-side vendors.",
+        "web": {
+          "img": "web/w_gateway.jpg",
+          "label": "The Gateway of India, Mumbai",
+          "license": "Free Art License",
+          "credit": "A.Savin",
+          "source": "https://commons.wikimedia.org/wiki/File:Mumbai_03-2016_30_Gateway_of_India.jpg"
+        }
+      }
+    },
+    {
+      "id": "lookout",
+      "section": "dec17",
+      "title": "A hazy lookout",
+      "time": "17 Dec",
+      "text": "The only picture from this day, on a different camera, a Nikon. We haven't worked out exactly where it was taken.",
+      "news": {
+        "paper": "ESPNcricinfo",
+        "date": "15–18 December 2006",
+        "head": "India win their first Test in South Africa",
+        "text": "That weekend India were closing in on a historic win at the Wanderers in Johannesburg: Sreesanth took 5 for 40 as South Africa were bowled out for 84, and India won by 123 runs on 18 December, their first Test win in South Africa.",
+        "url": "https://www.espncricinfo.com/story/south-africa-v-india-2006-291153"
+      }
+    },
+    {
+      "id": "dawn",
+      "section": "nanjangud",
+      "title": "Before sunrise",
+      "time": "6:42 am",
+      "text": "Out in the dark, past the 'Bhakti Marga' (devotees' path) sign and down the long avenue to the temple tower."
+    },
+    {
+      "id": "temple",
+      "section": "nanjangud",
+      "title": "Inside the temple",
+      "time": "7:03 am",
+      "text": "Lamp-lit shrines, the temple elephant in the shadows and a corridor of carved idols, each labelled in Kannada.",
+      "about": {
+        "tag": "Nanjangud",
+        "known_for": "The Srikanteshwara (Nanjundeshwara) temple, a great Shiva temple on the Kapila river about 25 km south of Mysore.",
+        "facts": [
+          "Nanjundeshwara means 'the lord who drank poison': in the legend Shiva swallowed the poison churned from the ocean to save the world.",
+          "Its ochre gopuram, about 120 feet tall, is one of the largest temple towers in Karnataka.",
+          "Tipu Sultan is said to have given the temple an emerald linga after his favourite elephant's eyesight was cured.",
+          "It is sometimes called Dakshina Kashi, the 'Varanasi of the south'."
+        ],
+        "try": "Nanjangud rasabale, the small, fragrant local banana.",
+        "web": {
+          "img": "web/w_nanjangud.jpg",
+          "label": "The Srikanteshwara temple gopuram, Nanjangud",
+          "license": "CC BY-SA 3.0",
+          "credit": "Dineshkannambadi",
+          "source": "https://commons.wikimedia.org/wiki/File:Srikanteshvara_Temple,_Nanjangud.JPG"
+        }
+      }
+    },
+    {
+      "id": "boys",
+      "section": "nanjangud",
+      "title": "The boys and the elephant",
+      "time": "9:09 am",
+      "text": "In the temple square afterwards: Amar, Jaki, Raju and friends, and a blessing from the temple elephant."
+    },
+    {
+      "id": "breakdown",
+      "section": "nanjangud",
+      "title": "Bonnet up",
+      "time": "9:26 am",
+      "text": "On the way back the red car needed attention: bonnet up at a petrol station while a mechanic got to work."
+    },
+    {
+      "id": "drive",
+      "section": "road",
+      "title": "From the car window",
+      "time": "22 Jan",
+      "text": "Bullocks riding in the back of a truck, political posters on every pole and hoarding, and a jeep leading the way down an empty highway.",
+      "news": {
+        "paper": "Al Jazeera",
+        "date": "31 January 2007",
+        "head": "Tata Steel wins battle for Corus",
+        "text": "A week after the trip, India's Tata Steel won Britain's Corus in a nine-round auction against Brazil's CSN, at 608 pence a share: the biggest overseas takeover by an Indian company at the time, making Tata the world's fifth-largest steelmaker.",
+        "url": "https://www.aljazeera.com/news/2007/1/31/tata-steel-wins-battle-for-corus"
+      }
+    }
+  ],
+  "media": [
+    {
+      "file": "https://lh3.googleusercontent.com/d/1zdwReQLA4QCXJl-ZvAY1qc6IopZhLiP2=s2000#/images/photo-001.jpg",
+      "type": "photo",
+      "title": "Four on a bench",
+      "description": "Vishnu, Sohan, a little girl in red and a boy in a black jacket line up on the bench before sunrise.",
+      "chapter": "taj-dawn",
+      "time": "5 Dec · dawn",
+      "w": 2000,
+      "h": 1499,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1EqlCYOXr1_s3995Y69rYR2YfYla7S8Yk=s2000#/images/photo-002.jpg",
+      "type": "photo",
+      "title": "The arch",
+      "description": "Sohan and Vishnu make their own arch in front of the Taj.",
+      "chapter": "taj-dawn",
+      "time": "5 Dec · dawn",
+      "w": 2000,
+      "h": 1512,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1eWDpMtA6tI30QJwtRuUefoSGLyuia9Hr=s2000#/images/photo-003.jpg",
+      "type": "photo",
+      "title": "Another arch",
+      "description": "Vishnu and the boy in the black jacket try the same trick.",
+      "chapter": "taj-dawn",
+      "time": "5 Dec · dawn",
+      "w": 2000,
+      "h": 1519,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1iMy7LUwjCTKlsY7zRpBf3_AV9dm9uBpm=s2000#/images/photo-004.jpg",
+      "type": "photo",
+      "title": "Striking a pose",
+      "description": "Sohan, in blue stripes, gives the photographer his best pose.",
+      "chapter": "taj-dawn",
+      "time": "5 Dec · dawn",
+      "w": 2000,
+      "h": 1512,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1biN9N951Px2TN_qrDAM_vMxaC2uYMgXe=s2000#/images/photo-005.jpg",
+      "type": "photo",
+      "title": "By the pool",
+      "description": "Anitha on the bench and Subhash behind, in his black cap, by the reflecting pool.",
+      "chapter": "taj-dawn",
+      "time": "5 Dec · dawn",
+      "w": 1472,
+      "h": 2000,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1rcKNkPDcHa9ircCAhXrpYEkpg9aFlxK7=s2000#/images/photo-006.jpg",
+      "type": "photo",
+      "title": "Cap off",
+      "description": "Anitha and Subhash side by side, the dome turning pink behind them.",
+      "chapter": "taj-dawn",
+      "time": "5 Dec · dawn",
+      "w": 1469,
+      "h": 2000,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1Fl9TT5TSqiPKu9xGwCb-Ez5XJEs89E9f=s2000#/images/photo-007.jpg",
+      "type": "photo",
+      "title": "The family print",
+      "description": "Vishnu, Anitha, Sohan and Subhash on the bench: the print that went in the album.",
+      "chapter": "taj-dawn",
+      "time": "5 Dec · dawn",
+      "w": 1473,
+      "h": 2000,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1Qo2XiidIqwuDphI4UiPSNyWMWuReysr5=s2000#/images/photo-008.jpg",
+      "type": "photo",
+      "title": "Three-boy tower",
+      "description": "Three boys stacked on the bench, one on top of the other, with the Taj behind.",
+      "chapter": "taj-day",
+      "time": "Morning",
+      "w": 2000,
+      "h": 1525,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1IHR6s1xqf_u-LdUXW08_rlw3T1Me8A28=s2000#/images/photo-009.jpg",
+      "type": "photo",
+      "title": "Tower, take two",
+      "description": "The same tower, a little steadier this time.",
+      "chapter": "taj-day",
+      "time": "Morning",
+      "w": 2000,
+      "h": 1525,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1t2ow_1JehPbxUKOghuaiStHChKWtasMg=s2000#/images/photo-010.jpg",
+      "type": "photo",
+      "title": "Taking a seat",
+      "description": "A boy in green sits on the bench while a girl waits her turn.",
+      "chapter": "taj-day",
+      "time": "Morning",
+      "w": 2000,
+      "h": 1522,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1vrx_kYajbE4cTenI6bONICVMrcOxIOO1=s2000#/images/photo-011.jpg",
+      "type": "photo",
+      "title": "The backbend",
+      "description": "Subhash does a full backbend on the bench, probably a first for the Taj photographers.",
+      "chapter": "taj-day",
+      "time": "Morning",
+      "w": 2000,
+      "h": 1526,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1Qm8bS4Zg2E5BPWZuX922wqaz79JZ8iY0=s2000#/images/photo-012.jpg",
+      "type": "photo",
+      "title": "Cross-legged",
+      "description": "Subhash sits cross-legged on the bench, cap on, grinning.",
+      "chapter": "taj-day",
+      "time": "Morning",
+      "w": 1484,
+      "h": 2000,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1Cj_-nX2e3nbhBD-UQE78qt58gr2l2SqP=s2000#/images/photo-013.jpg",
+      "type": "photo",
+      "title": "One in his arms",
+      "description": "Subhash with a little one in his arms, the Taj over his shoulder.",
+      "chapter": "taj-day",
+      "time": "Morning",
+      "w": 1484,
+      "h": 2000,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1BHOjCKvCmlneXBxfZPbczs7DsFMNI70c=s2000#/images/photo-014.jpg",
+      "type": "photo",
+      "title": "Reclining",
+      "description": "Subhash reclines on the bench, with Vishnu, Anitha and Sohan beside him.",
+      "chapter": "taj-day",
+      "time": "Morning",
+      "w": 1479,
+      "h": 2000,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1bx-lbOge3ZSq9xMnyuaMaujTX2q_GFmT=s2000#/images/photo-015.jpg",
+      "type": "photo",
+      "title": "Standing tall",
+      "description": "Anitha and Subhash with Vishnu and Sohan on the walkway.",
+      "chapter": "taj-day",
+      "time": "Morning",
+      "w": 1487,
+      "h": 2000,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1jZnnz33AtRtN_l5sSQREqU5V6V9qwJFc=s2000#/images/photo-016.jpg",
+      "type": "photo",
+      "title": "Just the two of us",
+      "description": "Subhash and Anitha on the bench, the Taj filling the sky.",
+      "chapter": "taj-day",
+      "time": "Morning",
+      "w": 1490,
+      "h": 2000,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1IUtjnGgkrsuLlTS_whqCZFUjWbj1fW2H=s2000#/images/photo-017.jpg",
+      "type": "photo",
+      "title": "Climbing frame",
+      "description": "Subhash hoists Sohan up while Vishnu clings to his leg.",
+      "chapter": "taj-day",
+      "time": "Morning",
+      "w": 1488,
+      "h": 2000,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1NnrsbjIr7dseCtUvH1-zyBy3wWMheP0n=s2000#/images/photo-018.jpg",
+      "type": "photo",
+      "title": "Two families",
+      "description": "A friend in a cream shirt at the back, Subhash in his cap with a little one, Anitha in white, a friend in a maroon salwar, and the children in front.",
+      "chapter": "taj-day",
+      "time": "Morning",
+      "w": 1490,
+      "h": 2000,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1WHpfmbvwWl-BLWM2fbv4feMwPQBwJ2L_=s2000#/images/photo-019.jpg",
+      "type": "photo",
+      "title": "The classic",
+      "description": "Anitha and Subhash on the walkway, the classic Taj picture.",
+      "chapter": "taj-day",
+      "time": "Morning",
+      "w": 1494,
+      "h": 2000,
+      "location": "Taj Mahal, Agra"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1qc_S_b-lgJqxz7ag3zRrOcgJBZ_GUozL=s2000#/images/photo-020.jpg",
+      "type": "photo",
+      "title": "Lost in the fog",
+      "description": "Sohan in his orange jacket, tiny in front of India Gate, the arch fading into the mist.",
+      "chapter": "india-gate",
+      "time": "10 Dec · morning",
+      "w": 2000,
+      "h": 1497,
+      "location": "India Gate, New Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1f1S_ohHsxs6jY_SkyJxgGq-e3XvCKglb=s2000#/images/photo-021.jpg",
+      "type": "photo",
+      "title": "Cold morning",
+      "description": "Sohan, bundled up in a cap and jacket, under the arch.",
+      "chapter": "india-gate",
+      "time": "10 Dec · morning",
+      "w": 1497,
+      "h": 2000,
+      "location": "India Gate, New Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1UcN447xxTh6X7Xer1379hruChWO_YF3S=s2000#/images/photo-022.jpg",
+      "type": "photo",
+      "title": "Under the arch",
+      "description": "Anitha with Sohan and Vishnu at India Gate.",
+      "chapter": "india-gate",
+      "time": "10 Dec · morning",
+      "w": 1497,
+      "h": 2000,
+      "location": "India Gate, New Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1e2g-Ar8Qo2ofBAv0R_lQmb3_9ShppCd3=s2000#/images/photo-023.jpg",
+      "type": "photo",
+      "title": "Small under a big arch",
+      "description": "Anitha and the boys, small figures under the great arch.",
+      "chapter": "india-gate",
+      "time": "10 Dec · morning",
+      "w": 1497,
+      "h": 2000,
+      "location": "India Gate, New Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1sIQDhM3jURVNyIUirfUqzDZI-g6CuVLI=s2000#/images/photo-024.jpg",
+      "type": "photo",
+      "title": "Rajpath in the fog",
+      "description": "Looking up the empty avenue towards Rashtrapati Bhavan, with a couple of auto-rickshaws parked by the road.",
+      "chapter": "rajpath",
+      "time": "10 Dec · morning",
+      "w": 2000,
+      "h": 1497,
+      "location": "Rajpath, New Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1Snqh6sZeXL3FG5hoi6-TNq1y2tbvoEtd=s2000#/images/photo-025.jpg",
+      "type": "photo",
+      "title": "At the President's house",
+      "description": "Anitha with Sohan and Vishnu in front of Rashtrapati Bhavan, pale in the mist.",
+      "chapter": "rajpath",
+      "time": "10 Dec · morning",
+      "w": 2000,
+      "h": 1497,
+      "location": "Rashtrapati Bhavan"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/10h-nNK3dnoMRUv0mqv-BadNTGU6mQZ8Y=s2000#/images/photo-026.jpg",
+      "type": "photo",
+      "title": "North Block",
+      "description": "Anitha and the boys by the Secretariat, with the Jaipur Column behind.",
+      "chapter": "rajpath",
+      "time": "10 Dec · morning",
+      "w": 2000,
+      "h": 1497,
+      "location": "Raisina Hill"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1Tk_-pQy6-1zJJrKIeSiqkt08RnVSk3Kt=s2000#/images/photo-027.jpg",
+      "type": "photo",
+      "title": "Parliament in the mist",
+      "description": "The round colonnade of Parliament House, just visible through the trees and the fog.",
+      "chapter": "rajpath",
+      "time": "10 Dec · morning",
+      "w": 2000,
+      "h": 1497,
+      "location": "Sansad Bhavan, New Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/14DuvBHq8W29N1CdgFHcLzqzcRWUH8qWe=s2000#/images/photo-028.jpg",
+      "type": "photo",
+      "title": "The memorial",
+      "description": "The sign at the entrance of the Indira Gandhi memorial.",
+      "chapter": "memorial",
+      "time": "10 Dec · morning",
+      "w": 2000,
+      "h": 1497,
+      "location": "1 Safdarjung Road"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1ZuAXuS0ePrrIxO_3K_DdtgMfCs0Oc-0q=s2000#/images/photo-029.jpg",
+      "type": "photo",
+      "title": "The crystal path",
+      "description": "The glass-covered path that marks Indira Gandhi's last steps through the garden.",
+      "chapter": "memorial",
+      "time": "10 Dec · morning",
+      "w": 2000,
+      "h": 1497,
+      "location": "1 Safdarjung Road"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1VmSPHnAa6uOQiNfYqQdUfM8vMFRhD-Qo=s2000#/images/photo-030.jpg",
+      "type": "photo",
+      "title": "Her last steps",
+      "description": "The path runs under the trees to the spot where she was shot in 1984.",
+      "chapter": "memorial",
+      "time": "10 Dec · morning",
+      "w": 2000,
+      "h": 1497,
+      "location": "1 Safdarjung Road"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1fE0nF-58YXZ82iDca52a0TlCIkWgKTJI=s2000#/images/photo-031.jpg",
+      "type": "photo",
+      "title": "The spot",
+      "description": "Visitors and a guard at the end of the path.",
+      "chapter": "memorial",
+      "time": "10 Dec · morning",
+      "w": 2000,
+      "h": 1497,
+      "location": "1 Safdarjung Road"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1Q4rbL6xHL7X95R16O9c7NWeZoI75zkt1=s2000#/images/photo-032.jpg",
+      "type": "photo",
+      "title": "In the garden",
+      "description": "Anitha with Sohan and Vishnu in the memorial garden.",
+      "chapter": "memorial",
+      "time": "10 Dec · morning",
+      "w": 2000,
+      "h": 1497,
+      "location": "1 Safdarjung Road"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1wmXFnnbzo1sGqNpGWXrAvq6Kq3wSCFw6=s2000#/images/photo-033.jpg",
+      "type": "photo",
+      "title": "Subhash and the boys",
+      "description": "Subhash, in his 49ers cap, with Sohan and Vishnu on the garden path.",
+      "chapter": "memorial",
+      "time": "10 Dec · morning",
+      "w": 2000,
+      "h": 1497,
+      "location": "1 Safdarjung Road"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1QZhsNZKUOQOjFALsh1y9j83npDsoV_po=s2000#/images/photo-034.jpg",
+      "type": "photo",
+      "title": "49ers in Delhi",
+      "description": "Subhash in his 49ers cap and Reebok hoodie, a long way from San Francisco.",
+      "chapter": "memorial",
+      "time": "10 Dec · morning",
+      "w": 2000,
+      "h": 1497,
+      "location": "1 Safdarjung Road"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/16I6SO13m1KfzbkyRnhxk94uENENw0OET=s2000#/images/photo-035.jpg",
+      "type": "photo",
+      "title": "At the gate",
+      "description": "Anitha and Vishnu at the gate between the house and the office next door.",
+      "chapter": "memorial",
+      "time": "10 Dec · morning",
+      "w": 2000,
+      "h": 1497,
+      "location": "1 Safdarjung Road"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1VmZCmuQbkW8v4bOlqHjt_XpG1zBhfh0g=s2000#/images/photo-036.jpg",
+      "type": "photo",
+      "title": "1 Akbar Road",
+      "description": "The gate sign for 1 Akbar Road, the office next door, joined to the house by a path.",
+      "chapter": "memorial",
+      "time": "10 Dec · morning",
+      "w": 2000,
+      "h": 1497,
+      "location": "Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1C98NOPwCR-V3fbynzFt0mSAC01y7EBgI=s2000#/images/photo-037.jpg",
+      "type": "photo",
+      "title": "1 Safdarjung Road",
+      "description": "The sign for the house itself.",
+      "chapter": "memorial",
+      "time": "10 Dec · morning",
+      "w": 1024,
+      "h": 768,
+      "location": "Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/140S8k_9d0vEwyj3cunuaNA0MXUdJWrnU=s2000#/images/photo-038.jpg",
+      "type": "photo",
+      "title": "A blessing",
+      "description": "A swami in saffron robes greets Anitha, Sohan and Vishnu.",
+      "chapter": "chinmaya",
+      "time": "10 Dec · morning",
+      "w": 2000,
+      "h": 1497,
+      "location": "Chinmaya Mission, Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1eNg5HsHRgwgOnK0ibBlYsVImh3bObJL7=s2000#/images/photo-039.jpg",
+      "type": "photo",
+      "title": "For Sohan",
+      "description": "The swami with an arm round Sohan while Anitha looks on.",
+      "chapter": "chinmaya",
+      "time": "10 Dec · morning",
+      "w": 2000,
+      "h": 1497,
+      "location": "Chinmaya Mission, Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1fzhlslSRXc1FKGZIO7zkPMXVoaJ1Xtv0=s2000#/images/photo-040.jpg",
+      "type": "photo",
+      "title": "The shrine",
+      "description": "Subhash by the glass shrine to Swami Chinmayananda, hung with garlands.",
+      "chapter": "chinmaya",
+      "time": "10 Dec · morning",
+      "w": 2000,
+      "h": 1497,
+      "location": "Chinmaya Mission, Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1AHl59uoDGehkKLJ7LHaHrSeW04Ti0rtO=s2000#/images/photo-041.jpg",
+      "type": "photo",
+      "title": "Three at the shrine",
+      "description": "Subhash with Sohan and Vishnu at the shrine.",
+      "chapter": "chinmaya",
+      "time": "10 Dec · morning",
+      "w": 1497,
+      "h": 2000,
+      "location": "Chinmaya Mission, Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1zLc5Od740pYeuwIEygYnlps7u2aKNvXx=s2000#/images/photo-042.jpg",
+      "type": "photo",
+      "title": "The founder",
+      "description": "The plaque: His Holiness Swami Chinmayananda, founder, Chinmaya Mission, May 1916 to 3 August 1993.",
+      "chapter": "chinmaya",
+      "time": "10 Dec · morning",
+      "w": 2000,
+      "h": 1497,
+      "location": "Chinmaya Mission, Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1HyPA2dZQ-FpSERkXh64b_81vsJxpgRSQ=s2000#/images/photo-043.jpg",
+      "type": "photo",
+      "title": "Among the stalls",
+      "description": "An older gentleman with Sohan and Vishnu among the woollens and toys, Anitha shopping behind.",
+      "chapter": "market",
+      "time": "10 Dec · afternoon",
+      "w": 2000,
+      "h": 1497,
+      "location": "Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/19tHvR5EygsKP4cPy10kasgoFvHr_9N-e=s2000#/images/photo-044.jpg",
+      "type": "photo",
+      "title": "The tailor",
+      "description": "A tailor at his sewing machine, shawls stacked to the ceiling behind him.",
+      "chapter": "market",
+      "time": "10 Dec · afternoon",
+      "w": 2000,
+      "h": 1497,
+      "location": "Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1b7_F99iJ0RC9VBD-hDtJ2CnxLVAdSHXi=s2000#/images/photo-045.jpg",
+      "type": "photo",
+      "title": "On the steps",
+      "description": "The crowd on the steps of the ground, Subhash in his cap, on his phone.",
+      "chapter": "cricket",
+      "time": "10 Dec · afternoon",
+      "w": 2000,
+      "h": 1497,
+      "location": "Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1F57mkgA69BJGA1wcsx5rZKdCMrZ0zD98=s2000#/images/photo-046.jpg",
+      "type": "photo",
+      "title": "The crowd",
+      "description": "Spectators packed on the terraces, watching the match.",
+      "chapter": "cricket",
+      "time": "10 Dec · afternoon",
+      "w": 2000,
+      "h": 1497,
+      "location": "Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1A3AnHLb_kH9VqVHu0tMCXk3CzRqXasl1=s2000#/images/photo-047.jpg",
+      "type": "photo",
+      "title": "Team photo",
+      "description": "A big group photo on the outfield with the players in their whites.",
+      "chapter": "cricket",
+      "time": "10 Dec · afternoon",
+      "w": 2000,
+      "h": 1497,
+      "location": "Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1j1bz46ddBS60gELXl7Nxy6-krVAR_1Ee=s2000#/images/photo-048.jpg",
+      "type": "photo",
+      "title": "Everyone in",
+      "description": "Supporters and players crowd in for another group photo.",
+      "chapter": "cricket",
+      "time": "10 Dec · afternoon",
+      "w": 2000,
+      "h": 1497,
+      "location": "Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1wXlJdmUx6U9w_N2emmdXvvA7GqGs7aAu=s2000#/images/photo-049.jpg",
+      "type": "photo",
+      "title": "The team",
+      "description": "The team lined up in their whites on the outfield.",
+      "chapter": "cricket",
+      "time": "10 Dec · afternoon",
+      "w": 2000,
+      "h": 1497,
+      "location": "Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1hePTWG057sqGXGV7ipGxAsvJuPUhhSgy=s2000#/images/photo-050.jpg",
+      "type": "photo",
+      "title": "Cousins",
+      "description": "A teenage cousin in a brown cardigan with Sohan.",
+      "chapter": "family",
+      "time": "10 Dec · evening",
+      "w": 2000,
+      "h": 1497,
+      "location": "Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1iuFHapVcSbr913fFB3nnvezgvmYslEko=s2000#/images/photo-051.jpg",
+      "type": "photo",
+      "title": "Pass the baby",
+      "description": "The cousin holds the baby, with Sohan and Vishnu beside her.",
+      "chapter": "family",
+      "time": "10 Dec · evening",
+      "w": 2000,
+      "h": 1497,
+      "location": "Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1K5JEeqEYaUhN0niFFTjEKVw6kypPj7kK=s2000#/images/photo-052.jpg",
+      "type": "photo",
+      "title": "With Anitha",
+      "description": "The cousin and the baby with Anitha.",
+      "chapter": "family",
+      "time": "10 Dec · evening",
+      "w": 2000,
+      "h": 1497,
+      "location": "Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1S11zxWa_2LTmPCfbm8gfqw3_elsNDkfQ=s2000#/images/photo-053.jpg",
+      "type": "photo",
+      "title": "Bedroom takeover",
+      "description": "The boys take over the bedroom.",
+      "chapter": "family",
+      "time": "10 Dec · evening",
+      "w": 2000,
+      "h": 1497,
+      "location": "Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1GyNjsx8ESzy0NvlZghTPjhgJ6wSoOlU-=s2000#/images/photo-054.jpg",
+      "type": "photo",
+      "title": "Three on the bed",
+      "description": "Sohan and Vishnu with a toddler cousin on the bed.",
+      "chapter": "family",
+      "time": "10 Dec · evening",
+      "w": 2000,
+      "h": 1497,
+      "location": "Delhi"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1uG_dQyhuiXasQwoGWN_QmiL4Lp9I1Nsj=s2000#/images/photo-055.jpg",
+      "type": "photo",
+      "title": "Ashok at sunset",
+      "description": "Ashok, all smiles, with the sun going down over the treetops.",
+      "chapter": "creek",
+      "time": "11 Dec · evening",
+      "w": 2000,
+      "h": 1497,
+      "location": "Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1ZrVAz6FAo3_4L_u2Koc_80bnoSAmrvKi=s2000#/images/photo-056.jpg",
+      "type": "photo",
+      "title": "Green canopy",
+      "description": "A sea of mangroves and trees, seen from above.",
+      "chapter": "creek",
+      "time": "11 Dec · evening",
+      "w": 2000,
+      "h": 1497,
+      "location": "Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1RdB6zqfS217yYx0Jtqkt_iW9YWx_efbV=s2000#/images/photo-057.jpg",
+      "type": "photo",
+      "title": "The bridge",
+      "description": "A long bridge across the creek, glowing in the evening haze.",
+      "chapter": "creek",
+      "time": "11 Dec · evening",
+      "w": 2000,
+      "h": 1497,
+      "location": "Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1qQVpCi2LCtxtsKL8uVqyqFjF8meXihpC=s2000#/images/photo-058.jpg",
+      "type": "photo",
+      "title": "Down to the water",
+      "description": "Mangroves running down to the creek.",
+      "chapter": "creek",
+      "time": "11 Dec · evening",
+      "w": 2000,
+      "h": 1497,
+      "location": "Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1AO5BhNw1n8Bt2qjIfpEFBMh-hDowpPsp=s2000#/images/photo-059.jpg",
+      "type": "photo",
+      "title": "On the ferry",
+      "description": "A little girl in a pink Barbie top and Anitha in an orange kurta on the ferry.",
+      "chapter": "ferry",
+      "time": "12 Dec · afternoon",
+      "w": 2000,
+      "h": 1497,
+      "location": "Mumbai harbour"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1dVteYnf84bL5BEGF_ZWa3xTKMGMlUS3k=s2000#/images/photo-060.jpg",
+      "type": "photo",
+      "title": "Window seat",
+      "description": "The girl in pink watches the harbour go by.",
+      "chapter": "ferry",
+      "time": "12 Dec · afternoon",
+      "w": 2000,
+      "h": 1497,
+      "location": "Mumbai harbour"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1OTXRvTNMY-yX73FignMedL1CVkjbETML=s2000#/images/photo-061.jpg",
+      "type": "photo",
+      "title": "Captain Vishnu",
+      "description": "Vishnu on the ferry's deck, in charge of the view.",
+      "chapter": "ferry",
+      "time": "12 Dec · afternoon",
+      "w": 2000,
+      "h": 1497,
+      "location": "Mumbai harbour"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1XwIIiKb0ssIseS7Goix9G8sJ9Gr87ZYa=s2000#/images/photo-062.jpg",
+      "type": "photo",
+      "title": "Upper deck",
+      "description": "The ferry's upper deck under its green canopy.",
+      "chapter": "ferry",
+      "time": "12 Dec · afternoon",
+      "w": 2000,
+      "h": 1497,
+      "location": "Mumbai harbour"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1_ob5ikqsP6V0qh13xbiB6ouSSHgqGGtL=s2000#/images/photo-063.jpg",
+      "type": "photo",
+      "title": "The dockyard",
+      "description": "Cranes and a warship at the naval dockyard, seen from the water.",
+      "chapter": "ferry",
+      "time": "12 Dec · afternoon",
+      "w": 2000,
+      "h": 1497,
+      "location": "Mumbai harbour"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1h53q8w220ngeLKe7Gyl0FznPWm7UwrPd=s2000#/images/photo-064.jpg",
+      "type": "photo",
+      "title": "Skyline",
+      "description": "The city skyline across the hazy harbour.",
+      "chapter": "ferry",
+      "time": "12 Dec · afternoon",
+      "w": 2000,
+      "h": 1497,
+      "location": "Mumbai harbour"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1-nvU4t9QmG9AsPZL_sHMUBhGmUfgTqz5=s2000#/images/photo-065.jpg",
+      "type": "photo",
+      "title": "On the sea wall",
+      "description": "Anitha and a friend holding a little one on the sea wall, the Marine Drive skyline behind.",
+      "chapter": "seaface",
+      "time": "12 Dec · afternoon",
+      "w": 2000,
+      "h": 1497,
+      "location": "Nariman Point, Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1zsprskFY3jhv-jYD15RFBu3GsjNSd9IT=s2000#/images/photo-066.jpg",
+      "type": "photo",
+      "title": "The promenade",
+      "description": "The promenade at Nariman Point, with tetrapods along the water.",
+      "chapter": "seaface",
+      "time": "12 Dec · afternoon",
+      "w": 2000,
+      "h": 1497,
+      "location": "Nariman Point, Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1m0dyQz1OdqoLVQviAGMnLZAG5iuT5XJg=s2000#/images/photo-067.jpg",
+      "type": "photo",
+      "title": "King of the tetrapods",
+      "description": "Sohan, in a green T-shirt, perched on the graffiti-covered tetrapods.",
+      "chapter": "seaface",
+      "time": "12 Dec · afternoon",
+      "w": 2000,
+      "h": 1497,
+      "location": "Nariman Point, Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1Aqq_cxiAAJUBSW-6m5j4XgK5ZBayKDKh=s2000#/images/photo-068.jpg",
+      "type": "photo",
+      "title": "Ashok and his passenger",
+      "description": "Ashok gives the girl in pink a lift along the promenade.",
+      "chapter": "seaface",
+      "time": "12 Dec · afternoon",
+      "w": 1497,
+      "h": 2000,
+      "location": "Nariman Point, Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1ry02zBj6Cgan1L887YQFskLZo6NGsAAY=s2000#/images/photo-069.jpg",
+      "type": "photo",
+      "title": "Under the towers",
+      "description": "Ashok and the girl by the office towers of Nariman Point.",
+      "chapter": "seaface",
+      "time": "12 Dec · afternoon",
+      "w": 2000,
+      "h": 1497,
+      "location": "Nariman Point, Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1cSTNirwRicsmT1T_bWXXkiVODhcGp8ZB=s2000#/images/photo-070.jpg",
+      "type": "photo",
+      "title": "Among the blocks",
+      "description": "Subhash leans on a tetrapod, with a child and the girl in pink beside him.",
+      "chapter": "seaface",
+      "time": "12 Dec · afternoon",
+      "w": 2000,
+      "h": 1497,
+      "location": "Nariman Point, Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1JShaWN5Wuy6KSLk6FeX_YL6vIgU4wWCw=s2000#/images/photo-071.jpg",
+      "type": "photo",
+      "title": "Climbing",
+      "description": "Subhash and the kids clambering over the concrete blocks.",
+      "chapter": "seaface",
+      "time": "12 Dec · afternoon",
+      "w": 2000,
+      "h": 1497,
+      "location": "Nariman Point, Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1V3JeVbqsR4dG2-bSLzduvxW-m6Eg9-QR=s2000#/images/photo-072.jpg",
+      "type": "photo",
+      "title": "Tetrapod explorer",
+      "description": "The girl in pink on the tetrapods.",
+      "chapter": "seaface",
+      "time": "12 Dec · afternoon",
+      "w": 2000,
+      "h": 1497,
+      "location": "Nariman Point, Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1fHEhDnrFqgCfUSNufH-nyxwzu2M7110d=s2000#/images/photo-073.jpg",
+      "type": "photo",
+      "title": "Subhash and Sohan",
+      "description": "Subhash and Sohan by a tetrapod, the sea behind.",
+      "chapter": "seaface",
+      "time": "12 Dec · afternoon",
+      "w": 2000,
+      "h": 1497,
+      "location": "Nariman Point, Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/17zWFI9RWC3WEGgserzixoKSuJt_a29CA=s2000#/images/photo-074.jpg",
+      "type": "photo",
+      "title": "Shoulder ride",
+      "description": "Subhash with the girl in pink up on his shoulders.",
+      "chapter": "seaface",
+      "time": "12 Dec · afternoon",
+      "w": 2000,
+      "h": 1497,
+      "location": "Nariman Point, Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1lBqIEbZweVHxQAKrD6w1BRnmPDDzgHjz=s2000#/images/photo-075.jpg",
+      "type": "photo",
+      "title": "The view",
+      "description": "Ashok looks across the water to the Marine Drive skyline.",
+      "chapter": "seaface",
+      "time": "12 Dec · afternoon",
+      "w": 2000,
+      "h": 1497,
+      "location": "Nariman Point, Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/10KDitYTos1a4SmU4a48EhcCf-4bmsll4=s2000#/images/photo-076.jpg",
+      "type": "photo",
+      "title": "Lobby break",
+      "description": "Anitha, Sohan and the girls cooling off in a cool lobby.",
+      "chapter": "lobby",
+      "time": "12 Dec · evening",
+      "w": 2000,
+      "h": 1497,
+      "location": "Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1F8yfxpsPKtT0tcq0ZSDOgSJcxem46O3J=s2000#/images/photo-077.jpg",
+      "type": "photo",
+      "title": "Lobby chat",
+      "description": "Sohan shows the girls something in the lobby.",
+      "chapter": "lobby",
+      "time": "12 Dec · evening",
+      "w": 2000,
+      "h": 1497,
+      "location": "Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1nWUs92opcJKA848NSaGm4vl523Jb-D5t=s2000#/images/photo-078.jpg",
+      "type": "photo",
+      "title": "The steps",
+      "description": "The front steps as the evening comes on.",
+      "chapter": "lobby",
+      "time": "12 Dec · evening",
+      "w": 2000,
+      "h": 1497,
+      "location": "Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/10X-jy8MIjz8szoNGZXzcp2sail2gTRb2=s2000#/images/photo-079.jpg",
+      "type": "photo",
+      "title": "A hug",
+      "description": "Anitha gives Vishnu a hug in the lobby.",
+      "chapter": "lobby",
+      "time": "12 Dec · evening",
+      "w": 2000,
+      "h": 1497,
+      "location": "Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1tGgFt6hRbFS_a7Tu0h5M9NqN-fvmOZcl=s2000#/images/photo-080.jpg",
+      "type": "photo",
+      "title": "Towering",
+      "description": "A tall tower at Nariman Point, with a red balloon floating by.",
+      "chapter": "lobby",
+      "time": "12 Dec · evening",
+      "w": 1497,
+      "h": 2000,
+      "location": "Nariman Point, Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1IBH4QfOEcU7j4O7BxYAZjaOjdwEhtrBs=s2000#/images/photo-081.jpg",
+      "type": "photo",
+      "title": "Silhouettes",
+      "description": "Two silhouettes against the tower.",
+      "chapter": "lobby",
+      "time": "12 Dec · evening",
+      "w": 1497,
+      "h": 2000,
+      "location": "Nariman Point, Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/17tu6sk3Akg6q8wFc5FGpkpuloTjK_cMv=s2000#/images/photo-082.jpg",
+      "type": "photo",
+      "title": "Subhash at the roundabout",
+      "description": "Subhash at a roundabout, the tower behind him.",
+      "chapter": "lobby",
+      "time": "12 Dec · evening",
+      "w": 1497,
+      "h": 2000,
+      "location": "Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1PDK6VChTZ87QkdQIs1XWiicy8Z91Z5oh=s2000#/images/photo-083.jpg",
+      "type": "photo",
+      "title": "The statue",
+      "description": "Sohan by a statue behind railings.",
+      "chapter": "lobby",
+      "time": "12 Dec · evening",
+      "w": 1497,
+      "h": 2000,
+      "location": "Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1TyjKGHq5Rg5TIINhZzLzpdxFCMKqAkrn=s2000#/images/photo-084.jpg",
+      "type": "photo",
+      "title": "At the Gateway",
+      "description": "Sohan in front of the Gateway of India.",
+      "chapter": "gateway",
+      "time": "12 Dec · evening",
+      "w": 2000,
+      "h": 1497,
+      "location": "Gateway of India, Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1xTswbotnCuRq4KxJCpYY5BDYAs32uRSq=s2000#/images/photo-085.jpg",
+      "type": "photo",
+      "title": "The whole arch",
+      "description": "Sohan and the Gateway, with the evening crowds.",
+      "chapter": "gateway",
+      "time": "12 Dec · evening",
+      "w": 2000,
+      "h": 1497,
+      "location": "Gateway of India, Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1DSsdqiiuy3ZURhdaHwBfFD1nuER_flEE=s2000#/images/photo-086.jpg",
+      "type": "photo",
+      "title": "In the crowd",
+      "description": "Ashok and friends in the evening crowd by the harbour.",
+      "chapter": "gateway",
+      "time": "12 Dec · evening",
+      "w": 2000,
+      "h": 1497,
+      "location": "Gateway of India, Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1zYYIbDoMT1IlzUiBH6jy-DG6izdcL_C6=s2000#/images/photo-087.jpg",
+      "type": "photo",
+      "title": "Rush",
+      "description": "Everyone on the move, in a blur.",
+      "chapter": "gateway",
+      "time": "12 Dec · evening",
+      "w": 2000,
+      "h": 1497,
+      "location": "Gateway of India, Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1nOS_as8lkdeElbzecJq_OVVi7P5uN8YQ=s2000#/images/photo-088.jpg",
+      "type": "photo",
+      "title": "Dusk",
+      "description": "The group in front of the Gateway as the light fades.",
+      "chapter": "gateway",
+      "time": "12 Dec · evening",
+      "w": 2000,
+      "h": 1497,
+      "location": "Gateway of India, Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1EnrObSzYSjevwsdyRtoKsG74t5TEi2hO=s2000#/images/photo-089.jpg",
+      "type": "photo",
+      "title": "Flash!",
+      "description": "Ashok, Anitha and the children, lit up by the flash in front of the Gateway.",
+      "chapter": "gateway",
+      "time": "12 Dec · evening",
+      "w": 2000,
+      "h": 1497,
+      "location": "Gateway of India, Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1u03ZNdchLcoE4gkua_17bzStloMuTEAU=s2000#/images/photo-090.jpg",
+      "type": "photo",
+      "title": "Gold",
+      "description": "The Gateway glowing gold behind the group.",
+      "chapter": "gateway",
+      "time": "12 Dec · evening",
+      "w": 2000,
+      "h": 1497,
+      "location": "Gateway of India, Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1xlrvnD26HZGEhHzDZp9-N8DPcA5usYlt=s2000#/images/photo-091.jpg",
+      "type": "photo",
+      "title": "One more",
+      "description": "One last group photo before dinner.",
+      "chapter": "gateway",
+      "time": "12 Dec · evening",
+      "w": 2000,
+      "h": 1497,
+      "location": "Gateway of India, Mumbai"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1Uy2Zg-STJCAw_k5vFHNGJTzq8Gu5dmtm=s2000#/images/photo-092.jpg",
+      "type": "photo",
+      "title": "Subhash at the lookout",
+      "description": "Subhash, in his black cap, grinning at a hazy lookout over water and wooded hills.",
+      "chapter": "lookout",
+      "time": "17 Dec",
+      "w": 1280,
+      "h": 960,
+      "location": "Unknown"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1n1_sNeSyFv5pNAQkYEvH2maLjZwb6HTy=s2000#/images/photo-093.jpg",
+      "type": "photo",
+      "title": "Bhakti Marga",
+      "description": "The 'Bhakti Marga' (devotees' path) sign at a roundabout in the pre-dawn light.",
+      "chapter": "dawn",
+      "time": "21 Jan · 6:42 am",
+      "w": 2000,
+      "h": 1497,
+      "location": "Nanjangud"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1ibiKHMp2n3HKsp2-DanxB7ppCITPl6_R=s2000#/images/photo-094.jpg",
+      "type": "photo",
+      "title": "Still dark",
+      "description": "The streets still dark, the street lights on.",
+      "chapter": "dawn",
+      "time": "21 Jan · 6:42 am",
+      "w": 2000,
+      "h": 1497,
+      "location": "Nanjangud"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/12eAI0ME20COGqZ8prEVvAoD312D0sdcR=s2000#/images/photo-095.jpg",
+      "type": "photo",
+      "title": "The avenue",
+      "description": "The long avenue with the temple tower at the end, just visible at first light.",
+      "chapter": "dawn",
+      "time": "21 Jan · 6:42 am",
+      "w": 2000,
+      "h": 1497,
+      "location": "Nanjangud"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1p3yeoBozbLe54-6AtAFasm5uTMIrqHXW=s2000#/images/photo-096.jpg",
+      "type": "photo",
+      "title": "Lamps",
+      "description": "A priest tends a lamp-lit shrine.",
+      "chapter": "temple",
+      "time": "21 Jan · 7:03 am",
+      "w": 2000,
+      "h": 1497,
+      "location": "Srikanteshwara temple, Nanjangud"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/12r22mB1K1RHGXv6A0JiOi6RyYM_iVydx=s2000#/images/photo-097.jpg",
+      "type": "photo",
+      "title": "The shrine",
+      "description": "The same shrine, garlanded and glowing.",
+      "chapter": "temple",
+      "time": "21 Jan · 7:03 am",
+      "w": 2000,
+      "h": 1497,
+      "location": "Srikanteshwara temple, Nanjangud"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/15lBMDbtqgQ3F8kwN7sirdyvjGLMD2YJS=s2000#/images/photo-098.jpg",
+      "type": "photo",
+      "title": "The gopuram",
+      "description": "The ochre tower with its white guardian figures, looking straight up from the gate.",
+      "chapter": "temple",
+      "time": "21 Jan · 7:03 am",
+      "w": 1497,
+      "h": 2000,
+      "location": "Srikanteshwara temple, Nanjangud"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1pHrg6LVzAMpZZ_GL4UCUr--mWFQD_1B6=s2000#/images/photo-099.jpg",
+      "type": "photo",
+      "title": "Inside",
+      "description": "Friends in the dark stone corridor inside.",
+      "chapter": "temple",
+      "time": "21 Jan · 8:51 am",
+      "w": 1497,
+      "h": 2000,
+      "location": "Srikanteshwara temple, Nanjangud"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1EQzs01LwsxiqWTJupM9y0l12rxjjW__9=s2000#/images/photo-100.jpg",
+      "type": "photo",
+      "title": "The temple elephant",
+      "description": "The temple elephant in the shadows, with its mahout.",
+      "chapter": "temple",
+      "time": "21 Jan · 8:51 am",
+      "w": 2000,
+      "h": 1497,
+      "location": "Srikanteshwara temple, Nanjangud"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1pr58ohqS6O1a7NguL5l7qPzBr_9B1VrM=s2000#/images/photo-101.jpg",
+      "type": "photo",
+      "title": "Gentle giant",
+      "description": "The elephant again, barely visible in the dark hall.",
+      "chapter": "temple",
+      "time": "21 Jan · 8:51 am",
+      "w": 2000,
+      "h": 1497,
+      "location": "Srikanteshwara temple, Nanjangud"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/19pBkJ6-RAM8wojxHv_FT9KmP4xqP2l__=s2000#/images/photo-102.jpg",
+      "type": "photo",
+      "title": "Kumkum",
+      "description": "Carved idols smeared red with kumkum.",
+      "chapter": "temple",
+      "time": "21 Jan · 9:08 am",
+      "w": 2000,
+      "h": 1497,
+      "location": "Srikanteshwara temple, Nanjangud"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1ebVlG7FaJ5yqLInocDm5IF8AbE8JIZ7s=s2000#/images/photo-103.jpg",
+      "type": "photo",
+      "title": "Shankaranarayana",
+      "description": "A carved idol labelled ಶಂಕರನಾರಾಯಣಮೂರ್ತಿ (Shankaranarayana), half Shiva and half Vishnu.",
+      "chapter": "temple",
+      "time": "21 Jan · 9:08 am",
+      "w": 1497,
+      "h": 2000,
+      "location": "Srikanteshwara temple, Nanjangud"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1AOOcLq6W1NwAhyGr-beFWivkI1tNNhWj=s2000#/images/photo-104.jpg",
+      "type": "photo",
+      "title": "The boys",
+      "description": "Amar, Jaki, Raju and a friend in a white shirt in front of the pillared hall.",
+      "chapter": "boys",
+      "time": "21 Jan · 9:09 am",
+      "w": 2000,
+      "h": 1497,
+      "location": "Srikanteshwara temple, Nanjangud"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1H6APUe6saHRPN5zhbu9OXBBFMBjAcsmk=s2000#/images/photo-105.jpg",
+      "type": "photo",
+      "title": "In the square",
+      "description": "The group gathers in the temple square.",
+      "chapter": "boys",
+      "time": "21 Jan · 9:11 am",
+      "w": 2000,
+      "h": 1497,
+      "location": "Nanjangud"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1MfSNLNIv6AeBwLFoYQui6V8VN6PuPCe-=s2000#/images/photo-106.jpg",
+      "type": "photo",
+      "title": "The elephant's blessing",
+      "description": "Subhash, in the Reebok hoodie, gets a blessing from the temple elephant's trunk, with friends around him.",
+      "chapter": "boys",
+      "time": "21 Jan · 9:12 am",
+      "w": 2000,
+      "h": 1497,
+      "location": "Nanjangud"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1jHHVWYvulIryK8U3t0VFLuXfki8B_bf9=s2000#/images/photo-107.jpg",
+      "type": "photo",
+      "title": "Bonnet up",
+      "description": "The red car with its bonnet up at a petrol station, Raju and the others watching.",
+      "chapter": "breakdown",
+      "time": "21 Jan · 9:26 am",
+      "w": 2000,
+      "h": 1497,
+      "location": "On the way back"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1SnOkq96_qLWJvcVvZVvSO59dcOm-2idL=s2000#/images/photo-108.jpg",
+      "type": "photo",
+      "title": "The mechanic",
+      "description": "A mechanic gets to work under the bonnet.",
+      "chapter": "breakdown",
+      "time": "21 Jan · 9:26 am",
+      "w": 2000,
+      "h": 1497,
+      "location": "On the way back"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1380KZoOSiqwrOUvSYrm76ygZaD38ueWm=s2000#/images/photo-109.jpg",
+      "type": "photo",
+      "title": "Fixed",
+      "description": "A friend in a patterned shirt by the car, back on the road by the afternoon.",
+      "chapter": "breakdown",
+      "time": "21 Jan · 3:18 pm",
+      "w": 2000,
+      "h": 1497,
+      "location": "Mysore"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1d1QeDGSq6WMJy6DK4sEqajbus7QjPI4u=s2000#/images/photo-110.jpg",
+      "type": "photo",
+      "title": "Passengers",
+      "description": "Two white bullocks ride in the back of a truck, next to a roadside hoarding of political posters.",
+      "chapter": "drive",
+      "time": "22 Jan",
+      "w": 1280,
+      "h": 1024,
+      "location": "On the road"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1wDa4uIX7yBgElS-Y9FgjukUwQnal0zSo=s2000#/images/photo-111.jpg",
+      "type": "photo",
+      "title": "Open road",
+      "description": "A white jeep leads the way down an empty highway.",
+      "chapter": "drive",
+      "time": "22 Jan",
+      "w": 1280,
+      "h": 1024,
+      "location": "On the road"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1D2ID8V4a3lVcaQmjtZ4uf4l6HMT-q3ym=s2000#/images/photo-112.jpg",
+      "type": "photo",
+      "title": "Poster season",
+      "description": "Posters pasted on a roadside wall, with flags flying behind.",
+      "chapter": "drive",
+      "time": "22 Jan",
+      "w": 1280,
+      "h": 1024,
+      "location": "On the road"
+    }
+  ]
+}

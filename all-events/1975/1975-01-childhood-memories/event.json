@@ -1,7 +1,7 @@
 {
   "name": "My Childhood Memories",
-  "description": "A black-and-white memory box: an old studio portrait from the family album, and the passport photo a teenage Subhash stapled to his 1985 entrance-test form in Mysore.",
-  "story": "Some memories don't have a date, only a box. This one holds a few black-and-white prints from growing up in Mysore.\n\nThe first is a studio portrait from the family album: a young woman in a silk sari, looking straight at the camera the way everyone did when a photograph was a serious occasion.\n\nThe other is my own passport photo from my teenage years, still with its staple holes, stamped and signed by an official in Mysore and pinned to the candidate's copy of the Karnataka Common Entrance Test form in 1985, the exam that decided which college came next.",
+  "description": "A black-and-white memory box: an old studio portrait of my sister Shasikala (Sudha), and the passport photo a teenage Subhash stapled to his 1985 entrance-test form in Mysore.",
+  "story": "Some memories don't have a date, only a box. This one holds a few black-and-white prints from growing up in Mysore.\n\nThe first is a studio portrait of my sister Shasikala, whom we call Sudha, in a silk sari, looking straight at the camera the way everyone did when a photograph was a serious occasion.\n\nThe other is my own passport photo from my teenage years, still with its staple holes, stamped and signed by an official in Mysore and pinned to the candidate's copy of the Karnataka Common Entrance Test form in 1985, the exam that decided which college came next.",
   "location": "Mysore",
   "date_start": "1975-01-01",
   "date_end": "1975-01-01",
@@ -18,7 +18,10 @@
     "Mysore",
     "Old photos",
     "Entrance exam",
-    "1985"
+    "1985",
+    "Shasikala",
+    "Sudha",
+    "Family"
   ],
   "cover": "https://lh3.googleusercontent.com/d/1z13z_H_zfxn3rA16TZ1N1BnqBr3ty_gA=s2000#/images/photo-02.jpg",
   "cover_focus": "50% 30%",
@@ -63,8 +66,8 @@
     {
       "file": "https://lh3.googleusercontent.com/d/1O_3iUzTNjdkSDIj52_bQU6Mpa-kkmvUv=s2000#/images/photo-01.jpg",
       "type": "photo",
-      "title": "A portrait from the family album",
-      "description": "An old black-and-white studio portrait: a young woman in a dark silk sari with a bindi and a long chain, her hair parted in the middle.",
+      "title": "My sister Shasikala (Sudha)",
+      "description": "An old black-and-white studio portrait of my sister Shasikala, known as Sudha, in a dark silk sari with a bindi and a long chain, her hair parted in the middle.",
       "chapter": "box",
       "w": 1006,
       "h": 1210,
