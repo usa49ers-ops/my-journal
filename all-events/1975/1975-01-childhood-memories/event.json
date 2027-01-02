@@ -1,0 +1,94 @@
+{
+  "name": "My Childhood Memories",
+  "description": "A black-and-white memory box: an old studio portrait from the family album, and the passport photo a teenage Subhash stapled to his 1985 entrance-test form in Mysore.",
+  "story": "Some memories don't have a date, only a box. This one holds a few black-and-white prints from growing up in Mysore.\n\nThe first is a studio portrait from the family album: a young woman in a silk sari, looking straight at the camera the way everyone did when a photograph was a serious occasion.\n\nThe other is my own passport photo from my teenage years, still with its staple holes, stamped and signed by an official in Mysore and pinned to the candidate's copy of the Karnataka Common Entrance Test form in 1985, the exam that decided which college came next.",
+  "location": "Mysore",
+  "date_start": "1975-01-01",
+  "date_end": "1975-01-01",
+  "type": "Memories",
+  "categories": [
+    "Family",
+    "Memories",
+    "India"
+  ],
+  "tags": [
+    "Childhood",
+    "Black and white",
+    "Memory box",
+    "Mysore",
+    "Old photos",
+    "Entrance exam",
+    "1985"
+  ],
+  "cover": "https://lh3.googleusercontent.com/d/1z13z_H_zfxn3rA16TZ1N1BnqBr3ty_gA=s2000#/images/photo-02.jpg",
+  "cover_focus": "50% 30%",
+  "hero": "https://lh3.googleusercontent.com/d/1z13z_H_zfxn3rA16TZ1N1BnqBr3ty_gA=s2000#/images/photo-02.jpg",
+  "page": "index.html",
+  "closing": "Black and white, a little faded, and still exactly as I remember.",
+  "chapters": [
+    {
+      "id": "box",
+      "title": "Inside the box",
+      "time": "",
+      "text": "Three prints, a staple and a rubber stamp.",
+      "about": {
+        "tag": "Mysore",
+        "known_for": "The city of palaces and the Dasara festival, the old capital of the Wadiyar kings, and where I grew up.",
+        "facts": [
+          "Mysore Palace, finished in 1912 to a design by the British architect Henry Irwin, is lit by nearly 100,000 bulbs on Sundays and during Dasara.",
+          "The Mysore Dasara, with its procession of decorated elephants on Vijayadashami, has been held for more than 400 years, since the Wadiyars began it in 1610.",
+          "The city was officially renamed Mysuru in 2014."
+        ],
+        "try": "Mysore pak, the ghee-rich gram-flour sweet said to have been first made in the palace kitchens.",
+        "web": {
+          "img": "web/w_palace.jpg",
+          "label": "Mysore Palace lit up at night",
+          "credit": "Pinakpani",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Mysore_palace_at_night_01.jpg",
+          "wiki": "https://en.wikipedia.org/wiki/Mysore_Palace"
+        },
+        "web2": {
+          "img": "web/w_pak.jpg",
+          "label": "Mysore pak",
+          "credit": "Vaidehi Pujary",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Ghee_Mysore_Pak.jpg",
+          "wiki": "https://en.wikipedia.org/wiki/Mysore_pak"
+        }
+      }
+    }
+  ],
+  "media": [
+    {
+      "file": "https://lh3.googleusercontent.com/d/1O_3iUzTNjdkSDIj52_bQU6Mpa-kkmvUv=s2000#/images/photo-01.jpg",
+      "type": "photo",
+      "title": "A portrait from the family album",
+      "description": "An old black-and-white studio portrait: a young woman in a dark silk sari with a bindi and a long chain, her hair parted in the middle.",
+      "chapter": "box",
+      "w": 1006,
+      "h": 1210,
+      "location": "Mysore"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1z13z_H_zfxn3rA16TZ1N1BnqBr3ty_gA=s2000#/images/photo-02.jpg",
+      "type": "photo",
+      "title": "The passport photo",
+      "description": "Subhash as a teenager: thick hair, a serious face and a dark collared shirt, with the staples still in the print and an official's attestation stamped across it.",
+      "chapter": "box",
+      "w": 1101,
+      "h": 1337,
+      "location": "Mysore"
+    },
+    {
+      "file": "https://lh3.googleusercontent.com/d/1JcAMLtmRhVbipdFCJm1NsvVHZU2bMmMH=s2000#/images/photo-03.jpg",
+      "type": "photo",
+      "title": "The entrance-test card, 1985",
+      "description": "The same photo stapled to the candidate's copy of the Karnataka Common Entrance Test form, with \"Subhash K.T.\" written below it, attested by the Technical Assistant to the Superintending Engineer, P.H.E. Circle, Mysore.",
+      "chapter": "box",
+      "w": 1125,
+      "h": 2000,
+      "location": "Mysore"
+    }
+  ]
+}

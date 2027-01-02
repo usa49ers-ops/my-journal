@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+  My Childhood Memories · "Memory box"
+  Concept: a black-and-white memory box. The page is the inside of an old wooden keepsake box seen from
+  above: dark grain on the walls, a lid propped open at the top with a typed paper label, and a felt
+  floor where the prints lie slightly askew, each in a white border held by black photo
+  corners, with a typewriter caption strip tucked under it. Everything is grayscale, including the
+  pictures (shown through a CSS filter; the files are kept as they are), and the only "colour" is the
+  warm paper tone of the labels. The Mysore guide is a postcard in the box (Wikimedia pictures in web/).
+  Display type in Libre Bodoni, labels and captions in Cutive Mono. All text comes from event.json.
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Childhood Memories</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,400;0,700;1,400&family=Cutive+Mono&display=swap" rel="stylesheet">
+<style>
+:root{--wood:#2a2622;--wood2:#3a3430;--felt:#1c1c1c;--paper:#efece4;--ink:#161616;--grey:#8a8a8a}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#0f0f0f;color:#e9e7e2;font:16px/1.6 "Cutive Mono",monospace;overflow-x:hidden}
+.box{max-width:1080px;margin:28px auto 40px;padding:26px;border-radius:10px;
+  background:repeating-linear-gradient(92deg,var(--wood) 0 9px,var(--wood2) 9px 11px,var(--wood) 11px 23px);
+  box-shadow:0 30px 60px rgba(0,0,0,.6),inset 0 0 0 2px #000}
+.lid{position:relative;text-align:center;padding:42px 20px 38px;margin:-26px -26px 26px;border-radius:10px 10px 0 0;
+  background:repeating-linear-gradient(88deg,#35302b 0 14px,#2b2723 14px 16px);box-shadow:inset 0 -14px 20px rgba(0,0,0,.55)}
+.label{display:inline-block;max-width:100%;background:var(--paper);color:var(--ink);padding:16px 30px 14px;
+  box-shadow:0 4px 10px rgba(0,0,0,.5);transform:rotate(-1.2deg)}
+.label .k{font-size:13px;letter-spacing:.3em;text-transform:uppercase}
+.label h1{font:700 clamp(30px,6vw,58px)/1.05 "Libre Bodoni",serif;margin:6px 0 4px}
+.label p{margin:0;font-size:14px}
+.floor{background:radial-gradient(circle at 50% 20%,#262626,var(--felt) 70%);border-radius:6px;padding:26px 22px 34px;box-shadow:inset 0 10px 30px rgba(0,0,0,.8)}
+.story{max-width:720px;margin:0 auto 26px;background:var(--paper);color:var(--ink);padding:22px 26px;transform:rotate(.5deg);box-shadow:0 6px 16px rgba(0,0,0,.6)}
+.story p{margin:0 0 12px}.story p:last-child{margin:0}
+.story p:first-child::first-letter{font:700 46px/0.9 "Libre Bodoni",serif;float:left;margin:4px 8px 0 0}
+.row{display:flex;gap:28px;margin:30px 0;align-items:flex-start}
+.row.solo{justify-content:center}.row.solo .print{max-width:min(440px,100%)}
+.print{position:relative;min-width:0;background:#f4f2ec;padding:14px 14px 0;box-shadow:0 10px 22px rgba(0,0,0,.7);cursor:zoom-in;
+  border:1px solid #d8d4c8;padding-bottom:14px}
+.print:nth-child(odd){transform:rotate(-2deg)}.print:nth-child(even){transform:rotate(1.6deg)}
+.print img{width:100%;display:block;filter:grayscale(1) contrast(1.05)}
+.print::before,.print::after{content:"";position:absolute;width:30px;height:30px;background:#111;z-index:2}
+.print::before{top:4px;left:4px;clip-path:polygon(0 0,100% 0,0 100%)}
+.print::after{bottom:4px;right:4px;clip-path:polygon(100% 0,100% 100%,0 100%)}
+.cap{background:var(--paper);color:var(--ink);margin:10px -4px 0;padding:8px 10px;font-size:13.5px;line-height:1.45}
+.cap b{display:block;font:700 16px "Libre Bodoni",serif}
+.card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);max-width:860px;margin:34px auto 10px;background:var(--paper);color:var(--ink);transform:rotate(-.6deg);box-shadow:0 10px 24px rgba(0,0,0,.7)}
+.card figure{margin:0;padding:12px;display:flex;flex-direction:column;gap:10px;border-right:1px dashed #999}
+.card figure img{width:100%;filter:grayscale(1);display:block}
+.card figcaption{font-size:11px;line-height:1.35}
+.card figcaption a{color:var(--ink)}
+.card .g{padding:16px 20px}
+.card .tag{font-size:12px;letter-spacing:.25em;text-transform:uppercase}
+.card h3{font:700 26px "Libre Bodoni",serif;margin:4px 0}
+.card ul{padding-left:18px;margin:8px 0}.card li{margin:4px 0;font-size:14px}
+.card .try{border-top:1px solid #bbb;padding-top:8px;font-size:14px}
+.foot{text-align:center;padding:10px 20px 30px}
+.foot .close{font:italic clamp(20px,3vw,28px) "Libre Bodoni",serif;margin:10px auto 16px;max-width:700px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-bottom:14px}
+.chips a{font-size:12px;color:#ddd;border:1px solid #555;border-radius:3px;padding:1px 8px;text-decoration:none}
+.foot nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;max-width:1080px;margin:0 auto;font-size:14px}
+.foot a{color:#e9e7e2}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+@media (max-width:700px){.box{margin:12px 8px 24px;padding:12px}.lid{margin:-12px -12px 18px;padding:30px 12px 26px}
+  .floor{padding:16px 10px 24px}.row{flex-direction:column;align-items:center;gap:26px}.row .print{width:100%!important;flex:none!important}
+  .card{grid-template-columns:minmax(0,1fr)}.card figure{border-right:0;border-bottom:1px dashed #999}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../../drive-video.js"></script>
+<script src="../../journal-g.js"></script>
+<script src="../../../assets/event-kit.js"></script>
+<script>
+(function () {
+  const K = EventKit.init(); if (!K) return;
+  const { e, esc, src } = K;
+  const web = p => src(e.folder + p);
+  const print = m => `<div class="print" data-k="${K.order.indexOf(m)}" style="flex:${K.ratio(m).toFixed(3)} 1 0">
+    <img src="${src(m.file)}" alt="${esc(m.title)}"><div class="cap"><b>${esc(m.title)}</b>${esc(m.description)}</div></div>`;
+  const items = K.order; let rows = "";
+  for (let i = 0; i < items.length; i += 2) {
+    const a = items[i], b = items[i + 1];
+    rows += b ? `<div class="row reveal">${print(a)}${print(b)}</div>` : `<div class="row solo reveal">${print(a)}</div>`;
+  }
+  const a = (e.chapters[0] || {}).about;
+  const cr = w => `${esc(w.label)} · ${esc(w.credit)} · <a href="${esc(w.source)}" target="_blank" rel="noopener">${esc(w.license)}, Wikimedia Commons</a>`;
+  const guide = !a ? "" : `<section class="card reveal"><figure><img src="${web(a.web.img)}" alt="${esc(a.web.label)}"><figcaption>${cr(a.web)}</figcaption>
+      ${a.web2 ? `<img src="${web(a.web2.img)}" alt="${esc(a.web2.label)}"><figcaption>${cr(a.web2)}</figcaption>` : ""}</figure>
+    <div class="g"><div class="tag">A postcard from ${esc(a.tag)}</div><h3>${esc(a.tag)}</h3><p>${esc(a.known_for)}</p>
+    <ul>${a.facts.map(f => `<li>${esc(f)}</li>`).join("")}</ul><p class="try"><b>Try:</b> ${esc(a.try)}</p></div></section>`;
+  const link = ev => ev ? src(ev.page || ("event.html?e=" + ev.id)) : "";
+  document.getElementById("app").innerHTML = `<div class="box">
+    <div class="lid"><div class="label"><div class="k">Memory box · ${esc(e.location)}</div><h1>${esc(e.name)}</h1><p>${esc(e.description)}</p></div></div>
+    <div class="floor"><div class="story reveal">${K.paras.map(p => `<p>${esc(p)}</p>`).join("")}</div>${rows}${guide}</div></div>
+    <div class="foot"><p class="close">${esc(e.closing || "")}</p>
+      <div class="chips">${K.chipLinks().map(c => `<a href="${c.href}">${esc(c.label)}</a>`).join("")}</div>
+      <nav><span>${K.prev ? `<a href="${link(K.prev)}">← ${esc(K.prev.name)}</a>` : ""}</span><a href="${K.home}">All events</a>
+      <span>${K.next ? `<a href="${link(K.next)}">${esc(K.next.name)} →</a>` : ""}</span></nav></div>`;
+  EventKit.lightbox(K, { accent: "#e9e7e2", font: '"Cutive Mono", monospace', titleFont: '"Libre Bodoni", serif', bg: "rgba(8,8,8,.97)", radius: "2px" });
+  EventKit.reveal();
+})();
+</script>
+<script src="../../../assets/autoscroll.js"></script>
+<script src="../../../assets/home-button.js"></script>
+</body>
+</html>

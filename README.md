@@ -109,6 +109,7 @@ Each designed event has its own look, matched to the event:
 
 | Event | Style |
 |---|---|
+| `1975-01-childhood-memories` | "Memory box": the inside of an old wooden keepsake box seen from above, lid with a typed paper label, felt floor with tilted white-bordered prints held by black photo corners, typewriter caption strips, everything in grayscale (CSS filter), and a Mysore postcard guide; Libre Bodoni + Cutive Mono |
 | `2026-08-maya-rao-wedding` | elegant wedding album: full-screen photo, chapters, photo rows |
 | `2026-11-subhash-58th-birthday` | sunset evening party: framed photo, badge, detail cards, filterable gallery, light/dark |
 | `2026-12-santa-monica-visit` | same family as the birthday page, in pier-at-dusk pinks, with hearts |
@@ -116,7 +117,6 @@ Each designed event has its own look, matched to the event:
 | `2026-09-hike-to-mt-wilson` | trail log: contour lines, elevation profile, waypoints with each photo's live clip |
 | `2026-09-camping-with-vijay-and-prasadee` | campfire scrapbook: kraft paper, taped prints, handwriting, campfire |
 | `2025-12-new-year-2026` | carnival, two midnights: flat carnival colors, light-wall rings, Carnival arch with marquee bulbs, one bold color per chapter, confetti at midnight |
-| `2025-12-new-year-2026-g` | clone of the New Year 2026 page with every photo and video served from Google Drive (full URLs in `event.json`); videos show a poster and open in Drive's own player on click, since Drive refuses `<video>` requests from other sites |
 | `2026-06-hike-with-the-intuit-data-team` | sandstone layers and ocean blue: title in the sky, a group photo you can "query" (hats, sunglasses) with rings on the matching people |
 | `2026-04-mexico-city` | Mexican fiesta: papel picado strips, talavera tiles, a lotería table where every chapter is a card (pick one, drop a bean), sunrise sky for the balloon ride, Casa Azul cobalt, trajinera arch |
 | `2026-02-camping-with-inder-family-at-guajome` | one night outdoors: sunset sky opening, dark firelit middle with a live campfire ("Add a log"), misty morning ending |
@@ -157,6 +157,7 @@ Each designed event has its own look, matched to the event:
 | `2024-09-half-dome-hike-with-lawyers` | lawyer's case file: yellow legal pad, story on numbered pleading paper, time sheet with altitudes, photos as exhibits, cables you pull yourself up, Foreigner setlist, sealed envelope (the last story paragraph) |
 | `2025-11-787-deodar-housewarming` | the front door on puja day: cream stucco, terracotta roof, mango-leaf toran, 787 plaque, a navy door you open to step in, a kolam that draws itself, a stove you light so the milk boils over, the puja in front of the slatted wall |
 | `2025-12-isha-samyama-program` | quiet and minimal: breathing circle, day line with the silent days, saffron accents |
+| `2025-12-kerala-with-friends` | "Kettuvallam": houseboat-roof sticky bar (woven bamboo and coir), photo headers under coconut-palm silhouettes with a wave edge, backwater green on coir cream; hub with a hand-drawn route map (Isha → Palakkad gap → Thrissur → Fort Kochi → Alappuzha, dashed road home) and three day cards; day-1…day-3 one-page days with a stops strip, buoy-numbered stops, "Kayal guide" panels (Wikimedia pictures in `web/`), newspaper clippings (Biennale, Cochin Carnival, Thiruvananthapuram mayor) and a cartoon houseboat of the boys; Cherry Swash + Sarabun; shared `kerala.css` / `kerala.js` |
 
 All of them except the birthday page read their text and photos from `event.json` (through
 `../../../journal.js`) and share `assets/event-kit.js`, which finds the event, formats dates and

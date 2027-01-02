@@ -1,0 +1,117 @@
+/* Kerala with Friends · "Kettuvallam" (shared by index.html and day-N.html) */
+:root{
+  --lagoon:#0e4a3c; --lagoon2:#13624f; --palm:#2f7d32; --leaf:#8bc34a; --coir:#b07a3f;
+  --thatch:#d9a441; --cream:#fbf5e6; --paper:#fffdf6; --ink:#1f2a25; --muted:#5d6b63; --sun:#e8643a;
+  --display:"Cherry Swash",Georgia,serif; --text:"Sarabun",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--cream);color:var(--ink);font:17px/1.65 var(--text);overflow-x:hidden}
+a{color:var(--lagoon2)}
+img{max-width:100%;display:block}
+
+/* sticky bar: the woven-bamboo roof of a houseboat */
+.roof{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:14px;padding:10px 72px 10px 18px;
+  background:repeating-linear-gradient(90deg,#c48a35 0 10px,#d9a441 10px 20px),var(--thatch);
+  box-shadow:0 3px 0 var(--coir),0 6px 14px rgba(0,0,0,.18)}
+.roof a.brand{font:20px var(--display);color:#3b2410;text-decoration:none;white-space:nowrap}
+.roof .days{display:flex;gap:6px;flex-wrap:wrap}
+.roof .days a{font:600 13px var(--text);color:#3b2410;text-decoration:none;background:rgba(255,248,225,.75);border-radius:999px;padding:3px 11px}
+.roof .days a.on{background:var(--lagoon);color:#fff}
+
+/* header: palms over the backwater */
+.hero{position:relative;min-height:74vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#0b3a30}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.78}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,40,32,.1) 30%,rgba(8,40,32,.85))}
+.hero .palms{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto;z-index:1;pointer-events:none}
+.hero .in{position:relative;z-index:2;max-width:1100px;margin:0 auto;padding:40px 24px 110px;width:100%}
+.hero .kick{font:600 13px var(--text);letter-spacing:.18em;text-transform:uppercase;color:#ffe3a3}
+.hero h1{font:clamp(34px,6vw,70px)/1.05 var(--display);margin:8px 0 12px;text-shadow:0 2px 12px rgba(0,0,0,.4)}
+.hero p{max-width:720px;font-size:18px;margin:0}
+.water{height:26px;background:
+  radial-gradient(circle at 10px -6px,transparent 14px,var(--cream) 15px) 0 0/20px 26px repeat-x;margin-top:-26px;position:relative;z-index:3}
+
+main{max-width:1100px;margin:0 auto;padding:10px 20px 40px}
+.story{max-width:760px;margin:28px auto;font-size:18px}
+.story p:first-child::first-letter{font:64px/0.9 var(--display);float:left;margin:6px 10px 0 0;color:var(--lagoon)}
+
+/* stops strip */
+.stops{position:sticky;top:52px;z-index:20;display:flex;gap:8px;overflow-x:auto;padding:10px 4px;margin:0 -4px 10px;background:var(--cream);scrollbar-width:thin}
+.stops a{flex:none;font:600 13px var(--text);text-decoration:none;color:var(--lagoon);border:1.5px solid var(--lagoon);border-radius:999px;padding:4px 12px;background:var(--paper)}
+.stops a:hover{background:var(--lagoon);color:#fff}
+
+/* chapters */
+.ch{margin:46px 0 20px;scroll-margin-top:110px}
+.ch header{display:flex;align-items:center;gap:14px;margin-bottom:10px}
+.ch header .n{flex:none;width:46px;height:46px;border-radius:50%;background:var(--lagoon);color:#ffe3a3;display:grid;place-items:center;font:22px var(--display);box-shadow:0 0 0 4px var(--cream),0 0 0 6px var(--leaf)}
+.ch h2{font:clamp(24px,3.4vw,34px)/1.15 var(--display);margin:0;color:var(--lagoon)}
+.ch .t{font:600 13px var(--text);color:var(--coir);letter-spacing:.06em;text-transform:uppercase}
+.ch .txt{max-width:780px;margin:6px 0 16px}
+
+/* two per row */
+.row{display:flex;gap:12px;margin:12px 0}
+.row .cell{position:relative;min-width:0;cursor:zoom-in;background:#dfe9df;border-radius:14px;overflow:hidden;box-shadow:0 4px 14px rgba(14,74,60,.15)}
+.row .cell img,.row .cell video{width:100%;height:100%;object-fit:cover;display:block}
+.row .cell video{cursor:default;background:#000}
+.row.solo{justify-content:center}
+.row.solo .cell{max-width:min(520px,100%)}
+.cap{margin:6px 2px 0;font-size:14.5px;line-height:1.45}
+.cap b{font-weight:700;color:var(--lagoon)}
+.cap .m{display:block;color:var(--muted);font-size:12.5px}
+.item{min-width:0;display:flex;flex-direction:column}
+
+/* guide panel: a kayal (backwater) guide */
+.guide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:0;margin:22px 0;background:var(--paper);border-radius:18px;overflow:hidden;border:2px solid var(--leaf);box-shadow:0 6px 20px rgba(14,74,60,.12)}
+.guide figure{margin:0;background:#0b3a30;display:flex;flex-direction:column}
+.guide figure img{width:100%;height:100%;min-height:220px;object-fit:cover;flex:1}
+.guide figcaption{font-size:11.5px;color:#cfe3d7;padding:6px 10px}
+.guide figcaption a{color:#ffe3a3}
+.guide .g{padding:18px 22px}
+.guide .tag{display:inline-block;font:600 12px var(--text);letter-spacing:.14em;text-transform:uppercase;background:var(--lagoon);color:#ffe3a3;border-radius:6px;padding:2px 9px}
+.guide h3{font:24px var(--display);margin:8px 0 4px;color:var(--lagoon)}
+.guide ul{margin:8px 0;padding-left:20px}
+.guide li{margin:4px 0}
+.guide .try{background:#f3ecd4;border-left:4px solid var(--thatch);padding:8px 12px;border-radius:6px;font-size:15.5px}
+
+/* news clipping */
+.news{max-width:720px;margin:22px auto;background:#fdfbf2;border:1px solid #cfc6ad;padding:16px 20px;font-family:Georgia,serif;box-shadow:3px 4px 0 #e6dcc0;transform:rotate(-.4deg)}
+.news .p{display:flex;justify-content:space-between;font:700 11px var(--text);letter-spacing:.14em;text-transform:uppercase;color:#7a6a45;border-bottom:3px double #7a6a45;padding-bottom:4px}
+.news h4{font:700 22px/1.2 Georgia,serif;margin:8px 0 6px}
+.news p{margin:0;font-size:15.5px}
+.news a{font:12px var(--text)}
+
+/* cartoon */
+.cartoon{max-width:640px;margin:26px auto;text-align:center}
+.cartoon svg{width:100%;height:auto}
+.cartoon p{font:18px var(--display);color:var(--lagoon);margin:4px 0 0}
+
+/* hub */
+.map{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px;align-items:center;margin:20px 0}
+.map svg{width:100%;height:auto;background:var(--paper);border-radius:20px;border:2px solid var(--leaf)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:26px 0}
+.card{display:block;text-decoration:none;color:inherit;background:var(--paper);border-radius:18px;overflow:hidden;box-shadow:0 6px 18px rgba(14,74,60,.15);transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card .b{padding:12px 16px 16px}
+.card .d{font:600 12px var(--text);color:var(--coir);letter-spacing:.1em;text-transform:uppercase}
+.card h3{font:21px/1.2 var(--display);margin:4px 0;color:var(--lagoon)}
+.card p{margin:0;font-size:14.5px;color:var(--muted)}
+
+.foot{text-align:center;margin:50px 0 10px}
+.foot .close{font:clamp(20px,3vw,28px) var(--display);color:var(--lagoon);max-width:760px;margin:0 auto 14px}
+.foot nav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:14px 0}
+.chips a{font-size:12.5px;text-decoration:none;background:#e5efe2;color:var(--lagoon);border-radius:999px;padding:2px 10px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:760px){
+  body{font-size:16px}
+  .roof{padding-right:64px}
+  .roof a.brand{font-size:16px}
+  .stops{top:48px}
+  .guide,.map{grid-template-columns:minmax(0,1fr)}
+  .cards{grid-template-columns:minmax(0,1fr)}
+  .row{gap:8px}
+  .hero{min-height:62vh}
+}
