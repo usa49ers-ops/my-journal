@@ -239,7 +239,180 @@
     </g>
     <circle cx="147" cy="135" r="3" fill="#3b1f12"/><circle cx="175" cy="135" r="3" fill="#3b1f12"/><circle cx="160" cy="62" r="5" fill="#ffd36b"/>
     <g font-family="Sarpanch, sans-serif" font-weight="800"><text x="236" y="186" font-size="16" fill="#ffd36b">2023</text><text x="14" y="186" font-size="11" fill="#fff">MYSORE PAK</text></g></svg>`;
-  const ART = { rat, zip, langur, chai, crab, coffee, pak };
+  /* cartoon: a jet-lagged momo under a rain cloud, in the Khasi Hills (Meghalaya, the abode of clouds) */
+  const momo = `<svg viewBox="0 0 320 200" role="img" aria-label="Cartoon of a sleepy smiling momo on the green Khasi Hills under a small rain cloud">
+    <rect x="0" y="0" width="320" height="200" fill="#dfe9f1"/>
+    <path d="M0 150C40 110 80 118 120 136S200 104 240 120 300 112 320 118V200H0z" fill="#7fae7a"/><path d="M0 170C60 146 110 160 170 158S270 146 320 152V200H0z" fill="#4f8a55"/>
+    <g fill="#2f5d3a">${[30, 58, 262, 290].map(x => `<path d="M${x} 162l9-26 9 26z"/>`).join("")}</g>
+    <g stroke="#3b1f12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M96 40c0-14 20-20 30-10 6-14 32-14 38 2 14-4 26 6 22 18H96z" fill="#fff"/>
+      <g stroke="#4a6d8c" stroke-width="2.5"><path d="M112 60l-4 10M132 62l-4 10M152 60l-4 10M172 62l-4 10"/></g>
+      <path d="M104 160c-6-34 20-58 56-58s62 24 56 58z" fill="#fbf6ea"/>
+      <path d="M160 102c-4 8-14 10-18 4M160 102c4 8 14 10 18 4M160 102v-8" fill="none"/>
+      <path d="M142 132q6-5 12 0M166 132q6-5 12 0" fill="none"/><path d="M150 146c6 6 14 6 20 0" fill="none"/>
+    </g>
+    <g font-family="Sarpanch, sans-serif" font-weight="800"><text x="222" y="40" font-size="13" fill="#4a6d8c">zzz</text><text x="14" y="190" font-size="11" fill="#fff">MEGHALAYA · ABODE OF CLOUDS</text></g></svg>`;
+  /* cartoon: a one-horned rhino in the Kaziranga grass, calling us down from the hills */
+  const rhino = `<svg viewBox="0 0 320 200" role="img" aria-label="Cartoon of a smiling one-horned rhinoceros in tall elephant grass, with green hills and a cloud behind">
+    <rect x="0" y="0" width="320" height="200" fill="#e9f0dc"/>
+    <path d="M0 118C50 96 90 104 140 114S230 92 320 104V200H0z" fill="#a9c48a"/>
+    <path d="M220 40c0-10 14-14 22-7 5-10 24-9 27 3 10-2 18 5 15 13h-64z" fill="#fff" stroke="#3b1f12" stroke-width="2.5"/>
+    <g stroke="#3b1f12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M86 150c-4-34 22-54 62-54 30 0 52 8 62 22l26 4c10 2 14 12 8 20l-10 10H98z" fill="#8d8f96"/>
+      <path d="M236 122l14-26 4 30z" fill="#e8dcc4"/>
+      <path d="M196 104l6-14 8 14" fill="#8d8f96"/>
+      <path d="M104 150v22h16v-22M134 152v20h16v-20M176 152v20h16v-20M202 150v22h16v-22" fill="#7d7f86"/>
+      <path d="M120 118c10-4 22-4 32 0M150 122c10-4 22-4 30 0" fill="none" stroke-width="2"/>
+      <path d="M86 140c-8 0-12 6-10 12" fill="none"/>
+      <path d="M226 138c4 4 10 4 14 0" fill="none"/>
+    </g>
+    <circle cx="214" cy="122" r="3.2" fill="#3b1f12"/>
+    <g stroke="#5f7d3c" stroke-width="3" stroke-linecap="round">${Array.from({ length: 26 }, (_, i) => { const x = 6 + i * 12.4, h = 24 + (i * 7) % 18; return `<path d="M${x.toFixed(0)} 200l${(i % 2 ? 4 : -4)} -${h}"/>`; }).join("")}</g>
+    <g font-family="Sarpanch, sans-serif" font-weight="800"><text x="14" y="190" font-size="11" fill="#fff">KAZIRANGA · ONE-HORNED RHINO</text></g></svg>`;
+  /* cartoon: a Kaziranga tiger with a wristwatch, hurrying past the safari jeep */
+  const tiger = `<svg viewBox="0 0 320 200" role="img" aria-label="Cartoon of a tiger wearing a wristwatch striding past in a hurry, with tall grass and the back of a safari jeep">
+    <rect x="0" y="0" width="320" height="200" fill="#f3ead2"/>
+    <path d="M0 150h320v50H0z" fill="#b9c98f"/>
+    <g fill="#5f7d3c">${Array.from({ length: 30 }, (_, i) => `<path d="M${(i * 11).toFixed(0)} 200l4 -${22 + (i * 5) % 26}l4 ${22 + (i * 5) % 26}z"/>`).join("")}</g>
+    <g stroke="#3b1f12" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M232 92h60v40h-60z" fill="#3f5a3a"/><circle cx="262" cy="112" r="12" fill="#555" /><circle cx="244" cy="142" r="9" fill="#333"/><circle cx="282" cy="142" r="9" fill="#333"/><path d="M236 92v-14h52v14" fill="none"/>
+      <path d="M60 110c0-18 20-26 48-26h40c18 0 28 10 28 22v10c0 10-8 16-20 16H74c-8 0-14-8-14-22z" fill="#e8892c"/>
+      <path d="M176 100c6-14 24-18 34-8 8 8 6 22-4 28l-22 4z" fill="#e8892c"/>
+      <path d="M60 112c-14-4-24-16-26-28" fill="none"/>
+      <path d="M80 130l-14 26M98 132l8 26M140 132l-10 26M160 130l14 24" fill="none" stroke-width="6"/>
+      <g stroke-width="3"><path d="M96 88l6 16M116 86l4 18M136 86l2 18M156 88l-2 16"/></g>
+      <path d="M196 106c4 3 8 3 12 0" fill="none"/>
+      <rect x="166" y="150" width="16" height="9" rx="2" fill="#fff"/>
+    </g>
+    <circle cx="200" cy="100" r="3" fill="#3b1f12"/><path d="M188 90l4-8 6 6z" fill="#e8892c" stroke="#3b1f12" stroke-width="2.5"/>
+    <g stroke="#3b1f12" stroke-width="2" stroke-linecap="round"><path d="M20 96h24M14 110h26M22 124h20"/></g>
+    <g font-family="Sarpanch, sans-serif" font-weight="800"><text x="14" y="190" font-size="11" fill="#fff">KAZIRANGA · A TIGER IN A HURRY</text></g></svg>`;
+  /* cartoon: a smiling ferry chugging across the Brahmaputra to Umananda (Peacock Island) at sunset, a peacock waiting on the shore */
+  const ferry = `<svg viewBox="0 0 320 200" role="img" aria-label="Cartoon of a smiling little ferry boat crossing a wide river at sunset towards a round green island with a small temple and a peacock">
+    <rect x="0" y="0" width="320" height="200" fill="#fbe3bf"/>
+    <circle cx="70" cy="92" r="24" fill="#f4a13a"/>
+    <path d="M0 104C40 96 90 98 130 104S230 96 320 102V200H0z" fill="#8fb4c4"/>
+    <path d="M0 132c30-5 60 5 90 0s60-5 90 0 60 5 90 0 40-4 50-2" stroke="#fff" stroke-width="2.5" fill="none" opacity=".7"/>
+    <path d="M0 160c30-5 60 5 90 0s60-5 90 0 60 5 90 0 40-4 50-2" stroke="#fff" stroke-width="2.5" fill="none" opacity=".5"/>
+    <path d="M196 104c4-30 26-48 50-48s48 18 56 48z" fill="#4f7a3a" stroke="#3b1f12" stroke-width="2.5"/>
+    <path d="M232 70h20v-10l-10-10-10 10z" fill="#fff8ec" stroke="#3b1f12" stroke-width="2"/>
+    <path d="M242 50v-8" stroke="#3b1f12" stroke-width="2"/><path d="M242 42l7 3-7 3z" fill="#c4452c"/>
+    <path d="M280 96c-2-8 0-14 4-16" stroke="#1d6f8a" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="285" cy="78" r="3.5" fill="#1d6f8a"/><path d="M288 78l4 1-4 1z" fill="#e0a21c"/>
+    <path d="M276 98c-14 2-22-4-28-10 10 0 20 2 28 6z" fill="#2f8a5a" stroke="#1d5a3a" stroke-width="1.5"/>
+    <circle cx="258" cy="92" r="2" fill="#1d6f8a"/><circle cx="266" cy="95" r="2" fill="#1d6f8a"/>
+    <path d="M40 142h120l-14 22H58z" fill="#fff8ec" stroke="#3b1f12" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="66" y="120" width="62" height="22" rx="4" fill="#c4452c" stroke="#3b1f12" stroke-width="2.5"/>
+    <rect x="74" y="125" width="10" height="9" rx="2" fill="#bfe0ee"/><rect x="90" y="125" width="10" height="9" rx="2" fill="#bfe0ee"/><rect x="106" y="125" width="10" height="9" rx="2" fill="#bfe0ee"/>
+    <rect x="112" y="104" width="10" height="16" fill="#3b1f12"/>
+    <circle cx="120" cy="96" r="6" fill="#ddd" opacity=".8"/><circle cx="130" cy="86" r="8" fill="#ddd" opacity=".6"/>
+    <circle cx="70" cy="152" r="2.5" fill="#3b1f12"/><circle cx="86" cy="152" r="2.5" fill="#3b1f12"/>
+    <path d="M72 158c4 4 10 4 14 0" stroke="#3b1f12" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M160 142l8-4" stroke="#3b1f12" stroke-width="3" stroke-linecap="round"/>
+  </svg>`;
+  /* cartoon: a Kamakhya macaque on a temple dome, keeping an eye on the queue and the prasad */
+  const macaque = `<svg viewBox="0 0 320 200" role="img" aria-label="Cartoon of a cheeky monkey sitting on top of a beehive-shaped temple dome, watching a long queue of pilgrims and holding a marigold">
+    <rect x="0" y="0" width="320" height="200" fill="#fdeede"/>
+    <path d="M0 150C60 136 120 142 180 148S280 138 320 144V200H0z" fill="#8fae6a"/>
+    <path d="M70 160c0-52 20-84 50-96 30 12 50 44 50 96z" fill="#d8b48a" stroke="#3b1f12" stroke-width="3"/>
+    <path d="M80 140h80M76 120h88M84 100h72M94 82h52" stroke="#3b1f12" stroke-width="2" opacity=".45"/>
+    <path d="M120 64v-16" stroke="#3b1f12" stroke-width="3"/><circle cx="120" cy="44" r="6" fill="#e0a21c" stroke="#3b1f12" stroke-width="2"/>
+    <rect x="62" y="158" width="116" height="14" fill="#c4452c" stroke="#3b1f12" stroke-width="2.5"/>
+    <g transform="translate(150 30)">
+      <path d="M22 62c-14 8-10 26 4 28" stroke="#8a5a34" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="0" cy="40" rx="20" ry="24" fill="#a8774a" stroke="#3b1f12" stroke-width="2.5"/>
+      <circle cx="0" cy="8" r="16" fill="#a8774a" stroke="#3b1f12" stroke-width="2.5"/>
+      <ellipse cx="0" cy="12" rx="10" ry="9" fill="#f0b9a0"/>
+      <circle cx="-5" cy="6" r="2.5" fill="#3b1f12"/><circle cx="5" cy="6" r="2.5" fill="#3b1f12"/>
+      <path d="M-5 15c3 3 7 3 10 0" stroke="#3b1f12" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <circle cx="-16" cy="6" r="5" fill="#f0b9a0" stroke="#3b1f12" stroke-width="2"/><circle cx="16" cy="6" r="5" fill="#f0b9a0" stroke="#3b1f12" stroke-width="2"/>
+      <path d="M-18 36c-10 4-12 14-6 18" stroke="#3b1f12" stroke-width="2.5" fill="#a8774a"/>
+      <circle cx="-24" cy="56" r="7" fill="#f4a13a" stroke="#c4452c" stroke-width="2"/>
+    </g>
+    <g fill="#3b1f12">
+      <circle cx="210" cy="152" r="5"/><rect x="206" y="157" width="8" height="16" rx="3"/>
+      <circle cx="232" cy="150" r="5"/><rect x="228" y="155" width="8" height="18" rx="3" fill="#c4452c"/>
+      <circle cx="254" cy="152" r="5"/><rect x="250" y="157" width="8" height="16" rx="3" fill="#4a6d8c"/>
+      <circle cx="276" cy="150" r="5"/><rect x="272" y="155" width="8" height="18" rx="3" fill="#9a7420"/>
+      <circle cx="298" cy="152" r="5"/><rect x="294" y="157" width="8" height="16" rx="3" fill="#2f8a5a"/>
+    </g>
+  </svg>`;
+  /* cartoon: a Pobitora elephant with a riding pad, waiting at dawn for tomorrow's ride, an alarm clock in its trunk */
+  const jumbo = `<svg viewBox="0 0 320 200" role="img" aria-label="Cartoon of a smiling elephant with a red riding pad, holding an alarm clock in its trunk, in tall grass at dawn with a rhino peeping out">
+    <rect x="0" y="0" width="320" height="200" fill="#f6dccb"/>
+    <circle cx="250" cy="70" r="22" fill="#f4a13a" opacity=".9"/>
+    <path d="M0 96h320" stroke="#e9b5a0" stroke-width="10" opacity=".6"/><path d="M0 112h320" stroke="#c9a0c0" stroke-width="8" opacity=".5"/>
+    <path d="M0 150C60 138 120 144 180 148S280 140 320 146V200H0z" fill="#9fbf7a"/>
+    <path d="M86 150c-6-26 4-58 40-66 30-6 62 4 74 26 8 14 8 30 4 40z" fill="#9aa3ad" stroke="#3b1f12" stroke-width="3"/>
+    <path d="M108 86c6-12 30-16 52-8 10 4 16 12 18 20-24-6-50-6-70-12z" fill="#c4452c" stroke="#3b1f12" stroke-width="2.5"/>
+    <path d="M118 88l4 14M134 86l3 14M150 86l2 14M166 90l1 12" stroke="#e0a21c" stroke-width="3"/>
+    <rect x="96" y="146" width="16" height="26" rx="6" fill="#9aa3ad" stroke="#3b1f12" stroke-width="3"/>
+    <rect x="176" y="146" width="16" height="26" rx="6" fill="#9aa3ad" stroke="#3b1f12" stroke-width="3"/>
+    <circle cx="206" cy="108" r="26" fill="#9aa3ad" stroke="#3b1f12" stroke-width="3"/>
+    <path d="M190 96c-16-6-24 8-18 24 4 10 14 10 20 4z" fill="#b8c0c8" stroke="#3b1f12" stroke-width="2.5"/>
+    <circle cx="214" cy="102" r="3" fill="#3b1f12"/>
+    <path d="M208 116c4 4 10 4 14 0" stroke="#3b1f12" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M226 118c10 10 14 24 8 36" stroke="#3b1f12" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M226 118c10 10 14 24 8 36" stroke="#9aa3ad" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M222 124l8-3" stroke="#fff8ec" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="238" cy="164" r="12" fill="#fff8ec" stroke="#3b1f12" stroke-width="2.5"/><path d="M238 157v7l5 3" stroke="#3b1f12" stroke-width="2" fill="none"/>
+    <circle cx="230" cy="151" r="4" fill="#c4452c" stroke="#3b1f12" stroke-width="1.5"/><circle cx="246" cy="151" r="4" fill="#c4452c" stroke="#3b1f12" stroke-width="1.5"/>
+    <path d="M40 156c4-16 22-24 38-18 6 2 8 10 6 18z" fill="#8a8f96" stroke="#3b1f12" stroke-width="2.5"/><path d="M42 150l-6-10 10 6" fill="#fff8ec" stroke="#3b1f12" stroke-width="2"/><circle cx="52" cy="148" r="2" fill="#3b1f12"/>
+    <path d="M0 160c10-14 14-14 18 0M60 166c6-18 10-18 14 0M268 160c8-16 12-16 16 0M290 164c6-14 10-14 14 0" stroke="#5f8a3f" stroke-width="3" fill="none"/>
+  </svg>`;
+  /* cartoon: a CTR benne masala dosa, golden and folded, with a pat of butter on top and a cup of filter coffee beside it */
+  const dosa = `<svg viewBox="0 0 320 200" role="img" aria-label="Cartoon of a smiling golden folded dosa with a melting pat of butter on top, on a steel plate with chutney, next to a steaming filter coffee">
+    <rect x="0" y="0" width="320" height="200" fill="#fdf0d8"/>
+    <rect x="0" y="150" width="320" height="50" fill="#e7c9a0"/>
+    <ellipse cx="140" cy="150" rx="118" ry="26" fill="#d9dde2" stroke="#3b1f12" stroke-width="3"/>
+    <ellipse cx="140" cy="148" rx="100" ry="19" fill="#eef0f2"/>
+    <path d="M44 146C60 96 110 74 160 78c44 4 70 30 78 64z" fill="#e3a23b" stroke="#3b1f12" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M70 128c20-6 40-18 56-30M110 138c24-10 52-26 70-44M160 140c18-10 38-22 52-36" stroke="#b86e1c" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>
+    <path d="M132 76c-4-10 4-18 18-18s22 6 20 16z" fill="#fff6c8" stroke="#3b1f12" stroke-width="2.5"/>
+    <path d="M140 76c-2 6-2 12 2 16M160 74c2 5 2 10-1 14" stroke="#fff6c8" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="118" cy="114" r="3.5" fill="#3b1f12"/><circle cx="142" cy="110" r="3.5" fill="#3b1f12"/>
+    <path d="M120 124c8 6 18 6 24-2" stroke="#3b1f12" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <ellipse cx="64" cy="154" rx="16" ry="6" fill="#f4f0e2" stroke="#3b1f12" stroke-width="2"/>
+    <ellipse cx="214" cy="156" rx="16" ry="6" fill="#d9542c" stroke="#3b1f12" stroke-width="2"/>
+    <path d="M262 112h30l-4 40h-22z" fill="#c9cdd2" stroke="#3b1f12" stroke-width="3"/>
+    <ellipse cx="277" cy="152" rx="24" ry="6" fill="#c9cdd2" stroke="#3b1f12" stroke-width="3"/>
+    <ellipse cx="277" cy="113" rx="15" ry="4" fill="#8a5a34"/>
+    <path d="M270 100c-4-8 4-12 0-20M284 100c-4-8 4-12 0-20" stroke="#bbb" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </svg>`;
+  /* cartoon: a smiling modak, Ganesha's favourite sweet, on a banana leaf with a marigold, for Siddhivinayak */
+  const modak = `<svg viewBox="0 0 320 200" role="img" aria-label="Cartoon of a smiling pleated modak sweet on a banana leaf with a marigold and a small oil lamp">
+    <rect x="0" y="0" width="320" height="200" fill="#fff1dc"/>
+    <path d="M30 170c60-30 200-30 260 0-60 18-200 18-260 0z" fill="#5f9a3a" stroke="#3b1f12" stroke-width="3"/>
+    <path d="M40 170h240" stroke="#86bd5a" stroke-width="2"/>
+    <path d="M160 40c-6 16-14 20-22 30-16 20-44 40-44 70 0 18 30 28 66 28s66-10 66-28c0-30-28-50-44-70-8-10-16-14-22-30z" fill="#fbf3e2" stroke="#3b1f12" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M160 44c-2 30-6 70-4 120M160 44c-14 26-34 60-44 116M160 44c14 26 34 60 44 116M160 44c-26 28-52 62-62 104M160 44c26 28 52 62 62 104" stroke="#e7d3ae" stroke-width="3" fill="none"/>
+    <circle cx="160" cy="40" r="6" fill="#f0c56a" stroke="#3b1f12" stroke-width="2"/>
+    <circle cx="146" cy="118" r="4" fill="#3b1f12"/><circle cx="174" cy="118" r="4" fill="#3b1f12"/>
+    <path d="M148 132c6 6 18 6 24 0" stroke="#3b1f12" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="136" cy="128" r="5" fill="#f2a3a3" opacity=".7"/><circle cx="184" cy="128" r="5" fill="#f2a3a3" opacity=".7"/>
+    <g transform="translate(62 150)"><circle r="14" fill="#f28c1c" stroke="#3b1f12" stroke-width="2"/><circle r="8" fill="#f7b23b"/><circle r="3" fill="#c25a0c"/></g>
+    <path d="M238 158c0-8 10-12 22-12s22 4 22 12c0 6-10 8-22 8s-22-2-22-8z" fill="#c9762c" stroke="#3b1f12" stroke-width="2.5"/>
+    <path d="M260 146c-6-8-2-16 0-22 2 6 6 14 0 22z" fill="#f4a13a" stroke="#c25a0c" stroke-width="1.5"/>
+  </svg>`;
+  /* cartoon: a smiling silver-jubilee cake with a "25" candle and two jasmine-and-rose garlands, for the anniversary at uncle's place near Maddur */
+  const cake25 = `<svg viewBox="0 0 320 200" role="img" aria-label="Cartoon of a smiling yellow anniversary cake with a 25 candle, between two jasmine and rose garlands">
+    <rect x="0" y="0" width="320" height="200" fill="#f3f0f7"/>
+    <ellipse cx="160" cy="172" rx="120" ry="14" fill="#d8d3e2"/>
+    <rect x="92" y="96" width="136" height="70" rx="8" fill="#f6d34a" stroke="#3b1f12" stroke-width="3"/>
+    <path d="M92 110c12 10 22 10 34 0s22-10 34 0 22 10 34 0 22-10 34 0" fill="none" stroke="#fff8e0" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="136" cy="136" r="4" fill="#3b1f12"/><circle cx="184" cy="136" r="4" fill="#3b1f12"/>
+    <path d="M146 148c8 7 20 7 28 0" stroke="#3b1f12" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="124" cy="146" r="5" fill="#f2a3a3" opacity=".7"/><circle cx="196" cy="146" r="5" fill="#f2a3a3" opacity=".7"/>
+    <rect x="146" y="58" width="28" height="38" rx="4" fill="#c9ced8" stroke="#3b1f12" stroke-width="2.5"/>
+    <text x="160" y="84" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="700" fill="#3b1f12">25</text>
+    <path d="M160 56c-7-8-2-16 0-22 2 6 7 14 0 22z" fill="#f4a13a" stroke="#c25a0c" stroke-width="1.5"/>
+    <g fill="#fffdf4" stroke="#3b1f12" stroke-width="1.5">
+      <circle cx="40" cy="60" r="7"/><circle cx="36" cy="78" r="7"/><circle cx="36" cy="96" r="7"/><circle cx="40" cy="114" r="7"/><circle cx="48" cy="130" r="7"/><circle cx="62" cy="142" r="7"/>
+      <circle cx="280" cy="60" r="7"/><circle cx="284" cy="78" r="7"/><circle cx="284" cy="96" r="7"/><circle cx="280" cy="114" r="7"/><circle cx="272" cy="130" r="7"/><circle cx="258" cy="142" r="7"/>
+    </g>
+    <g fill="#d2283c" stroke="#3b1f12" stroke-width="1.5"><circle cx="52" cy="48" r="8"/><circle cx="76" cy="150" r="8"/><circle cx="268" cy="48" r="8"/><circle cx="244" cy="150" r="8"/></g>
+    <path d="M52 48c30-22 60-28 108-28s78 6 108 28" fill="none" stroke="#3b1f12" stroke-width="1.5" stroke-dasharray="4 5"/>
+  </svg>`;
+  const ART = { rat, zip, langur, chai, crab, coffee, pak, momo, rhino, tiger, ferry, macaque, jumbo, dosa, modak, cake25 };
   const cartoonOf = cn => cn ? `<section class="cartoon reveal" aria-label="Cartoon">${ART[cn.art] || rat}<div><p class="bub">${esc(cn.bubble)}</p><small>${esc(cn.caption)}</small></div></section>` : "";
   const cartoon = () => cartoonOf(hubData.cartoon);
 
@@ -262,7 +435,7 @@
   function hub() {
     const lon0 = 70.3, lon1 = 78.8, lat0 = 24.2, lat1 = 29.0, Wd = 900, Hd = 520, pad = 50;
     const X = lo => pad + (lo - lon0) / (lon1 - lon0) * (Wd - 2 * pad), Y = la => pad + (lat1 - la) / (lat1 - lat0) * (Hd - 2 * pad);
-    const MS = S.filter(s => !s.offmap), OFF = S.filter(s => s.offmap);
+    const MS = S.filter(s => !s.offmap), OFF = S.filter(s => s.offmap && !s.inset_at), EX = S.filter(s => s.inset_at);
     /* off-map stops sit in inset cards at the bottom right: left to right along the bottom, then up */
     const insetXY = i => [[522, 438], [704, 438], [704, 364], [522, 364]][i] || [704, 438 - i * 74];
     const pts = MS.map(s => [X(s.lon), Y(s.lat)]);
@@ -275,14 +448,14 @@
       return `<a class="pt" href="${esc(s.page)}" aria-label="${esc(s.title)}"><circle cx="${x}" cy="${y}" r="15" fill="${esc(s.pagri)}" stroke="#3b1f12" stroke-width="3"/>
         <text x="${x}" y="${y + 5}" text-anchor="middle" class="n" fill="${esc(s.ink || "#fff")}">${esc(s.no)}</text>
         ${s.id === "udaipur" ? `<text x="${x + 22}" y="${y + 6}" text-anchor="start" class="lab">${esc(s.short)}</text>` : `<text x="${x}" y="${y + up}" text-anchor="middle" class="lab">${esc(s.short)}</text>`}</a>`; }).join("");
-    const map = `<section class="map reveal" aria-label="Route map"><h2>The royal route</h2><p>Thirteen stops in twenty days: about 2,125 km by road from Delhi through the Thar to the lakes of Udaipur, the dargah at Ajmer and holy Pushkar and back to Jaipur, then a flight south to the beaches of Goa, the Konkan Railway down the coast, Kukke Subramanya and the coffee hills of Coorg, and New Year's week at home in Mysore. Tap a city to open it.</p>
-      <svg viewBox="0 0 ${Wd} ${Hd}" role="img" aria-label="Route from Delhi via Agra, Abhaneri, Jaipur, Deshnoke and Bikaner to Jaisalmer, Jodhpur, Udaipur and Pushkar, then back to Jaipur, a flight to Goa, the train to Mangalore and the drive through Kukke and Coorg to Mysore">
+    const map = `<section class="map reveal" aria-label="Route map"><h2>The royal route</h2><p>Twenty-one stops, from late November to New Year's Eve: first a flight east to the hills of Meghalaya, the rhinos of Kaziranga, Umananda and Kamakhya at Guwahati, the layered sunset of Pobitora, two weddings in Bangalore, Anitha's pilgrimage to Mumbai and Shirdi, our niece Suchi's wedding (and our own 25th) near Maddur, and a few days back home in Mysore, then about 2,125 km by road from Delhi through the Thar to the lakes of Udaipur, the dargah at Ajmer and holy Pushkar and back to Jaipur, then a flight south to the beaches of Goa, the Konkan Railway down the coast, Kukke Subramanya and the coffee hills of Coorg, and New Year's week at home in Mysore. Tap a city to open it.</p>
+      <svg viewBox="0 0 ${Wd} ${Hd}" role="img" aria-label="A flight from Delhi to Guwahati and the road to Shillong; then the route from Delhi via Agra, Abhaneri, Jaipur, Deshnoke and Bikaner to Jaisalmer, Jodhpur, Udaipur and Pushkar, then back to Jaipur, a flight to Goa, the train to Mangalore and the drive through Kukke and Coorg to Mysore">
         <rect x="0" y="0" width="${Wd}" height="${Hd}" rx="18" fill="#f6e7c8"/>
         <path d="M0 ${Hd * 0.55} C ${Wd * 0.15} ${Hd * 0.4}, ${Wd * 0.25} ${Hd * 0.7}, ${Wd * 0.42} ${Hd * 0.62}" stroke="#e7cf9f" stroke-width="60" fill="none" stroke-linecap="round" opacity=".7"/>
         <text x="${X(72.0)}" y="${Y(28.3)}" class="reg">THAR DESERT</text><text x="${X(75.6)}" y="${Y(25.6)}" text-anchor="middle" class="reg">RAJASTHAN</text><text x="${X(72.6)}" y="${Y(24.75)}" text-anchor="middle" class="reg">MEWAR</text><text x="${X(78.75)}" y="${Y(25.95)}" text-anchor="end" class="reg">UTTAR PRADESH</text>
         <path d="${road}" stroke="#3b1f12" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".18"/>
-        <path d="${road}" stroke="#7a1f2b" stroke-width="3.5" fill="none" stroke-dasharray="10 8" stroke-linecap="round"/>${back}${pins}${OFF.length > 1 ? `<path d="${OFF.map((s, i) => { const [x, y] = insetXY(i); return `${i ? "L" : "M"}${x + 30} ${y + 32}`; }).join(" ")}" stroke="#3b1f12" stroke-width="2.5" fill="none" stroke-dasharray="3 6" stroke-linecap="round"/>` : ""}${OFF.map((s, i) => { const [ix, iy] = insetXY(i); return `<a class="pt" href="${esc(s.page)}" aria-label="${esc(s.title)}"><g transform="translate(${ix} ${iy})"><rect width="174" height="64" rx="14" fill="#fff8ec" stroke="#3b1f12" stroke-width="2.5" stroke-dasharray="6 5"/><circle cx="30" cy="32" r="16" fill="${esc(s.pagri)}" stroke="#3b1f12" stroke-width="3"/><text x="30" y="38" text-anchor="middle" class="n" fill="${esc(s.ink || "#fff")}">${esc(s.no)}</text><text x="54" y="30" class="lab">${esc(s.short)}</text><text x="54" y="50" class="reg">${esc(s.inset || "")}</text></g></a>`; }).join("")}</svg>
-      <ul class="legs">${MS.slice(1).map((s, i) => `<li><b>${esc(MS[i].short)} → ${esc(s.short)}</b><span>≈${s.km - MS[i].km} km</span></li>`).join("")}${OFF.flatMap(s => s.legs || []).map(([a, b]) => `<li><b>${esc(a)}</b><span>${esc(b)}</span></li>`).join("")}</ul></section>`;
+        <path d="${road}" stroke="#7a1f2b" stroke-width="3.5" fill="none" stroke-dasharray="10 8" stroke-linecap="round"/>${back}${pins}${OFF.length > 1 ? `<path d="${OFF.map((s, i) => { const [x, y] = insetXY(i); return `${i ? "L" : "M"}${x + 30} ${y + 32}`; }).join(" ")}" stroke="#3b1f12" stroke-width="2.5" fill="none" stroke-dasharray="3 6" stroke-linecap="round"/>` : ""}${OFF.map((s, i) => { const [ix, iy] = insetXY(i); return `<a class="pt" href="${esc(s.page)}" aria-label="${esc(s.title)}"><g transform="translate(${ix} ${iy})"><rect width="174" height="64" rx="14" fill="#fff8ec" stroke="#3b1f12" stroke-width="2.5" stroke-dasharray="6 5"/><circle cx="30" cy="32" r="16" fill="${esc(s.pagri)}" stroke="#3b1f12" stroke-width="3"/><text x="30" y="38" text-anchor="middle" class="n" fill="${esc(s.ink || "#fff")}">${esc(s.no)}</text><text x="54" y="30" class="lab">${esc(s.short)}</text><text x="54" y="50" class="reg">${esc(s.inset || "")}</text></g></a>`; }).join("")}${EX.map((s, i) => { const [ix, iy] = s.inset_at, d0 = MS[0], pv = i ? EX[i - 1].inset_at : null, EH = EX.filter(x => x.inset_at[0] === EX[0].inset_at[0]).length > 3 ? 36 : EX.length > 2 ? 46 : 64, h2 = EH / 2, ly = EH > 40 ? h2 - 2 : 15, ry = EH > 40 ? h2 + 16 : 30; return `<path d="${pv ? (ix < pv[0] ? `M${pv[0]} ${pv[1] + h2} L${ix + 150} ${iy + h2}` : iy === pv[1] ? `M${pv[0] + 150} ${pv[1] + h2} L${ix} ${iy + h2}` : iy < pv[1] ? `M${pv[0] + 30} ${pv[1]} L${ix + 30} ${iy + EH}` : `M${pv[0] + 30} ${pv[1] + EH} L${ix + 30} ${iy}`) : `M${(X(d0.lon) + 15).toFixed(1)} ${Y(d0.lat).toFixed(1)} L${ix} ${iy + h2}`}" stroke="#3b1f12" stroke-width="2.5" fill="none" stroke-dasharray="3 6" stroke-linecap="round"/><a class="pt" href="${esc(s.page)}" aria-label="${esc(s.title)}"><g transform="translate(${ix} ${iy})"><rect width="150" height="${EH}" rx="14" fill="#fff8ec" stroke="#3b1f12" stroke-width="2.5" stroke-dasharray="6 5"/><circle cx="30" cy="${h2}" r="${EH > 56 ? 16 : EH > 40 ? 14 : 12}" fill="${esc(s.pagri)}" stroke="#3b1f12" stroke-width="3"/><text x="30" y="${h2 + 6}" text-anchor="middle" class="n" fill="${esc(s.ink || "#fff")}">${esc(s.no)}</text><text x="54" y="${ly}" class="lab"${s.short.length > 7 ? ' textLength="86" lengthAdjust="spacingAndGlyphs"' : ""}>${esc(s.short)}</text><text x="54" y="${ry}" class="reg">${esc(s.inset || "")}</text></g></a>`; }).join("")}</svg>
+      <ul class="legs">${EX.flatMap(s => s.legs || []).map(([a, b]) => `<li><b>${esc(a)}</b><span>${esc(b)}</span></li>`).join("")}${MS.slice(1).map((s, i) => `<li><b>${esc(MS[i].short)} → ${esc(s.short)}</b><span>≈${s.km - MS[i].km} km</span></li>`).join("")}${OFF.flatMap(s => s.legs || []).map(([a, b]) => `<li><b>${esc(a)}</b><span>${esc(b)}</span></li>`).join("")}</ul></section>`;
     const hero = K.order.find(m => src(m.file) === src(e.hero));
     const cards = S.map(s => `<li class="reveal"><a class="gatecard" href="${esc(s.page)}" style="--g:${esc(s.pagri)};--gi:${esc(s.ink || "#fff")}">
         <span class="th">${thumbOf(s)}</span><span class="cb"><i>${esc(s.no)}</i><b>${esc(s.title)}</b><em>${esc(s.when)}</em><span>${esc(s.lede || "")}</span>
@@ -296,7 +469,7 @@
         ${map}
         <h2 class="bh">City by city <small>${K.order.length} photos &amp; videos</small></h2><ol class="cities">${cards}</ol>
         ${st ? `<section class="stamp reveal" aria-label="Rajasthani turban stamp"><figure><img src="${esc(st.img)}" alt="${esc(st.label)}" loading="lazy"></figure>
-          <div><small>Theme of the trip</small><h3>Forts and pagris</h3><p>In Rajasthan the turban (pagri or safa) says where you are from and what the day is: saffron and pink for weddings and festivals, leheriya waves for the monsoon. On these pages every city wears its own: marigold for Delhi, marble white for Agra, stepwell indigo for Abhaneri, pink for Jaipur, desert red for Bikaner, golden sand for Jaisalmer, Brahmin blue for Jodhpur, lake green for Udaipur, rose for Pushkar, Fontainhas coral for Goa, areca green for Kukke, coffee brown for Coorg and silk crimson for Mysore.</p>
+          <div><small>Theme of the trip</small><h3>Forts and pagris</h3><p>In Rajasthan the turban (pagri or safa) says where you are from and what the day is: saffron and pink for weddings and festivals, leheriya waves for the monsoon. On these pages every city wears its own: cloud blue for Meghalaya, rhino slate for Kaziranga, muga gold for Guwahati, sunset violet for Pobitora, Garden City green for Bangalore, Sai saffron for Mumbai and Shirdi, wedding-silk wine for Maddur, sandalwood for the days back in Mysore, marigold for Delhi, marble white for Agra, stepwell indigo for Abhaneri, pink for Jaipur, desert red for Bikaner, golden sand for Jaisalmer, Brahmin blue for Jodhpur, lake green for Udaipur, rose for Pushkar, Fontainhas coral for Goa, areca green for Kukke, coffee brown for Coorg and silk crimson for Mysore.</p>
           <p class="src">Image: <a href="${esc(st.source)}" target="_blank" rel="noopener">${esc(st.label)}</a>, ${esc(st.credit)}, Wikimedia Commons (${esc(st.license)}).</p></div></section>` : ""}
         ${cartoon()}
       </main>${foot({ href: S[0].page, title: S[0].title }, "Start")}`;
